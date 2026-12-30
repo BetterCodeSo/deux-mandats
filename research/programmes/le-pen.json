@@ -1,0 +1,2916 @@
+{
+  "candidate": "Marine Le Pen",
+  "slug": "le-pen",
+  "party": "Rassemblement national",
+  "as_of": "2026-12-29",
+  "status": {
+    "declared": true,
+    "declaration_date": "2026-07-07",
+    "legal_or_political_caveats": "Condamnée en appel le 7 juillet 2026 à trois ans de prison dont un ferme aménageable sous bracelet, 100 000 € d'amende et 45 mois d'inéligibilité dont 30 avec sursis. Les 15 mois fermes sont considérés comme purgés, donc elle est éligible. Son pourvoi suspend l'exécution. La Cour de cassation a rejeté onze QPC le 16 décembre 2026. L'audience est prévue le 4 mars 2027 et la décision vers le 1er avril, dix jours avant le premier tour du 11 avril. Si elle retire le pourvoi ou si celui-ci est rejeté, l'arrêt d'appel devient définitif. Des magistrats contestent la lecture qui la rend éligible (Le Monde, 27 octobre 2026, lu par une source secondaire).",
+    "programme_documents": [
+      {
+        "title": "Pour la Renaissance de la France : l'urgence de réparer les finances publiques, trajectoire 2027-2032 (copie hébergée par un tiers)",
+        "url": "https://adrien-fabre.com/Documents/budget_RN2027.pdf",
+        "date": "2026-10-06",
+        "type": "contre-budget"
+      },
+      {
+        "title": "Contre-budget 2027 du groupe RN, dossier (copie sur le site d'un député)",
+        "url": "https://nicolasdragon.com/wp-content/uploads/2026/10/grn-contre-budget-2027-dossier.pdf",
+        "date": "2026-10",
+        "type": "contre-budget"
+      },
+      {
+        "title": "Plan de redressement budgétaire, résumé du site de campagne",
+        "url": "https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france",
+        "date": "2026-10-06",
+        "type": "site"
+      },
+      {
+        "title": "Réforme des retraites, site de campagne",
+        "url": "https://marinelepen.com/actualites/marine-le-pen-presente-sa-reforme-pour-reparer-le-systeme-de-retraites",
+        "date": "2026-11-24",
+        "type": "site"
+      },
+      {
+        "title": "Pour une Renaissance européenne, Bruxelles",
+        "url": "https://marinelepen.com/actualites/deplacement-a-bruxelles-pour-une-renaissance-europeenne",
+        "date": "2026-10-14",
+        "type": "discours"
+      },
+      {
+        "title": "Discours d'Orléans",
+        "url": "https://marinelepen.com/actualites/discours-de-marine-le-pen-a-orleans",
+        "date": "2026-10-25",
+        "type": "discours"
+      },
+      {
+        "title": "Discours d'Hénin-Beaumont",
+        "url": "https://marinelepen.com/actualites/discours-de-marine-le-pen-a-henin-beaumont",
+        "date": "2026-09-13",
+        "type": "discours"
+      },
+      {
+        "title": "Plan logement, Grand Oral de la Construction",
+        "url": "https://marinelepen.com/actualites/liberer-la-construction-au-grand-oral-de-la-construction-marine-le-pen-presente-son-plan-pour-le-logement",
+        "date": "2026-11-19",
+        "type": "site"
+      },
+      {
+        "title": "La France au grand large, outre-mer",
+        "url": "https://marinelepen.com/actualites/la-france-au-grand-large-une-vision-pour-loutre-mer",
+        "date": "2026-11-27",
+        "type": "site"
+      },
+      {
+        "title": "Protection de l'enfance, Moissac",
+        "url": "https://marinelepen.com/actualites/protection-de-lenfance-a-moissac-marine-le-pen-annonce-une-grande-cause-nationale",
+        "date": "2026-10-12",
+        "type": "site"
+      },
+      {
+        "title": "Un projet, une méthode, programme législatif de 2024 (lu par l'agrégateur programmes-2027.fr)",
+        "url": "https://programmes-2027.fr/candidats/le-pen/",
+        "date": "2024-06-25",
+        "type": "programme"
+      }
+    ]
+  },
+  "team": {
+    "probable_prime_minister": "Jordan Bardella",
+    "key_figures": [
+      "Jordan Bardella (président du RN, Premier ministre annoncé)",
+      "Jean-Philippe Tanguy (économie et finances)",
+      "Julien Sanchez (directeur de campagne)",
+      "Renaud Labaye (directeur adjoint)",
+      "Yoann Gillet (directeur adjoint)",
+      "Sébastien Chenu",
+      "Laure Lavalette",
+      "Edwige Diaz",
+      "Hélène Laporte (agriculture)",
+      "Frédéric Falcon (logement)",
+      "André Rougé (outre-mer)",
+      "Anchya Bamana (Mayotte)"
+    ],
+    "allies": [
+      "Union des droites pour la République (Éric Ciotti)"
+    ]
+  },
+  "measures": [
+    {
+      "id": "retraites-60-62",
+      "domain": "retraites",
+      "title": "Départ entre 60 et 62 ans selon l'âge du premier emploi stable",
+      "description": "La réforme de 2023 est abrogée au 1er janvier 2028. Le départ se fait à 60 ans avec 40 annuités pour un premier emploi stable avant 20 ans, puis par paliers jusqu'à 62 ans et 42 annuités après 23 ans. La montée en charge va jusqu'en 2032 et le taux plein à 67 ans est maintenu.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": 9.5,
+        "revenue_bn_eur_per_year": null,
+        "note": "Trajectoire RN 2027 à 2031 (Md€) : 1,9 ; 3,8 ; 5,7 ; 7,6 ; 9,5. En novembre 2026 le RN donne un coût brut de 18,6 Md€ en 2032 et un coût net de 10,1 Md€ (https://www.economiematin.fr/retraites-rn-17-novembre-2026-cout-financement).",
+        "url": "https://adrien-fabre.com/Documents/budget_RN2027.pdf"
+      },
+      "independent_costings": [
+        {
+          "institution": "Institut Montaigne",
+          "net_cost_bn_eur_per_year": 34.7,
+          "low": null,
+          "high": null,
+          "note": "Abrogation de 2023 et départ à 60 ans avec 40 annuités, version 2024 du projet, sans les durcissements de 2026.",
+          "url": "https://www.institutmontaigne.org/legislatives-2024/rassemblement-national/synthese",
+          "date": "2024-07-05"
+        },
+        {
+          "institution": "Institut Montaigne, cité par Bertrand Martinot",
+          "net_cost_bn_eur_per_year": 34,
+          "low": null,
+          "high": null,
+          "note": "À l'horizon de cinq ans, pour l'ensemble des finances publiques. Antérieur à la présentation détaillée du 17 novembre 2026.",
+          "url": "https://atlantico.fr/article/decryptage/retraite-62-ans-marine-le-pen-bertrand-martinot-cout-reforme",
+          "date": "2026-10-11"
+        },
+        {
+          "institution": "Note de l'entourage du ministre du Travail",
+          "net_cost_bn_eur_per_year": 23,
+          "low": null,
+          "high": null,
+          "note": "Coût autour de 23 Md€ en 2032, contesté par le RN. Source politique adverse. À comparer au coût brut de 18,6 Md€.",
+          "url": "https://www.franceinfo.fr/politique/front-national/une-note-du-ministere-du-travail-etrille-la-reforme-des-retraites-proposee-par-marine-le-pen_8307024.html",
+          "date": "2026-11-30"
+        },
+        {
+          "institution": "Contrepoints (Jean-Philippe Delsol)",
+          "net_cost_bn_eur_per_year": null,
+          "low": 23,
+          "high": 32.9,
+          "note": "35 % ou 50 % de trois générations partant à 61 ans au lieu de 64. Cumul 2028 à 2032 : 115 à 160 Md€. Média d'orientation libérale.",
+          "url": "https://contrepoints.org/retraite-a-60-ans-de-marine-le-pen-il-manque-plus-de-100-milliards-deuros/",
+          "date": "2026-11-22"
+        },
+        {
+          "institution": "Trajectoires France",
+          "net_cost_bn_eur_per_year": 22.4,
+          "low": 10.1,
+          "high": 34.7,
+          "note": "Montant retenu en année pleine (site en ligne, statut non établi).",
+          "url": "https://trajectoiresfrance.com/programmes/rn/",
+          "date": "2026-12-07"
+        }
+      ],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "majorité parlementaire",
+        "Sénat",
+        "marchés"
+      ],
+      "expected_effects_claimed": "Des centaines de milliers de travailleurs partiraient deux à trois ans plus tôt. Le déficit du système serait divisé par deux d'ici 2032.",
+      "expected_effects_independent": "La Revue Politique et Parlementaire (Sylvain Bersinger) évoque plusieurs dizaines de Md€ et un effet négatif sur la durée travaillée et la croissance.",
+      "sources": [
+        "https://marinelepen.com/actualites/marine-le-pen-presente-sa-reforme-pour-reparer-le-systeme-de-retraites",
+        "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-la-reforme-des-retraites-presentee-par-marine-le-pen",
+        "https://www.economiematin.fr/retraites-rn-17-novembre-2026-cout-financement",
+        "https://www.franceinfo.fr/politique/front-national/une-note-du-ministere-du-travail-etrille-la-reforme-des-retraites-proposee-par-marine-le-pen_8307024.html",
+        "https://atlantico.fr/article/decryptage/retraite-62-ans-marine-le-pen-bertrand-martinot-cout-reforme",
+        "https://contrepoints.org/retraite-a-60-ans-de-marine-le-pen-il-manque-plus-de-100-milliards-deuros/",
+        "https://www.revuepolitique.fr/rn-la-regle-dor-est-en-toc/"
+      ]
+    },
+    {
+      "id": "retraites-durcissement-droits",
+      "domain": "retraites",
+      "title": "Plancher de 160 trimestres, décote et trimestres resserrés",
+      "description": "Il faut 160 trimestres au moins pour liquider sa retraite. Un trimestre exige un mi-temps sur trois mois au lieu de 150 heures au SMIC. Les trimestres de chômage non cotisés sont limités à quatre, plus quatre pour les seniors. La décote est de 2,5 % par trimestre selon le site de campagne et de 5 % selon Public Sénat.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": 8.5,
+        "note": "Plancher de 160 trimestres 5,8 Md€ et décote 2,7 Md€. Ces montants expliquent l'écart entre coût brut et coût net : ne pas les ajouter au coût net de la mesure précédente.",
+        "url": "https://contrepoints.org/retraite-a-60-ans-de-marine-le-pen-il-manque-plus-de-100-milliards-deuros/"
+      },
+      "independent_costings": [],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "majorité parlementaire",
+        "Conseil constitutionnel"
+      ],
+      "expected_effects_claimed": "Rapprocher la durée cotisée réelle (39 annuités en moyenne selon le RN) de la durée requise.",
+      "expected_effects_independent": "La note de l'entourage du ministre du Travail décrit de très nombreux perdants. Six nouveaux retraités sur dix ont des trimestres de chômage.",
+      "sources": [
+        "https://marinelepen.com/actualites/marine-le-pen-presente-sa-reforme-pour-reparer-le-systeme-de-retraites",
+        "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-la-reforme-des-retraites-presentee-par-marine-le-pen",
+        "https://contrepoints.org/retraite-a-60-ans-de-marine-le-pen-il-manque-plus-de-100-milliards-deuros/",
+        "https://www.franceinfo.fr/politique/front-national/une-note-du-ministere-du-travail-etrille-la-reforme-des-retraites-proposee-par-marine-le-pen_8307024.html"
+      ]
+    },
+    {
+      "id": "retraites-capitalisation",
+      "domain": "retraites",
+      "title": "Pilier de capitalisation obligatoire géré par la Caisse des dépôts",
+      "description": "Un fonds collectif obligatoire couvre les salariés de moins de 52 ans. Il reçoit au moins 12 Md€ par an de cotisations patronales existantes (1 % logement, FNAL, moitié de la formation professionnelle) et le Fonds de réserve pour les retraites. Le projet est conçu avec l'UDR.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "12 Md€ par an de cotisations réorientées, plus 25 Md€ du FRR selon le site (20 à 25 selon la presse). Pas de coût net affiché ; les emplois actuels de ces ressources perdent leur financement.",
+        "url": "https://marinelepen.com/actualites/marine-le-pen-presente-sa-reforme-pour-reparer-le-systeme-de-retraites"
+      },
+      "independent_costings": [],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "majorité parlementaire",
+        "Conseil constitutionnel",
+        "autre"
+      ],
+      "expected_effects_claimed": "Rendement de 4 à 6 % par an et encours proche de 900 Md€ en une génération. Capital moyen de 60 000 € pour un entrant de 2028 selon le site, 81 000 € selon la presse du 17 novembre.",
+      "expected_effects_independent": "Economie Matin et Contrepoints relèvent que le logement social et la formation devraient trouver d'autres ressources.",
+      "sources": [
+        "https://marinelepen.com/actualites/marine-le-pen-presente-sa-reforme-pour-reparer-le-systeme-de-retraites",
+        "https://www.economiematin.fr/retraites-rn-17-novembre-2026-cout-financement",
+        "https://contrepoints.org/retraite-a-60-ans-de-marine-le-pen-il-manque-plus-de-100-milliards-deuros/"
+      ]
+    },
+    {
+      "id": "retraites-indexation-unedic",
+      "domain": "retraites",
+      "title": "Indexation garantie cinq ans, financée par l'Unédic et les grosses pensions",
+      "description": "Toutes les pensions sont indexées pendant cinq ans. La moitié des excédents de l'Unédic est affectée aux retraites. L'APA et l'ASPA sont suspendues au-dessus de 3 000 € de pension.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": 9.7,
+        "note": "Unédic et suspension APA et ASPA : 9,7 Md€. L'indexation correspond à la règle légale et n'est pas comptée comme un coût.",
+        "url": "https://contrepoints.org/retraite-a-60-ans-de-marine-le-pen-il-manque-plus-de-100-milliards-deuros/"
+      },
+      "independent_costings": [
+        {
+          "institution": "Institut Montaigne",
+          "net_cost_bn_eur_per_year": 0,
+          "low": null,
+          "high": null,
+          "note": "Indexation déjà prévue par la réglementation, donc neutre.",
+          "url": "https://www.institutmontaigne.org/legislatives-2024/rassemblement-national/synthese",
+          "date": "2024-07-05"
+        }
+      ],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "majorité parlementaire",
+        "autre"
+      ],
+      "expected_effects_claimed": "Aucune perte de pouvoir d'achat pour les retraités.",
+      "expected_effects_independent": "Aucun effet chiffré par un tiers trouvé.",
+      "sources": [
+        "https://marinelepen.com/actualites/marine-le-pen-presente-sa-reforme-pour-reparer-le-systeme-de-retraites",
+        "https://contrepoints.org/retraite-a-60-ans-de-marine-le-pen-il-manque-plus-de-100-milliards-deuros/"
+      ]
+    },
+    {
+      "id": "retraites-reparation",
+      "domain": "retraites",
+      "title": "Réparation du système actuel de retraites",
+      "description": "L'annexe budgétaire inscrit un gain croissant au titre de corrections de mesures jugées injustes. Le contenu n'est pas décrit dans le document d'octobre.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": 15,
+        "note": "Trajectoire RN 2027 à 2031 (Md€) : 3 ; 6 ; 9 ; 12 ; 15. Recouvrement probable avec les économies détaillées en novembre.",
+        "url": "https://adrien-fabre.com/Documents/budget_RN2027.pdf"
+      },
+      "independent_costings": [
+        {
+          "institution": "Institut de l'Entreprise",
+          "net_cost_bn_eur_per_year": -7.5,
+          "low": -11.25,
+          "high": -3.75,
+          "note": "Catégorie B (sans mode opératoire ou rendement improbable). La note retient 50 % du montant affiché en 2031, avec une fourchette de 25 à 75 %. Montant déduit de cette règle.",
+          "url": "https://www.institut-entreprise.fr/wp-content/uploads/2026/10/Analyse-primaire-contre-budget-RN-Note-de-contexte-IDEP.pdf",
+          "date": "2026-10-06"
+        },
+        {
+          "institution": "Trajectoires France",
+          "net_cost_bn_eur_per_year": -3,
+          "low": -6,
+          "high": 0,
+          "note": "Montant retenu en année pleine (site en ligne, statut non établi).",
+          "url": "https://trajectoiresfrance.com/programmes/rn/",
+          "date": "2026-12-07"
+        }
+      ],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "majorité parlementaire",
+        "autre"
+      ],
+      "expected_effects_claimed": "15 Md€ de gain en 2031.",
+      "expected_effects_independent": "L'Institut de l'Entreprise note qu'aucune mesure concrète n'est décrite.",
+      "sources": [
+        "https://adrien-fabre.com/Documents/budget_RN2027.pdf",
+        "https://www.institut-entreprise.fr/wp-content/uploads/2026/10/Analyse-primaire-contre-budget-RN-Note-de-contexte-IDEP.pdf",
+        "https://trajectoiresfrance.com/programmes/rn/"
+      ]
+    },
+    {
+      "id": "cumul-emploi-retraite",
+      "domain": "travail",
+      "title": "Cumul emploi retraite sans cotisations retraite et chômage",
+      "description": "Le salarié qui a tous ses droits et continue à travailler est exempté de cotisations retraite et chômage. Le cumul emploi retraite est assoupli.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Seul le volet soignants est chiffré : 0,2 Md€ par an.",
+        "url": "https://adrien-fabre.com/Documents/budget_RN2027.pdf"
+      },
+      "independent_costings": [
+        {
+          "institution": "Institut Montaigne",
+          "net_cost_bn_eur_per_year": 0.95,
+          "low": null,
+          "high": null,
+          "note": "Exonération d'impôt sur le revenu des médecins qui reprennent une activité, version 2024.",
+          "url": "https://www.institutmontaigne.org/legislatives-2024/rassemblement-national/synthese",
+          "date": "2024-07-05"
+        }
+      ],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "majorité parlementaire",
+        "Conseil constitutionnel"
+      ],
+      "expected_effects_claimed": "Plus de 10 % de salaire net pour le salarié et près de 20 % de coût du travail en moins pour l'employeur.",
+      "expected_effects_independent": "Aucun effet chiffré par un tiers trouvé.",
+      "sources": [
+        "https://marinelepen.com/actualites/marine-le-pen-presente-sa-reforme-pour-reparer-le-systeme-de-retraites",
+        "https://adrien-fabre.com/Documents/budget_RN2027.pdf",
+        "https://www.institutmontaigne.org/legislatives-2024/rassemblement-national/synthese"
+      ]
+    },
+    {
+      "id": "tva-energie-55",
+      "domain": "pouvoir-achat",
+      "title": "TVA à 5,5 % sur toutes les énergies",
+      "description": "La TVA passe de 20 à 5,5 % sur l'électricité, le gaz, les carburants, le fioul et le bois.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": 12.2,
+        "revenue_bn_eur_per_year": null,
+        "note": "Trajectoire RN 2027 à 2031 (Md€) : 12,2 ; 12,2 ; 12,2 ; 12,2 ; 12,2.",
+        "url": "https://adrien-fabre.com/Documents/budget_RN2027.pdf"
+      },
+      "independent_costings": [
+        {
+          "institution": "Institut Montaigne",
+          "net_cost_bn_eur_per_year": 11.3,
+          "low": null,
+          "high": null,
+          "note": "Chiffrage du programme législatif de 2024.",
+          "url": "https://www.institutmontaigne.org/legislatives-2024/rassemblement-national/synthese",
+          "date": "2024-07-05"
+        },
+        {
+          "institution": "Trajectoires France",
+          "net_cost_bn_eur_per_year": 11.3,
+          "low": 8.5,
+          "high": 14.1,
+          "note": "Montant retenu en année pleine (site en ligne, statut non établi).",
+          "url": "https://trajectoiresfrance.com/programmes/rn/",
+          "date": "2026-12-07"
+        },
+        {
+          "institution": "France Budget",
+          "net_cost_bn_eur_per_year": 17.4,
+          "low": null,
+          "high": null,
+          "note": "Électricité et gaz seulement, en 2032, simulateur en ligne.",
+          "url": "https://francebudget.fr/scenarios/rn-2027",
+          "date": "2026-12"
+        }
+      ],
+      "timing": "100 premiers jours",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "droit de l'UE",
+        "majorité parlementaire"
+      ],
+      "expected_effects_claimed": "Baisse immédiate des factures et choc de consommation.",
+      "expected_effects_independent": "L'Institut de l'Entreprise juge que la mesure profite à proportion des volumes consommés et que son coût monte avec le prix du pétrole. Le taux réduit sur les carburants n'est pas prévu par la directive TVA (point à vérifier dans la note de contexte européenne).",
+      "sources": [
+        "https://adrien-fabre.com/Documents/budget_RN2027.pdf",
+        "https://nicolasdragon.com/wp-content/uploads/2026/10/grn-contre-budget-2027-dossier.pdf",
+        "https://marinelepen.com/actualites/deplacement-a-bruxelles-pour-une-renaissance-europeenne",
+        "https://www.institut-entreprise.fr/wp-content/uploads/2026/10/Analyse-primaire-contre-budget-RN-Note-de-contexte-IDEP.pdf",
+        "https://www.institutmontaigne.org/legislatives-2024/rassemblement-national/synthese",
+        "https://francebudget.fr/scenarios/rn-2027"
+      ]
+    },
+    {
+      "id": "tva-zero-100-produits",
+      "domain": "pouvoir-achat",
+      "title": "TVA nulle sur 100 produits de première nécessité",
+      "description": "La TVA est supprimée sur une centaine de produits alimentaires et d'hygiène.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": 3.5,
+        "revenue_bn_eur_per_year": null,
+        "note": "Trajectoire RN 2027 à 2031 (Md€) : 3,5 ; 3,5 ; 3,5 ; 3,5 ; 3,5.",
+        "url": "https://adrien-fabre.com/Documents/budget_RN2027.pdf"
+      },
+      "independent_costings": [
+        {
+          "institution": "Institut Montaigne",
+          "net_cost_bn_eur_per_year": 6.7,
+          "low": null,
+          "high": null,
+          "note": "Version 2024, conditionnée à une forte inflation.",
+          "url": "https://www.institutmontaigne.org/legislatives-2024/rassemblement-national/synthese",
+          "date": "2024-07-05"
+        },
+        {
+          "institution": "Trajectoires France",
+          "net_cost_bn_eur_per_year": 5.1,
+          "low": 3.5,
+          "high": 6.7,
+          "note": "Montant retenu en année pleine (site en ligne, statut non établi).",
+          "url": "https://trajectoiresfrance.com/programmes/rn/",
+          "date": "2026-12-07"
+        }
+      ],
+      "timing": "100 premiers jours",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "majorité parlementaire"
+      ],
+      "expected_effects_claimed": "Gain de pouvoir d'achat pour les ménages modestes.",
+      "expected_effects_independent": "L'Institut de l'Entreprise rappelle que la baisse de TVA dans la restauration en 2009 a surtout nourri les marges (Benzarti et Carloni, 2019).",
+      "sources": [
+        "https://adrien-fabre.com/Documents/budget_RN2027.pdf",
+        "https://www.institut-entreprise.fr/wp-content/uploads/2026/10/Analyse-primaire-contre-budget-RN-Note-de-contexte-IDEP.pdf",
+        "https://www.institutmontaigne.org/legislatives-2024/rassemblement-national/synthese",
+        "https://www.publicsenat.fr/actualites/economie/contre-budget-du-rn-des-propositions-qui-manquent-de-credibilite-economique-mais-trahissent-une-veritable-coherence-doctrinale"
+      ]
+    },
+    {
+      "id": "ticpe-2017",
+      "domain": "pouvoir-achat",
+      "title": "Accise sur les carburants ramenée au niveau de 2017",
+      "description": "La fiscalité sur les carburants revient à son niveau de 2017.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": 3.9,
+        "revenue_bn_eur_per_year": null,
+        "note": "Trajectoire RN 2027 à 2031 (Md€) : 3,9 ; 0 ; 0 ; 0 ; 0. Le document la chiffre à zéro après 2027.",
+        "url": "https://adrien-fabre.com/Documents/budget_RN2027.pdf"
+      },
+      "independent_costings": [
+        {
+          "institution": "Institut de l'Entreprise",
+          "net_cost_bn_eur_per_year": 3.9,
+          "low": null,
+          "high": null,
+          "note": "Coût réel chaque année sur toute la période.",
+          "url": "https://www.institut-entreprise.fr/wp-content/uploads/2026/10/Analyse-primaire-contre-budget-RN-Note-de-contexte-IDEP.pdf",
+          "date": "2026-10-06"
+        },
+        {
+          "institution": "Trajectoires France",
+          "net_cost_bn_eur_per_year": 3.9,
+          "low": 2.9,
+          "high": 4.9,
+          "note": "Montant retenu en année pleine (site en ligne, statut non établi).",
+          "url": "https://trajectoiresfrance.com/programmes/rn/",
+          "date": "2026-12-07"
+        }
+      ],
+      "timing": "1re année",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "majorité parlementaire",
+        "autre"
+      ],
+      "expected_effects_claimed": "Baisse du prix à la pompe.",
+      "expected_effects_independent": "Coût omis à partir de 2028 selon l'Institut de l'Entreprise.",
+      "sources": [
+        "https://adrien-fabre.com/Documents/budget_RN2027.pdf",
+        "https://www.institut-entreprise.fr/wp-content/uploads/2026/10/Analyse-primaire-contre-budget-RN-Note-de-contexte-IDEP.pdf",
+        "https://programmes-2027.fr/candidats/le-pen/"
+      ]
+    },
+    {
+      "id": "ir-moins-30-ans",
+      "domain": "fiscalite",
+      "title": "Exonération d'impôt sur le revenu des actifs de moins de 30 ans",
+      "description": "Les actifs de moins de 30 ans ne paient pas d'impôt sur le revenu jusqu'à quatre SMIC.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": 2.0,
+        "revenue_bn_eur_per_year": null,
+        "note": "Trajectoire RN 2027 à 2031 (Md€) : 2 ; 2 ; 2 ; 2 ; 2.",
+        "url": "https://adrien-fabre.com/Documents/budget_RN2027.pdf"
+      },
+      "independent_costings": [
+        {
+          "institution": "Institut Montaigne",
+          "net_cost_bn_eur_per_year": 3.7,
+          "low": null,
+          "high": null,
+          "note": "Sans plafond de revenu, version 2024. Le PDF de synthèse porte 0,7 Md€ et la page web 3,7 Md€ : écart non résolu.",
+          "url": "https://www.institutmontaigne.org/legislatives-2024/rassemblement-national/synthese",
+          "date": "2024-07-05"
+        },
+        {
+          "institution": "Trajectoires France",
+          "net_cost_bn_eur_per_year": 2.9,
+          "low": 2.0,
+          "high": 3.7,
+          "note": "Montant retenu en année pleine (site en ligne, statut non établi).",
+          "url": "https://trajectoiresfrance.com/programmes/rn/",
+          "date": "2026-12-07"
+        }
+      ],
+      "timing": "1re année",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "Conseil constitutionnel",
+        "majorité parlementaire"
+      ],
+      "expected_effects_claimed": "Retenir les jeunes en France et soutenir leur installation.",
+      "expected_effects_independent": "L'Institut de l'Entreprise juge que l'avantage va d'abord aux jeunes les mieux payés.",
+      "sources": [
+        "https://adrien-fabre.com/Documents/budget_RN2027.pdf",
+        "https://nicolasdragon.com/wp-content/uploads/2026/10/grn-contre-budget-2027-dossier.pdf",
+        "https://www.institut-entreprise.fr/wp-content/uploads/2026/10/Analyse-primaire-contre-budget-RN-Note-de-contexte-IDEP.pdf",
+        "https://www.institutmontaigne.org/legislatives-2024/rassemblement-national/synthese"
+      ]
+    },
+    {
+      "id": "iff",
+      "domain": "fiscalite",
+      "title": "Impôt sur la fortune financière à la place de l'IFI",
+      "description": "L'impôt sur la fortune immobilière est remplacé par un impôt sur les actifs financiers. L'immobilier et les biens professionnels en sont exclus.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": 5.0,
+        "note": "Trajectoire RN 2027 à 2031 (Md€) : 5 ; 5 ; 5 ; 5 ; 5. Le contre-budget 2026 donnait 4 Md€.",
+        "url": "https://adrien-fabre.com/Documents/budget_RN2027.pdf"
+      },
+      "independent_costings": [
+        {
+          "institution": "Institut Montaigne",
+          "net_cost_bn_eur_per_year": null,
+          "low": null,
+          "high": null,
+          "note": "Jugé imprécis en 2024, non chiffré.",
+          "url": "https://www.institutmontaigne.org/legislatives-2024/rassemblement-national/synthese",
+          "date": "2024-07-05"
+        },
+        {
+          "institution": "Trajectoires France",
+          "net_cost_bn_eur_per_year": -4,
+          "low": -5,
+          "high": -3,
+          "note": "Montant retenu en année pleine (site en ligne, statut non établi).",
+          "url": "https://trajectoiresfrance.com/programmes/rn/",
+          "date": "2026-12-07"
+        }
+      ],
+      "timing": "1re année",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "Conseil constitutionnel",
+        "marchés",
+        "majorité parlementaire"
+      ],
+      "expected_effects_claimed": "Faire contribuer le patrimoine financier.",
+      "expected_effects_independent": "Aucun effet chiffré par un tiers trouvé.",
+      "sources": [
+        "https://adrien-fabre.com/Documents/budget_RN2027.pdf",
+        "https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france",
+        "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les",
+        "https://www.institutmontaigne.org/legislatives-2024/rassemblement-national/synthese"
+      ]
+    },
+    {
+      "id": "rachats-actions",
+      "domain": "fiscalite",
+      "title": "Taxe sur les rachats d'actions et les superdividendes",
+      "description": "Une taxe exceptionnelle frappe les rachats d'actions en 2027, puis un taux courant s'applique. Une taxe sur les superdividendes l'accompagne la première année.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": 0.34,
+        "note": "Trajectoire RN 2027 à 2031 (Md€) : 11,35 ; 0,34 ; 0,34 ; 0,34 ; 0,34. Superdividendes : 0,75 Md€ en 2027 puis 0. Le montant de revenu porté ici est celui de 2028 et des années suivantes.",
+        "url": "https://adrien-fabre.com/Documents/budget_RN2027.pdf"
+      },
+      "independent_costings": [
+        {
+          "institution": "Trajectoires France",
+          "net_cost_bn_eur_per_year": -0.3,
+          "low": -0.4,
+          "high": -0.3,
+          "note": "Montant retenu en année pleine (site en ligne, statut non établi).",
+          "url": "https://trajectoiresfrance.com/programmes/rn/",
+          "date": "2026-12-07"
+        }
+      ],
+      "timing": "1re année",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "Conseil constitutionnel",
+        "marchés"
+      ],
+      "expected_effects_claimed": "11,35 Md€ en 2027.",
+      "expected_effects_independent": "Le CAC 40 a racheté 34,8 Md€ d'actions en 2025 : le rendement suppose un prélèvement d'un tiers sans réaction (Institut de l'Entreprise). Sylvain Bersinger attend un arrêt des rachats et un gain nul.",
+      "sources": [
+        "https://adrien-fabre.com/Documents/budget_RN2027.pdf",
+        "https://www.institut-entreprise.fr/wp-content/uploads/2026/10/Analyse-primaire-contre-budget-RN-Note-de-contexte-IDEP.pdf",
+        "https://www.revuepolitique.fr/rn-la-regle-dor-est-en-toc/"
+      ]
+    },
+    {
+      "id": "impots-production",
+      "domain": "fiscalite",
+      "title": "Suppression de la CFE, de la CVAE et de la C3S",
+      "description": "Les trois impôts de production sont supprimés. Le site annonce 20 Md€ de baisse, l'annexe en détaille 17,1.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": 17.1,
+        "revenue_bn_eur_per_year": null,
+        "note": "CFE 8,1, CVAE 3,7 et C3S 5,3 Md€ par an de 2027 à 2031. Le RN attend un retour d'IS de 3,65 Md€ en 2027 et 4,59 Md€ à partir de 2029.",
+        "url": "https://adrien-fabre.com/Documents/budget_RN2027.pdf"
+      },
+      "independent_costings": [
+        {
+          "institution": "Institut Montaigne",
+          "net_cost_bn_eur_per_year": 5.1,
+          "low": null,
+          "high": null,
+          "note": "CVAE et C3S seulement, version 2024.",
+          "url": "https://www.institutmontaigne.org/legislatives-2024/rassemblement-national/synthese",
+          "date": "2024-07-05"
+        },
+        {
+          "institution": "Trajectoires France",
+          "net_cost_bn_eur_per_year": 13.1,
+          "low": 5.1,
+          "high": 21,
+          "note": "Le haut de la fourchette ajoute le suramortissement et le pacte Dutreil.",
+          "url": "https://trajectoiresfrance.com/programmes/rn/",
+          "date": "2026-12-07"
+        }
+      ],
+      "timing": "1re année",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "majorité parlementaire",
+        "autre"
+      ],
+      "expected_effects_claimed": "Choc de compétitivité et réindustrialisation.",
+      "expected_effects_independent": "En 2027, les baisses pour les entreprises (21,0 Md€) sont presque compensées par 18,4 Md€ de prélèvements nouveaux sur les grands groupes (Institut de l'Entreprise).",
+      "sources": [
+        "https://adrien-fabre.com/Documents/budget_RN2027.pdf",
+        "https://nicolasdragon.com/wp-content/uploads/2026/10/grn-contre-budget-2027-dossier.pdf",
+        "https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france",
+        "https://www.institut-entreprise.fr/wp-content/uploads/2026/10/Analyse-primaire-contre-budget-RN-Note-de-contexte-IDEP.pdf",
+        "https://www.institutmontaigne.org/legislatives-2024/rassemblement-national/synthese"
+      ]
+    },
+    {
+      "id": "is-chiffre-affaires",
+      "domain": "fiscalite",
+      "title": "Impôt sur les sociétés assis en partie sur le chiffre d'affaires en France",
+      "description": "Les multinationales sont imposées sur le chiffre d'affaires réalisé en France.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": 7.5,
+        "note": "Trajectoire RN 2027 à 2031 (Md€) : 3,75 ; 4,33 ; 5,1 ; 6,35 ; 7,5.",
+        "url": "https://adrien-fabre.com/Documents/budget_RN2027.pdf"
+      },
+      "independent_costings": [
+        {
+          "institution": "Institut de l'Entreprise",
+          "net_cost_bn_eur_per_year": -3.75,
+          "low": -5.62,
+          "high": -1.88,
+          "note": "Catégorie B (sans mode opératoire ou rendement improbable). La note retient 50 % du montant affiché en 2031, avec une fourchette de 25 à 75 %. Montant déduit de cette règle.",
+          "url": "https://www.institut-entreprise.fr/wp-content/uploads/2026/10/Analyse-primaire-contre-budget-RN-Note-de-contexte-IDEP.pdf",
+          "date": "2026-10-06"
+        },
+        {
+          "institution": "Trajectoires France",
+          "net_cost_bn_eur_per_year": -7.5,
+          "low": -9.4,
+          "high": -5.6,
+          "note": "Montant retenu en année pleine (site en ligne, statut non établi).",
+          "url": "https://trajectoiresfrance.com/programmes/rn/",
+          "date": "2026-12-07"
+        }
+      ],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "droit de l'UE",
+        "Conseil constitutionnel",
+        "autre"
+      ],
+      "expected_effects_claimed": "Taxer l'activité réelle des multinationales.",
+      "expected_effects_independent": "Assiette nouvelle qui se heurte aux conventions fiscales selon l'Institut de l'Entreprise.",
+      "sources": [
+        "https://adrien-fabre.com/Documents/budget_RN2027.pdf",
+        "https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france",
+        "https://www.institut-entreprise.fr/wp-content/uploads/2026/10/Analyse-primaire-contre-budget-RN-Note-de-contexte-IDEP.pdf"
+      ]
+    },
+    {
+      "id": "successions-donations",
+      "domain": "fiscalite",
+      "title": "Allègement des successions et des donations",
+      "description": "L'annexe exonère l'immobilier transmis jusqu'à 300 000 € et les donations de 100 000 € par enfant tous les dix ans. En décembre 2026, LCP indique une exclusion de la résidence principale jusqu'à 850 000 €.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": 1.7,
+        "revenue_bn_eur_per_year": null,
+        "note": "1,2 Md€ pour les successions à 300 000 € et 0,5 Md€ pour les donations. Le seuil de 850 000 € n'est pas chiffré.",
+        "url": "https://adrien-fabre.com/Documents/budget_RN2027.pdf"
+      },
+      "independent_costings": [
+        {
+          "institution": "Institut Montaigne",
+          "net_cost_bn_eur_per_year": 2.0,
+          "low": null,
+          "high": null,
+          "note": "Donations 1 Md€ et héritage des classes populaires et moyennes 1 Md€, version 2024.",
+          "url": "https://www.institutmontaigne.org/legislatives-2024/rassemblement-national/synthese",
+          "date": "2024-07-05"
+        }
+      ],
+      "timing": "1re année",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "majorité parlementaire",
+        "Conseil constitutionnel"
+      ],
+      "expected_effects_claimed": "Faciliter la transmission du patrimoine familial.",
+      "expected_effects_independent": "LCP rappelle que 85 % des héritages sont déjà exonérés, selon l'Insee.",
+      "sources": [
+        "https://adrien-fabre.com/Documents/budget_RN2027.pdf",
+        "https://nicolasdragon.com/wp-content/uploads/2026/10/grn-contre-budget-2027-dossier.pdf",
+        "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les",
+        "https://www.institutmontaigne.org/legislatives-2024/rassemblement-national/synthese"
+      ]
+    },
+    {
+      "id": "dutreil-suramortissement",
+      "domain": "industrie",
+      "title": "Pacte Dutreil renforcé et suramortissement pour la robotisation",
+      "description": "Le pacte Dutreil est élargi et un suramortissement de 150 % soutient la robotisation des TPE, des PME et des agriculteurs.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": 3.85,
+        "revenue_bn_eur_per_year": null,
+        "note": "Pacte Dutreil 1,75 Md€ et suramortissement 2,1 Md€ par an.",
+        "url": "https://adrien-fabre.com/Documents/budget_RN2027.pdf"
+      },
+      "independent_costings": [
+        {
+          "institution": "Institut Montaigne",
+          "net_cost_bn_eur_per_year": 5.3,
+          "low": null,
+          "high": null,
+          "note": "Exonération des transmissions de TPE, PME et ETI conservées dix ans, version 2024.",
+          "url": "https://www.institutmontaigne.org/legislatives-2024/rassemblement-national/synthese",
+          "date": "2024-07-05"
+        }
+      ],
+      "timing": "1re année",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "Conseil constitutionnel",
+        "majorité parlementaire"
+      ],
+      "expected_effects_claimed": "Moderniser les entreprises et faciliter leur transmission.",
+      "expected_effects_independent": "Aucun effet chiffré par un tiers trouvé.",
+      "sources": [
+        "https://adrien-fabre.com/Documents/budget_RN2027.pdf",
+        "https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france",
+        "https://www.institutmontaigne.org/legislatives-2024/rassemblement-national/synthese"
+      ]
+    },
+    {
+      "id": "part-fiscale-2e-enfant",
+      "domain": "famille",
+      "title": "Part fiscale pleine dès le deuxième enfant",
+      "description": "Le deuxième enfant ouvre droit à une part entière de quotient familial.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": 3.5,
+        "revenue_bn_eur_per_year": null,
+        "note": "Trajectoire RN 2027 à 2031 (Md€) : 3,5 ; 3,5 ; 3,5 ; 3,5 ; 3,5.",
+        "url": "https://adrien-fabre.com/Documents/budget_RN2027.pdf"
+      },
+      "independent_costings": [
+        {
+          "institution": "Institut Montaigne",
+          "net_cost_bn_eur_per_year": 3.4,
+          "low": null,
+          "high": null,
+          "note": "Chiffrage du programme législatif de 2024.",
+          "url": "https://www.institutmontaigne.org/legislatives-2024/rassemblement-national/synthese",
+          "date": "2024-07-05"
+        }
+      ],
+      "timing": "1re année",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "majorité parlementaire"
+      ],
+      "expected_effects_claimed": "Soutenir la natalité.",
+      "expected_effects_independent": "Aucun effet chiffré par un tiers trouvé.",
+      "sources": [
+        "https://adrien-fabre.com/Documents/budget_RN2027.pdf",
+        "https://nicolasdragon.com/wp-content/uploads/2026/10/grn-contre-budget-2027-dossier.pdf",
+        "https://www.institutmontaigne.org/legislatives-2024/rassemblement-national/synthese"
+      ]
+    },
+    {
+      "id": "pret-jeunes-menages",
+      "domain": "famille",
+      "title": "Prêt à taux zéro aux jeunes ménages français",
+      "description": "Un prêt public est transformé en subvention à la naissance du troisième enfant. Il est réservé aux ménages français.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": 3.9,
+        "revenue_bn_eur_per_year": null,
+        "note": "Trajectoire RN 2027 à 2031 (Md€) : 1,6 ; 2,21 ; 2,82 ; 3,43 ; 3,9.",
+        "url": "https://adrien-fabre.com/Documents/budget_RN2027.pdf"
+      },
+      "independent_costings": [
+        {
+          "institution": "Institut Montaigne",
+          "net_cost_bn_eur_per_year": 12.6,
+          "low": null,
+          "high": null,
+          "note": "Version 2024 pour les couples ayant un troisième enfant.",
+          "url": "https://www.institutmontaigne.org/legislatives-2024/rassemblement-national/synthese",
+          "date": "2024-07-05"
+        }
+      ],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "Conseil constitutionnel",
+        "droit de l'UE"
+      ],
+      "expected_effects_claimed": "Relancer la natalité et l'accession.",
+      "expected_effects_independent": "L'écart avec l'Institut Montaigne va de 1 à 3.",
+      "sources": [
+        "https://adrien-fabre.com/Documents/budget_RN2027.pdf",
+        "https://nicolasdragon.com/wp-content/uploads/2026/10/grn-contre-budget-2027-dossier.pdf",
+        "https://www.institutmontaigne.org/legislatives-2024/rassemblement-national/synthese"
+      ]
+    },
+    {
+      "id": "protection-enfance",
+      "domain": "famille",
+      "title": "Protection de l'enfance reprise par l'État",
+      "description": "Un ministère de plein exercice prend la protection de l'enfance aux départements. L'aide sociale à l'enfance devient une aide sociale à la famille.",
+      "certainty": "ferme",
+      "priority": 3,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Dépense actuelle citée par la candidate : 12 Md€ par an. Aucun coût ou gain chiffré.",
+        "url": "https://marinelepen.com/actualites/protection-de-lenfance-a-moissac-marine-le-pen-annonce-une-grande-cause-nationale"
+      },
+      "independent_costings": [],
+      "timing": "non précisé",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "majorité parlementaire",
+        "Sénat"
+      ],
+      "expected_effects_claimed": "Règles nationales communes de placement et de contrôle.",
+      "expected_effects_independent": "Aucun effet chiffré par un tiers trouvé.",
+      "sources": [
+        "https://marinelepen.com/actualites/protection-de-lenfance-a-moissac-marine-le-pen-annonce-une-grande-cause-nationale",
+        "https://programmes-2027.fr/candidats/le-pen/"
+      ]
+    },
+    {
+      "id": "droits-autonomie",
+      "domain": "sante",
+      "title": "AAH, proches aidants et soins dentaires",
+      "description": "L'AAH reste au-dessus du seuil de pauvreté, le congé de proche aidant est revalorisé et les soins dentaires sont remboursés à 100 % de la base de la Sécurité sociale.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": 4.35,
+        "revenue_bn_eur_per_year": null,
+        "note": "AAH 0,95, proche aidant 2,0 et dentaire 1,4 Md€ par an.",
+        "url": "https://adrien-fabre.com/Documents/budget_RN2027.pdf"
+      },
+      "independent_costings": [
+        {
+          "institution": "Institut Montaigne",
+          "net_cost_bn_eur_per_year": 0,
+          "low": null,
+          "high": null,
+          "note": "Volet proches aidants seulement, jugé marginal, version 2024.",
+          "url": "https://www.institutmontaigne.org/legislatives-2024/rassemblement-national/synthese",
+          "date": "2024-07-05"
+        }
+      ],
+      "timing": "1re année",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "majorité parlementaire"
+      ],
+      "expected_effects_claimed": "Droits nouveaux financés par les économies.",
+      "expected_effects_independent": "Aucun effet chiffré par un tiers trouvé.",
+      "sources": [
+        "https://adrien-fabre.com/Documents/budget_RN2027.pdf",
+        "https://nicolasdragon.com/wp-content/uploads/2026/10/grn-contre-budget-2027-dossier.pdf",
+        "https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france",
+        "https://www.institutmontaigne.org/legislatives-2024/rassemblement-national/synthese"
+      ]
+    },
+    {
+      "id": "salaires-10-sans-cotisations",
+      "domain": "travail",
+      "title": "Hausses de salaire de 10 % sans cotisations patronales nouvelles",
+      "description": "Une entreprise peut augmenter de 10 % les salaires jusqu'à trois SMIC sans cotisations patronales supplémentaires pendant trois à cinq ans. La mesure figure dans le livret de 2024 et n'est pas dans l'annexe d'octobre 2026.",
+      "certainty": "ancien",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Non chiffré par le parti dans les documents consultés.",
+        "url": ""
+      },
+      "independent_costings": [
+        {
+          "institution": "Institut Montaigne",
+          "net_cost_bn_eur_per_year": 0.8,
+          "low": null,
+          "high": null,
+          "note": "Coût en 2025.",
+          "url": "https://www.institutmontaigne.org/legislatives-2024/rassemblement-national/synthese",
+          "date": "2024-07-05"
+        }
+      ],
+      "timing": "1re année",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "Conseil constitutionnel",
+        "majorité parlementaire"
+      ],
+      "expected_effects_claimed": "Hausse du salaire net.",
+      "expected_effects_independent": "Aucun effet chiffré par un tiers trouvé.",
+      "sources": [
+        "https://programmes-2027.fr/candidats/le-pen/",
+        "https://www.institutmontaigne.org/legislatives-2024/rassemblement-national/synthese"
+      ]
+    },
+    {
+      "id": "priorite-nationale-emploi",
+      "domain": "travail",
+      "title": "Priorité nationale à l'embauche et taxe sur l'emploi extra-européen",
+      "description": "La nationalité devient un critère à compétence égale (livret de 2024). L'annexe de 2026 crée une taxe de 1 000 € par an et par salarié extra-européen embauché.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": 1.0,
+        "note": "Seule la taxe est chiffrée. Trajectoire RN 2027 à 2031 (Md€) : 1 ; 1 ; 1 ; 1 ; 1.",
+        "url": "https://adrien-fabre.com/Documents/budget_RN2027.pdf"
+      },
+      "independent_costings": [
+        {
+          "institution": "Institut de l'Entreprise",
+          "net_cost_bn_eur_per_year": 0,
+          "low": -0.25,
+          "high": 0,
+          "note": "Catégorie C (juridiquement fragile). La note retient 0 dans le scénario central et 25 % dans le scénario haut. Montant déduit de cette règle.",
+          "url": "https://www.institut-entreprise.fr/wp-content/uploads/2026/10/Analyse-primaire-contre-budget-RN-Note-de-contexte-IDEP.pdf",
+          "date": "2026-10-06"
+        }
+      ],
+      "timing": "1re année",
+      "legal_vehicle": "revision constitutionnelle",
+      "obstacles": [
+        "Conseil constitutionnel",
+        "droit de l'UE",
+        "Sénat"
+      ],
+      "expected_effects_claimed": "Favoriser l'emploi des nationaux.",
+      "expected_effects_independent": "Le modèle Mésange donne 12 500 emplois détruits par Md€ de coût du travail, jusqu'à 25 000 sur les bas salaires (cité par l'Institut de l'Entreprise). L'affectation de la taxe à la catégorie C est notre lecture de la note.",
+      "sources": [
+        "https://adrien-fabre.com/Documents/budget_RN2027.pdf",
+        "https://programmes-2027.fr/candidats/le-pen/",
+        "https://www.institut-entreprise.fr/wp-content/uploads/2026/10/Analyse-primaire-contre-budget-RN-Note-de-contexte-IDEP.pdf"
+      ]
+    },
+    {
+      "id": "agences-operateurs",
+      "domain": "depense-publique",
+      "title": "Suppression ou réintégration de la plupart des agences de l'État",
+      "description": "La plus grande partie des agences et opérateurs est supprimée ou réintégrée dans les ministères.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": 10.1,
+        "note": "Trajectoire RN 2027 à 2031 (Md€) : 3,4 ; 5,7 ; 7,4 ; 8,8 ; 10,1.",
+        "url": "https://adrien-fabre.com/Documents/budget_RN2027.pdf"
+      },
+      "independent_costings": [
+        {
+          "institution": "Institut de l'Entreprise",
+          "net_cost_bn_eur_per_year": -5.05,
+          "low": -7.57,
+          "high": -2.52,
+          "note": "Catégorie B (sans mode opératoire ou rendement improbable). La note retient 50 % du montant affiché en 2031, avec une fourchette de 25 à 75 %. Montant déduit de cette règle.",
+          "url": "https://www.institut-entreprise.fr/wp-content/uploads/2026/10/Analyse-primaire-contre-budget-RN-Note-de-contexte-IDEP.pdf",
+          "date": "2026-10-06"
+        },
+        {
+          "institution": "Trajectoires France",
+          "net_cost_bn_eur_per_year": -10.1,
+          "low": -12.6,
+          "high": -7.6,
+          "note": "Montant retenu en année pleine (site en ligne, statut non établi).",
+          "url": "https://trajectoiresfrance.com/programmes/rn/",
+          "date": "2026-12-07"
+        },
+        {
+          "institution": "Sénat, commission d'enquête sur les agences (citée par Public Sénat)",
+          "net_cost_bn_eur_per_year": -0.54,
+          "low": null,
+          "high": null,
+          "note": "Économies de fonctionnement seules, sans abandon de missions.",
+          "url": "https://www.publicsenat.fr/actualites/economie/contre-budget-du-rn-des-propositions-qui-manquent-de-credibilite-economique-mais-trahissent-une-veritable-coherence-doctrinale",
+          "date": "2025-10-24"
+        }
+      ],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "majorité parlementaire",
+        "Sénat",
+        "autre"
+      ],
+      "expected_effects_claimed": "Simplification de l'État.",
+      "expected_effects_independent": "Le périmètre inclut les universités. Le montant suppose des suppressions de missions selon l'Institut de l'Entreprise.",
+      "sources": [
+        "https://adrien-fabre.com/Documents/budget_RN2027.pdf",
+        "https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france",
+        "https://www.institut-entreprise.fr/wp-content/uploads/2026/10/Analyse-primaire-contre-budget-RN-Note-de-contexte-IDEP.pdf",
+        "https://www.publicsenat.fr/actualites/economie/contre-budget-du-rn-des-propositions-qui-manquent-de-credibilite-economique-mais-trahissent-une-veritable-coherence-doctrinale"
+      ]
+    },
+    {
+      "id": "collectivites",
+      "domain": "depense-publique",
+      "title": "Économies sur les collectivités et fin des intercommunalités",
+      "description": "Les EPCI et les métropoles sont supprimés, les 35 heures s'appliquent dans la fonction publique territoriale et des postes ne sont pas renouvelés. La TVA affectée est écrêtée et la cotisation CNRACL monte.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": 18.4,
+        "note": "Total calculé par Intercommunalités de France à partir de l'annexe RN : 8,2 Md€ en 2027, 12,0 en 2028 et 18,4 en 2031.",
+        "url": "https://www.intercommunalites.fr/app/uploads/1/2026/10/2026-10-06-Contre-Budget-du-RN.pdf"
+      },
+      "independent_costings": [
+        {
+          "institution": "Trajectoires France",
+          "net_cost_bn_eur_per_year": -2.1,
+          "low": -2.6,
+          "high": -1.5,
+          "note": "Montant retenu en année pleine (site en ligne, statut non établi).",
+          "url": "https://trajectoiresfrance.com/programmes/rn/",
+          "date": "2026-12-07"
+        }
+      ],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "Sénat",
+        "Conseil constitutionnel",
+        "majorité parlementaire"
+      ],
+      "expected_effects_claimed": "Fin du millefeuille territorial.",
+      "expected_effects_independent": "7,0 Md€ (TVA affectée, CNRACL et FCTVA) sont des transferts entre administrations, neutres si les collectivités n'ajustent pas leurs dépenses (Institut de l'Entreprise). Intercommunalités de France y voit une perte équivalente à toute leur autofinancement net.",
+      "sources": [
+        "https://adrien-fabre.com/Documents/budget_RN2027.pdf",
+        "https://nicolasdragon.com/wp-content/uploads/2026/10/grn-contre-budget-2027-dossier.pdf",
+        "https://www.intercommunalites.fr/app/uploads/1/2026/10/2026-10-06-Contre-Budget-du-RN.pdf",
+        "https://www.institut-entreprise.fr/wp-content/uploads/2026/10/Analyse-primaire-contre-budget-RN-Note-de-contexte-IDEP.pdf"
+      ]
+    },
+    {
+      "id": "associations-subventions",
+      "domain": "depense-publique",
+      "title": "Baisse des subventions aux associations",
+      "description": "L'État et les collectivités réduisent les subventions aux associations jugées hors de l'intérêt général.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": 6.7,
+        "note": "Collectivités : 2 Md€ en 2027 puis 3. État : 2,0 Md€ en 2027 puis 3,7. Le contre-budget 2026 donnait 3,2 Md€.",
+        "url": "https://adrien-fabre.com/Documents/budget_RN2027.pdf"
+      },
+      "independent_costings": [
+        {
+          "institution": "Trajectoires France",
+          "net_cost_bn_eur_per_year": -3.2,
+          "low": -4,
+          "high": -2.4,
+          "note": "Montant retenu en année pleine (site en ligne, statut non établi).",
+          "url": "https://trajectoiresfrance.com/programmes/rn/",
+          "date": "2026-12-07"
+        }
+      ],
+      "timing": "1re année",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "majorité parlementaire",
+        "Sénat"
+      ],
+      "expected_effects_claimed": "Recentrer l'argent public.",
+      "expected_effects_independent": "Aucun effet chiffré par un tiers trouvé.",
+      "sources": [
+        "https://adrien-fabre.com/Documents/budget_RN2027.pdf",
+        "https://www.publicsenat.fr/actualites/economie/contre-budget-du-rn-des-propositions-qui-manquent-de-credibilite-economique-mais-trahissent-une-veritable-coherence-doctrinale",
+        "https://trajectoiresfrance.com/programmes/rn/"
+      ]
+    },
+    {
+      "id": "regle-or",
+      "domain": "institutions",
+      "title": "Règle d'or budgétaire adoptée par référendum",
+      "description": "Le déficit doit rester sous le seuil qui stabilise la dette, avec un ajustement d'au moins 0,5 point de PIB par an en cas d'écart. Une dérogation d'un an exige trois cinquièmes du Parlement, puis un référendum.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Pas de coût propre.",
+        "url": ""
+      },
+      "independent_costings": [],
+      "timing": "1re année",
+      "legal_vehicle": "referendum art. 11",
+      "obstacles": [
+        "Conseil constitutionnel",
+        "Sénat",
+        "marchés"
+      ],
+      "expected_effects_claimed": "Dette ramenée à 112,1 % du PIB en 2032 et écart de taux avec l'Allemagne de 40 à 50 points de base en deux ans.",
+      "expected_effects_independent": "L'Institut de l'Entreprise estime que la règle imposerait au moins 0,5 point de PIB d'effort supplémentaire par an, non prévu par le programme.",
+      "sources": [
+        "https://adrien-fabre.com/Documents/budget_RN2027.pdf",
+        "https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france",
+        "https://www.institut-entreprise.fr/wp-content/uploads/2026/10/Analyse-primaire-contre-budget-RN-Note-de-contexte-IDEP.pdf",
+        "https://www.revuepolitique.fr/rn-la-regle-dor-est-en-toc/"
+      ]
+    },
+    {
+      "id": "tva-source-fraude",
+      "domain": "depense-publique",
+      "title": "TVA prélevée à la source et lutte contre les ententes",
+      "description": "La TVA est retenue au moment du paiement, sur le modèle belge selon le site de campagne. Les contrôles et sanctions contre les cartels dans les marchés publics sont renforcés.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": 23.8,
+        "note": "TVA. Trajectoire RN 2027 à 2031 (Md€) : -0,1 ; 5 ; 10 ; 15 ; 18. Cartels. Trajectoire RN 2027 à 2031 (Md€) : 1,2 ; 2,33 ; 3,5 ; 4,66 ; 5,8. Fraude à la TVA estimée à 26 Md€ par la candidate.",
+        "url": "https://adrien-fabre.com/Documents/budget_RN2027.pdf"
+      },
+      "independent_costings": [
+        {
+          "institution": "Institut de l'Entreprise",
+          "net_cost_bn_eur_per_year": -11.9,
+          "low": -17.85,
+          "high": -5.95,
+          "note": "Catégorie B (sans mode opératoire ou rendement improbable). La note retient 50 % du montant affiché en 2031, avec une fourchette de 25 à 75 %. Montant déduit de cette règle.",
+          "url": "https://www.institut-entreprise.fr/wp-content/uploads/2026/10/Analyse-primaire-contre-budget-RN-Note-de-contexte-IDEP.pdf",
+          "date": "2026-10-06"
+        },
+        {
+          "institution": "Trajectoires France",
+          "net_cost_bn_eur_per_year": -4.8,
+          "low": -9.5,
+          "high": 0,
+          "note": "Montant retenu en année pleine (site en ligne, statut non établi).",
+          "url": "https://trajectoiresfrance.com/programmes/rn/",
+          "date": "2026-12-07"
+        }
+      ],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "droit de l'UE",
+        "autre"
+      ],
+      "expected_effects_claimed": "18 Md€ de TVA et 5,8 Md€ sur les marchés publics en 2031.",
+      "expected_effects_independent": "L'écart total de TVA était de 12 Md€ en 2023 selon la Commission européenne. Le rendement sur les cartels n'est pas chiffrable à l'avance selon l'Institut de l'Entreprise.",
+      "sources": [
+        "https://adrien-fabre.com/Documents/budget_RN2027.pdf",
+        "https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france",
+        "https://www.institut-entreprise.fr/wp-content/uploads/2026/10/Analyse-primaire-contre-budget-RN-Note-de-contexte-IDEP.pdf",
+        "https://trajectoiresfrance.com/programmes/rn/"
+      ]
+    },
+    {
+      "id": "peines-planchers",
+      "domain": "justice",
+      "title": "Peines planchers et majorité pénale à 16 ans",
+      "description": "Des peines minimales visent les récidivistes, les atteintes aux dépositaires de l'autorité et le trafic de drogue. La majorité pénale passe à 16 ans. Ces mesures viennent du programme de 2024 ; en 2026 la candidate promet la tolérance zéro sans détail. L'annexe de 2026 suspend les prestations des parents de mineurs délinquants.",
+      "certainty": "ancien",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": 0.22,
+        "note": "Suspension des prestations familiales seulement.",
+        "url": "https://adrien-fabre.com/Documents/budget_RN2027.pdf"
+      },
+      "independent_costings": [
+        {
+          "institution": "Institut Montaigne",
+          "net_cost_bn_eur_per_year": -0.002,
+          "low": null,
+          "high": null,
+          "note": "Suppression des allocations familiales des parents de mineurs délinquants récidivistes.",
+          "url": "https://www.institutmontaigne.org/legislatives-2024/rassemblement-national/synthese",
+          "date": "2024-07-05"
+        }
+      ],
+      "timing": "1re année",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "Conseil constitutionnel",
+        "majorité parlementaire"
+      ],
+      "expected_effects_claimed": "Certitude de la sanction.",
+      "expected_effects_independent": "Le parti et l'Institut Montaigne diffèrent d'un facteur 100 sur le volet prestations.",
+      "sources": [
+        "https://programmes-2027.fr/candidats/le-pen/",
+        "https://marinelepen.com/actualites/discours-de-marine-le-pen-a-orleans",
+        "https://repere2027.fr/programmes/securite/",
+        "https://adrien-fabre.com/Documents/budget_RN2027.pdf",
+        "https://www.institutmontaigne.org/legislatives-2024/rassemblement-national/synthese"
+      ]
+    },
+    {
+      "id": "proportionnelle",
+      "domain": "institutions",
+      "title": "Scrutin proportionnel et référendum d'initiative citoyenne",
+      "description": "Les députés sont élus à la proportionnelle avec une prime au premier (discours d'Orléans, octobre 2026). Le référendum d'initiative citoyenne inscrit dans la Constitution vient du programme de 2024.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "",
+        "url": ""
+      },
+      "independent_costings": [],
+      "timing": "non précisé",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "majorité parlementaire",
+        "Sénat",
+        "Conseil constitutionnel"
+      ],
+      "expected_effects_claimed": "Représenter tous les courants et dégager des majorités.",
+      "expected_effects_independent": "Une loi ordinaire suffit pour le scrutin, avec effet aux législatives suivantes. Le référendum d'initiative citoyenne demande une révision constitutionnelle.",
+      "sources": [
+        "https://marinelepen.com/actualites/discours-de-marine-le-pen-a-orleans",
+        "https://programmes-2027.fr/candidats/le-pen/",
+        "https://nosparlementaires.fr/actualites/referendum-le-pen-constitution-article-11-senat"
+      ]
+    },
+    {
+      "id": "autres-lignes-annexe",
+      "domain": "depense-publique",
+      "title": "Autres lignes chiffrées de l'annexe",
+      "description": "Regroupement de mesures secondaires : flat tax à 30 %, demi-part des veufs, permis gratuit, familles de travailleurs et pompiers en coûts ; taxe de 14 % sur les transferts, frais des étudiants étrangers, immobilier de l'État, ruptures conventionnelles et pointage à France Travail en gains.",
+      "certainty": "ferme",
+      "priority": 3,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": 9.7,
+        "revenue_bn_eur_per_year": 9.17,
+        "note": "Montants 2031. Coûts : 1,5 ; 1,0 ; 0,7 ; 5,3 ; 1,2. Gains : 1,92 ; 1,1 ; 5,1 ; 0,9 ; 0,15. Séries annuelles dans annexe-rn-series.json pour les principales lignes.",
+        "url": "https://adrien-fabre.com/Documents/budget_RN2027.pdf"
+      },
+      "independent_costings": [
+        {
+          "institution": "Institut Montaigne",
+          "net_cost_bn_eur_per_year": 0.5,
+          "low": null,
+          "high": null,
+          "note": "Demi-part des veufs seulement.",
+          "url": "https://www.institutmontaigne.org/legislatives-2024/rassemblement-national/synthese",
+          "date": "2024-07-05"
+        }
+      ],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "majorité parlementaire",
+        "Conseil constitutionnel",
+        "autre"
+      ],
+      "expected_effects_claimed": "Droits nouveaux et recettes diverses.",
+      "expected_effects_independent": "La réforme du parc immobilier n'est pas décrite selon la Revue Politique et Parlementaire. L'Institut de l'Entreprise juge le coût du permis gratuit sous-évalué.",
+      "sources": [
+        "https://adrien-fabre.com/Documents/budget_RN2027.pdf",
+        "https://nicolasdragon.com/wp-content/uploads/2026/10/grn-contre-budget-2027-dossier.pdf",
+        "https://www.institut-entreprise.fr/wp-content/uploads/2026/10/Analyse-primaire-contre-budget-RN-Note-de-contexte-IDEP.pdf",
+        "https://www.revuepolitique.fr/rn-la-regle-dor-est-en-toc/",
+        "https://www.institutmontaigne.org/legislatives-2024/rassemblement-national/synthese"
+      ]
+    },
+    {
+      "id": "referendum-immigration",
+      "domain": "immigration",
+      "title": "Référendum constitutionnel sur l'immigration et la priorité nationale",
+      "description": "Dès l'élection, un référendum inscrit dans la Constitution la priorité nationale, la maîtrise de l'immigration et la primauté du droit français. La voie choisie est l'article 11. Le texte complet doit être publié avant le printemps 2027.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": 29,
+        "note": "Ensemble du volet immigration : 15,1 Md€ dès 2027 et 29,0 Md€ en 2031. Agrégat qui recouvre les mesures immigration suivantes : ne pas additionner.",
+        "url": "https://adrien-fabre.com/Documents/budget_RN2027.pdf"
+      },
+      "independent_costings": [
+        {
+          "institution": "Institut de l'Entreprise",
+          "net_cost_bn_eur_per_year": null,
+          "low": null,
+          "high": null,
+          "note": "92 % des gains du volet immigration relèvent de mesures non documentées ou juridiquement fragiles.",
+          "url": "https://www.institut-entreprise.fr/wp-content/uploads/2026/10/Analyse-primaire-contre-budget-RN-Note-de-contexte-IDEP.pdf",
+          "date": "2026-10-06"
+        },
+        {
+          "institution": "Trajectoires France",
+          "net_cost_bn_eur_per_year": -8.5,
+          "low": -29,
+          "high": -2.1,
+          "note": "Médiane des chiffrages disponibles pour les prestations réservées.",
+          "url": "https://trajectoiresfrance.com/programmes/rn/",
+          "date": "2026-12-07"
+        }
+      ],
+      "timing": "100 premiers jours",
+      "legal_vehicle": "referendum art. 11",
+      "obstacles": [
+        "Conseil constitutionnel",
+        "Sénat",
+        "droit de l'UE"
+      ],
+      "expected_effects_claimed": "15 Md€ d'économies la première année et 29 Md€ en année pleine.",
+      "expected_effects_independent": "110 constitutionnalistes et le président du Conseil constitutionnel jugent que l'article 11 ne permet pas de réviser la Constitution. Le Conseil peut contrôler le décret de convocation (décision Hauchemaille, 2000). La voie de l'article 89 donne un veto au Sénat.",
+      "sources": [
+        "https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france",
+        "https://adrien-fabre.com/Documents/budget_RN2027.pdf",
+        "https://www.publicsenat.fr/actualites/politique/revision-de-la-constitution-110-constitutionnalistes-rappellent-a-marine-le-pen-et-jean-luc-melenchon-quils-ne-pourront-pas-avoir-recours-au-referendum-via-larticle-11",
+        "https://nosparlementaires.fr/actualites/referendum-le-pen-constitution-article-11-senat",
+        "https://www.institut-entreprise.fr/wp-content/uploads/2026/10/Analyse-primaire-contre-budget-RN-Note-de-contexte-IDEP.pdf",
+        "https://actu.orange.fr/politique/marine-le-pen-le-nouveau-coup-qu-elle-prepare-sur-la-constitution-l-express-CNT000002ufcfi.html"
+      ]
+    },
+    {
+      "id": "prestations-5-ans",
+      "domain": "immigration",
+      "title": "Prestations de solidarité après cinq ans de travail",
+      "description": "Le RSA et les autres prestations non contributives sont réservés aux Français et aux étrangers ayant travaillé cinq ans à temps plein.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": 12.2,
+        "note": "Trajectoire RN 2027 à 2031 (Md€) : 7,5 ; 11 ; 12,2 ; 12,2 ; 12,2.",
+        "url": "https://adrien-fabre.com/Documents/budget_RN2027.pdf"
+      },
+      "independent_costings": [
+        {
+          "institution": "Institut Montaigne",
+          "net_cost_bn_eur_per_year": -2.6,
+          "low": -3.0,
+          "high": -0.6,
+          "note": "Estimation centrale de la fiche dédiée.",
+          "url": "https://www.institutmontaigne.org/legislatives-2024/rassemblement-national/reserver-le-benefice-du-rsa-et-des-prestations-de-solidarites-aux-etrangers-ayant-au-moins-5-ans-dequivalent-temps-plein-travaille-en-france",
+          "date": "2024-06"
+        },
+        {
+          "institution": "Institut de l'Entreprise",
+          "net_cost_bn_eur_per_year": 0,
+          "low": -3.05,
+          "high": 0,
+          "note": "Catégorie C (juridiquement fragile). La note retient 0 dans le scénario central et 25 % dans le scénario haut. Montant déduit de cette règle.",
+          "url": "https://www.institut-entreprise.fr/wp-content/uploads/2026/10/Analyse-primaire-contre-budget-RN-Note-de-contexte-IDEP.pdf",
+          "date": "2026-10-06"
+        },
+        {
+          "institution": "Proposition LR comparable (citée par Public Sénat)",
+          "net_cost_bn_eur_per_year": -2.1,
+          "low": null,
+          "high": null,
+          "note": "Ordre de grandeur d'une mesure proche.",
+          "url": "https://www.publicsenat.fr/actualites/economie/contre-budget-du-rn-des-propositions-qui-manquent-de-credibilite-economique-mais-trahissent-une-veritable-coherence-doctrinale",
+          "date": "2025-10-24"
+        }
+      ],
+      "timing": "1re année",
+      "legal_vehicle": "revision constitutionnelle",
+      "obstacles": [
+        "Conseil constitutionnel",
+        "droit de l'UE",
+        "Sénat"
+      ],
+      "expected_effects_claimed": "Réduire l'attractivité sociale du pays.",
+      "expected_effects_independent": "Contraire au principe d'égalité, à la CEDH et à la directive 2003/109/CE selon l'Institut de l'Entreprise. Une version proche a été censurée en 2024.",
+      "sources": [
+        "https://adrien-fabre.com/Documents/budget_RN2027.pdf",
+        "https://nicolasdragon.com/wp-content/uploads/2026/10/grn-contre-budget-2027-dossier.pdf",
+        "https://www.institutmontaigne.org/legislatives-2024/rassemblement-national/reserver-le-benefice-du-rsa-et-des-prestations-de-solidarites-aux-etrangers-ayant-au-moins-5-ans-dequivalent-temps-plein-travaille-en-france",
+        "https://www.institut-entreprise.fr/wp-content/uploads/2026/10/Analyse-primaire-contre-budget-RN-Note-de-contexte-IDEP.pdf",
+        "https://www.publicsenat.fr/actualites/economie/contre-budget-du-rn-des-propositions-qui-manquent-de-credibilite-economique-mais-trahissent-une-veritable-coherence-doctrinale"
+      ]
+    },
+    {
+      "id": "allocations-parent-francais",
+      "domain": "immigration",
+      "title": "Allocations familiales réservées aux foyers avec un parent français",
+      "description": "Les prestations familiales vont aux foyers dont un parent au moins est français.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": 5.9,
+        "note": "Trajectoire RN 2027 à 2031 (Md€) : 0 ; 5,9 ; 5,9 ; 5,9 ; 5,9. Le dossier du groupe donne 2,2 Md€ pour 2027 par amendement au PLFSS.",
+        "url": "https://adrien-fabre.com/Documents/budget_RN2027.pdf"
+      },
+      "independent_costings": [
+        {
+          "institution": "Institut Montaigne",
+          "net_cost_bn_eur_per_year": -3.8,
+          "low": null,
+          "high": null,
+          "note": "Chiffrage du programme législatif de 2024.",
+          "url": "https://www.institutmontaigne.org/legislatives-2024/rassemblement-national/synthese",
+          "date": "2024-07-05"
+        },
+        {
+          "institution": "Institut de l'Entreprise",
+          "net_cost_bn_eur_per_year": 0,
+          "low": -1.48,
+          "high": 0,
+          "note": "Catégorie C (juridiquement fragile). La note retient 0 dans le scénario central et 25 % dans le scénario haut. Montant déduit de cette règle.",
+          "url": "https://www.institut-entreprise.fr/wp-content/uploads/2026/10/Analyse-primaire-contre-budget-RN-Note-de-contexte-IDEP.pdf",
+          "date": "2026-10-06"
+        }
+      ],
+      "timing": "1re année",
+      "legal_vehicle": "revision constitutionnelle",
+      "obstacles": [
+        "Conseil constitutionnel",
+        "droit de l'UE",
+        "Sénat"
+      ],
+      "expected_effects_claimed": "Économies sociales.",
+      "expected_effects_independent": "Condition de nationalité juridiquement fragile selon l'Institut de l'Entreprise.",
+      "sources": [
+        "https://adrien-fabre.com/Documents/budget_RN2027.pdf",
+        "https://nicolasdragon.com/wp-content/uploads/2026/10/grn-contre-budget-2027-dossier.pdf",
+        "https://www.institutmontaigne.org/legislatives-2024/rassemblement-national/synthese",
+        "https://www.institut-entreprise.fr/wp-content/uploads/2026/10/Analyse-primaire-contre-budget-RN-Note-de-contexte-IDEP.pdf"
+      ]
+    },
+    {
+      "id": "ame-amu",
+      "domain": "immigration",
+      "title": "Aide médicale d'urgence à la place de l'AME",
+      "description": "L'aide médicale d'État devient une aide limitée aux soins urgents. Le visa pour soins est supprimé.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": 2.3,
+        "note": "AME 1,1 Md€ en 2027 puis 1,3. Visa pour soins 1,0 Md€ par an.",
+        "url": "https://adrien-fabre.com/Documents/budget_RN2027.pdf"
+      },
+      "independent_costings": [
+        {
+          "institution": "Institut Montaigne",
+          "net_cost_bn_eur_per_year": -0.7,
+          "low": null,
+          "high": null,
+          "note": "Volet AME seul.",
+          "url": "https://www.institutmontaigne.org/legislatives-2024/rassemblement-national/synthese",
+          "date": "2024-07-05"
+        }
+      ],
+      "timing": "1re année",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "majorité parlementaire",
+        "Conseil constitutionnel"
+      ],
+      "expected_effects_claimed": "Mettre fin à un appel d'air allégué.",
+      "expected_effects_independent": "Aucun effet chiffré par un tiers trouvé.",
+      "sources": [
+        "https://adrien-fabre.com/Documents/budget_RN2027.pdf",
+        "https://nicolasdragon.com/wp-content/uploads/2026/10/grn-contre-budget-2027-dossier.pdf",
+        "https://www.institutmontaigne.org/legislatives-2024/rassemblement-national/synthese"
+      ]
+    },
+    {
+      "id": "asile-ambassades",
+      "domain": "immigration",
+      "title": "Demandes d'asile dans les ambassades et réforme de l'accueil",
+      "description": "Les demandes sont déposées hors du territoire. Les dépenses d'accueil baissent.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": 1.7,
+        "note": "Trajectoire RN 2027 à 2031 (Md€) : 0,9 ; 1,4 ; 1,7 ; 1,7 ; 1,7.",
+        "url": "https://adrien-fabre.com/Documents/budget_RN2027.pdf"
+      },
+      "independent_costings": [
+        {
+          "institution": "Institut Montaigne",
+          "net_cost_bn_eur_per_year": -1.2,
+          "low": null,
+          "high": null,
+          "note": "Chiffrage du programme législatif de 2024.",
+          "url": "https://www.institutmontaigne.org/legislatives-2024/rassemblement-national/synthese",
+          "date": "2024-07-05"
+        }
+      ],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "Conseil constitutionnel",
+        "droit de l'UE"
+      ],
+      "expected_effects_claimed": "Réduire les arrivées irrégulières.",
+      "expected_effects_independent": "La Constitution et le droit européen garantissent l'examen des demandes sur le territoire (à vérifier par la note juridique).",
+      "sources": [
+        "https://adrien-fabre.com/Documents/budget_RN2027.pdf",
+        "https://programmes-2027.fr/candidats/le-pen/",
+        "https://www.institutmontaigne.org/legislatives-2024/rassemblement-national/synthese"
+      ]
+    },
+    {
+      "id": "droit-sol-regroupement",
+      "domain": "immigration",
+      "title": "Fin du droit du sol et du regroupement familial",
+      "description": "Le droit du sol est supprimé et le regroupement familial est interdit ou limité par la loi après référendum. Un agrégateur cite une baisse de 80 à 90 % de l'immigration légale, sans confirmation dans les textes de campagne.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Non chiffré.",
+        "url": ""
+      },
+      "independent_costings": [
+        {
+          "institution": "Institut Montaigne",
+          "net_cost_bn_eur_per_year": 0,
+          "low": null,
+          "high": null,
+          "note": "Suppression du droit du sol : effet budgétaire marginal.",
+          "url": "https://www.institutmontaigne.org/legislatives-2024/rassemblement-national/synthese",
+          "date": "2024-07-05"
+        }
+      ],
+      "timing": "1re année",
+      "legal_vehicle": "revision constitutionnelle",
+      "obstacles": [
+        "Conseil constitutionnel",
+        "droit de l'UE",
+        "Sénat"
+      ],
+      "expected_effects_claimed": "Réduction drastique de l'immigration légale.",
+      "expected_effects_independent": "L'effet sur l'emploi n'est pas évalué par le RN, note l'économiste Nathalie Janson.",
+      "sources": [
+        "https://programmes-2027.fr/candidats/le-pen/",
+        "https://presi2027.fr/candidat/lepen",
+        "https://marinelepen.com/actualites/la-france-au-grand-large-une-vision-pour-loutre-mer",
+        "https://www.franceinfo.fr/politique/front-national/ce-n-est-pas-du-tout-credible-le-budget-de-marine-le-pen-et-ses-140-milliards-d-economies-sous-le-feu-des-critiques_8227204.html",
+        "https://www.institutmontaigne.org/legislatives-2024/rassemblement-national/synthese"
+      ]
+    },
+    {
+      "id": "expulsions-delit-sejour",
+      "domain": "immigration",
+      "title": "Expulsion des étrangers délinquants et délit de séjour irrégulier",
+      "description": "Les étrangers condamnés sont expulsés et le séjour irrégulier redevient un délit. Les étrangers sans emploi doivent partir.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": 0.9,
+        "note": "Volet départ des étrangers sans emploi : Trajectoire RN 2027 à 2031 (Md€) : 0,1 ; 0,4 ; 0,7 ; 0,8 ; 0,9.",
+        "url": "https://adrien-fabre.com/Documents/budget_RN2027.pdf"
+      },
+      "independent_costings": [],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "Conseil constitutionnel",
+        "droit de l'UE",
+        "autre"
+      ],
+      "expected_effects_claimed": "Baisse de la délinquance et de la population irrégulière.",
+      "expected_effects_independent": "L'exécution dépend des laissez-passer consulaires des pays d'origine.",
+      "sources": [
+        "https://adrien-fabre.com/Documents/budget_RN2027.pdf",
+        "https://programmes-2027.fr/candidats/le-pen/",
+        "https://marinelepen.com/actualites/discours-de-jordan-bardella-a-orleans",
+        "https://marinelepen.com/actualites/la-france-au-grand-large-une-vision-pour-loutre-mer"
+      ]
+    },
+    {
+      "id": "accord-algerie-1968",
+      "domain": "diplomatie",
+      "title": "Fin de l'accord franco-algérien de 1968",
+      "description": "L'accord de 1968 sur le séjour des Algériens est supprimé. La candidate dit vouloir normaliser la relation avec Alger et rencontrer le président Tebboune.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Inscrit au contre-budget 2026 avec l'AME, sans montant isolé.",
+        "url": ""
+      },
+      "independent_costings": [],
+      "timing": "1re année",
+      "legal_vehicle": "traite",
+      "obstacles": [
+        "autre"
+      ],
+      "expected_effects_claimed": "Remettre les Algériens dans le droit commun et obtenir des réadmissions.",
+      "expected_effects_independent": "Le Matin d'Algérie juge que ces conditions compliquent le dialogue.",
+      "sources": [
+        "https://www.tsa-algerie.com/france-algerie-marine-le-pen-veut-rencontrer-tebboune-si-elle-accede-a-lelysee/",
+        "https://lematindalgerie.com/presidentielle-2027-marine-le-pen-sonde-un-rapprochement-avec-alger-sans-lacher-rabat/",
+        "https://programmes-2027.fr/candidats/le-pen/"
+      ]
+    },
+    {
+      "id": "referendum-islamisme",
+      "domain": "justice",
+      "title": "Référendum contre les idéologies islamistes et interdiction progressive du voile",
+      "description": "Un second référendum porte sur les financements, les mosquées radicales et les Frères musulmans. Le voile est interdit par étapes, d'abord par décret dans les universités, les sorties scolaires et les bâtiments publics.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "",
+        "url": ""
+      },
+      "independent_costings": [],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "referendum art. 11",
+      "obstacles": [
+        "Conseil constitutionnel",
+        "autre"
+      ],
+      "expected_effects_claimed": "Faire reculer l'islamisme.",
+      "expected_effects_independent": "Public Sénat rappelle que ce type de texte doit entrer dans le champ de l'article 11.",
+      "sources": [
+        "https://programmes-2027.fr/candidats/le-pen/",
+        "https://www.publicsenat.fr/actualites/politique/revision-de-la-constitution-110-constitutionnalistes-rappellent-a-marine-le-pen-et-jean-luc-melenchon-quils-ne-pourront-pas-avoir-recours-au-referendum-via-larticle-11"
+      ]
+    },
+    {
+      "id": "prisons-30000",
+      "domain": "justice",
+      "title": "30 000 places de prison",
+      "description": "30 000 places sont construites.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": 1.0,
+        "revenue_bn_eur_per_year": null,
+        "note": "Trajectoire RN 2027 à 2031 (Md€) : 1 ; 1 ; 1 ; 1 ; 1.",
+        "url": "https://adrien-fabre.com/Documents/budget_RN2027.pdf"
+      },
+      "independent_costings": [
+        {
+          "institution": "Institut Montaigne",
+          "net_cost_bn_eur_per_year": 1.5,
+          "low": null,
+          "high": null,
+          "note": "Environ 12 000 places à 370 000 € l'une étalées sur trois ans, version 2024. À ce prix unitaire, 30 000 places coûteraient environ 11 Md€ (calcul de notre part).",
+          "url": "https://www.institutmontaigne.org/legislatives-2024/rassemblement-national/synthese",
+          "date": "2024-07-05"
+        }
+      ],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "majorité parlementaire",
+        "autre"
+      ],
+      "expected_effects_claimed": "Exécution effective des peines.",
+      "expected_effects_independent": "Le coût unitaire de 370 000 € vient d'un rapport du Sénat de 2023.",
+      "sources": [
+        "https://adrien-fabre.com/Documents/budget_RN2027.pdf",
+        "https://nicolasdragon.com/wp-content/uploads/2026/10/grn-contre-budget-2027-dossier.pdf",
+        "https://www.institutmontaigne.org/legislatives-2024/rassemblement-national/synthese"
+      ]
+    },
+    {
+      "id": "legitime-defense",
+      "domain": "securite",
+      "title": "Présomption de légitime défense des forces de l'ordre",
+      "description": "Jordan Bardella l'a de nouveau promise le 25 octobre 2026. Une loi créant une présomption d'usage légal des armes a été validée par le Conseil constitutionnel le 17 décembre 2026, avec deux réserves.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "",
+        "url": ""
+      },
+      "independent_costings": [],
+      "timing": "1re année",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "Conseil constitutionnel"
+      ],
+      "expected_effects_claimed": "Réarmement judiciaire des forces de l'ordre.",
+      "expected_effects_independent": "La mesure est donc en grande partie déjà dans le droit en vigueur ; seul un élargissement ajouterait un effet.",
+      "sources": [
+        "https://marinelepen.com/actualites/discours-de-jordan-bardella-a-orleans",
+        "https://www.conseil-constitutionnel.fr/decision/2026/2026916DC.htm"
+      ]
+    },
+    {
+      "id": "effectifs-police",
+      "domain": "securite",
+      "title": "Policiers et gendarmes supplémentaires",
+      "description": "Le livret sécurité de 2022 prévoyait 7 000 policiers et gendarmes et 3 000 postes administratifs. Aucun effectif n'est confirmé pour 2027.",
+      "certainty": "ancien",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": 1.5,
+        "revenue_bn_eur_per_year": null,
+        "note": "Loi de programmation de 1,5 Md€ par an, livret de 2022, citée par Prési2027.",
+        "url": "https://presi2027.fr/candidat/lepen"
+      },
+      "independent_costings": [
+        {
+          "institution": "Institut Montaigne",
+          "net_cost_bn_eur_per_year": 0.3,
+          "low": null,
+          "high": null,
+          "note": "Volet police municipale obligatoire au-dessus de 10 000 habitants, environ 8 500 recrutements, version 2024.",
+          "url": "https://www.institutmontaigne.org/legislatives-2024/rassemblement-national/synthese",
+          "date": "2024-07-05"
+        }
+      ],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "majorité parlementaire"
+      ],
+      "expected_effects_claimed": "Présence accrue sur le terrain.",
+      "expected_effects_independent": "Aucun effet chiffré par un tiers trouvé.",
+      "sources": [
+        "https://presi2027.fr/candidat/lepen",
+        "https://programmes-2027.fr/candidats/le-pen/",
+        "https://www.institutmontaigne.org/legislatives-2024/rassemblement-national/synthese"
+      ]
+    },
+    {
+      "id": "prix-national-electricite",
+      "domain": "energie",
+      "title": "Prix national de l'électricité",
+      "description": "La France fixe un prix intérieur proche des coûts de production et renégocie les règles européennes. Le document vise une baisse de 30 % pour les entreprises.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": 9.34,
+        "note": "Trajectoire RN 2027 à 2031 (Md€) : 5,6 ; 7,1 ; 9,34 ; 9,34 ; 9,34. Compté par le RN comme une baisse de dépenses. S'y ajoutent des dividendes d'EDF à l'export de 3,7 Md€.",
+        "url": "https://adrien-fabre.com/Documents/budget_RN2027.pdf"
+      },
+      "independent_costings": [
+        {
+          "institution": "Institut de l'Entreprise",
+          "net_cost_bn_eur_per_year": -4.67,
+          "low": -7.0,
+          "high": -2.33,
+          "note": "Catégorie B (sans mode opératoire ou rendement improbable). La note retient 50 % du montant affiché en 2031, avec une fourchette de 25 à 75 %. Montant déduit de cette règle.",
+          "url": "https://www.institut-entreprise.fr/wp-content/uploads/2026/10/Analyse-primaire-contre-budget-RN-Note-de-contexte-IDEP.pdf",
+          "date": "2026-10-06"
+        },
+        {
+          "institution": "Trajectoires France",
+          "net_cost_bn_eur_per_year": -9.3,
+          "low": -11.6,
+          "high": -7,
+          "note": "Montant retenu en année pleine (site en ligne, statut non établi).",
+          "url": "https://trajectoiresfrance.com/programmes/rn/",
+          "date": "2026-12-07"
+        }
+      ],
+      "timing": "1re année",
+      "legal_vehicle": "negociation europeenne",
+      "obstacles": [
+        "droit de l'UE",
+        "autre"
+      ],
+      "expected_effects_claimed": "Facture en baisse de 30 à 40 % selon le programme européen de 2024.",
+      "expected_effects_independent": "Aucun mécanisme explicité selon l'Institut de l'Entreprise.",
+      "sources": [
+        "https://adrien-fabre.com/Documents/budget_RN2027.pdf",
+        "https://marinelepen.com/actualites/deplacement-a-bruxelles-pour-une-renaissance-europeenne",
+        "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-des-nations-de-marine-le-pen/",
+        "https://programmes-2027.fr/candidats/le-pen/",
+        "https://www.institut-entreprise.fr/wp-content/uploads/2026/10/Analyse-primaire-contre-budget-RN-Note-de-contexte-IDEP.pdf"
+      ]
+    },
+    {
+      "id": "moratoire-renouvelables",
+      "domain": "energie",
+      "title": "Arrêt de l'éolien et du soutien au solaire",
+      "description": "Un moratoire bloque les nouveaux projets renouvelables et les subventions s'arrêtent (octobre 2026, Vert cité par Planète Grandes Écoles). Le programme de 2024 laissait les parcs éoliens aller à leur terme et limitait le solaire aux zones pertinentes.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": 5.0,
+        "note": "5 Md€ espérés la première année selon Jean-Philippe Tanguy. Le contre-budget 2026 donnait 7,2 Md€ pour les tarifs de rachat. La ligne n'est pas isolée dans l'annexe d'octobre 2026, hors 0,2 Md€ de taxes sur l'éolien.",
+        "url": "https://www.planetegrandesecoles.com/budget-marine-le-pen-2027-mesures-contre-budget-rn"
+      },
+      "independent_costings": [
+        {
+          "institution": "Trajectoires France",
+          "net_cost_bn_eur_per_year": -7.8,
+          "low": -9.7,
+          "high": -5.8,
+          "note": "Montant retenu en année pleine (site en ligne, statut non établi).",
+          "url": "https://trajectoiresfrance.com/programmes/rn/",
+          "date": "2026-12-07"
+        }
+      ],
+      "timing": "1re année",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "droit de l'UE",
+        "Conseil constitutionnel",
+        "autre"
+      ],
+      "expected_effects_claimed": "Fin d'un soutien jugé inutile et relance du nucléaire.",
+      "expected_effects_independent": "Les contrats signés engagent l'État ; une rupture ouvre droit à indemnisation (à vérifier par la note énergie).",
+      "sources": [
+        "https://www.planetegrandesecoles.com/budget-marine-le-pen-2027-mesures-contre-budget-rn",
+        "https://programmes-2027.fr/candidats/le-pen/",
+        "https://adrien-fabre.com/Documents/budget_RN2027.pdf",
+        "https://trajectoiresfrance.com/programmes/rn/"
+      ]
+    },
+    {
+      "id": "nucleaire-marie-curie",
+      "domain": "energie",
+      "title": "Plan de relance du nucléaire",
+      "description": "Le plan Marie Curie comprend des EPR, de petits réacteurs et des réacteurs à neutrons rapides. En 2022, la candidate visait 20 EPR, dont 5 paires dès 2031 et 5 paires d'EPR2 dès 2036. Aucun nombre n'est confirmé pour 2027.",
+      "certainty": "ancien",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Non chiffré dans la trajectoire d'octobre 2026.",
+        "url": ""
+      },
+      "independent_costings": [],
+      "timing": "fin de mandat",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "marchés",
+        "autre"
+      ],
+      "expected_effects_claimed": "Énergie décarbonée et bon marché.",
+      "expected_effects_independent": "En 2022, Terra Nova jugeait le calendrier en contradiction avec celui de la filière.",
+      "sources": [
+        "https://programmes-2027.fr/candidats/le-pen/",
+        "https://marinelepen.com/actualites/deplacement-a-bruxelles-pour-une-renaissance-europeenne",
+        "https://www.institutmontaigne.org/presidentielle-2022/marine-le-pen/construire-6-epr-rouvrir-fessenheim-et-demanteler-toutes-les-eoliennes"
+      ]
+    },
+    {
+      "id": "edf-cee-turpe",
+      "domain": "energie",
+      "title": "EDF réunifiée, certificats d'énergie repris au budget",
+      "description": "EDF réintègre RTE et Enedis (livret de 2024). Les certificats d'économie d'énergie passent au budget de l'État et le tarif de réseau contribue aux recettes.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": 10,
+        "note": "CEE 8,0 et TURPE 2,0 Md€ par an.",
+        "url": "https://adrien-fabre.com/Documents/budget_RN2027.pdf"
+      },
+      "independent_costings": [
+        {
+          "institution": "Institut de l'Entreprise",
+          "net_cost_bn_eur_per_year": 0,
+          "low": 0,
+          "high": 0,
+          "note": "Catégorie D (sans effet sur le déficit au sens de Maastricht).",
+          "url": "https://www.institut-entreprise.fr/wp-content/uploads/2026/10/Analyse-primaire-contre-budget-RN-Note-de-contexte-IDEP.pdf",
+          "date": "2026-10-06"
+        }
+      ],
+      "timing": "1re année",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "droit de l'UE",
+        "majorité parlementaire"
+      ],
+      "expected_effects_claimed": "Baisse des charges sur les factures.",
+      "expected_effects_independent": "Le gain n'existe que si les programmes financés disparaissent, sinon il pèse sur les factures ou le déficit (Institut de l'Entreprise).",
+      "sources": [
+        "https://adrien-fabre.com/Documents/budget_RN2027.pdf",
+        "https://programmes-2027.fr/candidats/le-pen/",
+        "https://www.institut-entreprise.fr/wp-content/uploads/2026/10/Analyse-primaire-contre-budget-RN-Note-de-contexte-IDEP.pdf"
+      ]
+    },
+    {
+      "id": "plan-clim",
+      "domain": "climat",
+      "title": "Plan Clim' et prêts à taux zéro",
+      "description": "Les écoles, hôpitaux et EHPAD sont climatisés en priorité, avec 20 Md€ sur dix ans. Des prêts à taux zéro d'un encours maximal de 20 Md€ visent 10 millions de foyers.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": 2.0,
+        "revenue_bn_eur_per_year": null,
+        "note": "20 Md€ sur dix ans selon la présentation du plan. L'annexe affiche un effet net sur le solde différent : Trajectoire RN 2027 à 2031 (Md€) : 0,84 ; 0,47 ; -0,21 ; -0,47 ; -0,87.",
+        "url": "https://programmes-2027.fr/candidats/le-pen/"
+      },
+      "independent_costings": [],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "majorité parlementaire"
+      ],
+      "expected_effects_claimed": "Protéger les publics fragiles des canicules.",
+      "expected_effects_independent": "Aucun effet chiffré par un tiers trouvé.",
+      "sources": [
+        "https://programmes-2027.fr/candidats/le-pen/",
+        "https://adrien-fabre.com/Documents/budget_RN2027.pdf"
+      ]
+    },
+    {
+      "id": "renovation-100renov",
+      "domain": "climat",
+      "title": "100 % Rénov à la place de MaPrimeRénov'",
+      "description": "Un prêt à taux zéro remplace la subvention à la rénovation. Les obligations liées au DPE sont levées dans les premières semaines.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": 2.9,
+        "note": "Trajectoire RN 2027 à 2031 (Md€) : 5,1 ; 4,5 ; 3,9 ; 3,4 ; 2,9.",
+        "url": "https://adrien-fabre.com/Documents/budget_RN2027.pdf"
+      },
+      "independent_costings": [
+        {
+          "institution": "Trajectoires France",
+          "net_cost_bn_eur_per_year": -3.4,
+          "low": -4.3,
+          "high": -2.6,
+          "note": "Montant retenu en année pleine (site en ligne, statut non établi).",
+          "url": "https://trajectoiresfrance.com/programmes/rn/",
+          "date": "2026-12-07"
+        }
+      ],
+      "timing": "100 premiers jours",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "majorité parlementaire",
+        "droit de l'UE"
+      ],
+      "expected_effects_claimed": "Plus de travaux et retour de logements à la location.",
+      "expected_effects_independent": "Aucun effet chiffré par un tiers trouvé.",
+      "sources": [
+        "https://adrien-fabre.com/Documents/budget_RN2027.pdf",
+        "https://marinelepen.com/actualites/liberer-la-construction-au-grand-oral-de-la-construction-marine-le-pen-presente-son-plan-pour-le-logement",
+        "https://programmes-2027.fr/candidats/le-pen/"
+      ]
+    },
+    {
+      "id": "zfe-thermique",
+      "domain": "climat",
+      "title": "Fin des ZFE et de l'interdiction des voitures thermiques neuves en 2035",
+      "description": "Les zones à faibles émissions sont supprimées et la France demande la fin de l'échéance de 2035. La neutralité carbone en 2050 reste l'objectif affiché.",
+      "certainty": "ancien",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "",
+        "url": ""
+      },
+      "independent_costings": [
+        {
+          "institution": "Institut Montaigne",
+          "net_cost_bn_eur_per_year": 0,
+          "low": null,
+          "high": null,
+          "note": "Suppression des ZFE : effet budgétaire marginal.",
+          "url": "https://www.institutmontaigne.org/legislatives-2024/rassemblement-national/synthese",
+          "date": "2024-07-05"
+        }
+      ],
+      "timing": "1re année",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "Conseil constitutionnel",
+        "droit de l'UE"
+      ],
+      "expected_effects_claimed": "Liberté de circulation des ménages modestes.",
+      "expected_effects_independent": "La suppression votée au printemps 2026 a été censurée le 21 mai 2026 pour un motif de procédure. Les ZFE restent en vigueur et une nouvelle loi est possible.",
+      "sources": [
+        "https://programmes-2027.fr/candidats/le-pen/",
+        "https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france",
+        "https://www.lofficieldestransporteurs.fr/transition-ecologique/zfe-le-conseil-constitutionnel-censure-leur-suppression-973613.php",
+        "https://www.institutmontaigne.org/legislatives-2024/rassemblement-national/synthese"
+      ]
+    },
+    {
+      "id": "depenses-indues-sante",
+      "domain": "sante",
+      "title": "Économies sur l'assurance maladie et l'hôpital",
+      "description": "Les dépenses indues sont récupérées, les coûts hospitaliers et les parcours de soins sont réorganisés. S'y ajoutent les affections de longue durée, les mutuelles et la carte Vitale biométrique.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": 26.76,
+        "note": "En 2031 : dépenses indues 9,51, coûts hospitaliers 8,25, ALD 3,0, mutuelles 3,0 et carte Vitale 3,0 Md€. Total de ces cinq lignes, 8,4 Md€ en 2027.",
+        "url": "https://adrien-fabre.com/Documents/budget_RN2027.pdf"
+      },
+      "independent_costings": [
+        {
+          "institution": "Institut de l'Entreprise",
+          "net_cost_bn_eur_per_year": -13.38,
+          "low": -20.07,
+          "high": -6.69,
+          "note": "Catégorie B (sans mode opératoire ou rendement improbable). La note retient 50 % du montant affiché en 2031, avec une fourchette de 25 à 75 %. Montant déduit de cette règle.",
+          "url": "https://www.institut-entreprise.fr/wp-content/uploads/2026/10/Analyse-primaire-contre-budget-RN-Note-de-contexte-IDEP.pdf",
+          "date": "2026-10-06"
+        },
+        {
+          "institution": "Institut Montaigne",
+          "net_cost_bn_eur_per_year": 0.4,
+          "low": null,
+          "high": null,
+          "note": "Coût de mise en place de la carte Vitale biométrique, version 2024.",
+          "url": "https://www.institutmontaigne.org/legislatives-2024/rassemblement-national/synthese",
+          "date": "2024-07-05"
+        }
+      ],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "majorité parlementaire",
+        "autre"
+      ],
+      "expected_effects_claimed": "Réduire le déficit de la Sécurité sociale sans baisser les droits.",
+      "expected_effects_independent": "Aucune mesure détaillée pour les coûts hospitaliers selon l'Institut de l'Entreprise. Le classement en catégorie B des lignes ALD et mutuelles est notre lecture.",
+      "sources": [
+        "https://adrien-fabre.com/Documents/budget_RN2027.pdf",
+        "https://www.institut-entreprise.fr/wp-content/uploads/2026/10/Analyse-primaire-contre-budget-RN-Note-de-contexte-IDEP.pdf",
+        "https://www.institutmontaigne.org/legislatives-2024/rassemblement-national/synthese",
+        "https://nicolasdragon.com/wp-content/uploads/2026/10/grn-contre-budget-2027-dossier.pdf"
+      ]
+    },
+    {
+      "id": "sante-offre",
+      "domain": "sante",
+      "title": "Offre de soins : fin des ARS, plus de médecins et accès direct",
+      "description": "Les agences régionales de santé sont supprimées, le nombre d'étudiants en médecine augmente (programme de 2024). L'accès direct au kinésithérapeute est inscrit dans l'annexe de 2026.",
+      "certainty": "ancien",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": 2.2,
+        "note": "Accès direct au kinésithérapeute 1,4 et postes administratifs hospitaliers 0,8 Md€ en 2031.",
+        "url": "https://adrien-fabre.com/Documents/budget_RN2027.pdf"
+      },
+      "independent_costings": [
+        {
+          "institution": "Institut Montaigne",
+          "net_cost_bn_eur_per_year": -3.6,
+          "low": null,
+          "high": null,
+          "note": "Suppression des ARS et plafond de 10 % de postes administratifs, à l'horizon 2026.",
+          "url": "https://www.institutmontaigne.org/legislatives-2024/rassemblement-national/synthese",
+          "date": "2024-07-05"
+        },
+        {
+          "institution": "Institut Montaigne",
+          "net_cost_bn_eur_per_year": 0.1,
+          "low": null,
+          "high": null,
+          "note": "Hausse du nombre d'étudiants en médecine.",
+          "url": "https://www.institutmontaigne.org/legislatives-2024/rassemblement-national/synthese",
+          "date": "2024-07-05"
+        }
+      ],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "majorité parlementaire"
+      ],
+      "expected_effects_claimed": "Réduire les déserts médicaux.",
+      "expected_effects_independent": "Aucun effet chiffré par un tiers trouvé.",
+      "sources": [
+        "https://programmes-2027.fr/candidats/le-pen/",
+        "https://adrien-fabre.com/Documents/budget_RN2027.pdf",
+        "https://www.institutmontaigne.org/legislatives-2024/rassemblement-national/synthese"
+      ]
+    },
+    {
+      "id": "education",
+      "domain": "education",
+      "title": "Budget de l'éducation préservé et autorité à l'école",
+      "description": "Le budget de l'Éducation nationale est sacralisé et chaque établissement a une infirmière scolaire. Les élèves de plus de 16 ans auteurs de violences sont exclus.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun montant isolé dans l'annexe.",
+        "url": "https://programmes-2027.fr/candidats/le-pen/"
+      },
+      "independent_costings": [
+        {
+          "institution": "Institut Montaigne",
+          "net_cost_bn_eur_per_year": 5.8,
+          "low": null,
+          "high": null,
+          "note": "Revalorisation des enseignants, promesse de 2024 absente des documents de 2026.",
+          "url": "https://www.institutmontaigne.org/legislatives-2024/rassemblement-national/synthese",
+          "date": "2024-07-05"
+        }
+      ],
+      "timing": "non précisé",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "majorité parlementaire"
+      ],
+      "expected_effects_claimed": "Retour de l'autorité et du niveau.",
+      "expected_effects_independent": "La Revue Politique et Parlementaire relève que les promesses sur les services publics ne sont pas dans le chiffrage.",
+      "sources": [
+        "https://programmes-2027.fr/candidats/le-pen/",
+        "https://www.revuepolitique.fr/rn-la-regle-dor-est-en-toc/",
+        "https://www.institutmontaigne.org/legislatives-2024/rassemblement-national/synthese"
+      ]
+    },
+    {
+      "id": "recherche-03",
+      "domain": "education",
+      "title": "Effort de recherche publique en hausse de 0,3 point de PIB",
+      "description": "Les crédits de recherche publique montent de 0,3 point de PIB avant 2032.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": 9.0,
+        "revenue_bn_eur_per_year": null,
+        "note": "Trajectoire RN 2027 à 2031 (Md€) : 1,8 ; 3,6 ; 5,4 ; 7,2 ; 9.",
+        "url": "https://adrien-fabre.com/Documents/budget_RN2027.pdf"
+      },
+      "independent_costings": [
+        {
+          "institution": "France Budget",
+          "net_cost_bn_eur_per_year": 9.6,
+          "low": null,
+          "high": 10.2,
+          "note": "9,6 Md€ en 2031 et 10,2 Md€ en 2032.",
+          "url": "https://francebudget.fr/scenarios/rn-2027",
+          "date": "2026-12"
+        }
+      ],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "majorité parlementaire"
+      ],
+      "expected_effects_claimed": "Relever la productivité.",
+      "expected_effects_independent": "Aucun effet chiffré par un tiers trouvé.",
+      "sources": [
+        "https://adrien-fabre.com/Documents/budget_RN2027.pdf",
+        "https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france",
+        "https://francebudget.fr/scenarios/rn-2027"
+      ]
+    },
+    {
+      "id": "logement-construction",
+      "domain": "logement",
+      "title": "Abrogation de la loi SRU et du ZAN, foncier public et 100 000 logements sociaux par an",
+      "description": "Les quotas SRU et l'objectif de zéro artificialisation nette sont supprimés. L'État met du foncier à disposition et les bureaux vides sont convertis.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Pas de coût total. L'annexe compte 3,2 Md€ d'économies sur le logement social et jusqu'à 0,83 Md€ de ventes de HLM.",
+        "url": "https://adrien-fabre.com/Documents/budget_RN2027.pdf"
+      },
+      "independent_costings": [],
+      "timing": "100 premiers jours",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "majorité parlementaire",
+        "Sénat",
+        "autre"
+      ],
+      "expected_effects_claimed": "100 000 logements sociaux par an et baisse du coût du foncier, qui pèse environ 40 % des projets.",
+      "expected_effects_independent": "Le 1 % logement, réorienté vers la capitalisation, ne financerait plus le secteur ; la Caisse des dépôts reprendrait une partie des missions. Un assouplissement du ZAN a été censuré en mai 2026 pour un motif de procédure.",
+      "sources": [
+        "https://marinelepen.com/actualites/liberer-la-construction-au-grand-oral-de-la-construction-marine-le-pen-presente-son-plan-pour-le-logement",
+        "https://marinelepen.com/actualites/discours-de-marine-le-pen-a-henin-beaumont",
+        "https://programmes-2027.fr/candidats/le-pen/",
+        "https://adrien-fabre.com/Documents/budget_RN2027.pdf",
+        "https://www.amf62.fr/zfe-et-zan-le-conseil-constitutionnel-censure-les-suppressions-et-assouplissements-votes-par-le-parlement/"
+      ]
+    },
+    {
+      "id": "logement-priorite-nationale",
+      "domain": "logement",
+      "title": "Logement social et APL réservés en priorité aux Français",
+      "description": "Les Français sont prioritaires pour les HLM et les APL. Les familles délinquantes sont expulsées et les locataires peuvent acheter leur logement.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": 1.0,
+        "note": "Seul le plafonnement des APL à 90 % du loyer est isolé dans l'annexe.",
+        "url": "https://adrien-fabre.com/Documents/budget_RN2027.pdf"
+      },
+      "independent_costings": [],
+      "timing": "1re année",
+      "legal_vehicle": "revision constitutionnelle",
+      "obstacles": [
+        "Conseil constitutionnel",
+        "droit de l'UE",
+        "Sénat"
+      ],
+      "expected_effects_claimed": "Raccourcir l'attente des ménages français.",
+      "expected_effects_independent": "Une condition de nationalité se heurte au principe d'égalité et à la directive 2003/109/CE.",
+      "sources": [
+        "https://marinelepen.com/actualites/discours-de-marine-le-pen-a-henin-beaumont",
+        "https://programmes-2027.fr/candidats/le-pen/",
+        "https://adrien-fabre.com/Documents/budget_RN2027.pdf",
+        "https://www.institut-entreprise.fr/wp-content/uploads/2026/10/Analyse-primaire-contre-budget-RN-Note-de-contexte-IDEP.pdf"
+      ]
+    },
+    {
+      "id": "contribution-ue",
+      "domain": "europe",
+      "title": "Contribution nette à l'UE plafonnée à 5 Md€",
+      "description": "La France plafonne sa contribution nette à 5 Md€, contre près de 10 selon la candidate. Le contre-budget retire 8,9 Md€ de la contribution brute dès 2027.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": 13.12,
+        "note": "Trajectoire RN 2027 à 2031 (Md€) : 8,9 ; 10,12 ; 14,12 ; 13,12 ; 13,12.",
+        "url": "https://adrien-fabre.com/Documents/budget_RN2027.pdf"
+      },
+      "independent_costings": [
+        {
+          "institution": "Institut de l'Entreprise",
+          "net_cost_bn_eur_per_year": 0,
+          "low": -3.28,
+          "high": 0,
+          "note": "Catégorie C (juridiquement fragile). La note retient 0 dans le scénario central et 25 % dans le scénario haut. Montant déduit de cette règle.",
+          "url": "https://www.institut-entreprise.fr/wp-content/uploads/2026/10/Analyse-primaire-contre-budget-RN-Note-de-contexte-IDEP.pdf",
+          "date": "2026-10-06"
+        },
+        {
+          "institution": "Trajectoires France",
+          "net_cost_bn_eur_per_year": -13.1,
+          "low": -16.4,
+          "high": -9.8,
+          "note": "Montant retenu en année pleine (site en ligne, statut non établi).",
+          "url": "https://trajectoiresfrance.com/programmes/rn/",
+          "date": "2026-12-07"
+        }
+      ],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "negociation europeenne",
+      "obstacles": [
+        "droit de l'UE",
+        "autre"
+      ],
+      "expected_effects_claimed": "Revenir au niveau accepté par Jacques Chirac.",
+      "expected_effects_independent": "La baisse vaut 42 % du prélèvement de 31,2 Md€ attendu en 2027 et dépasse la contribution nette, proche de 9 Md€. La décision relative aux ressources propres demande l'unanimité (Institut de l'Entreprise). Le ministre Roland Lescure cite un risque pour la PAC.",
+      "sources": [
+        "https://adrien-fabre.com/Documents/budget_RN2027.pdf",
+        "https://marinelepen.com/actualites/deplacement-a-bruxelles-pour-une-renaissance-europeenne",
+        "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-des-nations-de-marine-le-pen/",
+        "https://www.institut-entreprise.fr/wp-content/uploads/2026/10/Analyse-primaire-contre-budget-RN-Note-de-contexte-IDEP.pdf",
+        "https://www.franceinfo.fr/politique/front-national/ce-n-est-pas-du-tout-credible-le-budget-de-marine-le-pen-et-ses-140-milliards-d-economies-sous-le-feu-des-critiques_8227204.html"
+      ]
+    },
+    {
+      "id": "ue-droits-douane-tabac",
+      "domain": "europe",
+      "title": "Droits de douane récupérés et fiscalité du tabac et de l'alcool harmonisée",
+      "description": "La France garde sa part des droits de douane. Les taxes sur le tabac et l'alcool sont harmonisées en Europe.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": 5.2,
+        "note": "Droits de douane 2,2 Md€ par an. Tabac et alcool 3 Md€ par an à partir de 2028.",
+        "url": "https://adrien-fabre.com/Documents/budget_RN2027.pdf"
+      },
+      "independent_costings": [
+        {
+          "institution": "Institut de l'Entreprise",
+          "net_cost_bn_eur_per_year": 0,
+          "low": -1.3,
+          "high": 0,
+          "note": "Catégorie C (juridiquement fragile). La note retient 0 dans le scénario central et 25 % dans le scénario haut. Montant déduit de cette règle.",
+          "url": "https://www.institut-entreprise.fr/wp-content/uploads/2026/10/Analyse-primaire-contre-budget-RN-Note-de-contexte-IDEP.pdf",
+          "date": "2026-10-06"
+        }
+      ],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "negociation europeenne",
+      "obstacles": [
+        "droit de l'UE"
+      ],
+      "expected_effects_claimed": "Récupérer des recettes perdues aux frontières.",
+      "expected_effects_independent": "Mesures qui demandent l'accord des autres États. Le classement est notre lecture de la note.",
+      "sources": [
+        "https://adrien-fabre.com/Documents/budget_RN2027.pdf",
+        "https://marinelepen.com/actualites/deplacement-a-bruxelles-pour-une-renaissance-europeenne",
+        "https://www.institut-entreprise.fr/wp-content/uploads/2026/10/Analyse-primaire-contre-budget-RN-Note-de-contexte-IDEP.pdf"
+      ]
+    },
+    {
+      "id": "europe-des-nations",
+      "domain": "europe",
+      "title": "Europe des nations et primauté de la Constitution",
+      "description": "La Commission est ramenée au service des États, l'élargissement est refusé et la libre circulation est limitée aux ressortissants européens. La France reste dans l'UE et dans l'euro.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "",
+        "url": ""
+      },
+      "independent_costings": [],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "negociation europeenne",
+      "obstacles": [
+        "droit de l'UE",
+        "autre"
+      ],
+      "expected_effects_claimed": "Rendre le pouvoir aux nations.",
+      "expected_effects_independent": "Une révision des traités demande l'accord et la ratification de tous les États membres. Une minorité de blocage est accessible à quatre États représentant plus de 35 % de la population.",
+      "sources": [
+        "https://marinelepen.com/actualites/deplacement-a-bruxelles-pour-une-renaissance-europeenne",
+        "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-des-nations-de-marine-le-pen/",
+        "https://programmes-2027.fr/candidats/le-pen/"
+      ]
+    },
+    {
+      "id": "otan-commandement",
+      "domain": "defense",
+      "title": "Sortie du commandement intégré de l'OTAN après la guerre",
+      "description": "La France quitte le commandement intégré une fois la guerre en Ukraine terminée. Elle reste membre de l'Alliance.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "",
+        "url": ""
+      },
+      "independent_costings": [],
+      "timing": "fin de mandat",
+      "legal_vehicle": "decret",
+      "obstacles": [
+        "autre"
+      ],
+      "expected_effects_claimed": "Retrouver une indépendance stratégique.",
+      "expected_effects_independent": "Le ministre Jean-Noël Barrot juge ce choix dangereux et craint une perte de clients pour l'industrie de défense.",
+      "sources": [
+        "https://stephanelarue.com/sortie-de-lotan-ce-que-proposent-vraiment-melenchon-et-le-pen-cibles-par-barrot/",
+        "https://lessentieldeleco.fr/10045-defense-ce-que-les-candidats-proposent-pour-les-armees/",
+        "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-des-nations-de-marine-le-pen/"
+      ]
+    },
+    {
+      "id": "defense-lpm",
+      "domain": "defense",
+      "title": "Loi de programmation militaire respectée et dissuasion strictement nationale",
+      "description": "La trajectoire de la LPM est maintenue. La dissuasion avancée partagée avec des pays européens est abandonnée. Aucun objectif en part du PIB n'est publié pour 2027.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Pas d'écart affiché par rapport à la LPM. Le programme de 2022 donnait 55 Md€ par an de 2023 à 2027.",
+        "url": "https://lessentieldeleco.fr/10045-defense-ce-que-les-candidats-proposent-pour-les-armees/"
+      },
+      "independent_costings": [],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "majorité parlementaire",
+        "marchés"
+      ],
+      "expected_effects_claimed": "Armée puissante et disposition exclusive de l'arme nucléaire.",
+      "expected_effects_independent": "Référence : LPM actualisée du 16 août 2026, 2,5 % du PIB en 2030 et 3,5 % en 2035 ; budget 2027 de 63,4 Md€ hors pensions.",
+      "sources": [
+        "https://marinelepen.com/actualites/discours-de-marine-le-pen-a-orleans",
+        "https://lessentieldeleco.fr/10045-defense-ce-que-les-candidats-proposent-pour-les-armees/",
+        "https://programmes-2027.fr/candidats/le-pen/"
+      ]
+    },
+    {
+      "id": "ukraine-aide",
+      "domain": "diplomatie",
+      "title": "Arrêt de l'aide financière bilatérale à l'Ukraine",
+      "description": "L'aide financière bilatérale cesse dans les six mois. La formation, les armes défensives et l'aide humanitaire continuent. L'engagement sur le prêt européen de 90 Md€ est tenu.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun gain isolé dans l'annexe.",
+        "url": ""
+      },
+      "independent_costings": [],
+      "timing": "1re année",
+      "legal_vehicle": "decret",
+      "obstacles": [
+        "autre"
+      ],
+      "expected_effects_claimed": "Réduire l'effort financier du pays.",
+      "expected_effects_independent": "La France a mobilisé environ 27 Md€ depuis 2022, aides européennes comprises, selon l'institut de Kiel (août 2026).",
+      "sources": [
+        "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-des-nations-de-marine-le-pen/"
+      ]
+    },
+    {
+      "id": "apd",
+      "domain": "diplomatie",
+      "title": "Baisse de l'aide publique au développement",
+      "description": "L'aide est réduite et conditionnée à la reprise des ressortissants expulsés. L'aide aux Comores est suspendue.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": 2.1,
+        "note": "Trajectoire RN 2027 à 2031 (Md€) : 2,1 ; 2,1 ; 2,1 ; 2,1 ; 2,1.",
+        "url": "https://adrien-fabre.com/Documents/budget_RN2027.pdf"
+      },
+      "independent_costings": [
+        {
+          "institution": "Trajectoires France",
+          "net_cost_bn_eur_per_year": -2.3,
+          "low": -2.9,
+          "high": -1.7,
+          "note": "Montant retenu en année pleine (site en ligne, statut non établi).",
+          "url": "https://trajectoiresfrance.com/programmes/rn/",
+          "date": "2026-12-07"
+        }
+      ],
+      "timing": "1re année",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "majorité parlementaire"
+      ],
+      "expected_effects_claimed": "Aligner l'aide sur l'intérêt national.",
+      "expected_effects_independent": "L'AFD rappelle que 85 % de son activité est faite de prêts (Rémy Rioux, 2025, cité par l'Ifri).",
+      "sources": [
+        "https://adrien-fabre.com/Documents/budget_RN2027.pdf",
+        "https://marinelepen.com/actualites/la-france-au-grand-large-une-vision-pour-loutre-mer",
+        "https://programmes-2027.fr/candidats/le-pen/",
+        "https://www.ifri.org/sites/default/files/2026-09/ifri_hecker_politique_etrangere_rn_2026.pdf"
+      ]
+    },
+    {
+      "id": "preference-commande-publique",
+      "domain": "commerce",
+      "title": "Préférence nationale et européenne dans la commande publique",
+      "description": "Les marchés publics favorisent les entreprises qui produisent en France. La préférence européenne exclut les pays liés par un accord de libre-échange.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "",
+        "url": ""
+      },
+      "independent_costings": [],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "negociation europeenne",
+      "obstacles": [
+        "droit de l'UE"
+      ],
+      "expected_effects_claimed": "Soutenir l'emploi local et les PME.",
+      "expected_effects_independent": "Une préférence nationale générale est incompatible avec l'égalité de traitement entre entreprises européennes (Toute l'Europe).",
+      "sources": [
+        "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-des-nations-de-marine-le-pen/",
+        "https://marinelepen.com/actualites/liberer-la-construction-au-grand-oral-de-la-construction-marine-le-pen-presente-son-plan-pour-le-logement",
+        "https://marinelepen.com/actualites/discours-de-marine-le-pen-a-orleans"
+      ]
+    },
+    {
+      "id": "taxe-carbone-frontieres",
+      "domain": "commerce",
+      "title": "Taxe carbone aux frontières élargie",
+      "description": "Le mécanisme européen devient une taxe sur les importations des pays pollueurs, étendue aux produits finis. Une part de la contribution au budget européen dépend de l'intensité carbone.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": 1.18,
+        "note": "Pondération climatique de la contribution, à partir de 2028.",
+        "url": "https://adrien-fabre.com/Documents/budget_RN2027.pdf"
+      },
+      "independent_costings": [],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "negociation europeenne",
+      "obstacles": [
+        "droit de l'UE"
+      ],
+      "expected_effects_claimed": "Protéger l'industrie française, peu carbonée.",
+      "expected_effects_independent": "Aucun effet chiffré par un tiers trouvé.",
+      "sources": [
+        "https://marinelepen.com/actualites/deplacement-a-bruxelles-pour-une-renaissance-europeenne",
+        "https://adrien-fabre.com/Documents/budget_RN2027.pdf",
+        "https://programmes-2027.fr/candidats/le-pen/"
+      ]
+    },
+    {
+      "id": "agriculture",
+      "domain": "agriculture",
+      "title": "Agriculture exclue des accords de libre-échange et 80 % de produits français dans les cantines",
+      "description": "L'exception agriculturelle exclut l'agriculture des traités commerciaux. Les importations hors normes françaises sont contrôlées et les aides de la PAC sont complétées au niveau national.",
+      "certainty": "ancien",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Non chiffré par la candidate.",
+        "url": ""
+      },
+      "independent_costings": [
+        {
+          "institution": "Institut Montaigne",
+          "net_cost_bn_eur_per_year": 0.36,
+          "low": null,
+          "high": null,
+          "note": "Cantines 0,3 et contrôle des importations 0,06 Md€.",
+          "url": "https://www.institutmontaigne.org/legislatives-2024/rassemblement-national/synthese",
+          "date": "2024-07-05"
+        }
+      ],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "negociation europeenne",
+      "obstacles": [
+        "droit de l'UE"
+      ],
+      "expected_effects_claimed": "Revenu des agriculteurs et souveraineté alimentaire.",
+      "expected_effects_independent": "La politique commerciale relève de l'UE. L'accord intérimaire avec le Mercosur s'applique depuis le 1er mai 2026.",
+      "sources": [
+        "https://programmes-2027.fr/candidats/le-pen/",
+        "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-des-nations-de-marine-le-pen/",
+        "https://www.institutmontaigne.org/legislatives-2024/rassemblement-national/synthese",
+        "https://www.douane.gouv.fr/actualites/entree-en-vigueur-de-laccord-de-commerce-interimaire-entre-lunion-europeenne-et-le"
+      ]
+    },
+    {
+      "id": "fonds-souverain-autoroutes",
+      "domain": "industrie",
+      "title": "Fonds souverain et nationalisation des autoroutes",
+      "description": "Un fonds souverain géré par la Caisse des dépôts oriente l'épargne vers les entreprises françaises. Les autoroutes reviennent à l'État à partir de 2028.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": 4.4,
+        "note": "Trajectoire RN 2027 à 2031 (Md€) : 0 ; 4,4 ; 4,4 ; 4,4 ; 4,4. Le coût d'indemnisation des concessions n'apparaît pas dans l'annexe.",
+        "url": "https://adrien-fabre.com/Documents/budget_RN2027.pdf"
+      },
+      "independent_costings": [],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "Conseil constitutionnel",
+        "marchés",
+        "autre"
+      ],
+      "expected_effects_claimed": "Financer l'industrie et récupérer les péages.",
+      "expected_effects_independent": "Aucun effet chiffré par un tiers trouvé.",
+      "sources": [
+        "https://adrien-fabre.com/Documents/budget_RN2027.pdf",
+        "https://marinelepen.com/actualites/discours-de-marine-le-pen-a-orleans",
+        "https://programmes-2027.fr/candidats/le-pen/"
+      ]
+    },
+    {
+      "id": "simplification-ordonnances",
+      "domain": "industrie",
+      "title": "Ordonnances de simplification et fin des surtranspositions",
+      "description": "Un décret et des ordonnances suppriment les normes qui dépassent le minimum européen.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "",
+        "url": ""
+      },
+      "independent_costings": [],
+      "timing": "100 premiers jours",
+      "legal_vehicle": "autre",
+      "obstacles": [
+        "majorité parlementaire",
+        "Conseil constitutionnel"
+      ],
+      "expected_effects_claimed": "Plus grand chantier de simplification de la Ve République.",
+      "expected_effects_independent": "Les ordonnances exigent une loi d'habilitation du Parlement.",
+      "sources": [
+        "https://marinelepen.com/actualites/liberer-la-construction-au-grand-oral-de-la-construction-marine-le-pen-presente-son-plan-pour-le-logement",
+        "https://marinelepen.com/actualites/discours-de-jordan-bardella-a-orleans",
+        "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-des-nations-de-marine-le-pen/"
+      ]
+    },
+    {
+      "id": "audiovisuel-public",
+      "domain": "culture",
+      "title": "Privatisation de l'audiovisuel public",
+      "description": "La dotation baisse puis l'audiovisuel public est privatisé, sauf notamment franceinfo et Arte. Les aides à la presse sont réduites.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": 3.5,
+        "note": "0,15 Md€ en 2027 puis 3,5 Md€ par an. Aides à la presse : jusqu'à 0,18 Md€.",
+        "url": "https://adrien-fabre.com/Documents/budget_RN2027.pdf"
+      },
+      "independent_costings": [
+        {
+          "institution": "Institut Montaigne",
+          "net_cost_bn_eur_per_year": -2.0,
+          "low": null,
+          "high": null,
+          "note": "Chiffrage du programme législatif de 2024.",
+          "url": "https://www.institutmontaigne.org/legislatives-2024/rassemblement-national/synthese",
+          "date": "2024-07-05"
+        }
+      ],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "Conseil constitutionnel",
+        "majorité parlementaire",
+        "Sénat"
+      ],
+      "expected_effects_claimed": "3,5 Md€ d'économies par an.",
+      "expected_effects_independent": "Aucun effet chiffré par un tiers trouvé.",
+      "sources": [
+        "https://adrien-fabre.com/Documents/budget_RN2027.pdf",
+        "https://nicolasdragon.com/wp-content/uploads/2026/10/grn-contre-budget-2027-dossier.pdf",
+        "https://www.institutmontaigne.org/legislatives-2024/rassemblement-national/synthese"
+      ]
+    },
+    {
+      "id": "outre-mer",
+      "domain": "outre-mer",
+      "title": "Loi programme pour les outre-mer",
+      "description": "L'effort de l'État monte de 10 %, soit près de 3 Md€. L'octroi de mer est recentré avec une compensation intégrale. Un plan d'urgence pour l'eau et une base renforcée à Nouméa complètent la loi.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": 4.8,
+        "revenue_bn_eur_per_year": null,
+        "note": "Crédits : Trajectoire RN 2027 à 2031 (Md€) : 0,6 ; 1,2 ; 1,8 ; 2,4 ; 3. Octroi de mer : 1,8 Md€ par an.",
+        "url": "https://adrien-fabre.com/Documents/budget_RN2027.pdf"
+      },
+      "independent_costings": [],
+      "timing": "100 premiers jours",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "droit de l'UE",
+        "majorité parlementaire"
+      ],
+      "expected_effects_claimed": "Rattrapage des services publics et baisse des prix.",
+      "expected_effects_independent": "Aucun effet chiffré par un tiers trouvé.",
+      "sources": [
+        "https://marinelepen.com/actualites/la-france-au-grand-large-une-vision-pour-loutre-mer",
+        "https://adrien-fabre.com/Documents/budget_RN2027.pdf",
+        "https://programmes-2027.fr/candidats/le-pen/"
+      ]
+    },
+    {
+      "id": "numerique-ia",
+      "domain": "numerique",
+      "title": "Taxe sur les géants du numérique et règles d'IA allégées",
+      "description": "Une taxe vise l'usage du réseau par les grandes plateformes. Le livret de 2025 propose une dérogation au RGPD pour entraîner les modèles européens et une abolition partielle du règlement sur l'IA.",
+      "certainty": "ferme",
+      "priority": 3,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": 0.8,
+        "note": "0,3 Md€ en 2027, 0,6 en 2028 puis 0,8.",
+        "url": "https://adrien-fabre.com/Documents/budget_RN2027.pdf"
+      },
+      "independent_costings": [],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "droit de l'UE",
+        "autre"
+      ],
+      "expected_effects_claimed": "Créer des champions européens.",
+      "expected_effects_independent": "Risque de réaction commerciale américaine non évalué par le programme.",
+      "sources": [
+        "https://adrien-fabre.com/Documents/budget_RN2027.pdf",
+        "https://programmes-2027.fr/candidats/le-pen/",
+        "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-des-nations-de-marine-le-pen/"
+      ]
+    }
+  ],
+  "international_stance": {
+    "eu": {
+      "summary": "Pas de sortie de l'UE ni de l'euro. Contribution nette plafonnée à 5 Md€, refus de l'élargissement, d'un impôt européen et d'une nouvelle dette commune. Elle veut ramener la Commission à un rôle d'exécution et chercher une minorité de blocage avec l'Italie, l'Espagne, la République tchèque et la Slovaquie.",
+      "sources": [
+        "https://marinelepen.com/actualites/deplacement-a-bruxelles-pour-une-renaissance-europeenne",
+        "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-des-nations-de-marine-le-pen/"
+      ]
+    },
+    "nato": {
+      "summary": "La France reste dans l'Alliance et honore l'article 5 (LCI, 5 décembre 2026). Elle quitte le commandement intégré après la fin de la guerre en Ukraine. Dissuasion strictement nationale.",
+      "sources": [
+        "https://www.beloud.com/news/151037436",
+        "https://stephanelarue.com/sortie-de-lotan-ce-que-proposent-vraiment-melenchon-et-le-pen-cibles-par-barrot/",
+        "https://lessentieldeleco.fr/10045-defense-ce-que-les-candidats-proposent-pour-les-armees/",
+        "https://marinelepen.com/actualites/discours-de-marine-le-pen-a-orleans"
+      ]
+    },
+    "ukraine_russia": {
+      "summary": "Arrêt de l'aide financière bilatérale dans les six mois. Maintien de la formation, des armes défensives et de l'aide humanitaire. Respect de l'engagement sur le prêt européen de 90 Md€. Refus de l'adhésion de l'Ukraine à l'UE et de l'envoi de troupes. Le communiqué du 19 septembre 2026 condamne les actions hybrides russes.",
+      "sources": [
+        "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-des-nations-de-marine-le-pen/",
+        "https://marinelepen.com/actualites/communique-de-marine-le-pen-et-jordan-bardella-sur-la-deterioration-de-la-situation-securitaire-en-europe-et-les-actions-hybrides-russes",
+        "https://marinelepen.com/actualites/discours-de-marine-le-pen-a-orleans"
+      ]
+    },
+    "usa": {
+      "summary": "Elle revendique l'indépendance et l'équidistance. Le 28 décembre 2026 elle condamne les frappes américaines sur Cuba. Elle veut négocier directement avec Washington une baisse des droits de douane, alors que cette compétence relève de l'UE.",
+      "sources": [
+        "https://marinelepen.com/actualites/communique-de-presse-de-marine-le-pen-candidate-a-lelection-presidentielle-cuba",
+        "https://www.thenationalnews.com/news/europe/2026/11/27/what-would-french-foreign-policy-look-like-under-a-marine-le-pen-presidency/"
+      ]
+    },
+    "china": {
+      "summary": "Peu de textes. Elle souhaite des discussions directes avec Pékin pour baisser les droits de douane (The National, novembre 2026). Les députés RN dénoncent le dumping et la dépendance industrielle (Ifri, septembre 2026). Aucune position trouvée sur Taïwan.",
+      "sources": [
+        "https://www.thenationalnews.com/news/europe/2026/11/27/what-would-french-foreign-policy-look-like-under-a-marine-le-pen-presidency/",
+        "https://www.ifri.org/sites/default/files/2026-09/ifri_hecker_politique_etrangere_rn_2026.pdf"
+      ]
+    },
+    "africa_maghreb": {
+      "summary": "Volonté affichée de normaliser la relation avec l'Algérie et de rencontrer le président Tebboune, tout en supprimant l'accord de 1968. Soutien à la souveraineté marocaine sur le Sahara occidental. En Afrique, partenariats économiques liés au contrôle des migrations.",
+      "sources": [
+        "https://www.tsa-algerie.com/france-algerie-marine-le-pen-veut-rencontrer-tebboune-si-elle-accede-a-lelysee/",
+        "https://lematindalgerie.com/presidentielle-2027-marine-le-pen-sonde-un-rapprochement-avec-alger-sans-lacher-rabat/",
+        "https://www.thenationalnews.com/news/europe/2026/11/27/what-would-french-foreign-policy-look-like-under-a-marine-le-pen-presidency/"
+      ]
+    },
+    "middle_east": {
+      "summary": "Favorable à deux États, mais elle reviendrait sur la reconnaissance de la Palestine tant que le Hamas garde un rôle. Position proche d'Israël. Volonté de renforcer les liens avec l'Égypte. Refus d'engager des troupes dans des guerres étrangères.",
+      "sources": [
+        "https://www.tsa-algerie.com/france-algerie-marine-le-pen-veut-rencontrer-tebboune-si-elle-accede-a-lelysee/",
+        "https://www.thenationalnews.com/news/europe/2026/11/27/what-would-french-foreign-policy-look-like-under-a-marine-le-pen-presidency/"
+      ]
+    },
+    "trade": {
+      "summary": "Protection ciblée, agriculture exclue des accords, préférence européenne fermée aux pays sous accord de libre-échange et taxe carbone aux frontières élargie. Position de sortie de l'accord avec le Mercosur non trouvée ; opposition ancienne et constante au traité.",
+      "sources": [
+        "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-des-nations-de-marine-le-pen/",
+        "https://marinelepen.com/actualites/deplacement-a-bruxelles-pour-une-renaissance-europeenne",
+        "https://programmes-2027.fr/candidats/le-pen/"
+      ]
+    },
+    "defense_budget": {
+      "summary": "Respect de la loi de programmation militaire, sans cible en part du PIB pour 2027. Référence légale : 2,5 % du PIB en 2030 et 3,5 % en 2035. Demande de frégates supplémentaires sans nombre.",
+      "sources": [
+        "https://lessentieldeleco.fr/10045-defense-ce-que-les-candidats-proposent-pour-les-armees/",
+        "https://programmes-2027.fr/candidats/le-pen/"
+      ]
+    },
+    "development_aid": {
+      "summary": "Baisse de 2,1 Md€ de l'aide et de l'action extérieure, conditions de réadmission et suspension de l'aide aux Comores.",
+      "sources": [
+        "https://adrien-fabre.com/Documents/budget_RN2027.pdf",
+        "https://marinelepen.com/actualites/la-france-au-grand-large-une-vision-pour-loutre-mer"
+      ]
+    },
+    "climate_diplomacy": {
+      "summary": "Neutralité carbone en 2050 maintenue. Abandon de l'éolien, refus de l'échéance de 2035 pour les voitures thermiques, taxe carbone aux frontières. Engagements à fonder sur l'empreinte carbone selon le programme européen de 2024. Aucune sortie de l'accord de Paris annoncée dans les textes lus.",
+      "sources": [
+        "https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france",
+        "https://marinelepen.com/actualites/deplacement-a-bruxelles-pour-une-renaissance-europeenne",
+        "https://programmes-2027.fr/candidats/le-pen/"
+      ]
+    }
+  },
+  "macro_framework": {
+    "claimed_deficit_path": "Déficit public en % du PIB : 5,4 en 2026, 3,7 en 2027, 2,8 en 2028, 2,5 en 2029, 2,3 en 2030, 2,3 en 2031, 2,2 en 2032. Dette en % du PIB : 117,9 ; 119,3 ; 117,9 ; 116,2 ; 114,4 ; 113,3 ; 112,1. Croissance : 0,9 ; 0,9 ; 1,8 ; 1,7 ; 1,8 ; 1,2 ; 1,2. Charge d'intérêts en Md€ : 79 ; 90 ; 98 ; 107 ; 114 ; 121 ; 127.",
+    "claimed_total_new_spending_bn": 53.7,
+    "claimed_total_savings_or_revenue_bn": 244.4,
+    "independent_net_balance_bn": 7.5,
+    "notes": "Montants de 2031. Dépenses nouvelles 53,7 et baisses de recettes 49,1 Md€. Économies et recettes 244,4 Md€. Amélioration nette affichée 141,7 Md€ (140,3 après recalcul par l'Institut de l'Entreprise). L'Institut de l'Entreprise retient 7,5 Md€, avec une fourchette de -25 à +50, un déficit de 5,9 % en 2027 et 6,5 % en 2031 et une dette proche de 130 % en 2031. Trajectoires France retient +38,8 Md€ (de -35,1 à +126,8), un déficit de 6,2 % et une dette de 135,4 % en 2032. France Budget donne un déficit de 7,8 %, une dette de 141 % et un chômage de 7,4 % en 2032, sur un programme jugé incomplet. Institut Montaigne en 2024 : +71 Md€ de déficit par an pour le programme législatif d'alors. Le site annonce 30 Md€ de baisses nettes d'impôts, alors que l'annexe affiche une hausse nette des prélèvements de 7 Md€ en 2027 et 28 Md€ en 2031. Taux supposé 4,5 % en 2027 puis 4,0 %, pour une OAT à dix ans à 4,9 % le 2 octobre 2026 ; à 5 %, les intérêts atteignent 146 Md€ en 2032. Effet net de croissance revendiqué 2,3 points sur cinq ans, contre 0,5 à 1,2 selon l'Institut de l'Entreprise. Séries annuelles par mesure : research/raw/le-pen/annexe-rn-series.json.",
+    "sources": [
+      "https://adrien-fabre.com/Documents/budget_RN2027.pdf",
+      "https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france",
+      "https://www.institut-entreprise.fr/wp-content/uploads/2026/10/Analyse-primaire-contre-budget-RN-Note-de-contexte-IDEP.pdf",
+      "https://trajectoiresfrance.com/programmes/rn/",
+      "https://francebudget.fr/scenarios/rn-2027",
+      "https://www.institutmontaigne.org/legislatives-2024/rassemblement-national/synthese"
+    ]
+  },
+  "legislative_prospects": {
+    "summary": "Le Millénaire (29 décembre 2026) donne au RN et à ses alliés 44 % de chances de majorité absolue si elle est élue, avec 275 sièges en valeur centrale et 274 en moyenne (gauche 203, LR et Nouvelle Énergie 88, centre 7). Aucune majorité dans 41 % des cas. Vote-Scope, sans condition de victoire à la présidentielle, donne 45 % avec un front républicain de niveau 2024 (285 sièges, de 231 à 340), 72 % s'il s'affaiblit et 90 % sans désistements. VotAntonio donne 250 sièges (186 à 314) et 16 %. Le dernier sondage législatif direct date d'octobre 2025. L'allié est l'UDR. Le Sénat reste hostile.",
+    "sources": [
+      "https://forecast.lemillenaire.org/france/legislatives/2027/",
+      "https://vote-scope.com/en/france/legislative-election/",
+      "https://votantonio.eu/fr/france/projections"
+    ]
+  },
+  "second_round": {
+    "summary": "Contre Lisnard, dix sondages publiés du 26 novembre au 17 décembre vont de 47 à 55 % pour elle ; derniers : Harris 50, Ifop 51, OpinionWay 49, YouGov 53, Elabe 49,5. Contre Glucksmann : 54 à 56 % en décembre. Contre Philippe : 53,5 à 58 % en décembre. Contre Mélenchon : 64 à 69 % en décembre. Contre Attal : 60 % (YouGov, 15 décembre).",
+    "sources": [
+      "https://votons-2027.fr/sondages/second-tour",
+      "https://repere2027.fr/sondages/second-tour-2027/"
+    ]
+  },
+  "uncertainties": [
+    "Le programme complet n'est pas publié au 29 décembre 2026.",
+    "La décision de la Cour de cassation est attendue vers le 1er avril 2027. Les effets d'une cassation ou d'un rejet sur la campagne et le début de mandat sont discutés.",
+    "Le dossier du 6 octobre n'est accessible que par une copie hébergée par un tiers. Les tableaux ont été transcrits à la main : les coûts recoupent les totaux imprimés à 0,1 Md€ près.",
+    "La décote est de 2,5 % (site de campagne) ou de 5 % (Public Sénat) par trimestre manquant.",
+    "Le capital attendu en fin de carrière est de 60 000 € (site) ou de 81 000 € (presse).",
+    "L'annonce de 30 Md€ de baisses nettes d'impôts ne se retrouve pas dans l'annexe.",
+    "Le seuil d'exonération des successions est passé de 300 000 à 850 000 € selon LCP, sans chiffrage.",
+    "Le volume d'immigration visé n'est pas chiffré dans les textes de campagne. Le chiffre de 80 à 90 % vient d'un agrégateur.",
+    "Le nombre de réacteurs, les effectifs de police et la cible de budget militaire ne sont pas confirmés pour 2027.",
+    "Une part de 15 Md€ par an en 2031 est inscrite pour des mesures sectorielles non décrites.",
+    "Aucune évaluation du programme 2027 par l'OFCE, Rexecode, l'IPP ou Terra Nova n'a été trouvée.",
+    "Pas de position trouvée sur Taïwan ni sur le sort de l'accord avec le Mercosur.",
+    "Certaines sources tierces sont des sites en ligne au statut non établi (Trajectoires France, France Budget, Le Millénaire, Vote-Scope)."
+  ]
+}

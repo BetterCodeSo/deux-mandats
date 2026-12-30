@@ -1,0 +1,76 @@
+
+Sensibilité globale : corrélations de rangs entre les paramètres tirés et les résultats de 2037 (4000 mondes)
+
+  debt : ce qui déplace le niveau de chaque programme
+    le-pen     monde chocs de demande cumulés -0.76 ; monde gain de productivité IA -0.21 ; loi mult_tax_hh 0.17 ; monde zK (école demande/offre) 0.17
+    melenchon  monde chocs de demande cumulés -0.67 ; monde zK (école demande/offre) -0.18 ; monde gain de productivité IA -0.18 ; loi gap_rho_fisc -0.15
+    lisnard    monde chocs de demande cumulés -0.76 ; monde gain de productivité IA -0.22 ; monde zK (école demande/offre) 0.19 ; loi mult_tax_hh 0.18
+    glucksmann monde chocs de demande cumulés -0.80 ; monde gain de productivité IA -0.22 ; monde taux allemand moyen 0.16 ; loi frf_anchor 0.12
+    philippe   monde chocs de demande cumulés -0.79 ; monde gain de productivité IA -0.23 ; monde zK (école demande/offre) 0.17 ; loi mult_tax_hh 0.16
+  debt : ce qui déplace l'écart entre deux programmes
+    le-pen − melenchon        positif dans  24 % des mondes ; monde zK (école demande/offre) 0.55 ; loi gap_rho_fisc 0.48 ; loi mult_g_cons 0.45
+    le-pen − lisnard          positif dans  66 % des mondes ; levier ret_age sur nairu -0.12 ; levier ret_age sur sup 0.11 ; loi gap_unc 0.10
+    le-pen − glucksmann       positif dans  60 % des mondes ; monde zK (école demande/offre) 0.46 ; loi gap_rho_fisc 0.40 ; loi mult_g_inv 0.36
+    le-pen − philippe         positif dans  78 % des mondes ; loi unc_eu 0.15 ; levier ret_age sur nairu -0.15 ; loi gap_unc 0.14
+    melenchon − lisnard       positif dans  81 % des mondes ; monde zK (école demande/offre) -0.55 ; loi mult_g_cons -0.47 ; loi gap_rho_fisc -0.45
+    melenchon − glucksmann    positif dans  85 % des mondes ; monde zK (école demande/offre) -0.36 ; loi mult_g_cons -0.34 ; loi gap_rho_fisc -0.31
+    melenchon − philippe      positif dans  85 % des mondes ; monde zK (école demande/offre) -0.53 ; loi gap_rho_fisc -0.46 ; loi mult_g_cons -0.42
+    lisnard − glucksmann      positif dans  43 % des mondes ; monde zK (école demande/offre) 0.52 ; loi gap_rho_fisc 0.41 ; loi mult_g_cons 0.40
+    lisnard − philippe        positif dans  60 % des mondes ; loi mult_g_cons 0.13 ; loi sup_cot_sal -0.10 ; loi mult_cot_sal -0.09
+    glucksmann − philippe     positif dans  68 % des mondes ; monde zK (école demande/offre) -0.54 ; loi gap_rho_fisc -0.47 ; loi mult_g_inv -0.42
+
+  pp : ce qui déplace le niveau de chaque programme
+    le-pen     monde chocs de demande cumulés 0.72 ; monde gain de productivité IA 0.23 ; monde taux allemand moyen -0.17 ; loi mult_tax_hh -0.15
+    melenchon  monde chocs de demande cumulés 0.65 ; monde zK (école demande/offre) 0.22 ; monde gain de productivité IA 0.21 ; loi sup_tax_biz -0.18
+    lisnard    monde chocs de demande cumulés 0.73 ; monde gain de productivité IA 0.24 ; loi pp_g 0.19 ; monde zK (école demande/offre) -0.18
+    glucksmann monde chocs de demande cumulés 0.75 ; monde gain de productivité IA 0.25 ; monde taux allemand moyen -0.18 ; loi pp_g 0.17
+    philippe   monde chocs de demande cumulés 0.74 ; monde gain de productivité IA 0.25 ; loi pp_g 0.19 ; monde taux allemand moyen -0.16
+  pp : ce qui déplace l'écart entre deux programmes
+    le-pen − melenchon        positif dans  41 % des mondes ; monde zK (école demande/offre) -0.59 ; loi gap_rho_fisc -0.47 ; loi mult_g_cons -0.44
+    le-pen − lisnard          positif dans  10 % des mondes ; loi mult_g_cons 0.17 ; loi sup_cot_sal -0.16 ; monde zK (école demande/offre) 0.15
+    le-pen − glucksmann       positif dans  22 % des mondes ; monde zK (école demande/offre) -0.43 ; loi gap_rho_fisc -0.35 ; loi mult_g_inv -0.33
+    le-pen − philippe         positif dans  36 % des mondes ; loi unc_eu -0.19 ; levier ret_age sur nairu 0.17 ; levier ret_age sur sup -0.17
+    melenchon − lisnard       positif dans  36 % des mondes ; monde zK (école demande/offre) 0.59 ; loi mult_g_cons 0.47 ; loi gap_rho_fisc 0.46
+    melenchon − glucksmann    positif dans  42 % des mondes ; monde zK (école demande/offre) 0.41 ; loi mult_g_cons 0.34 ; loi gap_rho_fisc 0.33
+    melenchon − philippe      positif dans  49 % des mondes ; monde zK (école demande/offre) 0.56 ; loi gap_rho_fisc 0.45 ; loi mult_g_cons 0.42
+    lisnard − glucksmann      positif dans  67 % des mondes ; monde zK (école demande/offre) -0.59 ; loi gap_rho_fisc -0.44 ; loi mult_g_cons -0.44
+    lisnard − philippe        positif dans  86 % des mondes ; monde chocs de demande cumulés 0.22 ; loi mult_g_cons -0.21 ; loi sup_cot_sal 0.20
+    glucksmann − philippe     positif dans  68 % des mondes ; monde zK (école demande/offre) 0.55 ; loi gap_rho_fisc 0.45 ; loi mult_g_inv 0.42
+
+  u : ce qui déplace le niveau de chaque programme
+    le-pen     monde chocs de demande cumulés -0.77 ; monde zK (école demande/offre) 0.21 ; loi mult_tax_hh 0.20 ; loi gap_rho_fisc 0.19
+    melenchon  monde chocs de demande cumulés -0.66 ; monde zK (école demande/offre) -0.24 ; levier smic sur nairu 0.22 ; levier ret_age sur nairu -0.21
+    lisnard    monde chocs de demande cumulés -0.79 ; monde zK (école demande/offre) 0.26 ; loi mult_tax_hh 0.24 ; loi mult_g_cons 0.23
+    glucksmann monde chocs de demande cumulés -0.81 ; levier ret_age sur nairu -0.15 ; monde taux allemand moyen 0.10 ; loi mult_g_inv -0.09
+    philippe   monde chocs de demande cumulés -0.82 ; monde zK (école demande/offre) 0.24 ; loi gap_rho_fisc 0.22 ; loi mult_tax_hh 0.21
+  u : ce qui déplace l'écart entre deux programmes
+    le-pen − melenchon        positif dans  46 % des mondes ; monde zK (école demande/offre) 0.65 ; loi gap_rho_fisc 0.54 ; levier smic sur nairu -0.51
+    le-pen − lisnard          positif dans  77 % des mondes ; levier ret_age sur nairu -0.52 ; loi nairu_cot 0.17 ; loi mult_g_cons -0.15
+    le-pen − glucksmann       positif dans  74 % des mondes ; monde zK (école demande/offre) 0.49 ; levier smic sur nairu -0.43 ; loi gap_rho_fisc 0.42
+    le-pen − philippe         positif dans  74 % des mondes ; levier ret_age sur nairu -0.57 ; loi unc_eu 0.18 ; loi gap_unc 0.13
+    melenchon − lisnard       positif dans  66 % des mondes ; monde zK (école demande/offre) -0.61 ; loi gap_rho_fisc -0.49 ; loi mult_g_cons -0.48
+    melenchon − glucksmann    positif dans  71 % des mondes ; monde zK (école demande/offre) -0.45 ; loi mult_g_cons -0.37 ; loi gap_rho_fisc -0.36
+    melenchon − philippe      positif dans  64 % des mondes ; monde zK (école demande/offre) -0.60 ; loi gap_rho_fisc -0.50 ; levier smic sur nairu 0.47
+    lisnard − glucksmann      positif dans  46 % des mondes ; monde zK (école demande/offre) 0.56 ; levier smic sur nairu -0.47 ; loi gap_rho_fisc 0.44
+    lisnard − philippe        positif dans  38 % des mondes ; loi mult_g_cons 0.22 ; loi nairu_cot -0.19 ; loi mult_cot_sal -0.14
+    glucksmann − philippe     positif dans  47 % des mondes ; monde zK (école demande/offre) -0.56 ; levier smic sur nairu 0.48 ; loi gap_rho_fisc -0.47
+
+  ghg : ce qui déplace le niveau de chaque programme
+    le-pen     loi ghg_trend 0.66 ; monde chocs de demande cumulés 0.30 ; monde gain de productivité IA 0.10 ; levier credit_public sur sup -0.07
+    melenchon  loi ghg_trend 0.61 ; monde chocs de demande cumulés 0.23 ; levier green_invest sur ghg 0.12 ; monde gain de productivité IA 0.10
+    lisnard    loi ghg_trend 0.66 ; monde chocs de demande cumulés 0.31 ; monde gain de productivité IA 0.11 ; levier credit_public sur sup -0.08
+    glucksmann loi ghg_trend 0.62 ; monde chocs de demande cumulés 0.25 ; levier renov sur ghg 0.13 ; levier green_invest sur ghg 0.09
+    philippe   loi ghg_trend 0.67 ; monde chocs de demande cumulés 0.30 ; monde gain de productivité IA 0.11 ; levier credit_public sur sup -0.07
+  ghg : ce qui déplace l'écart entre deux programmes
+    le-pen − melenchon        positif dans  94 % des mondes ; monde zK (école demande/offre) -0.27 ; levier green_invest sur ghg -0.24 ; loi gap_rho_fisc -0.23
+    le-pen − lisnard          positif dans  28 % des mondes ; loi ghg_gdp -0.23 ; levier renov sur ghg -0.17 ; levier ret_age sur sup -0.13
+    le-pen − glucksmann       positif dans  97 % des mondes ; levier renov sur ghg -0.32 ; levier green_invest sur ghg -0.21 ; monde zK (école demande/offre) -0.17
+    le-pen − philippe         positif dans  57 % des mondes ; levier renov sur ghg -0.20 ; levier ret_age sur sup -0.15 ; levier renewables sur ghg -0.14
+    melenchon − lisnard       positif dans   3 % des mondes ; monde zK (école demande/offre) 0.30 ; loi mult_g_cons 0.26 ; loi gap_rho_fisc 0.24
+    melenchon − glucksmann    positif dans  43 % des mondes ; levier green_plan sur ghg 0.17 ; monde zK (école demande/offre) 0.12 ; loi mult_g_cons 0.12
+    melenchon − philippe      positif dans   6 % des mondes ; monde zK (école demande/offre) 0.27 ; levier green_invest sur ghg 0.24 ; loi gap_rho_fisc 0.24
+    lisnard − glucksmann      positif dans 100 % des mondes ; levier renov sur ghg -0.27 ; levier green_invest sur ghg -0.21 ; monde zK (école demande/offre) -0.21
+    lisnard − philippe        positif dans  87 % des mondes ; loi sup_cot_sal 0.21 ; loi mult_g_cons -0.21 ; levier dereg sur sup 0.18
+    glucksmann − philippe     positif dans   1 % des mondes ; levier renov sur ghg 0.27 ; levier green_invest sur ghg 0.21 ; monde zK (école demande/offre) 0.17
+
+27 s

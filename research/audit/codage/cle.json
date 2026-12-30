@@ -1,0 +1,3427 @@
+[
+ {
+  "code": "M001",
+  "cand": "glucksmann",
+  "id": "justice-vss",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M002",
+  "cand": "le-pen",
+  "id": "ame-urgence",
+  "cur": {
+   "conflict": 0.15,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null,
+    [
+     0.25,
+     0.8
+    ]
+   ]
+  }
+ },
+ {
+  "code": "M003",
+  "cand": "melenchon",
+  "id": "hopital",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M004",
+  "cand": "lisnard",
+  "id": "cotisations-net",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "plf",
+   "tied": true,
+   "yields": [
+    null,
+    null
+   ]
+  }
+ },
+ {
+  "code": "M005",
+  "cand": "lisnard",
+  "id": "eleves-handicap",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null,
+    null
+   ]
+  }
+ },
+ {
+  "code": "M006",
+  "cand": "glucksmann",
+  "id": "traite-fin-veto",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "ue",
+   "tied": false,
+   "yields": []
+  }
+ },
+ {
+  "code": "M007",
+  "cand": "glucksmann",
+  "id": "logement",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M008",
+  "cand": "philippe",
+  "id": "asile-retours",
+  "cur": {
+   "conflict": 0.3,
+   "pLegal": 0.6,
+   "legal": "ue",
+   "cons": 1,
+   "veh": "loi",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M009",
+  "cand": "philippe",
+  "id": "maires-police-municipale",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 0.6,
+   "legal": "cc",
+   "cons": 1,
+   "veh": "loi",
+   "tied": false,
+   "yields": []
+  }
+ },
+ {
+  "code": "M010",
+  "cand": "glucksmann",
+  "id": "pass-mobilite",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M011",
+  "cand": "melenchon",
+  "id": "retraite-60",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "loi",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M012",
+  "cand": "philippe",
+  "id": "regroupement-familial",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 0.2,
+   "legal": "cc",
+   "cons": 0.8,
+   "veh": "loi",
+   "tied": false,
+   "yields": []
+  }
+ },
+ {
+  "code": "M013",
+  "cand": "melenchon",
+  "id": "ukraine",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "diplo",
+   "tied": false,
+   "yields": []
+  }
+ },
+ {
+  "code": "M014",
+  "cand": "philippe",
+  "id": "climat-adaptation",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null,
+    null
+   ]
+  }
+ },
+ {
+  "code": "M015",
+  "cand": "melenchon",
+  "id": "police",
+  "cur": {
+   "conflict": 0.15,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "loi",
+   "tied": false,
+   "yields": []
+  }
+ },
+ {
+  "code": "M016",
+  "cand": "melenchon",
+  "id": "agriculture",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "loi",
+   "tied": false,
+   "yields": []
+  }
+ },
+ {
+  "code": "M017",
+  "cand": "philippe",
+  "id": "chomage-12-mois",
+  "cur": {
+   "conflict": 0.3,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "loi",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M018",
+  "cand": "glucksmann",
+  "id": "smic-1700",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "decret",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M019",
+  "cand": "melenchon",
+  "id": "objection-ue",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 0.5,
+   "veh": "loi",
+   "tied": false,
+   "yields": []
+  }
+ },
+ {
+  "code": "M020",
+  "cand": "melenchon",
+  "id": "regularisation",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "loi",
+   "tied": false,
+   "yields": []
+  }
+ },
+ {
+  "code": "M021",
+  "cand": "le-pen",
+  "id": "agences-operateurs",
+  "cur": {
+   "conflict": 0.15,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "loi",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M022",
+  "cand": "glucksmann",
+  "id": "ecole-mixite-orientation",
+  "cur": {
+   "conflict": 0.15,
+   "pLegal": 0.75,
+   "legal": "cc",
+   "cons": 0.7,
+   "veh": "loi",
+   "tied": false,
+   "yields": []
+  }
+ },
+ {
+  "code": "M023",
+  "cand": "melenchon",
+  "id": "retraite-62",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1.2,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M024",
+  "cand": "lisnard",
+  "id": "enr",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "decret",
+   "tied": false,
+   "yields": []
+  }
+ },
+ {
+  "code": "M025",
+  "cand": "glucksmann",
+  "id": "aide-developpement",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "plf",
+   "tied": false,
+   "yields": []
+  }
+ },
+ {
+  "code": "M026",
+  "cand": "melenchon",
+  "id": "conscription",
+  "cur": {
+   "conflict": 0.15,
+   "pLegal": 0.6,
+   "legal": "cc",
+   "cons": 1,
+   "veh": "loi",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M027",
+  "cand": "glucksmann",
+  "id": "service-civique",
+  "cur": {
+   "conflict": 0.15,
+   "pLegal": 0.6,
+   "legal": "cc",
+   "cons": 1,
+   "veh": "loi",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M028",
+  "cand": "le-pen",
+  "id": "europe-des-nations",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "diplo",
+   "tied": false,
+   "yields": []
+  }
+ },
+ {
+  "code": "M029",
+  "cand": "philippe",
+  "id": "retraite-65",
+  "cur": {
+   "conflict": 0.7,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 0.8,
+   "veh": "loi",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M030",
+  "cand": "melenchon",
+  "id": "code-travail",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 0.75,
+   "legal": "cc",
+   "cons": 1,
+   "veh": "loi",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M031",
+  "cand": "philippe",
+  "id": "assurance-maladie",
+  "cur": {
+   "conflict": 0.15,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null,
+    null
+   ]
+  }
+ },
+ {
+  "code": "M032",
+  "cand": "melenchon",
+  "id": "smic-1700",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "decret",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M033",
+  "cand": "le-pen",
+  "id": "pret-jeunes-menages",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 0.08,
+   "legal": "cc",
+   "cons": 0.5,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M034",
+  "cand": "melenchon",
+  "id": "plan-climat",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null,
+    null,
+    null
+   ]
+  }
+ },
+ {
+  "code": "M035",
+  "cand": "lisnard",
+  "id": "is-20",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M036",
+  "cand": "lisnard",
+  "id": "retention",
+  "cur": {
+   "conflict": 0.3,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "loi",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M037",
+  "cand": "melenchon",
+  "id": "non-alignement",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "diplo",
+   "tied": false,
+   "yields": []
+  }
+ },
+ {
+  "code": "M038",
+  "cand": "glucksmann",
+  "id": "adaptation",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M039",
+  "cand": "philippe",
+  "id": "pacte-fiscal",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null,
+    null
+   ]
+  }
+ },
+ {
+  "code": "M040",
+  "cand": "glucksmann",
+  "id": "mega-heritages",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 0.75,
+   "legal": "cc",
+   "cons": 0.7,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M041",
+  "cand": "lisnard",
+  "id": "accise-electricite",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M042",
+  "cand": "lisnard",
+  "id": "prisons",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1.2,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null,
+    null
+   ]
+  }
+ },
+ {
+  "code": "M043",
+  "cand": "glucksmann",
+  "id": "regularisation",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 0.8,
+   "veh": "loi",
+   "tied": false,
+   "yields": []
+  }
+ },
+ {
+  "code": "M044",
+  "cand": "philippe",
+  "id": "ukraine",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "diplo",
+   "tied": false,
+   "yields": []
+  }
+ },
+ {
+  "code": "M045",
+  "cand": "melenchon",
+  "id": "indexation-salaires",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 0.75,
+   "legal": "cc",
+   "cons": 1,
+   "veh": "loi",
+   "tied": false,
+   "yields": []
+  }
+ },
+ {
+  "code": "M046",
+  "cand": "melenchon",
+  "id": "constituante",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 0.35,
+   "legal": "cc",
+   "cons": 1,
+   "veh": "ref11",
+   "tied": false,
+   "yields": []
+  }
+ },
+ {
+  "code": "M047",
+  "cand": "glucksmann",
+  "id": "loi-immigration",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 0.5,
+   "veh": "loi",
+   "tied": false,
+   "yields": []
+  }
+ },
+ {
+  "code": "M048",
+  "cand": "philippe",
+  "id": "prisons",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1.2,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null,
+    null
+   ]
+  }
+ },
+ {
+  "code": "M049",
+  "cand": "glucksmann",
+  "id": "ukraine-russie",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "diplo",
+   "tied": false,
+   "yields": []
+  }
+ },
+ {
+  "code": "M050",
+  "cand": "philippe",
+  "id": "chine-protection",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "ue",
+   "tied": false,
+   "yields": []
+  }
+ },
+ {
+  "code": "M051",
+  "cand": "le-pen",
+  "id": "famille-droits-sociaux",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  }
+ },
+ {
+  "code": "M052",
+  "cand": "glucksmann",
+  "id": "budget-ue",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "ue",
+   "tied": false,
+   "yields": []
+  }
+ },
+ {
+  "code": "M053",
+  "cand": "lisnard",
+  "id": "regle-or",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "constit",
+   "tied": false,
+   "yields": []
+  }
+ },
+ {
+  "code": "M054",
+  "cand": "glucksmann",
+  "id": "republique-ecologique",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "constit",
+   "tied": false,
+   "yields": []
+  }
+ },
+ {
+  "code": "M055",
+  "cand": "glucksmann",
+  "id": "ecole-salaires-postes",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1.2,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M056",
+  "cand": "philippe",
+  "id": "parquet-magistrats",
+  "cur": {
+   "conflict": 0.15,
+   "pLegal": 0.45,
+   "legal": "cc",
+   "cons": 1,
+   "veh": "organique",
+   "tied": false,
+   "yields": []
+  }
+ },
+ {
+  "code": "M057",
+  "cand": "glucksmann",
+  "id": "csg-progressive",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 0.65,
+   "legal": "cc",
+   "cons": 1,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M058",
+  "cand": "melenchon",
+  "id": "csu",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 0.65,
+   "legal": "cc",
+   "cons": 1,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M059",
+  "cand": "lisnard",
+  "id": "quotient-familial",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M060",
+  "cand": "lisnard",
+  "id": "ligne-internationale",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "diplo",
+   "tied": false,
+   "yields": []
+  }
+ },
+ {
+  "code": "M061",
+  "cand": "le-pen",
+  "id": "outre-mer",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "loi",
+   "tied": false,
+   "yields": [
+    null,
+    null
+   ]
+  }
+ },
+ {
+  "code": "M062",
+  "cand": "le-pen",
+  "id": "prisons-30000",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1.2,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null,
+    null
+   ]
+  }
+ },
+ {
+  "code": "M063",
+  "cand": "melenchon",
+  "id": "pole-bancaire",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "loi",
+   "tied": false,
+   "yields": []
+  }
+ },
+ {
+  "code": "M064",
+  "cand": "glucksmann",
+  "id": "institutions-parlement",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "constit",
+   "tied": false,
+   "yields": []
+  }
+ },
+ {
+  "code": "M065",
+  "cand": "lisnard",
+  "id": "carte-scolaire",
+  "cur": {
+   "conflict": 0.3,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "loi",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M066",
+  "cand": "philippe",
+  "id": "aides-etrangers",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 0.5,
+   "legal": "cc",
+   "cons": 1,
+   "veh": "loi",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M067",
+  "cand": "le-pen",
+  "id": "fraude-tva-source",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M068",
+  "cand": "lisnard",
+  "id": "charte-immigration",
+  "cur": {
+   "conflict": 0.3,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "constit",
+   "tied": false,
+   "yields": []
+  }
+ },
+ {
+  "code": "M069",
+  "cand": "philippe",
+  "id": "europe-marche",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "diplo",
+   "tied": false,
+   "yields": []
+  }
+ },
+ {
+  "code": "M070",
+  "cand": "melenchon",
+  "id": "blocage-prix",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 0.8,
+   "legal": "ue",
+   "cons": 1,
+   "veh": "decret",
+   "tied": false,
+   "yields": []
+  }
+ },
+ {
+  "code": "M071",
+  "cand": "le-pen",
+  "id": "apd-accord-1968",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "plf",
+   "tied": false,
+   "yields": []
+  }
+ },
+ {
+  "code": "M072",
+  "cand": "le-pen",
+  "id": "autres-baisses-annexe",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  }
+ },
+ {
+  "code": "M073",
+  "cand": "melenchon",
+  "id": "isf-capital",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 0.75,
+   "legal": "cc",
+   "cons": 1,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null,
+    null
+   ]
+  }
+ },
+ {
+  "code": "M074",
+  "cand": "le-pen",
+  "id": "recherche",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1.2,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M075",
+  "cand": "glucksmann",
+  "id": "superprofits-energie",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "ue",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M076",
+  "cand": "melenchon",
+  "id": "ecole-gratuite",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M077",
+  "cand": "melenchon",
+  "id": "successions",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 0.3,
+   "legal": "cc",
+   "cons": 1,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M078",
+  "cand": "le-pen",
+  "id": "sante-economies",
+  "cur": {
+   "conflict": 0.15,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null,
+    null,
+    [
+     0.25,
+     0.8
+    ]
+   ]
+  }
+ },
+ {
+  "code": "M079",
+  "cand": "lisnard",
+  "id": "chomage",
+  "cur": {
+   "conflict": 0.3,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "decret",
+   "tied": false,
+   "yields": []
+  }
+ },
+ {
+  "code": "M080",
+  "cand": "philippe",
+  "id": "enseignants",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1.1,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M081",
+  "cand": "glucksmann",
+  "id": "prix-electricite",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M082",
+  "cand": "lisnard",
+  "id": "succession",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M083",
+  "cand": "philippe",
+  "id": "soins-organisation",
+  "cur": {
+   "conflict": 0.15,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "loi",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M084",
+  "cand": "melenchon",
+  "id": "prestations",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null,
+    null,
+    null
+   ]
+  }
+ },
+ {
+  "code": "M085",
+  "cand": "glucksmann",
+  "id": "cepic",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 0.55,
+   "legal": "cc",
+   "cons": 0.7,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M086",
+  "cand": "lisnard",
+  "id": "allocation-unique",
+  "cur": {
+   "conflict": 0.15,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "loi",
+   "tied": false,
+   "yields": [
+    null,
+    null
+   ]
+  }
+ },
+ {
+  "code": "M087",
+  "cand": "lisnard",
+  "id": "ame",
+  "cur": {
+   "conflict": 0.15,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M088",
+  "cand": "le-pen",
+  "id": "economies-residuel",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    [
+     0.1,
+     0.5
+    ],
+    [
+     0.1,
+     0.5
+    ]
+   ]
+  }
+ },
+ {
+  "code": "M089",
+  "cand": "glucksmann",
+  "id": "proportionnelle",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 0.85,
+   "legal": "cc",
+   "cons": 1,
+   "veh": "loi",
+   "tied": false,
+   "yields": []
+  }
+ },
+ {
+  "code": "M090",
+  "cand": "lisnard",
+  "id": "impots-production",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "plf",
+   "tied": true,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M091",
+  "cand": "melenchon",
+  "id": "energie",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 0.5,
+   "veh": "loi",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M092",
+  "cand": "philippe",
+  "id": "logements-normes",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "loi",
+   "tied": false,
+   "yields": []
+  }
+ },
+ {
+  "code": "M093",
+  "cand": "glucksmann",
+  "id": "fonds-defense-500",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "ue",
+   "tied": false,
+   "yields": []
+  }
+ },
+ {
+  "code": "M094",
+  "cand": "glucksmann",
+  "id": "industrie",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "loi",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M095",
+  "cand": "le-pen",
+  "id": "grands-groupes",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 0.7,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null,
+    null
+   ]
+  }
+ },
+ {
+  "code": "M096",
+  "cand": "le-pen",
+  "id": "securite-justice",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 0.7,
+   "legal": "cc",
+   "cons": 1,
+   "veh": "loi",
+   "tied": false,
+   "yields": []
+  }
+ },
+ {
+  "code": "M097",
+  "cand": "lisnard",
+  "id": "transports",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M098",
+  "cand": "le-pen",
+  "id": "logement-construction",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "loi",
+   "tied": false,
+   "yields": [
+    [
+     0.25,
+     0.8
+    ]
+   ]
+  }
+ },
+ {
+  "code": "M099",
+  "cand": "melenchon",
+  "id": "impot-universel",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 0.5,
+   "legal": "ue",
+   "cons": 1,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null,
+    null
+   ]
+  }
+ },
+ {
+  "code": "M100",
+  "cand": "le-pen",
+  "id": "tva-energie-produits",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null,
+    null
+   ]
+  }
+ },
+ {
+  "code": "M101",
+  "cand": "melenchon",
+  "id": "classes-19",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M102",
+  "cand": "glucksmann",
+  "id": "sante-territoires",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "plf",
+   "tied": false,
+   "yields": []
+  }
+ },
+ {
+  "code": "M103",
+  "cand": "lisnard",
+  "id": "capitalisation",
+  "cur": {
+   "conflict": 0.15,
+   "pLegal": 0.85,
+   "legal": "cc",
+   "cons": 1,
+   "veh": "loi",
+   "tied": false,
+   "yields": [
+    null,
+    null,
+    null
+   ]
+  }
+ },
+ {
+  "code": "M104",
+  "cand": "lisnard",
+  "id": "sante-acces",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "loi",
+   "tied": false,
+   "yields": [
+    null,
+    null
+   ]
+  }
+ },
+ {
+  "code": "M105",
+  "cand": "philippe",
+  "id": "effort-150-reste",
+  "cur": {
+   "conflict": 0.15,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 0.7,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    [
+     0.1,
+     0.5
+    ],
+    [
+     0.1,
+     0.5
+    ]
+   ]
+  }
+ },
+ {
+  "code": "M106",
+  "cand": "melenchon",
+  "id": "protectionnisme",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "loi",
+   "tied": false,
+   "yields": []
+  }
+ },
+ {
+  "code": "M107",
+  "cand": "glucksmann",
+  "id": "agriculture",
+  "cur": {
+   "conflict": 0.15,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "loi",
+   "tied": false,
+   "yields": []
+  }
+ },
+ {
+  "code": "M108",
+  "cand": "philippe",
+  "id": "ordonnances",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 0.7,
+   "legal": "cc",
+   "cons": 1,
+   "veh": "ref11",
+   "tied": false,
+   "yields": []
+  }
+ },
+ {
+  "code": "M109",
+  "cand": "le-pen",
+  "id": "autoroutes-fonds-souverain",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 0.75,
+   "legal": "cc",
+   "cons": 0.8,
+   "veh": "loi",
+   "tied": false,
+   "yields": []
+  }
+ },
+ {
+  "code": "M110",
+  "cand": "le-pen",
+  "id": "successions-donations",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M111",
+  "cand": "glucksmann",
+  "id": "taxe-zucman",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 0.3,
+   "legal": "cc",
+   "cons": 0.6,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M112",
+  "cand": "lisnard",
+  "id": "agriculture",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "loi",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M113",
+  "cand": "le-pen",
+  "id": "retraites-financement",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M114",
+  "cand": "le-pen",
+  "id": "autres-economies-annexe",
+  "cur": {
+   "conflict": 0.15,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null,
+    [
+     0.25,
+     0.8
+    ],
+    [
+     0.25,
+     0.8
+    ],
+    [
+     0.5,
+     1
+    ],
+    [
+     0.25,
+     0.8
+    ],
+    [
+     0.25,
+     0.8
+    ],
+    [
+     0.25,
+     0.8
+    ],
+    [
+     0.5,
+     1
+    ]
+   ]
+  }
+ },
+ {
+  "code": "M115",
+  "cand": "le-pen",
+  "id": "proportionnelle",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1.1,
+   "veh": "loi",
+   "tied": false,
+   "yields": []
+  }
+ },
+ {
+  "code": "M116",
+  "cand": "le-pen",
+  "id": "fortune-financiere",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 0.7,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M117",
+  "cand": "lisnard",
+  "id": "contrat-unique",
+  "cur": {
+   "conflict": 0.4,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "loi",
+   "tied": false,
+   "yields": []
+  }
+ },
+ {
+  "code": "M118",
+  "cand": "philippe",
+  "id": "regle-or",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "constit",
+   "tied": false,
+   "yields": []
+  }
+ },
+ {
+  "code": "M119",
+  "cand": "glucksmann",
+  "id": "protection-europeenne",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "ue",
+   "tied": false,
+   "yields": []
+  }
+ },
+ {
+  "code": "M120",
+  "cand": "lisnard",
+  "id": "precaution",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "constit",
+   "tied": false,
+   "yields": []
+  }
+ },
+ {
+  "code": "M121",
+  "cand": "glucksmann",
+  "id": "retraites-62",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "loi",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M122",
+  "cand": "lisnard",
+  "id": "mineurs",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "loi",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M123",
+  "cand": "melenchon",
+  "id": "secu-100",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 0.75,
+   "legal": "cc",
+   "cons": 1,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M124",
+  "cand": "le-pen",
+  "id": "regle-or",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "constit",
+   "tied": false,
+   "yields": []
+  }
+ },
+ {
+  "code": "M125",
+  "cand": "le-pen",
+  "id": "renovation-clim",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null,
+    null
+   ]
+  }
+ },
+ {
+  "code": "M126",
+  "cand": "le-pen",
+  "id": "moratoire-renouvelables",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null,
+    [
+     0.25,
+     0.8
+    ]
+   ]
+  }
+ },
+ {
+  "code": "M127",
+  "cand": "philippe",
+  "id": "capitalisation",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 0.85,
+   "legal": "cc",
+   "cons": 1,
+   "veh": "loi",
+   "tied": false,
+   "yields": [
+    null,
+    null
+   ]
+  }
+ },
+ {
+  "code": "M128",
+  "cand": "philippe",
+  "id": "duree-travail",
+  "cur": {
+   "conflict": 0.4,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "loi",
+   "tied": false,
+   "yields": [
+    null,
+    null
+   ]
+  }
+ },
+ {
+  "code": "M129",
+  "cand": "lisnard",
+  "id": "agences",
+  "cur": {
+   "conflict": 0.15,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "loi",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M130",
+  "cand": "lisnard",
+  "id": "sru-zan",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "loi",
+   "tied": false,
+   "yields": []
+  }
+ },
+ {
+  "code": "M131",
+  "cand": "glucksmann",
+  "id": "europe-initiative",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "diplo",
+   "tied": false,
+   "yields": []
+  }
+ },
+ {
+  "code": "M132",
+  "cand": "le-pen",
+  "id": "provision-sectorielle",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M133",
+  "cand": "lisnard",
+  "id": "35-heures",
+  "cur": {
+   "conflict": 0.4,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "loi",
+   "tied": false,
+   "yields": []
+  }
+ },
+ {
+  "code": "M134",
+  "cand": "lisnard",
+  "id": "prestations-residence",
+  "cur": {
+   "conflict": 0.15,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "constit",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M135",
+  "cand": "melenchon",
+  "id": "niches",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null,
+    null
+   ]
+  }
+ },
+ {
+  "code": "M136",
+  "cand": "melenchon",
+  "id": "universite-recherche",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null,
+    null,
+    null
+   ]
+  }
+ },
+ {
+  "code": "M137",
+  "cand": "lisnard",
+  "id": "csg-activite",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "plf",
+   "tied": true,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M138",
+  "cand": "philippe",
+  "id": "agences",
+  "cur": {
+   "conflict": 0.3,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "loi",
+   "tied": false,
+   "yields": []
+  }
+ },
+ {
+  "code": "M139",
+  "cand": "melenchon",
+  "id": "enfance-violences",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null,
+    null
+   ]
+  }
+ },
+ {
+  "code": "M140",
+  "cand": "glucksmann",
+  "id": "defense-europeenne",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "diplo",
+   "tied": false,
+   "yields": []
+  }
+ },
+ {
+  "code": "M141",
+  "cand": "lisnard",
+  "id": "postes-450000",
+  "cur": {
+   "conflict": 0.5,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M142",
+  "cand": "le-pen",
+  "id": "ukraine-aide",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "diplo",
+   "tied": false,
+   "yields": []
+  }
+ },
+ {
+  "code": "M143",
+  "cand": "lisnard",
+  "id": "enseignants-20",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1.1,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M144",
+  "cand": "le-pen",
+  "id": "otan-commandement",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 0.97,
+   "legal": null,
+   "cons": 1,
+   "veh": "diplo",
+   "tied": false,
+   "yields": []
+  }
+ },
+ {
+  "code": "M145",
+  "cand": "philippe",
+  "id": "peines-narcotrafic",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 0.7,
+   "legal": "cc",
+   "cons": 1,
+   "veh": "loi",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M146",
+  "cand": "philippe",
+  "id": "service-national",
+  "cur": {
+   "conflict": 0.15,
+   "pLegal": 0.6,
+   "legal": "cc",
+   "cons": 1,
+   "veh": "loi",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M147",
+  "cand": "melenchon",
+  "id": "cannabis",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "loi",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M148",
+  "cand": "le-pen",
+  "id": "nucleaire",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1.2,
+   "veh": "loi",
+   "tied": false,
+   "yields": []
+  }
+ },
+ {
+  "code": "M149",
+  "cand": "glucksmann",
+  "id": "location-sociale",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "decret",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M150",
+  "cand": "le-pen",
+  "id": "contribution-ue",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 0.4,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M151",
+  "cand": "melenchon",
+  "id": "nationalisations",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 0.75,
+   "legal": "cc",
+   "cons": 1,
+   "veh": "loi",
+   "tied": false,
+   "yields": []
+  }
+ },
+ {
+  "code": "M152",
+  "cand": "melenchon",
+  "id": "proportionnelle",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 0.85,
+   "legal": "cc",
+   "cons": 1,
+   "veh": "loi",
+   "tied": false,
+   "yields": []
+  }
+ },
+ {
+  "code": "M153",
+  "cand": "le-pen",
+  "id": "audiovisuel-public",
+  "cur": {
+   "conflict": 0.3,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 0.6,
+   "veh": "loi",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M154",
+  "cand": "glucksmann",
+  "id": "niches-entreprises",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    [
+     0.1,
+     0.5
+    ]
+   ]
+  }
+ },
+ {
+  "code": "M155",
+  "cand": "melenchon",
+  "id": "ir-14",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 0.75,
+   "legal": "cc",
+   "cons": 1,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null,
+    null
+   ]
+  }
+ },
+ {
+  "code": "M156",
+  "cand": "le-pen",
+  "id": "agriculture",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "ue",
+   "tied": false,
+   "yields": []
+  }
+ },
+ {
+  "code": "M157",
+  "cand": "philippe",
+  "id": "postes-publics",
+  "cur": {
+   "conflict": 0.5,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M158",
+  "cand": "melenchon",
+  "id": "chomage-emploi",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "loi",
+   "tied": false,
+   "yields": [
+    null,
+    null
+   ]
+  }
+ },
+ {
+  "code": "M159",
+  "cand": "le-pen",
+  "id": "simplification",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1.1,
+   "veh": "loi",
+   "tied": false,
+   "yields": []
+  }
+ },
+ {
+  "code": "M160",
+  "cand": "glucksmann",
+  "id": "marges-carburant",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 0.8,
+   "legal": null,
+   "cons": 1,
+   "veh": "decret",
+   "tied": false,
+   "yields": []
+  }
+ },
+ {
+  "code": "M161",
+  "cand": "melenchon",
+  "id": "fonction-publique",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null,
+    null
+   ]
+  }
+ },
+ {
+  "code": "M162",
+  "cand": "lisnard",
+  "id": "derogation-danoise",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "ue",
+   "tied": false,
+   "yields": []
+  }
+ },
+ {
+  "code": "M163",
+  "cand": "le-pen",
+  "id": "electricite-prix-national",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 0.7,
+   "veh": "loi",
+   "tied": false,
+   "yields": [
+    null,
+    [
+     0.25,
+     0.8
+    ],
+    null,
+    [
+     0.25,
+     0.8
+    ]
+   ]
+  }
+ },
+ {
+  "code": "M164",
+  "cand": "melenchon",
+  "id": "garantie-autonomie",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M165",
+  "cand": "melenchon",
+  "id": "medicosocial",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M166",
+  "cand": "glucksmann",
+  "id": "livret-souverainete",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "decret",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M167",
+  "cand": "glucksmann",
+  "id": "police-proximite",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "decret",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M168",
+  "cand": "glucksmann",
+  "id": "avoirs-russes",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "ue",
+   "tied": false,
+   "yields": []
+  }
+ },
+ {
+  "code": "M169",
+  "cand": "le-pen",
+  "id": "retraite-capitalisation",
+  "cur": {
+   "conflict": 0.15,
+   "pLegal": 0.85,
+   "legal": "cc",
+   "cons": 1,
+   "veh": "loi",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M170",
+  "cand": "melenchon",
+  "id": "culture",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M171",
+  "cand": "melenchon",
+  "id": "logement-public",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null,
+    null
+   ]
+  }
+ },
+ {
+  "code": "M172",
+  "cand": "lisnard",
+  "id": "retraite-65",
+  "cur": {
+   "conflict": 0.7,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 0.8,
+   "veh": "loi",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M173",
+  "cand": "lisnard",
+  "id": "economies-residuel",
+  "cur": {
+   "conflict": 0.15,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 0.7,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    [
+     0.1,
+     0.5
+    ],
+    [
+     0.1,
+     0.5
+    ]
+   ]
+  }
+ },
+ {
+  "code": "M174",
+  "cand": "le-pen",
+  "id": "retraite-60-62",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "loi",
+   "tied": false,
+   "yields": [
+    null,
+    [
+     0.5,
+     1
+    ]
+   ]
+  }
+ },
+ {
+  "code": "M175",
+  "cand": "le-pen",
+  "id": "referendum-immigration",
+  "cur": {
+   "conflict": 0.3,
+   "pLegal": 0.4,
+   "legal": "cc",
+   "cons": 1,
+   "veh": "ref11",
+   "tied": false,
+   "yields": [
+    null,
+    null,
+    [
+     0.5,
+     1
+    ]
+   ]
+  }
+ },
+ {
+  "code": "M176",
+  "cand": "le-pen",
+  "id": "carburants-2017",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M177",
+  "cand": "le-pen",
+  "id": "loi-immigration",
+  "cur": {
+   "conflict": 0.3,
+   "pLegal": 0.4,
+   "legal": "cc",
+   "cons": 0.8,
+   "veh": "loi",
+   "tied": false,
+   "yields": [
+    null,
+    [
+     0.25,
+     0.8
+    ]
+   ]
+  }
+ },
+ {
+  "code": "M178",
+  "cand": "le-pen",
+  "id": "ir-moins-30",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M179",
+  "cand": "le-pen",
+  "id": "collectivites",
+  "cur": {
+   "conflict": 0.15,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 0.6,
+   "veh": "loi",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M180",
+  "cand": "glucksmann",
+  "id": "plan-climat-200",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M181",
+  "cand": "philippe",
+  "id": "logement-fiscalite",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null,
+    null
+   ]
+  }
+ },
+ {
+  "code": "M182",
+  "cand": "philippe",
+  "id": "immigration-moitie",
+  "cur": {
+   "conflict": 0.3,
+   "pLegal": 0.6,
+   "legal": "cc",
+   "cons": 1,
+   "veh": "loi",
+   "tied": false,
+   "yields": []
+  }
+ },
+ {
+  "code": "M183",
+  "cand": "glucksmann",
+  "id": "fiscalite-aerienne",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M184",
+  "cand": "philippe",
+  "id": "normes-simplification",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "loi",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M185",
+  "cand": "philippe",
+  "id": "defense-lpm",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1.2,
+   "veh": "loi",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M186",
+  "cand": "philippe",
+  "id": "naissance-impot",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M187",
+  "cand": "lisnard",
+  "id": "defense-3",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1.2,
+   "veh": "loi",
+   "tied": false,
+   "yields": []
+  }
+ },
+ {
+  "code": "M188",
+  "cand": "melenchon",
+  "id": "superprofits",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M189",
+  "cand": "philippe",
+  "id": "ecole-autonomie",
+  "cur": {
+   "conflict": 0.3,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "loi",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M190",
+  "cand": "lisnard",
+  "id": "desindexation",
+  "cur": {
+   "conflict": 0.3,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 0.6,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M191",
+  "cand": "philippe",
+  "id": "energie",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "loi",
+   "tied": false,
+   "yields": []
+  }
+ },
+ {
+  "code": "M192",
+  "cand": "le-pen",
+  "id": "negociations-ue",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "ue",
+   "tied": false,
+   "yields": [
+    [
+     0.25,
+     0.8
+    ],
+    [
+     0.25,
+     0.8
+    ]
+   ]
+  }
+ },
+ {
+  "code": "M193",
+  "cand": "philippe",
+  "id": "accord-algerie",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "diplo",
+   "tied": false,
+   "yields": []
+  }
+ },
+ {
+  "code": "M194",
+  "cand": "glucksmann",
+  "id": "mix-electrique",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "loi",
+   "tied": false,
+   "yields": []
+  }
+ },
+ {
+  "code": "M195",
+  "cand": "melenchon",
+  "id": "zucman",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 0.3,
+   "legal": "cc",
+   "cons": 1,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M196",
+  "cand": "le-pen",
+  "id": "impots-production",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null,
+    null,
+    null
+   ]
+  }
+ },
+ {
+  "code": "M197",
+  "cand": "le-pen",
+  "id": "rachats-actions-exceptionnelle",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 0.8,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    [
+     0.5,
+     1
+    ]
+   ]
+  }
+ },
+ {
+  "code": "M198",
+  "cand": "lisnard",
+  "id": "police",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1.2,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null,
+    null
+   ]
+  }
+ },
+ {
+  "code": "M199",
+  "cand": "melenchon",
+  "id": "otan",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 0.97,
+   "legal": null,
+   "cons": 0.5,
+   "veh": "loi",
+   "tied": false,
+   "yields": []
+  }
+ },
+ {
+  "code": "M200",
+  "cand": "melenchon",
+  "id": "fiscalite-entreprises",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null,
+    [
+     0.5,
+     1
+    ],
+    null,
+    [
+     0.25,
+     0.8
+    ],
+    null
+   ]
+  }
+ },
+ {
+  "code": "M201",
+  "cand": "philippe",
+  "id": "ingenieurs",
+  "cur": {
+   "conflict": 0.3,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "loi",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M202",
+  "cand": "lisnard",
+  "id": "referendum",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "constit",
+   "tied": false,
+   "yields": []
+  }
+ },
+ {
+  "code": "M203",
+  "cand": "lisnard",
+  "id": "assurance-maladie-choix",
+  "cur": {
+   "conflict": 0.3,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 0.5,
+   "veh": "loi",
+   "tied": false,
+   "yields": [
+    [
+     0.1,
+     0.5
+    ]
+   ]
+  }
+ },
+ {
+  "code": "M204",
+  "cand": "melenchon",
+  "id": "loyers",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 0.75,
+   "legal": "cc",
+   "cons": 1,
+   "veh": "loi",
+   "tied": false,
+   "yields": []
+  }
+ },
+ {
+  "code": "M205",
+  "cand": "lisnard",
+  "id": "provinces",
+  "cur": {
+   "conflict": 0.15,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "constit",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M206",
+  "cand": "glucksmann",
+  "id": "cheque-energie",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null,
+    null
+   ]
+  }
+ },
+ {
+  "code": "M207",
+  "cand": "philippe",
+  "id": "statut-fonction-publique",
+  "cur": {
+   "conflict": 0.5,
+   "pLegal": 0.65,
+   "legal": "cc",
+   "cons": 1,
+   "veh": "loi",
+   "tied": false,
+   "yields": []
+  }
+ },
+ {
+  "code": "M208",
+  "cand": "lisnard",
+  "id": "aides-entreprises",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M209",
+  "cand": "lisnard",
+  "id": "prix-nucleaire",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "ue",
+   "tied": false,
+   "yields": []
+  }
+ },
+ {
+  "code": "M210",
+  "cand": "philippe",
+  "id": "allocation-unique",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "loi",
+   "tied": false,
+   "yields": [
+    null,
+    null
+   ]
+  }
+ },
+ {
+  "code": "M211",
+  "cand": "lisnard",
+  "id": "normes",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "loi",
+   "tied": false,
+   "yields": []
+  }
+ },
+ {
+  "code": "M212",
+  "cand": "lisnard",
+  "id": "nucleaire",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1.2,
+   "veh": "loi",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ },
+ {
+  "code": "M213",
+  "cand": "philippe",
+  "id": "donations",
+  "cur": {
+   "conflict": 0,
+   "pLegal": 1,
+   "legal": null,
+   "cons": 1,
+   "veh": "plf",
+   "tied": false,
+   "yields": [
+    null
+   ]
+  }
+ }
+]

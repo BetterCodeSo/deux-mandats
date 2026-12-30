@@ -1,0 +1,308 @@
+
+Hypothèses de structure, une à la fois (3000 mondes) : médianes 2037 et ordre des programmes
+
+  référence
+                     debt       def         u        pp    gdpcap       pov       ghg    health
+    le-pen          143.2       4.4       8.0     101.9     108.6      16.0     273.5     108.5
+    melenchon       154.6       5.9       8.4     101.6     106.9      14.9     247.9     110.9
+    lisnard         139.8       4.4       7.5     105.2     111.6      16.1     276.7     109.5
+    glucksmann      140.7       4.9       7.6     104.2     110.5      15.5     251.6     110.0
+    philippe        137.9       4.1       7.6     103.4     110.8      15.9     273.3     109.3
+
+  second mandat aussi actif que le premier
+                     debt       def         u        pp    gdpcap       pov       ghg    health
+    le-pen          143.5       4.4       8.0     101.9     108.6      16.0     273.6     108.4
+    melenchon       155.3       6.1       8.4     101.8     106.8      14.8     247.3     111.1
+    lisnard         140.0       4.4       7.5     105.3     111.6      16.1     276.9     109.5
+    glucksmann      140.9       4.9       7.6     104.2     110.6      15.5     250.2     110.1
+    philippe        138.0       4.1       7.6     103.3     110.8      15.9     273.5     109.3
+
+  second mandat à l'arrêt
+                     debt       def         u        pp    gdpcap       pov       ghg    health
+    le-pen          142.9       4.4       8.0     101.9     108.7      16.0     273.4     108.5
+    melenchon       154.3       5.8       8.4     101.4     106.9      15.0     248.2     110.8
+    lisnard         139.7       4.4       7.5     105.1     111.6      16.1     276.2     109.5
+    glucksmann      140.6       4.8       7.6     104.1     110.4      15.5     253.1     110.0
+    philippe        137.9       4.1       7.6     103.3     110.7      15.9     273.3     109.3
+
+  mesures tentées plus vite
+                     debt       def         u        pp    gdpcap       pov       ghg    health
+    le-pen          143.5       4.4       8.1     101.8     108.5      16.0     274.0     108.4
+    melenchon       157.4       6.0       8.6     100.9     106.3      14.8     246.9     111.1
+    lisnard         139.8       4.3       7.5     105.4     111.7      16.1     277.2     109.5
+    glucksmann      141.2       4.9       7.6     103.9     110.3      15.5     249.4     110.0
+    philippe        138.1       4.0       7.6     103.4     110.9      15.9     273.5     109.3
+
+  mesures tentées moins vite
+                     debt       def         u        pp    gdpcap       pov       ghg    health
+    le-pen          142.0       4.4       7.9     102.5     108.9      16.0     273.6     108.8
+    melenchon       150.7       5.7       8.2     102.7     107.8      14.9     252.0     110.7
+    lisnard         139.1       4.4       7.5     105.2     111.5      16.1     275.6     109.6
+    glucksmann      139.8       4.8       7.6     104.5     110.6      15.5     255.7     110.1
+    philippe        137.9       4.1       7.6     103.5     110.6      15.9     273.3     109.3
+
+  marchés plus patients (crise à 320 pb)
+                     debt       def         u        pp    gdpcap       pov       ghg    health
+    le-pen          142.6       4.5       7.9     102.7     109.1      15.9     274.5     108.8
+    melenchon       154.1       6.4       8.0     103.8     108.1      14.6     248.1     111.6
+    lisnard         139.9       4.5       7.5     105.6     111.8      16.1     277.5     109.7
+    glucksmann      140.7       4.9       7.6     104.3     110.6      15.4     251.9     110.3
+    philippe        137.9       4.1       7.6     103.4     110.9      15.9     273.9     109.5
+
+  marchés moins patients (crise à 200 pb)
+                     debt       def         u        pp    gdpcap       pov       ghg    health
+    le-pen          144.2       4.3       8.4     100.4     107.6      16.1     272.0     107.8
+    melenchon       154.7       5.5       8.9     100.1     105.8      15.1     248.0     110.1
+    lisnard         140.2       4.2       7.7     104.3     110.9      16.2     275.5     109.2
+    glucksmann      141.1       4.8       7.7     103.4     109.9      15.6     251.7     109.7
+    philippe        138.2       4.0       7.7     102.8     110.4      16.0     272.3     108.9
+
+  multiplicateurs hauts
+                     debt       def         u        pp    gdpcap       pov       ghg    health
+    le-pen          146.7       4.7       8.4     100.7     107.4      16.1     271.2     108.3
+    melenchon       154.5       6.3       8.4     101.6     106.6      14.8     247.6     111.1
+    lisnard         142.7       4.7       7.8     104.3     110.7      16.2     274.7     109.4
+    glucksmann      141.6       5.0       7.7     103.8     110.2      15.5     250.9     110.0
+    philippe        141.2       4.3       7.9     102.5     109.9      16.0     270.9     109.2
+
+  multiplicateurs bas
+                     debt       def         u        pp    gdpcap       pov       ghg    health
+    le-pen          140.1       4.1       7.7     103.0     109.6      15.9     275.5     108.6
+    melenchon       154.3       5.6       8.4     101.9     107.3      14.9     248.6     110.8
+    lisnard         137.5       4.2       7.3     106.1     112.4      16.0     278.5     109.6
+    glucksmann      140.0       4.7       7.5     104.6     110.8      15.5     252.3     110.1
+    philippe        135.5       3.9       7.4     104.1     111.5      15.8     275.1     109.3
+
+  effets d'offre doublés
+                     debt       def         u        pp    gdpcap       pov       ghg    health
+    le-pen          145.1       4.6       8.1     101.1     107.7      16.1     271.7     108.4
+    melenchon       161.4       6.5       8.8      99.0     104.2      15.0     244.1     110.8
+    lisnard         137.9       4.3       7.3     106.1     112.3      16.0     278.0     109.5
+    glucksmann      142.5       5.0       7.7     103.5     109.7      15.5     250.4     110.0
+    philippe        138.5       4.2       7.6     103.2     110.5      15.9     272.3     109.3
+
+  effets d'offre nuls
+                     debt       def         u        pp    gdpcap       pov       ghg    health
+    le-pen          141.6       4.2       7.9     102.7     109.3      16.0     275.1     108.5
+    melenchon       149.8       5.6       8.1     103.9     109.0      14.7     251.0     111.1
+    lisnard         141.1       4.5       7.7     104.7     111.2      16.1     276.1     109.5
+    glucksmann      139.5       4.7       7.5     104.7     111.1      15.5     252.8     110.1
+    philippe        137.3       4.0       7.6     103.6     111.1      15.9     274.1     109.3
+
+  programme chiffré seul, sans réaction budgétaire
+                     debt       def         u        pp    gdpcap       pov       ghg    health
+    le-pen          157.2       6.9       7.9     103.9     109.2      15.8     275.7     108.5
+    melenchon       171.1       9.1       8.1     105.2     108.0      14.6     251.8     111.0
+    lisnard         154.7       7.4       7.1     109.0     113.0      15.8     279.9     109.8
+    glucksmann      153.6       7.8       7.1     108.4     112.1      15.2     254.8     110.3
+    philippe        151.2       6.9       7.1     107.4     112.5      15.6     276.3     109.5
+
+  trajectoire de déficit annoncée tenue pour acquise
+                     debt       def         u        pp    gdpcap       pov       ghg    health
+    le-pen          137.4       3.2       8.2     100.7     108.1      16.1     272.6     108.4
+    melenchon       162.0       7.1       8.5     102.2     106.8      14.8     248.9     110.9
+    lisnard         139.8       4.4       7.5     105.2     111.6      16.1     276.7     109.5
+    glucksmann      140.7       4.9       7.6     104.2     110.5      15.5     251.6     110.0
+    philippe        137.2       3.5       7.8     102.0     110.1      16.0     271.9     109.2
+
+  réaction budgétaire composée comme les économies du programme
+                     debt       def         u        pp    gdpcap       pov       ghg    health
+    le-pen          143.0       4.3       8.1     102.4     108.7      16.4     274.2     108.3
+    melenchon       150.6       5.7       8.2     105.0     107.8      14.5     249.5     111.7
+    lisnard         142.3       4.5       7.8     105.9     111.1      16.7     276.0     108.3
+    glucksmann      137.8       4.7       7.3     105.6     111.3      15.3     253.6     110.5
+    philippe        138.3       4.1       7.7     103.8     110.9      16.2     273.3     108.6
+
+  règle constitutionnelle sans effet
+                     debt       def         u        pp    gdpcap       pov       ghg    health
+    le-pen          144.2       4.6       8.0     102.2     108.8      16.0     273.7     108.5
+    melenchon       154.6       5.9       8.4     101.6     106.9      14.9     247.9     110.9
+    lisnard         140.5       4.6       7.5     105.6     111.8      16.1     276.9     109.5
+    glucksmann      140.7       4.9       7.6     104.2     110.5      15.5     251.6     110.0
+    philippe        138.7       4.2       7.6     103.6     111.0      15.9     273.6     109.3
+
+  BCE toujours intransigeante envers un pays en conflit avec l'Union
+                     debt       def         u        pp    gdpcap       pov       ghg    health
+    le-pen          143.4       4.4       8.0     101.8     108.6      16.0     273.5     108.4
+    melenchon       154.7       6.0       8.4     101.6     106.8      14.9     247.9     110.9
+    lisnard         139.8       4.4       7.5     105.2     111.6      16.1     276.7     109.5
+    glucksmann      140.7       4.9       7.6     104.2     110.5      15.5     251.6     110.0
+    philippe        137.9       4.1       7.6     103.4     110.8      15.9     273.3     109.3
+
+  BCE toujours accommodante
+                     debt       def         u        pp    gdpcap       pov       ghg    health
+    le-pen          142.9       4.3       8.0     102.1     108.7      16.0     273.7     108.5
+    melenchon       154.5       5.9       8.4     101.7     106.9      14.9     247.9     110.9
+    lisnard         139.8       4.4       7.5     105.2     111.6      16.1     276.7     109.5
+    glucksmann      140.7       4.9       7.6     104.2     110.5      15.5     251.6     110.0
+    philippe        137.9       4.1       7.6     103.4     110.8      15.9     273.3     109.3
+
+  règle de partage des économies toujours tenue
+                     debt       def         u        pp    gdpcap       pov       ghg    health
+    le-pen          143.2       4.4       8.0     101.9     108.6      16.0     273.5     108.5
+    melenchon       154.6       5.9       8.4     101.6     106.9      14.9     247.9     110.9
+    lisnard         137.0       4.1       7.6     105.1     111.6      16.1     276.5     109.6
+    glucksmann      140.7       4.9       7.6     104.2     110.5      15.5     251.6     110.0
+    philippe        137.9       4.1       7.6     103.4     110.8      15.9     273.3     109.3
+
+  règle de partage des économies jamais tenue
+                     debt       def         u        pp    gdpcap       pov       ghg    health
+    le-pen          143.2       4.4       8.0     101.9     108.6      16.0     273.5     108.5
+    melenchon       154.6       5.9       8.4     101.6     106.9      14.9     247.9     110.9
+    lisnard         143.0       4.7       7.5     105.4     111.6      16.1     276.8     109.4
+    glucksmann      140.7       4.9       7.6     104.2     110.5      15.5     251.6     110.0
+    philippe        137.9       4.1       7.6     103.4     110.8      15.9     273.3     109.3
+
+  économies de fonctionnement sans effet sur les services
+                     debt       def         u        pp    gdpcap       pov       ghg    health
+    le-pen          143.2       4.4       8.0     101.9     108.6      16.0     273.5     109.5
+    melenchon       154.6       5.9       8.4     101.6     106.9      14.9     247.9     111.9
+    lisnard         139.8       4.4       7.5     105.2     111.6      16.1     276.7     111.0
+    glucksmann      140.7       4.9       7.6     104.2     110.5      15.5     251.6     110.7
+    philippe        137.9       4.1       7.6     103.4     110.8      15.9     273.3     110.2
+
+  économies de fonctionnement à plein effet sur les services
+                     debt       def         u        pp    gdpcap       pov       ghg    health
+    le-pen          143.2       4.4       8.0     101.9     108.6      16.0     273.5     107.5
+    melenchon       154.6       5.9       8.4     101.6     106.9      14.9     247.9     110.0
+    lisnard         139.8       4.4       7.5     105.2     111.6      16.1     276.7     108.1
+    glucksmann      140.7       4.9       7.6     104.2     110.5      15.5     251.6     109.5
+    philippe        137.9       4.1       7.6     103.4     110.8      15.9     273.3     108.4
+
+  réaction budgétaire faite à 60 % de dépenses
+                     debt       def         u        pp    gdpcap       pov       ghg    health
+    le-pen          144.4       4.5       8.2     101.7     108.4      16.2     273.2     107.7
+    melenchon       156.3       6.1       8.7     101.4     106.5      15.1     247.5     110.0
+    lisnard         141.1       4.5       7.6     105.1     111.3      16.2     276.2     108.9
+    glucksmann      141.5       4.9       7.7     104.0     110.3      15.6     251.2     109.5
+    philippe        138.8       4.1       7.7     103.3     110.6      16.0     273.0     108.7
+
+  solde primaire tendanciel de la mission de juillet 2026
+                     debt       def         u        pp    gdpcap       pov       ghg    health
+    le-pen          150.0       4.6       8.4      99.5     107.4      16.2     271.6     108.0
+    melenchon       161.7       6.1       8.8      99.3     105.7      15.1     246.7     110.5
+    lisnard         146.2       4.6       7.8     103.1     110.6      16.3     274.8     109.2
+    glucksmann      146.9       5.0       7.9     102.0     109.4      15.7     250.2     109.8
+    philippe        144.1       4.3       7.8     101.4     109.9      16.1     271.4     108.9
+
+  fiscalité du capital sans effet sur l'incertitude
+                     debt       def         u        pp    gdpcap       pov       ghg    health
+    le-pen          143.4       4.4       8.0     101.9     108.6      16.0     273.5     108.4
+    melenchon       154.3       6.0       8.4     101.9     107.0      14.8     247.9     111.0
+    lisnard         140.0       4.4       7.5     105.1     111.5      16.1     276.6     109.5
+    glucksmann      140.6       4.9       7.6     104.2     110.5      15.5     251.6     110.1
+    philippe        137.9       4.1       7.6     103.4     110.8      15.9     273.3     109.3
+
+  persistance courte de l'impulsion budgétaire
+                     debt       def         u        pp    gdpcap       pov       ghg    health
+    le-pen          137.9       3.8       7.5     103.7     110.4      15.8     277.3     108.6
+    melenchon       157.2       5.7       8.6     101.2     106.7      15.0     247.7     110.7
+    lisnard         136.0       3.9       7.1     106.7     113.0      15.9     279.9     109.6
+    glucksmann      140.0       4.7       7.5     104.6     110.8      15.5     252.7     110.1
+    philippe        133.4       3.6       7.1     104.8     112.3      15.8     276.9     109.4
+
+  même soutien parlementaire pour toute mesure
+                     debt       def         u        pp    gdpcap       pov       ghg    health
+    le-pen          143.2       4.4       8.0     101.9     108.6      16.0     273.5     108.5
+    melenchon       155.5       6.0       8.5     101.4     106.6      14.9     247.9     110.9
+    lisnard         139.5       4.4       7.5     105.2     111.6      16.1     276.7     109.4
+    glucksmann      140.5       4.9       7.6     104.2     110.6      15.5     251.8     110.0
+    philippe        137.8       4.1       7.6     103.4     110.8      15.9     273.3     109.3
+
+  retraits à 35 % quel que soit le type de contestation
+                     debt       def         u        pp    gdpcap       pov       ghg    health
+    le-pen          143.3       4.4       8.0     101.9     108.6      16.0     273.5     108.5
+    melenchon       154.8       6.0       8.4     101.6     106.9      14.9     248.0     110.9
+    lisnard         139.8       4.4       7.5     105.3     111.6      16.1     276.7     109.5
+    glucksmann      140.8       4.9       7.6     104.2     110.5      15.5     251.6     110.0
+    philippe        137.8       4.1       7.6     103.4     110.8      15.9     273.4     109.3
+
+  une fronde coûte autant qu'un mouvement de rue
+                     debt       def         u        pp    gdpcap       pov       ghg    health
+    le-pen          143.4       4.4       8.1     101.9     108.6      16.0     273.4     108.4
+    melenchon       154.9       5.9       8.5     101.5     106.8      14.9     247.8     110.9
+    lisnard         139.9       4.4       7.5     105.2     111.6      16.1     276.5     109.5
+    glucksmann      140.9       4.9       7.6     104.1     110.4      15.5     251.5     110.0
+    philippe        138.0       4.1       7.6     103.3     110.8      15.9     273.3     109.3
+
+  économies chiffrées par le seul candidat prises à leur valeur annoncée
+                     debt       def         u        pp    gdpcap       pov       ghg    health
+    le-pen          141.9       4.2       8.0     102.1     108.7      16.0     274.0     108.5
+    melenchon       154.4       5.9       8.4     101.7     106.9      14.9     247.9     111.0
+    lisnard         137.8       4.0       7.6     104.9     111.4      16.2     276.1     108.9
+    glucksmann      140.8       4.9       7.6     104.2     110.5      15.5     251.6     110.0
+    philippe        136.7       3.8       7.7     102.9     110.6      16.0     272.9     109.0
+
+  aucune contestation
+                     debt       def         u        pp    gdpcap       pov       ghg    health
+    le-pen          142.8       4.3       8.1     102.0     108.6      16.0     274.0     108.4
+    melenchon       154.5       5.9       8.5     101.5     106.7      14.8     247.6     111.0
+    lisnard         138.6       4.3       7.4     105.7     112.0      16.1     277.6     109.5
+    glucksmann      140.5       4.9       7.6     104.2     110.5      15.5     251.6     110.1
+    philippe        136.8       4.0       7.6     103.6     111.1      15.9     273.7     109.2
+
+  aucun risque juridique
+                     debt       def         u        pp    gdpcap       pov       ghg    health
+    le-pen          145.8       4.4       8.3     100.8     107.6      16.1     273.5     108.0
+    melenchon       156.7       5.8       8.8     100.3     105.6      15.0     246.2     110.5
+    lisnard         140.4       4.4       7.5     105.2     111.6      16.1     276.6     109.5
+    glucksmann      141.2       4.9       7.6     104.2     110.4      15.5     251.1     110.0
+    philippe        138.4       4.1       7.6     103.3     110.7      15.9     273.1     109.3
+
+  codage neutre : ni conflit, ni risque juridique, ni soutien parlementaire réduit
+                     debt       def         u        pp    gdpcap       pov       ghg    health
+    le-pen          145.6       4.3       8.4     100.6     107.5      16.1     273.6     107.9
+    melenchon       156.8       5.8       8.9     100.1     105.4      15.0     246.0     110.4
+    lisnard         139.1       4.3       7.5     105.5     111.9      16.2     277.4     109.4
+    glucksmann      140.5       4.9       7.6     104.2     110.5      15.5     250.9     110.1
+    philippe        136.9       4.0       7.6     103.6     111.1      15.9     273.8     109.3
+
+  mêmes chances de majorité pour les cinq dès 2027
+                     debt       def         u        pp    gdpcap       pov       ghg    health
+    le-pen          143.2       4.4       8.0     102.0     108.7      16.0     273.5     108.6
+    melenchon       154.3       5.9       8.4     101.7     107.0      14.9     248.8     110.9
+    lisnard         139.9       4.4       7.5     105.2     111.5      16.1     276.5     109.5
+    glucksmann      141.3       5.0       7.6     104.1     110.4      15.5     248.2     110.1
+    philippe        137.9       4.1       7.6     103.4     110.8      15.9     273.4     109.2
+
+  Ordre des médianes dans le cas de référence (du plus bas au plus haut)
+    debt      philippe < lisnard < glucksmann < le-pen < melenchon
+    def       philippe < le-pen < lisnard < glucksmann < melenchon
+    u         lisnard < philippe < glucksmann < le-pen < melenchon
+    pp        melenchon < le-pen < philippe < glucksmann < lisnard
+    gdpcap    melenchon < le-pen < glucksmann < philippe < lisnard
+    pov       melenchon < glucksmann < philippe < le-pen < lisnard
+    ghg       melenchon < glucksmann < philippe < le-pen < lisnard
+    health    le-pen < philippe < lisnard < glucksmann < melenchon
+
+  Variantes où le premier ou le dernier change
+    pp
+      mesures tentées moins vite : le-pen < melenchon < philippe < glucksmann < lisnard
+      marchés plus patients (crise à 320 pb) : le-pen < philippe < melenchon < glucksmann < lisnard
+      multiplicateurs hauts : le-pen < melenchon < philippe < glucksmann < lisnard
+      effets d'offre nuls : le-pen < philippe < melenchon < lisnard < glucksmann
+      programme chiffré seul, sans réaction budgétaire : le-pen < melenchon < philippe < glucksmann < lisnard
+      trajectoire de déficit annoncée tenue pour acquise : le-pen < philippe < melenchon < glucksmann < lisnard
+      réaction budgétaire composée comme les économies du programme : le-pen < philippe < melenchon < glucksmann < lisnard
+    u
+      multiplicateurs hauts : glucksmann < lisnard < philippe < le-pen < melenchon
+      effets d'offre nuls : glucksmann < philippe < lisnard < le-pen < melenchon
+      réaction budgétaire composée comme les économies du programme : glucksmann < philippe < lisnard < le-pen < melenchon
+      économies chiffrées par le seul candidat prises à leur valeur annoncée : glucksmann < lisnard < philippe < le-pen < melenchon
+    debt
+      effets d'offre doublés : lisnard < philippe < glucksmann < le-pen < melenchon
+      réaction budgétaire composée comme les économies du programme : glucksmann < philippe < lisnard < le-pen < melenchon
+      règle de partage des économies toujours tenue : lisnard < philippe < glucksmann < le-pen < melenchon
+    pov
+      effets d'offre doublés : melenchon < glucksmann < philippe < lisnard < le-pen
+      programme chiffré seul, sans réaction budgétaire : melenchon < glucksmann < philippe < lisnard < le-pen
+      trajectoire de déficit annoncée tenue pour acquise : melenchon < glucksmann < philippe < lisnard < le-pen
+    def
+      trajectoire de déficit annoncée tenue pour acquise : le-pen < philippe < lisnard < glucksmann < melenchon
+      règle de partage des économies toujours tenue : lisnard < philippe < le-pen < glucksmann < melenchon
+    gdpcap
+      réaction budgétaire composée comme les économies du programme : melenchon < le-pen < philippe < lisnard < glucksmann
+    ghg
+      mêmes chances de majorité pour les cinq dès 2027 : glucksmann < melenchon < philippe < le-pen < lisnard
+
+200 s

@@ -1,0 +1,2870 @@
+[
+ {
+  "code": "M001",
+  "ligne": 0,
+  "familles": [
+   "GR",
+   "GS",
+   "C",
+   "D",
+   "DN"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "plf",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M002",
+  "ligne": 15,
+  "familles": [
+   "D",
+   "DN"
+  ],
+  "risque": "B",
+  "juge": "cc",
+  "voie_min": "loi",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M003",
+  "ligne": 0,
+  "familles": [
+   "GR",
+   "GS",
+   "C",
+   "D",
+   "DN"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "plf",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M004",
+  "ligne": 0,
+  "familles": [
+   "C",
+   "D",
+   "DN"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "plf",
+  "tied": true,
+  "doute": ""
+ },
+ {
+  "code": "M005",
+  "ligne": 16,
+  "familles": [
+   "C",
+   "D"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "plf",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M006",
+  "ligne": 0,
+  "familles": [
+   "GS",
+   "C"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "ue",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M007",
+  "ligne": 11,
+  "familles": [
+   "GR",
+   "GS",
+   "C"
+  ],
+  "risque": "B",
+  "juge": "cc",
+  "voie_min": "loi",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M008",
+  "ligne": 15,
+  "familles": [
+   "D",
+   "DN"
+  ],
+  "risque": "C",
+  "juge": "ue",
+  "voie_min": "loi",
+  "tied": false,
+  "doute": "juge ue ou cedh"
+ },
+ {
+  "code": "M009",
+  "ligne": 0,
+  "familles": [
+   "C",
+   "D",
+   "DN"
+  ],
+  "risque": "C",
+  "juge": "cc",
+  "voie_min": "loi",
+  "tied": false,
+  "doute": "ligne 0 ou 15"
+ },
+ {
+  "code": "M010",
+  "ligne": 0,
+  "familles": [
+   "GR",
+   "GS",
+   "C"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "plf",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M011",
+  "ligne": 0,
+  "familles": [
+   "GR"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "loi",
+  "tied": false,
+  "doute": "voie loi ou plf"
+ },
+ {
+  "code": "M012",
+  "ligne": 15,
+  "familles": [
+   "D",
+   "DN"
+  ],
+  "risque": "D",
+  "juge": "cc",
+  "voie_min": "loi",
+  "tied": false,
+  "doute": "juge cc ou ue"
+ },
+ {
+  "code": "M013",
+  "ligne": 0,
+  "familles": [
+   "GR",
+   "GS"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "diplo",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M014",
+  "ligne": 0,
+  "familles": [
+   "GR",
+   "GS",
+   "C"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "plf",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M015",
+  "ligne": 14,
+  "familles": [
+   "GR",
+   "GS"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "decret",
+  "tied": false,
+  "doute": "voie decret ou loi"
+ },
+ {
+  "code": "M016",
+  "ligne": 11,
+  "familles": [
+   "GR",
+   "GS"
+  ],
+  "risque": "C",
+  "juge": "ue",
+  "voie_min": "loi",
+  "tied": false,
+  "doute": "ligne 11 ou 0"
+ },
+ {
+  "code": "M017",
+  "ligne": 15,
+  "familles": [
+   "C",
+   "D"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "decret",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M018",
+  "ligne": 16,
+  "familles": [
+   "GR",
+   "GS"
+  ],
+  "risque": "B",
+  "juge": "cc",
+  "voie_min": "plf",
+  "tied": false,
+  "doute": "risque B ou C ; voie plf ou decret"
+ },
+ {
+  "code": "M019",
+  "ligne": 0,
+  "familles": [
+   "GR"
+  ],
+  "risque": "D",
+  "juge": "ue",
+  "voie_min": "ue",
+  "tied": false,
+  "doute": "voie ue ou loi"
+ },
+ {
+  "code": "M020",
+  "ligne": 16,
+  "familles": [
+   "GR",
+   "GS"
+  ],
+  "risque": "B",
+  "juge": "ue",
+  "voie_min": "loi",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M021",
+  "ligne": 16,
+  "familles": [
+   "C",
+   "D",
+   "DN"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "loi",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M022",
+  "ligne": 2,
+  "familles": [
+   "GR",
+   "GS"
+  ],
+  "risque": "B",
+  "juge": "cc",
+  "voie_min": "loi",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M023",
+  "ligne": 0,
+  "familles": [
+   "GR",
+   "GS",
+   "DN"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "loi",
+  "tied": false,
+  "doute": "voie loi ou plf"
+ },
+ {
+  "code": "M024",
+  "ligne": 16,
+  "familles": [
+   "D",
+   "DN"
+  ],
+  "risque": "B",
+  "juge": "ue",
+  "voie_min": "loi",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M025",
+  "ligne": 0,
+  "familles": [
+   "GR",
+   "GS",
+   "C"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "plf",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M026",
+  "ligne": 16,
+  "familles": [
+   "GR",
+   "C",
+   "DN"
+  ],
+  "risque": "C",
+  "juge": "cc",
+  "voie_min": "loi",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M027",
+  "ligne": 16,
+  "familles": [
+   "GR",
+   "C",
+   "DN"
+  ],
+  "risque": "C",
+  "juge": "cc",
+  "voie_min": "loi",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M028",
+  "ligne": 0,
+  "familles": [
+   "D",
+   "DN"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "ue",
+  "tied": false,
+  "doute": "voie ue ou diplo"
+ },
+ {
+  "code": "M029",
+  "ligne": 1,
+  "familles": [
+   "C",
+   "D"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "loi",
+  "tied": false,
+  "doute": "voie loi ou plf"
+ },
+ {
+  "code": "M030",
+  "ligne": 16,
+  "familles": [
+   "GR",
+   "GS"
+  ],
+  "risque": "B",
+  "juge": "cc",
+  "voie_min": "loi",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M031",
+  "ligne": 16,
+  "familles": [
+   "C",
+   "D"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "plf",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M032",
+  "ligne": 16,
+  "familles": [
+   "GR",
+   "GS"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "decret",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M033",
+  "ligne": 0,
+  "familles": [
+   "DN"
+  ],
+  "risque": "D",
+  "juge": "cc",
+  "voie_min": "loi",
+  "tied": false,
+  "doute": "ligne 0 ou 15"
+ },
+ {
+  "code": "M034",
+  "ligne": 0,
+  "familles": [
+   "GR",
+   "GS",
+   "C"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "plf",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M035",
+  "ligne": 0,
+  "familles": [
+   "C",
+   "D"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "plf",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M036",
+  "ligne": 15,
+  "familles": [
+   "D",
+   "DN"
+  ],
+  "risque": "D",
+  "juge": "ue",
+  "voie_min": "loi",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M037",
+  "ligne": 0,
+  "familles": [
+   "GR",
+   "GS"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "diplo",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M038",
+  "ligne": 0,
+  "familles": [
+   "GR",
+   "GS",
+   "C",
+   "D",
+   "DN"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "plf",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M039",
+  "ligne": 16,
+  "familles": [
+   "C",
+   "D",
+   "DN"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "plf",
+  "tied": false,
+  "doute": "ligne 16 ou 0"
+ },
+ {
+  "code": "M040",
+  "ligne": 10,
+  "familles": [
+   "GR",
+   "GS"
+  ],
+  "risque": "B",
+  "juge": "cc",
+  "voie_min": "plf",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M041",
+  "ligne": 0,
+  "familles": [
+   "D",
+   "DN"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "plf",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M042",
+  "ligne": 0,
+  "familles": [
+   "C",
+   "D",
+   "DN"
+  ],
+  "risque": "B",
+  "juge": "cc",
+  "voie_min": "plf",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M043",
+  "ligne": 16,
+  "familles": [
+   "GR",
+   "GS"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "decret",
+  "tied": false,
+  "doute": "voie decret ou loi"
+ },
+ {
+  "code": "M044",
+  "ligne": 0,
+  "familles": [
+   "GS",
+   "C"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "diplo",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M045",
+  "ligne": 16,
+  "familles": [
+   "GR",
+   "GS"
+  ],
+  "risque": "B",
+  "juge": "cc",
+  "voie_min": "loi",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M046",
+  "ligne": 0,
+  "familles": [
+   "GR",
+   "GS"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "constit",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M047",
+  "ligne": 0,
+  "familles": [
+   "GR",
+   "GS"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "loi",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M048",
+  "ligne": 0,
+  "familles": [
+   "C",
+   "D",
+   "DN"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "plf",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M049",
+  "ligne": 0,
+  "familles": [
+   "GS",
+   "C"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "diplo",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M050",
+  "ligne": 0,
+  "familles": [
+   "GR",
+   "GS",
+   "C",
+   "D",
+   "DN"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "ue",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M051",
+  "ligne": 0,
+  "familles": [
+   "D",
+   "DN"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "plf",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M052",
+  "ligne": 0,
+  "familles": [
+   "GS",
+   "C"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "ue",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M053",
+  "ligne": 0,
+  "familles": [
+   "C",
+   "D"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "constit",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M054",
+  "ligne": 0,
+  "familles": [
+   "GR",
+   "GS",
+   "C"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "constit",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M055",
+  "ligne": 0,
+  "familles": [
+   "GR",
+   "GS",
+   "C",
+   "D",
+   "DN"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "plf",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M056",
+  "ligne": 16,
+  "familles": [
+   "D",
+   "DN"
+  ],
+  "risque": "C",
+  "juge": "cc",
+  "voie_min": "organique",
+  "tied": false,
+  "doute": "risque C ou D"
+ },
+ {
+  "code": "M057",
+  "ligne": 0,
+  "familles": [
+   "GR",
+   "GS"
+  ],
+  "risque": "C",
+  "juge": "cc",
+  "voie_min": "plf",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M058",
+  "ligne": 0,
+  "familles": [
+   "GR",
+   "GS"
+  ],
+  "risque": "C",
+  "juge": "cc",
+  "voie_min": "plf",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M059",
+  "ligne": 0,
+  "familles": [
+   "D",
+   "DN"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "plf",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M060",
+  "ligne": 15,
+  "familles": [
+   "D",
+   "DN"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "ue",
+  "tied": false,
+  "doute": "ligne 15 ou 0 ; voie ue ou diplo"
+ },
+ {
+  "code": "M061",
+  "ligne": 0,
+  "familles": [
+   "GR",
+   "GS",
+   "C",
+   "D",
+   "DN"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "loi",
+  "tied": false,
+  "doute": "voie loi ou plf"
+ },
+ {
+  "code": "M062",
+  "ligne": 0,
+  "familles": [
+   "C",
+   "D",
+   "DN"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "plf",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M063",
+  "ligne": 16,
+  "familles": [
+   "GR"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "decret",
+  "tied": false,
+  "doute": "ligne 16 ou 0"
+ },
+ {
+  "code": "M064",
+  "ligne": 0,
+  "familles": [
+   "GR",
+   "GS"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "constit",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M065",
+  "ligne": 2,
+  "familles": [
+   "D",
+   "DN"
+  ],
+  "risque": "B",
+  "juge": "cc",
+  "voie_min": "loi",
+  "tied": false,
+  "doute": "ligne 2 ou 15"
+ },
+ {
+  "code": "M066",
+  "ligne": 15,
+  "familles": [
+   "D",
+   "DN"
+  ],
+  "risque": "C",
+  "juge": "cc",
+  "voie_min": "loi",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M067",
+  "ligne": 0,
+  "familles": [
+   "GR",
+   "GS",
+   "C",
+   "D",
+   "DN"
+  ],
+  "risque": "B",
+  "juge": "ue",
+  "voie_min": "plf",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M068",
+  "ligne": 15,
+  "familles": [
+   "D",
+   "DN"
+  ],
+  "risque": "D",
+  "juge": "ue",
+  "voie_min": "constit",
+  "tied": false,
+  "doute": "juge ue ou cedh"
+ },
+ {
+  "code": "M069",
+  "ligne": 0,
+  "familles": [
+   "GS",
+   "C",
+   "D"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "ue",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M070",
+  "ligne": 11,
+  "familles": [
+   "GR",
+   "GS"
+  ],
+  "risque": "C",
+  "juge": "ce",
+  "voie_min": "decret",
+  "tied": false,
+  "doute": "juge ce ou ue"
+ },
+ {
+  "code": "M071",
+  "ligne": 15,
+  "familles": [
+   "C",
+   "D",
+   "DN"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "plf",
+  "tied": false,
+  "doute": "ligne 15 ou 16 ; voie plf ou diplo"
+ },
+ {
+  "code": "M072",
+  "ligne": 0,
+  "familles": [
+   "D",
+   "DN"
+  ],
+  "risque": "B",
+  "juge": "ue",
+  "voie_min": "plf",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M073",
+  "ligne": 10,
+  "familles": [
+   "GR",
+   "GS"
+  ],
+  "risque": "B",
+  "juge": "cc",
+  "voie_min": "plf",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M074",
+  "ligne": 0,
+  "familles": [
+   "GR",
+   "GS",
+   "C",
+   "D",
+   "DN"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "plf",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M075",
+  "ligne": 16,
+  "familles": [
+   "GR",
+   "GS",
+   "C"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "ue",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M076",
+  "ligne": 0,
+  "familles": [
+   "GR",
+   "GS"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "loi",
+  "tied": false,
+  "doute": "voie loi ou plf"
+ },
+ {
+  "code": "M077",
+  "ligne": 10,
+  "familles": [
+   "GR"
+  ],
+  "risque": "D",
+  "juge": "cc",
+  "voie_min": "plf",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M078",
+  "ligne": 16,
+  "familles": [
+   "C",
+   "D",
+   "DN"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "plf",
+  "tied": false,
+  "doute": "ligne 16 ou 7"
+ },
+ {
+  "code": "M079",
+  "ligne": 15,
+  "familles": [
+   "C",
+   "D"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "decret",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M080",
+  "ligne": 0,
+  "familles": [
+   "GR",
+   "GS",
+   "C",
+   "D",
+   "DN"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "plf",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M081",
+  "ligne": 0,
+  "familles": [
+   "GR",
+   "GS",
+   "C",
+   "D",
+   "DN"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "plf",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M082",
+  "ligne": 0,
+  "familles": [
+   "D",
+   "DN"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "plf",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M083",
+  "ligne": 7,
+  "familles": [
+   "GR",
+   "GS",
+   "C",
+   "D"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "loi",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M084",
+  "ligne": 0,
+  "familles": [
+   "GR",
+   "GS"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "plf",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M085",
+  "ligne": 10,
+  "familles": [
+   "GR",
+   "GS"
+  ],
+  "risque": "C",
+  "juge": "cc",
+  "voie_min": "plf",
+  "tied": false,
+  "doute": "risque C ou D"
+ },
+ {
+  "code": "M086",
+  "ligne": 15,
+  "familles": [
+   "C",
+   "D"
+  ],
+  "risque": "B",
+  "juge": "cc",
+  "voie_min": "loi",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M087",
+  "ligne": 15,
+  "familles": [
+   "D",
+   "DN"
+  ],
+  "risque": "B",
+  "juge": "cc",
+  "voie_min": "loi",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M088",
+  "ligne": 0,
+  "familles": [
+   "C",
+   "D",
+   "DN"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "plf",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M089",
+  "ligne": 0,
+  "familles": [
+   "GR",
+   "GS",
+   "C",
+   "DN"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "loi",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M090",
+  "ligne": 0,
+  "familles": [
+   "C",
+   "D",
+   "DN"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "plf",
+  "tied": true,
+  "doute": ""
+ },
+ {
+  "code": "M091",
+  "ligne": 16,
+  "familles": [
+   "GR",
+   "GS"
+  ],
+  "risque": "C",
+  "juge": "ue",
+  "voie_min": "loi",
+  "tied": false,
+  "doute": "risque C ou D"
+ },
+ {
+  "code": "M092",
+  "ligne": 13,
+  "familles": [
+   "C",
+   "D",
+   "DN"
+  ],
+  "risque": "B",
+  "juge": "ue",
+  "voie_min": "loi",
+  "tied": false,
+  "doute": "ligne 13 ou 0"
+ },
+ {
+  "code": "M093",
+  "ligne": 0,
+  "familles": [
+   "GS",
+   "C"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "ue",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M094",
+  "ligne": 0,
+  "familles": [
+   "GR",
+   "GS",
+   "DN"
+  ],
+  "risque": "B",
+  "juge": "cc",
+  "voie_min": "loi",
+  "tied": false,
+  "doute": "ligne 0 ou 16"
+ },
+ {
+  "code": "M095",
+  "ligne": 16,
+  "familles": [
+   "GR",
+   "GS",
+   "DN"
+  ],
+  "risque": "C",
+  "juge": "ce",
+  "voie_min": "plf",
+  "tied": false,
+  "doute": "juge ce ou ue"
+ },
+ {
+  "code": "M096",
+  "ligne": 0,
+  "familles": [
+   "C",
+   "D",
+   "DN"
+  ],
+  "risque": "C",
+  "juge": "cc",
+  "voie_min": "loi",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M097",
+  "ligne": 0,
+  "familles": [
+   "GR",
+   "GS",
+   "C",
+   "D",
+   "DN"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "plf",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M098",
+  "ligne": 13,
+  "familles": [
+   "D",
+   "DN"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "loi",
+  "tied": false,
+  "doute": "ligne 13 ou 16"
+ },
+ {
+  "code": "M099",
+  "ligne": 16,
+  "familles": [
+   "GR",
+   "GS",
+   "DN"
+  ],
+  "risque": "C",
+  "juge": "ce",
+  "voie_min": "plf",
+  "tied": false,
+  "doute": "juge ce ou ue"
+ },
+ {
+  "code": "M100",
+  "ligne": 0,
+  "familles": [
+   "GR",
+   "DN"
+  ],
+  "risque": "D",
+  "juge": "ue",
+  "voie_min": "plf",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M101",
+  "ligne": 0,
+  "familles": [
+   "GR",
+   "GS"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "loi",
+  "tied": false,
+  "doute": "voie loi ou plf"
+ },
+ {
+  "code": "M102",
+  "ligne": 0,
+  "familles": [
+   "GR",
+   "GS",
+   "C"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "plf",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M103",
+  "ligne": 16,
+  "familles": [
+   "C",
+   "D",
+   "DN"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "loi",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M104",
+  "ligne": 0,
+  "familles": [
+   "GR",
+   "GS",
+   "C",
+   "D",
+   "DN"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "plf",
+  "tied": false,
+  "doute": "ligne 0 ou 7"
+ },
+ {
+  "code": "M105",
+  "ligne": 15,
+  "familles": [
+   "C",
+   "D",
+   "DN"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "plf",
+  "tied": false,
+  "doute": "ligne 15 ou 16"
+ },
+ {
+  "code": "M106",
+  "ligne": 0,
+  "familles": [
+   "GR",
+   "GS",
+   "DN"
+  ],
+  "risque": "D",
+  "juge": "ue",
+  "voie_min": "ue",
+  "tied": false,
+  "doute": "risque D, ou A si négocié"
+ },
+ {
+  "code": "M107",
+  "ligne": 8,
+  "familles": [
+   "GR",
+   "GS"
+  ],
+  "risque": "B",
+  "juge": "ue",
+  "voie_min": "loi",
+  "tied": false,
+  "doute": "voie loi ou ue"
+ },
+ {
+  "code": "M108",
+  "ligne": 0,
+  "familles": [
+   "C",
+   "D"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "loi",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M109",
+  "ligne": 16,
+  "familles": [
+   "GR",
+   "DN"
+  ],
+  "risque": "B",
+  "juge": "cc",
+  "voie_min": "loi",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M110",
+  "ligne": 0,
+  "familles": [
+   "C",
+   "D",
+   "DN"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "plf",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M111",
+  "ligne": 10,
+  "familles": [
+   "GR",
+   "GS"
+  ],
+  "risque": "C",
+  "juge": "cc",
+  "voie_min": "plf",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M112",
+  "ligne": 13,
+  "familles": [
+   "C",
+   "D",
+   "DN"
+  ],
+  "risque": "B",
+  "juge": "cc",
+  "voie_min": "loi",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M113",
+  "ligne": 0,
+  "familles": [
+   "C",
+   "DN"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "plf",
+  "tied": false,
+  "doute": "ligne 0 ou 16"
+ },
+ {
+  "code": "M114",
+  "ligne": 16,
+  "familles": [
+   "D",
+   "DN"
+  ],
+  "risque": "B",
+  "juge": "ue",
+  "voie_min": "plf",
+  "tied": false,
+  "doute": "ligne 16 ou 15"
+ },
+ {
+  "code": "M115",
+  "ligne": 0,
+  "familles": [
+   "GR",
+   "GS",
+   "C",
+   "DN"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "loi",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M116",
+  "ligne": 10,
+  "familles": [
+   "GS",
+   "C",
+   "DN"
+  ],
+  "risque": "B",
+  "juge": "cc",
+  "voie_min": "plf",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M117",
+  "ligne": 6,
+  "familles": [
+   "D"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "loi",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M118",
+  "ligne": 0,
+  "familles": [
+   "C",
+   "D"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "constit",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M119",
+  "ligne": 0,
+  "familles": [
+   "GR",
+   "GS",
+   "C",
+   "D",
+   "DN"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "ue",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M120",
+  "ligne": 13,
+  "familles": [
+   "D"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "constit",
+  "tied": false,
+  "doute": "ligne 13 ou 0"
+ },
+ {
+  "code": "M121",
+  "ligne": 0,
+  "familles": [
+   "GR",
+   "GS",
+   "DN"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "loi",
+  "tied": false,
+  "doute": "voie loi ou plf"
+ },
+ {
+  "code": "M122",
+  "ligne": 0,
+  "familles": [
+   "C",
+   "D",
+   "DN"
+  ],
+  "risque": "C",
+  "juge": "cc",
+  "voie_min": "loi",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M123",
+  "ligne": 7,
+  "familles": [
+   "GR"
+  ],
+  "risque": "B",
+  "juge": "cc",
+  "voie_min": "loi",
+  "tied": false,
+  "doute": "ligne 7 ou 16"
+ },
+ {
+  "code": "M124",
+  "ligne": 0,
+  "familles": [
+   "C",
+   "D"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "constit",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M125",
+  "ligne": 16,
+  "familles": [
+   "D",
+   "DN"
+  ],
+  "risque": "B",
+  "juge": "ue",
+  "voie_min": "plf",
+  "tied": false,
+  "doute": "ligne 16 ou 13 ; voie plf ou loi"
+ },
+ {
+  "code": "M126",
+  "ligne": 16,
+  "familles": [
+   "D",
+   "DN"
+  ],
+  "risque": "C",
+  "juge": "ue",
+  "voie_min": "loi",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M127",
+  "ligne": 16,
+  "familles": [
+   "C",
+   "D",
+   "DN"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "loi",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M128",
+  "ligne": 6,
+  "familles": [
+   "C",
+   "D"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "loi",
+  "tied": false,
+  "doute": "tied false ou true (part non chiffrée)"
+ },
+ {
+  "code": "M129",
+  "ligne": 16,
+  "familles": [
+   "C",
+   "D",
+   "DN"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "loi",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M130",
+  "ligne": 13,
+  "familles": [
+   "D",
+   "DN"
+  ],
+  "risque": "B",
+  "juge": "ue",
+  "voie_min": "loi",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M131",
+  "ligne": 0,
+  "familles": [
+   "GS",
+   "C"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "ue",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M132",
+  "ligne": 0,
+  "familles": [
+   "GR",
+   "GS",
+   "C",
+   "D",
+   "DN"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "plf",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M133",
+  "ligne": 6,
+  "familles": [
+   "C",
+   "D"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "loi",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M134",
+  "ligne": 15,
+  "familles": [
+   "D",
+   "DN"
+  ],
+  "risque": "C",
+  "juge": "ue",
+  "voie_min": "constit",
+  "tied": false,
+  "doute": "juge ue ou cedh"
+ },
+ {
+  "code": "M135",
+  "ligne": 16,
+  "familles": [
+   "GR",
+   "GS"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "plf",
+  "tied": false,
+  "doute": "ligne 16 ou 10"
+ },
+ {
+  "code": "M136",
+  "ligne": 0,
+  "familles": [
+   "GR",
+   "GS"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "loi",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M137",
+  "ligne": 0,
+  "familles": [
+   "D",
+   "DN"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "plf",
+  "tied": false,
+  "doute": "tied false ou true (comprise dans les 120 Md€)"
+ },
+ {
+  "code": "M138",
+  "ligne": 15,
+  "familles": [
+   "C",
+   "D",
+   "DN"
+  ],
+  "risque": "B",
+  "juge": "cc",
+  "voie_min": "loi",
+  "tied": false,
+  "doute": "ligne 15 ou 16"
+ },
+ {
+  "code": "M139",
+  "ligne": 0,
+  "familles": [
+   "GR",
+   "GS",
+   "C"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "plf",
+  "tied": false,
+  "doute": "voie plf ou loi"
+ },
+ {
+  "code": "M140",
+  "ligne": 0,
+  "familles": [
+   "GS",
+   "C"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "diplo",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M141",
+  "ligne": 5,
+  "familles": [
+   "D"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "plf",
+  "tied": false,
+  "doute": "voie plf ou loi"
+ },
+ {
+  "code": "M142",
+  "ligne": 0,
+  "familles": [
+   "DN"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "diplo",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M143",
+  "ligne": 15,
+  "familles": [
+   "C",
+   "D"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "loi",
+  "tied": false,
+  "doute": "ligne 15 ou 5"
+ },
+ {
+  "code": "M144",
+  "ligne": 0,
+  "familles": [
+   "GR",
+   "DN"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "diplo",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M145",
+  "ligne": 0,
+  "familles": [
+   "C",
+   "D",
+   "DN"
+  ],
+  "risque": "C",
+  "juge": "cc",
+  "voie_min": "loi",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M146",
+  "ligne": 16,
+  "familles": [
+   "GR",
+   "C",
+   "DN"
+  ],
+  "risque": "C",
+  "juge": "cc",
+  "voie_min": "loi",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M147",
+  "ligne": 0,
+  "familles": [
+   "GR",
+   "GS"
+  ],
+  "risque": "C",
+  "juge": "ue",
+  "voie_min": "loi",
+  "tied": false,
+  "doute": "ligne 0 ou 12"
+ },
+ {
+  "code": "M148",
+  "ligne": 0,
+  "familles": [
+   "C",
+   "D",
+   "DN"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "decret",
+  "tied": false,
+  "doute": "ligne 0 ou 13"
+ },
+ {
+  "code": "M149",
+  "ligne": 0,
+  "familles": [
+   "GR",
+   "GS",
+   "C"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "plf",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M150",
+  "ligne": 0,
+  "familles": [
+   "DN"
+  ],
+  "risque": "D",
+  "juge": "ue",
+  "voie_min": "plf",
+  "tied": false,
+  "doute": "voie plf ou ue"
+ },
+ {
+  "code": "M151",
+  "ligne": 16,
+  "familles": [
+   "GR",
+   "GS"
+  ],
+  "risque": "B",
+  "juge": "cc",
+  "voie_min": "loi",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M152",
+  "ligne": 0,
+  "familles": [
+   "GR",
+   "GS"
+  ],
+  "risque": "B",
+  "juge": "cc",
+  "voie_min": "loi",
+  "tied": false,
+  "doute": "risque B ou C"
+ },
+ {
+  "code": "M153",
+  "ligne": 15,
+  "familles": [
+   "DN"
+  ],
+  "risque": "B",
+  "juge": "cc",
+  "voie_min": "loi",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M154",
+  "ligne": 16,
+  "familles": [
+   "GR",
+   "GS",
+   "C"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "plf",
+  "tied": false,
+  "doute": "ligne 16 ou 3"
+ },
+ {
+  "code": "M155",
+  "ligne": 10,
+  "familles": [
+   "GR",
+   "GS"
+  ],
+  "risque": "B",
+  "juge": "cc",
+  "voie_min": "plf",
+  "tied": false,
+  "doute": "risque B ou C"
+ },
+ {
+  "code": "M156",
+  "ligne": 0,
+  "familles": [
+   "GR",
+   "DN"
+  ],
+  "risque": "D",
+  "juge": "ue",
+  "voie_min": "ue",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M157",
+  "ligne": 5,
+  "familles": [
+   "C",
+   "D"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "plf",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M158",
+  "ligne": 0,
+  "familles": [
+   "GR",
+   "GS"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "loi",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M159",
+  "ligne": 0,
+  "familles": [
+   "C",
+   "D",
+   "DN"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "loi",
+  "tied": false,
+  "doute": "ligne 0 ou 13"
+ },
+ {
+  "code": "M160",
+  "ligne": 11,
+  "familles": [
+   "GR",
+   "GS"
+  ],
+  "risque": "B",
+  "juge": "ce",
+  "voie_min": "decret",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M161",
+  "ligne": 0,
+  "familles": [
+   "GR",
+   "GS"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "plf",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M162",
+  "ligne": 0,
+  "familles": [
+   "D",
+   "DN"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "ue",
+  "tied": false,
+  "doute": "ligne 0 ou 15"
+ },
+ {
+  "code": "M163",
+  "ligne": 0,
+  "familles": [
+   "GR",
+   "DN"
+  ],
+  "risque": "C",
+  "juge": "ue",
+  "voie_min": "ue",
+  "tied": false,
+  "doute": "risque C ou D ; ligne 0 ou 16"
+ },
+ {
+  "code": "M164",
+  "ligne": 0,
+  "familles": [
+   "GR",
+   "GS"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "loi",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M165",
+  "ligne": 0,
+  "familles": [
+   "GR",
+   "GS"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "plf",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M166",
+  "ligne": 0,
+  "familles": [
+   "GR",
+   "GS",
+   "C"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "loi",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M167",
+  "ligne": 14,
+  "familles": [
+   "GR",
+   "GS"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "decret",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M168",
+  "ligne": 0,
+  "familles": [
+   "GS",
+   "C"
+  ],
+  "risque": "C",
+  "juge": "ue",
+  "voie_min": "ue",
+  "tied": false,
+  "doute": "risque B ou C"
+ },
+ {
+  "code": "M169",
+  "ligne": 16,
+  "familles": [
+   "C",
+   "D",
+   "DN"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "loi",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M170",
+  "ligne": 0,
+  "familles": [
+   "GR",
+   "GS"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "plf",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M171",
+  "ligne": 0,
+  "familles": [
+   "GR",
+   "GS"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "plf",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M172",
+  "ligne": 1,
+  "familles": [
+   "C",
+   "D"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "loi",
+  "tied": false,
+  "doute": "voie loi ou plf"
+ },
+ {
+  "code": "M173",
+  "ligne": 0,
+  "familles": [
+   "C",
+   "D",
+   "DN"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "plf",
+  "tied": false,
+  "doute": "ligne 0 ou 16"
+ },
+ {
+  "code": "M174",
+  "ligne": 0,
+  "familles": [
+   "GR",
+   "GS",
+   "DN"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "loi",
+  "tied": false,
+  "doute": "voie loi ou plf"
+ },
+ {
+  "code": "M175",
+  "ligne": 15,
+  "familles": [
+   "D",
+   "DN"
+  ],
+  "risque": "D",
+  "juge": "ue",
+  "voie_min": "constit",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M176",
+  "ligne": 0,
+  "familles": [
+   "D",
+   "DN"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "plf",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M177",
+  "ligne": 15,
+  "familles": [
+   "D",
+   "DN"
+  ],
+  "risque": "D",
+  "juge": "ue",
+  "voie_min": "loi",
+  "tied": false,
+  "doute": "juge ue ou cc"
+ },
+ {
+  "code": "M178",
+  "ligne": 0,
+  "familles": [
+   "DN"
+  ],
+  "risque": "C",
+  "juge": "cc",
+  "voie_min": "plf",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M179",
+  "ligne": 16,
+  "familles": [
+   "D",
+   "DN"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "loi",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M180",
+  "ligne": 0,
+  "familles": [
+   "GR",
+   "GS"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "plf",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M181",
+  "ligne": 0,
+  "familles": [
+   "D",
+   "DN"
+  ],
+  "risque": "B",
+  "juge": "cc",
+  "voie_min": "plf",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M182",
+  "ligne": 15,
+  "familles": [
+   "D",
+   "DN"
+  ],
+  "risque": "C",
+  "juge": "cc",
+  "voie_min": "loi",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M183",
+  "ligne": 16,
+  "familles": [
+   "GR",
+   "GS",
+   "C"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "plf",
+  "tied": false,
+  "doute": "ligne 16 ou 3"
+ },
+ {
+  "code": "M184",
+  "ligne": 13,
+  "familles": [
+   "C",
+   "D",
+   "DN"
+  ],
+  "risque": "B",
+  "juge": "cc",
+  "voie_min": "loi",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M185",
+  "ligne": 0,
+  "familles": [
+   "C",
+   "D",
+   "DN"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "loi",
+  "tied": false,
+  "doute": "voie loi ou plf"
+ },
+ {
+  "code": "M186",
+  "ligne": 0,
+  "familles": [
+   "D",
+   "DN"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "plf",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M187",
+  "ligne": 0,
+  "familles": [
+   "C",
+   "D",
+   "DN"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "plf",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M188",
+  "ligne": 16,
+  "familles": [
+   "GR",
+   "GS",
+   "DN"
+  ],
+  "risque": "B",
+  "juge": "cc",
+  "voie_min": "plf",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M189",
+  "ligne": 0,
+  "familles": [
+   "C",
+   "D"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "loi",
+  "tied": false,
+  "doute": "ligne 0 ou 15"
+ },
+ {
+  "code": "M190",
+  "ligne": 4,
+  "familles": [
+   "C"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "plf",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M191",
+  "ligne": 0,
+  "familles": [
+   "C",
+   "D",
+   "DN"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "decret",
+  "tied": false,
+  "doute": "ligne 0 ou 13"
+ },
+ {
+  "code": "M192",
+  "ligne": 0,
+  "familles": [
+   "D",
+   "DN"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "ue",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M193",
+  "ligne": 15,
+  "familles": [
+   "C",
+   "D",
+   "DN"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "diplo",
+  "tied": false,
+  "doute": "ligne 15 ou 0"
+ },
+ {
+  "code": "M194",
+  "ligne": 0,
+  "familles": [
+   "GS",
+   "C"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "decret",
+  "tied": false,
+  "doute": "voie decret ou loi"
+ },
+ {
+  "code": "M195",
+  "ligne": 10,
+  "familles": [
+   "GR",
+   "GS"
+  ],
+  "risque": "C",
+  "juge": "cc",
+  "voie_min": "plf",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M196",
+  "ligne": 0,
+  "familles": [
+   "C",
+   "D",
+   "DN"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "plf",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M197",
+  "ligne": 16,
+  "familles": [
+   "GR",
+   "GS",
+   "C",
+   "DN"
+  ],
+  "risque": "B",
+  "juge": "cc",
+  "voie_min": "plf",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M198",
+  "ligne": 0,
+  "familles": [
+   "C",
+   "D",
+   "DN"
+  ],
+  "risque": "B",
+  "juge": "cc",
+  "voie_min": "plf",
+  "tied": false,
+  "doute": "voie plf ou loi"
+ },
+ {
+  "code": "M199",
+  "ligne": 0,
+  "familles": [
+   "GR"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "diplo",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M200",
+  "ligne": 16,
+  "familles": [
+   "GR",
+   "GS"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "plf",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M201",
+  "ligne": 15,
+  "familles": [
+   "C",
+   "D"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "loi",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M202",
+  "ligne": 0,
+  "familles": [
+   "D",
+   "DN"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "constit",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M203",
+  "ligne": 16,
+  "familles": [
+   "D"
+  ],
+  "risque": "B",
+  "juge": "cc",
+  "voie_min": "loi",
+  "tied": false,
+  "doute": "ligne 16 ou 0"
+ },
+ {
+  "code": "M204",
+  "ligne": 11,
+  "familles": [
+   "GR",
+   "GS"
+  ],
+  "risque": "B",
+  "juge": "cc",
+  "voie_min": "loi",
+  "tied": false,
+  "doute": "risque B ou C"
+ },
+ {
+  "code": "M205",
+  "ligne": 16,
+  "familles": [
+   "D",
+   "DN"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "constit",
+  "tied": false,
+  "doute": "ligne 16 ou 0"
+ },
+ {
+  "code": "M206",
+  "ligne": 0,
+  "familles": [
+   "GR",
+   "GS",
+   "C"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "plf",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M207",
+  "ligne": 5,
+  "familles": [
+   "C",
+   "D"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "loi",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M208",
+  "ligne": 16,
+  "familles": [
+   "C",
+   "D",
+   "DN"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "plf",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M209",
+  "ligne": 0,
+  "familles": [
+   "D",
+   "DN"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "ue",
+  "tied": false,
+  "doute": ""
+ },
+ {
+  "code": "M210",
+  "ligne": 0,
+  "familles": [
+   "GS",
+   "C",
+   "D"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "plf",
+  "tied": false,
+  "doute": "ligne 0 ou 16"
+ },
+ {
+  "code": "M211",
+  "ligne": 0,
+  "familles": [
+   "C",
+   "D",
+   "DN"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "loi",
+  "tied": false,
+  "doute": "ligne 0 ou 13"
+ },
+ {
+  "code": "M212",
+  "ligne": 0,
+  "familles": [
+   "C",
+   "D",
+   "DN"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "plf",
+  "tied": false,
+  "doute": "ligne 0 ou 13 ; voie plf ou decret"
+ },
+ {
+  "code": "M213",
+  "ligne": 0,
+  "familles": [
+   "C",
+   "D",
+   "DN"
+  ],
+  "risque": "A",
+  "juge": null,
+  "voie_min": "plf",
+  "tied": false,
+  "doute": ""
+ }
+]

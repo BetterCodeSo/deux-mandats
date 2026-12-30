@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deux mandats</title>
+<meta name="claude:search" content="Deux mandats simule la France de 2027 à 2037 selon le président élu en 2027, pour les cinq candidats en tête des sondages de décembre 2026. On tire un monde au hasard, on suit année par année une scène en pixels, un journal et des jauges, puis on compare les candidats dans le même monde. Simulation Monte Carlo en français, thème sombre, pixel art, proche d'un jeu de simulation de vie.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Simulation de la France de 2027 à 2037 selon le président élu en 2027. Ce n'est ni un sondage ni une prévision.">
+<style>
+@font-face { font-family: 'Cormorant Garamond'; src: url('app/fonts/CormorantGaramond-Medium.woff2') format('woff2'); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Cormorant Garamond'; src: url('app/fonts/CormorantGaramond-SemiBold.woff2') format('woff2'); font-weight: 600; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Cormorant Garamond'; src: url('app/fonts/CormorantGaramond-Bold.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Cormorant Garamond'; src: url('app/fonts/CormorantGaramond-MediumItalic.woff2') format('woff2'); font-weight: 500; font-style: italic; font-display: swap; }
+@font-face { font-family: 'IBM Plex Mono'; src: url('app/fonts/IBMPlexMono-Regular.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'IBM Plex Mono'; src: url('app/fonts/IBMPlexMono-Medium.woff2') format('woff2'); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: 'IBM Plex Mono'; src: url('app/fonts/IBMPlexMono-SemiBold.woff2') format('woff2'); font-weight: 600; font-style: normal; font-display: swap; }
+@font-face { font-family: 'IBM Plex Sans'; src: url('app/fonts/IBMPlexSans-Regular.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'IBM Plex Sans'; src: url('app/fonts/IBMPlexSans-Medium.woff2') format('woff2'); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: 'IBM Plex Sans'; src: url('app/fonts/IBMPlexSans-SemiBold.woff2') format('woff2'); font-weight: 600; font-style: normal; font-display: swap; }
+:root {
+  /* terminal d'archives : encre nuit, papier ivoire, une couleur par candidat ; colonnes fiche, scène, journal sous un bandeau fixe */
+  color-scheme: dark;
+  --ink: #0B101B; --panel: #121A2A; --raise: #1A2438; --line: #27334B; --paper: #EDE6D6; --muted: #98A2B6; --dim: #66718A;
+  --display: 'Cormorant Garamond', 'Iowan Old Style', 'Palatino Linotype', Georgia, serif;
+  --mono: 'IBM Plex Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+  --body: 'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --cand: #EDE6D6;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { background: var(--ink); color: var(--paper); font: 15px/1.55 var(--body); -webkit-font-smoothing: antialiased; }
+a { color: var(--paper); text-underline-offset: 3px; }
+button, select, input { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--paper); outline-offset: 2px; }
+.px { image-rendering: pixelated; image-rendering: crisp-edges; display: block; }
+.mono, .lab { font-family: var(--mono); }
+.lab { font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+h1, h2, h3 { font-family: var(--display); font-weight: 600; margin: 0; text-wrap: balance; line-height: 1.08; }
+h1 { font-size: clamp(44px, 7vw, 84px); letter-spacing: -.01em; }
+h2 { font-size: clamp(26px, 3.2vw, 36px); }
+h3 { font-size: 22px; }
+p { margin: 0; max-width: 66ch; }
+.muted { color: var(--muted); }
+.num { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+
+/* bandeau */
+.nav { position: sticky; top: 0; z-index: 20; background: rgba(11,16,27,.94); backdrop-filter: blur(6px); border-bottom: 1px solid var(--line); }
+.nav-in { max-width: 1320px; margin: 0 auto; padding: 0 20px; display: flex; align-items: center; gap: 18px; min-height: 52px; flex-wrap: wrap; }
+.brand { font-family: var(--display); font-weight: 700; font-size: 22px; text-decoration: none; margin-right: 6px; white-space: nowrap; }
+.tabs { display: flex; gap: 2px; flex-wrap: wrap; }
+.tabs a { font-family: var(--mono); font-size: 12px; letter-spacing: .04em; text-transform: uppercase; text-decoration: none; color: var(--muted); padding: 16px 10px 13px; border-bottom: 3px solid transparent; }
+.tabs a:hover { color: var(--paper); }
+.tabs a[aria-current="page"] { color: var(--paper); border-bottom-color: var(--paper); }
+.wrap { max-width: 1320px; margin: 0 auto; padding: 28px 20px 80px; }
+.view { display: none; }
+.view.on { display: block; }
+
+/* éléments communs */
+.panel { background: var(--panel); border: 1px solid var(--line); padding: 16px; min-width: 0; }
+.panel > .lab:first-child { display: block; margin-bottom: 10px; }
+.btn { font-family: var(--mono); font-size: 12px; letter-spacing: .05em; text-transform: uppercase; background: transparent; border: 1px solid var(--line); color: var(--paper); padding: 9px 12px; cursor: pointer; }
+.btn:hover { border-color: var(--paper); }
+.btn.solid { background: var(--paper); color: var(--ink); border-color: var(--paper); font-weight: 600; }
+.btn[aria-pressed="true"] { background: var(--paper); color: var(--ink); border-color: var(--paper); }
+.row { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+.chips { display: flex; gap: 6px; flex-wrap: wrap; }
+.chip { display: inline-flex; align-items: center; gap: 7px; font-family: var(--mono); font-size: 12px; background: transparent; border: 1px solid var(--line); padding: 7px 10px; cursor: pointer; color: var(--muted); }
+.chip i { width: 10px; height: 10px; display: inline-block; background: var(--c); }
+.chip:hover { color: var(--paper); border-color: var(--muted); }
+.chip[aria-pressed="true"] { color: var(--paper); border-color: var(--c); box-shadow: inset 0 -3px 0 var(--c); }
+select { background: var(--panel); border: 1px solid var(--line); padding: 8px 10px; font-family: var(--mono); font-size: 13px; max-width: 100%; }
+.tip { position: fixed; display: none; z-index: 50; pointer-events: none; background: var(--paper); color: var(--ink); font: 12px/1.45 var(--mono); padding: 8px 10px; max-width: 300px; }
+table { border-collapse: collapse; width: 100%; font-size: 13px; }
+th, td { text-align: right; padding: 6px 8px; border-bottom: 1px solid var(--line); font-variant-numeric: tabular-nums; }
+th:first-child, td:first-child { text-align: left; }
+th { font-family: var(--mono); font-size: 11px; font-weight: 500; letter-spacing: .05em; text-transform: uppercase; color: var(--muted); }
+.scroll-x { overflow-x: auto; }
+details > summary { cursor: pointer; font-family: var(--mono); font-size: 12px; letter-spacing: .05em; text-transform: uppercase; color: var(--muted); padding: 6px 0; }
+svg text { font-family: var(--mono); font-size: 11px; fill: var(--muted); }
+svg .grid { stroke: var(--line); stroke-width: 1; }
+svg .refline { stroke: var(--muted); stroke-width: 1.5; stroke-dasharray: 6 4; fill: none; }
+svg .worldline { stroke: var(--paper); stroke-width: 1.5; fill: none; stroke-linejoin: round; }
+svg .worlddot { fill: var(--paper); stroke: var(--panel); stroke-width: 2; }
+svg .ring { stroke: var(--panel); stroke-width: 2; }
+svg .cross { stroke: var(--paper); stroke-width: 1; opacity: .5; }
+svg .endlabel, svg .rowlabel { fill: var(--paper); font-size: 12px; }
+svg .endlabel.dim { fill: var(--muted); }
+
+/* accueil */
+.hero { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); gap: 36px; align-items: center; }
+.hero p.lead { font-size: 18px; line-height: 1.5; margin-top: 18px; }
+.hero .sub { font-family: var(--display); font-style: italic; font-size: clamp(20px, 2.4vw, 28px); color: var(--muted); margin-top: 6px; }
+.mapbox { display: grid; gap: 8px; justify-items: center; }
+#map { width: min(100%, 470px); cursor: crosshair; }
+.cands { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; margin-top: 36px; }
+@media (min-width: 1100px) { .cands { grid-template-columns: repeat(5, 1fr); } }
+.cand { background: var(--panel); border: 1px solid var(--line); border-top: 4px solid var(--c); padding: 14px; display: grid; gap: 10px; align-content: start; }
+.cand .top { display: flex; gap: 12px; align-items: center; }
+.cand canvas { width: 42px; flex: none; }
+.cand h3 { font-size: 23px; }
+.majbar { display: flex; height: 8px; gap: 2px; }
+.majbar span { display: block; height: 100%; }
+.kv { display: grid; grid-template-columns: 1fr auto; gap: 2px 10px; font-size: 13px; }
+.kv dt { color: var(--muted); } .kv dd { margin: 0; font-family: var(--mono); text-align: right; }
+.howto { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px 28px; margin-top: 40px; border-top: 1px solid var(--line); padding-top: 24px; }
+.howto b { font-family: var(--mono); font-weight: 500; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; display: block; margin-bottom: 4px; }
+
+/* un monde */
+.bar { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; margin-bottom: 14px; }
+#year { height: 42px; }
+.timeline { display: grid; grid-template-columns: repeat(11, 1fr); gap: 3px; flex: 1 1 260px; min-width: 220px; }
+.timeline button { height: 22px; border: 1px solid var(--line); background: transparent; cursor: pointer; padding: 0; font: 10px var(--mono); color: var(--dim); }
+.timeline button.past { background: var(--raise); color: var(--muted); }
+.timeline button.now { background: var(--cand); border-color: var(--cand); color: var(--ink); font-weight: 600; }
+.timeline button.t2 { border-top: 3px solid var(--muted); }
+.cols { display: grid; grid-template-columns: minmax(250px, 300px) minmax(0, 1fr) minmax(280px, 360px); gap: 14px; align-items: start; }
+.stack { display: grid; gap: 14px; min-width: 0; }
+#scene { width: 100%; border: 1px solid var(--line); background: #0E1626; }
+.focus { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 10px; }
+.focus .cell { border-left: 3px solid var(--cand); padding: 2px 0 2px 10px; }
+.focus canvas { height: 21px; margin: 5px 0 3px; }
+.focus small { color: var(--muted); font-family: var(--mono); font-size: 11px; display: block; }
+.gauge { display: grid; grid-template-columns: 1fr auto; gap: 1px 8px; align-items: baseline; margin-bottom: 11px; }
+.gauge .name { font-size: 13px; }
+.gauge .val { font-family: var(--mono); font-size: 13px; }
+.gauge .track { grid-column: 1 / -1; height: 8px; background: var(--raise); position: relative; }
+.gauge .fill { position: absolute; left: 0; top: 0; bottom: 0; background: var(--cand); }
+.gauge .mark { position: absolute; top: -3px; bottom: -3px; width: 2px; background: var(--paper); }
+.gauge .mark.ref { background: var(--muted); top: 0; bottom: 0; width: 2px; }
+.gauge .sub { grid-column: 1 / -1; font-family: var(--mono); font-size: 11px; color: var(--muted); }
+.journal { list-style: none; margin: 0; padding: 0; max-height: 620px; overflow-y: auto; display: grid; gap: 0; }
+.journal li { display: grid; grid-template-columns: 16px 1fr; gap: 10px; padding: 8px 0; border-bottom: 1px solid var(--line); font-size: 14px; line-height: 1.4; }
+.journal li.year { grid-template-columns: 1fr; font-family: var(--mono); font-size: 12px; color: var(--muted); letter-spacing: .08em; padding: 12px 0 4px; border-bottom: 0; }
+.journal .ico { width: 14px; margin-top: 3px; }
+.journal li.new { animation: rise .5s ease-out; }
+@keyframes rise { from { background: var(--raise); } to { background: transparent; } }
+.mmap { display: flex; flex-wrap: wrap; gap: 3px; }
+.mmap button { width: 16px; height: 16px; padding: 0; border: 1px solid var(--line); background: transparent; cursor: pointer; }
+.mmap button.applique { background: var(--cand); border-color: var(--cand); }
+.mmap button.applique.partiel { background: repeating-linear-gradient(135deg, var(--cand) 0 3px, transparent 3px 6px); }
+.mmap button.bloque, .mmap button.censure, .mmap button.retire, .mmap button.rejete { background: linear-gradient(135deg, transparent 44%, var(--muted) 44% 56%, transparent 56%), linear-gradient(45deg, transparent 44%, var(--muted) 44% 56%, transparent 56%); border-color: var(--muted); }
+.mmap button.abandon { border-style: dotted; }
+.legend { display: flex; gap: 14px; flex-wrap: wrap; font-family: var(--mono); font-size: 11px; color: var(--muted); margin-top: 10px; }
+.legend span { display: inline-flex; gap: 6px; align-items: center; }
+.legend i { width: 12px; height: 12px; display: inline-block; border: 1px solid var(--line); }
+.place { display: grid; gap: 9px; }
+.place .line { display: grid; grid-template-columns: minmax(96px, 150px) 1fr 62px; gap: 10px; align-items: center; font-size: 13px; }
+.place .strip { height: 10px; position: relative; background: linear-gradient(90deg, transparent 0 5%, var(--raise) 5% 25%, var(--line) 25% 75%, var(--raise) 75% 95%, transparent 95%); border-left: 1px solid var(--dim); border-right: 1px solid var(--dim); }
+.place .strip b { position: absolute; top: -4px; bottom: -4px; width: 4px; margin-left: -2px; background: var(--cand); }
+td.same { color: var(--muted); }
+th.sel, td.sel { box-shadow: inset 2px 0 0 var(--line), inset -2px 0 0 var(--line); background: var(--raise); }
+td.first { box-shadow: inset 0 0 0 1px var(--paper); }
+td.nw { white-space: nowrap; }
+
+/* éventail */
+.controls { display: flex; gap: 12px 18px; flex-wrap: wrap; align-items: end; margin: 16px 0; }
+.controls .ctl { display: grid; grid-template-columns: minmax(0, 1fr); gap: 4px; min-width: 0; max-width: 100%; }
+.controls .ctl select { width: 100%; min-width: 0; }
+.duo { display: grid; grid-template-columns: minmax(0, 470px) minmax(0, 1fr); gap: 14px; align-items: start; }
+#mosaic { width: min(100%, 620px); margin: 0 auto; cursor: crosshair; }
+.scale { display: grid; grid-template-columns: auto 1fr auto; gap: 8px; align-items: center; font-family: var(--mono); font-size: 11px; color: var(--muted); margin-top: 8px; }
+.scale canvas { width: 100%; height: 10px; }
+
+/* barème */
+.weights { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 10px 22px; }
+.weight { display: grid; grid-template-columns: 1fr; gap: 3px; }
+.weight .seg { display: grid; grid-template-columns: repeat(5, 1fr); gap: 2px; }
+.weight .seg button { font: 11px var(--mono); padding: 5px 0; background: transparent; border: 1px solid var(--line); color: var(--muted); cursor: pointer; }
+.weight .seg button[aria-pressed="true"] { background: var(--paper); color: var(--ink); border-color: var(--paper); }
+.podium { display: grid; gap: 8px; }
+.podium .line { display: grid; grid-template-columns: 110px 1fr 104px; gap: 10px; align-items: center; font-size: 14px; }
+.podium .barw { height: 14px; background: var(--raise); }
+.podium .barw i { display: block; height: 100%; background: var(--c); border-radius: 0 4px 4px 0; }
+
+.rks { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 12px; }
+.rk { background: var(--panel); border: 1px solid var(--line); border-top: 4px solid var(--c); padding: 14px; display: grid; gap: 10px; align-content: start; font-size: 14px; }
+.rk p { max-width: none; }
+.rk .lab { display: block; margin-bottom: 2px; }
+.sect { margin-top: 34px; }
+.sect > p { margin-top: 8px; }
+details.fold { border-top: 1px solid var(--line); margin-top: 14px; }
+details.fold > summary { font-family: var(--display); font-size: 20px; font-weight: 600; letter-spacing: 0; text-transform: none; color: var(--paper); padding: 12px 0; }
+details.fold > p { margin-top: 4px; }
+
+/* programmes et méthode */
+.mes { border-bottom: 1px solid var(--line); padding: 12px 0; display: grid; grid-template-columns: minmax(0, 1fr) minmax(150px, 220px); gap: 6px 18px; }
+.mes h4 { font: 600 15px/1.3 var(--body); margin: 0 0 3px; }
+.mes .meta { font-family: var(--mono); font-size: 11px; color: var(--muted); }
+.pbar { height: 8px; background: var(--raise); margin-top: 4px; }
+.pbar i { display: block; height: 100%; background: var(--cand); border-radius: 0 4px 4px 0; }
+.prose { display: grid; gap: 14px; max-width: 760px; }
+.prose h2 { margin-top: 18px; }
+.prose ul { margin: 0; padding-left: 20px; display: grid; gap: 6px; max-width: 66ch; }
+.foot { margin-top: 48px; border-top: 1px solid var(--line); padding-top: 16px; font-size: 13px; color: var(--muted); }
+.foot + .foot { margin-top: 10px; border-top: 0; padding-top: 0; }
+
+@media (max-width: 1080px) { .cols { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } .cols > .stack:nth-child(2) { grid-column: 1 / -1; order: -1; } .duo { grid-template-columns: 1fr; } }
+@media (max-width: 760px) { .hero { grid-template-columns: 1fr; } .cols { grid-template-columns: 1fr; } .mes { grid-template-columns: 1fr; } .tabs a { padding: 10px 8px 8px; } .wrap { padding: 20px 16px 60px; } }
+@media (prefers-reduced-motion: reduce) { .journal li.new { animation: none; } }
+</style>
+</head>
+<body>
+<header class="nav">
+  <div class="nav-in">
+    <a class="brand" href="#accueil">Deux mandats</a>
+    <nav class="tabs" aria-label="Vues">
+      <a href="#accueil">Accueil</a>
+      <a href="#monde">Un monde</a>
+      <a href="#eventail">L'éventail</a>
+      <a href="#bareme">Barèmes</a>
+      <a href="#programmes">Programmes</a>
+      <a href="#methode">Méthode</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+<section class="view" id="v-accueil">
+  <div class="hero">
+    <div>
+      <span class="lab">Présidentielle des 11 et 25 avril 2027</span>
+      <h1>Deux mandats</h1>
+      <p class="sub">La France de 2027 à 2037, selon le président élu.</p>
+      <p class="lead">Cinq candidats dominent les sondages de décembre 2026. Pour chacun, le modèle joue son programme dans des milliers de mondes possibles, où changent la conjoncture, les crises, la majorité à l'Assemblée, les censures du Conseil constitutionnel et la réaction des marchés.</p>
+      <p class="lead muted">Chaque pixel de la carte est une France simulée jusqu'en 2037.</p>
+      <p class="muted num" id="progress" style="font-size:14px;margin-top:6px"></p>
+      <div class="row" style="margin-top:22px">
+        <button class="btn solid" id="go-random">Tirer un monde au hasard</button>
+        <a class="btn" href="#methode" style="text-decoration:none">Comment c'est calculé</a>
+      </div>
+    </div>
+    <div class="mapbox">
+      <canvas id="map" class="px" aria-label="Carte de France en pixels : chaque point est un monde simulé"></canvas>
+      <span class="lab" id="map-cap">1 pixel = 1 monde. Cliquez sur un pixel pour l'ouvrir.</span>
+    </div>
+  </div>
+  <div class="cands" id="cands"></div>
+  <div class="howto">
+    <div><b>Un monde</b><p class="muted">Un tirage fixe la conjoncture mondiale, les crises et les lois économiques. Vous suivez un candidat année par année, puis vous changez de candidat sans changer de monde. Le premier affiché est le premier d'un tirage au sort.</p></div>
+    <div><b>L'éventail</b><p class="muted">Un tirage ne prouve rien. L'éventail montre tous les mondes à la fois, pour un indicateur et un candidat, avec la part de hasard et la part de programme.</p></div>
+    <div><b>Barèmes</b><p class="muted">Sans barème, la page ne classe personne. Vous dites ce qui compte pour vous et dans quel sens, ou vous lisez les classements calculés par des règles identiques pour les cinq candidats.</p></div>
+    <div><b>Les limites</b><p class="muted">Un modèle simplifie. Les programmes sont incomplets fin 2026, plusieurs chiffrages manquent et dix ans dépassent ce qu'on sait prévoir. Tout est détaillé dans la méthode.</p></div>
+  </div>
+</section>
+
+<section class="view" id="v-monde">
+  <div class="bar">
+    <canvas id="year" class="px"></canvas>
+    <div class="row">
+      <button class="btn solid" id="play" aria-pressed="false">Lecture</button>
+      <button class="btn" id="speed" title="Vitesse de lecture">1×</button>
+      <button class="btn" id="restart">Depuis 2027</button>
+      <button class="btn" id="newworld">Autre monde</button>
+    </div>
+    <div class="timeline" id="timeline" role="group" aria-label="Années"></div>
+  </div>
+  <div class="row" style="margin-bottom:14px">
+    <span class="lab">Même monde, autre président</span>
+    <div class="chips" id="chips-monde"></div>
+    <span class="muted order-note" style="font-size:12px"></span>
+  </div>
+  <div class="cols">
+    <div class="stack">
+      <div class="panel" id="fiche"></div>
+      <div class="panel"><span class="lab">État du pays</span><div id="gauges"></div>
+        <div class="legend"><span><i style="background:var(--paper);width:2px;border:0"></i>niveau de 2026</span><span><i style="background:var(--muted);width:2px;border:0"></i>moyenne des cinq candidats, même monde</span></div>
+      </div>
+    </div>
+    <div class="stack">
+      <canvas id="scene" class="px" aria-label="Scène en pixels : une ville française qui change avec l'état du pays"></canvas>
+      <details><summary>Lire la scène</summary><dl class="kv" id="scene-legend" style="margin-top:8px"></dl></details>
+      <div class="panel"><span class="lab" id="focus-lab">Cette année</span><div class="focus" id="focus"></div></div>
+      <div class="panel"><span class="lab">Le programme, une case par mesure</span><div class="mmap" id="mmap"></div>
+        <div class="legend"><span><i style="background:var(--cand);border-color:var(--cand)"></i>en vigueur</span><span><i style="background:repeating-linear-gradient(135deg,var(--cand) 0 3px,transparent 3px 6px)"></i>version réduite</span><span><i style="background:linear-gradient(135deg,transparent 44%,var(--muted) 44% 56%,transparent 56%),linear-gradient(45deg,transparent 44%,var(--muted) 44% 56%,transparent 56%)"></i>bloquée, censurée ou retirée</span><span><i></i>pas encore tentée</span></div>
+        <p class="muted" id="mmap-info" style="margin-top:10px;font-size:13px;min-height:3em">Survolez une case pour lire la mesure.</p>
+      </div>
+      <div class="panel"><span class="lab">Où se place ce monde parmi tous les mondes simulés</span><div class="place" id="place"></div>
+        <p class="muted" style="font-size:12px;margin-top:10px">La bande va du 5e au 95e centile des simulations du candidat pour l'année affichée, la zone centrale du 25e au 75e.</p>
+      </div>
+      <div class="panel" id="bilan-panel" hidden><span class="lab" id="bilan-lab">Ce monde pour chaque président</span><div class="scroll-x"><table class="bilan" id="bilan"></table></div>
+        <p class="muted" style="font-size:12px;margin-top:10px">Une colonne par candidat, dans l'ordre du tirage. Aucune valeur n'est mise en avant : le sens souhaitable d'un indicateur dépend souvent des convictions.</p></div>
+    </div>
+    <div class="stack">
+      <div class="panel"><span class="lab">Journal</span><ul class="journal" id="journal"></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="view" id="v-eventail">
+  <h2>L'éventail des mondes</h2>
+  <p class="muted" style="margin-top:8px">Un pixel par monde, coloré selon l'indicateur choisi. La même échelle sert pour tous les candidats, ce qui permet de passer de l'un à l'autre.</p>
+  <div class="controls">
+    <div class="ctl" role="group" aria-label="Président"><span class="lab">Président</span><div class="chips" id="chips-eventail"></div></div>
+    <label class="ctl"><span class="lab">Indicateur</span><select id="sel-ind"></select></label>
+    <div class="ctl" role="group" aria-label="Horizon"><span class="lab">Horizon</span><div class="row"><button class="btn" data-h="5">2032</button><button class="btn" data-h="10">2037</button></div></div>
+    <div class="ctl" role="group" aria-label="Couleur"><span class="lab">Couleur</span><div class="row"><button class="btn" data-mode="val">Valeur</button><button class="btn" data-mode="diff">Écart à la moyenne des cinq</button></div></div>
+    <div class="ctl" role="group" aria-label="Ordre"><span class="lab">Ordre</span><div class="row"><button class="btn" data-sort="0">Au hasard</button><button class="btn" data-sort="1">Trié</button></div></div>
+  </div>
+  <div class="duo">
+    <div class="panel">
+      <canvas id="mosaic" class="px" aria-label="Mosaïque des mondes simulés en forme de France"></canvas>
+      <div class="scale"><span id="scale-lo" class="num"></span><canvas id="scale" class="px" width="64" height="1"></canvas><span id="scale-hi" class="num"></span></div>
+      <p class="muted" id="mosaic-cap" style="font-size:13px;margin-top:8px"></p>
+    </div>
+    <div class="stack">
+      <div class="panel"><span class="lab" id="fan-lab"></span><svg id="fan"></svg>
+        <div class="legend"><span><i style="background:var(--cand);opacity:.2;border:0"></i>neuf mondes sur dix</span><span><i style="background:var(--cand);opacity:.45;border:0"></i>un monde sur deux</span><span><i style="background:var(--cand);height:2px;border:0"></i>médiane</span><span><i style="background:var(--paper);height:2px;border:0"></i>le monde que vous avez ouvert</span></div>
+        <details style="margin-top:8px"><summary>Voir les chiffres</summary><div class="scroll-x"><table id="fan-table"></table></div></details>
+      </div>
+      <div class="panel"><span class="lab" id="strips-lab"></span><svg id="strips"></svg>
+        <p class="muted" id="strips-cap" style="font-size:13px;margin-top:6px"></p>
+      </div>
+      <div class="panel"><span class="lab" id="pairs-lab"></span><div class="scroll-x"><table id="pairs"></table></div>
+        <p class="muted" style="font-size:13px;margin-top:6px">Les deux candidats affrontent le même monde. Une valeur plus élevée ne veut pas dire un meilleur résultat : cela dépend de l'indicateur et de ce que l'on souhaite. Survolez une case pour lire l'écart médian.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="view" id="v-bareme">
+  <h2>Barèmes et classements</h2>
+  <p class="muted" style="margin-top:8px">Sans barème, la page ne classe personne. Un classement apparaît quand on dit quels critères comptent et dans quel sens. Vous pouvez poser le vôtre. La page en calcule aussi par trois règles écrites d'avance, les mêmes pour les cinq candidats ; ces classements restent repliés tant que vous ne les ouvrez pas.</p>
+  <div class="controls">
+    <div class="ctl" role="group" aria-label="Horizon"><span class="lab">Horizon</span><div class="row"><button class="btn" data-h="5">2032, fin du premier mandat</button><button class="btn" data-h="10">2037, fin du second</button></div></div>
+    <span class="muted order-note" style="font-size:12px"></span>
+  </div>
+
+  <h3>Votre barème</h3>
+  <p class="muted" style="font-size:14px;margin-top:8px">Pour chaque critère, de −2 (vous voulez une forte baisse) à +2 (une forte hausse). À 0, le critère ne compte pas. Les écarts sont mesurés en écarts-types, pour que les unités ne pèsent pas.</p>
+  <div class="row" style="margin:12px 0"><span class="lab">Barèmes thématiques, construits par règle</span><div class="row" id="presets"></div></div>
+  <div class="panel"><div class="weights" id="weights"></div></div>
+  <div class="panel" style="margin-top:14px"><span class="lab" id="podium-lab">Votre barème</span><div class="podium" id="podium"></div><p class="muted" id="podium-cap" style="font-size:13px;margin-top:10px;max-width:none"></p></div>
+
+  <div class="sect">
+    <h3>Classements calculés par la page</h3>
+    <p class="muted">Chacun vaut pour le barème écrit sur sa ligne et pour lui seul. Aucun n'est un classement général : la page n'en publie pas.</p>
+    <details class="fold" id="fold-single">
+      <summary>Un critère à la fois</summary>
+      <p class="muted">Chaque ligne est un barème à un seul critère. Treize critères ont un sens que les cinq programmes revendiquent ou qu'aucun ne conteste (moins de chômage, moins de pauvreté, une dette plus basse) : la ligne existe dans ce sens. Onze dépendent des convictions (dépense publique, immigration, âge de départ) : la ligne existe dans chaque sens qu'au moins un programme se donne pour objectif.</p>
+      <div class="panel" style="margin-top:12px"><span class="lab" id="single-lab"></span><div class="scroll-x"><table id="single"></table></div></div>
+    </details>
+    <details class="fold" id="fold-themes">
+      <summary>Barèmes thématiques</summary>
+      <p class="muted">Dans chaque groupe d'indicateurs, tous les critères dont le sens fait consensus, à poids égal. Les critères de position n'y entrent pas. Il n'existe pas de barème « tous critères » : des poids égaux sur des groupes de tailles inégales seraient une pondération que personne n'a choisie.</p>
+      <div class="panel" style="margin-top:12px"><span class="lab" id="themes-lab"></span><div class="scroll-x"><table id="themes"></table></div></div>
+    </details>
+    <details class="fold" id="fold-best">
+      <summary>Où chaque candidat arrive en tête</summary>
+      <p class="muted">Pour chacun, les critères et les barèmes thématiques qui le placent premier, puis le barème qui lui donne la plus grande avance moyenne sur son meilleur rival. Ce barème est la solution exacte d'un calcul d'optimisation linéaire. Quand il n'existe pas, aucun barème de la famille ne place le candidat en tête et la fiche le dit : rien n'est ajusté pour faire apparaître quelqu'un premier.</p>
+      <div class="rks" id="best" style="margin-top:12px"></div>
+      <p class="muted" id="rank-cap" style="font-size:13px;margin-top:10px"></p>
+    </details>
+  </div>
+
+  <p class="muted" style="margin-top:26px">Un classement dit qui arrive en tête sous un barème donné, dans les mondes simulés, et ne vaut pas conseil de vote. Le choix du barème reste le vôtre, et la simulation repose sur des hypothèses détaillées dans la méthode.</p>
+</section>
+
+<section class="view" id="v-programmes">
+  <h2>Les programmes, tels que le modèle les lit</h2>
+  <div class="controls"><div class="ctl" role="group" aria-label="Candidat"><span class="lab">Candidat</span><div class="chips" id="chips-prog"></div></div></div>
+  <div id="prog"></div>
+</section>
+
+<section class="view" id="v-methode">
+  <div class="prose" id="methode">
+    <span class="lab">Méthode, hypothèses et limites</span>
+    <h2>Ce que la page calcule</h2>
+    <p>Pour chaque candidat, le modèle joue onze années, de 2027 à 2037, soit deux quinquennats. Chaque année, il tire ce qui est voté, calcule la croissance, l'emploi, les comptes publics et la réaction des marchés, met à jour une quarantaine d'indicateurs, puis passe à l'année suivante. Il recommence dans <span id="m-n" class="num"></span> mondes, joués par les cinq candidats et par deux repères techniques décrits plus bas, soit <span id="m-traj" class="num"></span> trajectoires calculées le <span id="m-date" class="num"></span>. Les éventails, les classements et les fiches des programmes viennent de ce calcul. Votre navigateur rejoue en plus <span id="m-live" class="num"></span> mondes à l'ouverture de la page, un par pixel de la carte.</p>
+    <p>Un résultat se lit comme une distribution. La médiane dit où finit un monde sur deux, la bande large où finissent neuf mondes sur dix. Un tirage isolé raconte une histoire possible et ne vaut pas prévision.</p>
+
+    <h2>Le même monde pour tous</h2>
+    <p>Un monde fixe ce qui ne dépend pas du président : la conjoncture mondiale, le prix de l'énergie, les taux allemands, la guerre en Ukraine, l'élection américaine, les crises financières, les pandémies, les étés caniculaires. Il fixe aussi les lois économiques du tirage. Les études ne s'accordent pas sur l'effet d'une relance ou d'une baisse de cotisations, et chaque monde tire donc ces effets dans la fourchette des estimations publiées : certains mondes donnent raison aux partisans de la demande, d'autres à ceux de l'offre. Il fixe enfin la chance aux élections. Les cinq candidats reçoivent exactement le même tirage, si bien qu'un écart entre deux présidents dans un monde donné vient de leurs programmes.</p>
+    <p>Les fréquences des chocs viennent de séries longues : 2 % de risque annuel de crise financière par pays depuis 1950 (base Jordà, Schularick et Taylor), 13 % d'années de recul du PIB dans les pays avancés depuis 1980 (séries du FMI), quatre scénarios pour l'énergie en 2027 et 2028. Une crise laisse une trace durable sur le niveau du PIB.</p>
+
+    <h2>Le point de départ et les deux repères techniques</h2>
+    <p>La France de fin 2026 est décrite par 718 valeurs sourcées : croissance de 0,2 %, chômage de 8,3 %, déficit de 5,4 % du PIB, dette de 119,6 %.</p>
+    <p>Mesurer l'effet d'une mesure demande un point fixe. Le modèle utilise un tendanciel à législation constante : les textes en vigueur fin 2026 sont prolongés, sans mesure nouvelle et sans effort budgétaire. La Commission européenne, la Cour des comptes et le Haut Conseil des finances publiques chiffrent les réformes de cette façon. Ce tendanciel ne décrit la politique de personne. Le président sortant ne peut pas se représenter, aucun candidat ne propose de tout laisser en l'état, et aucun gouvernement n'a laissé le déficit dériver dix ans sans réagir. Il ne figure donc dans aucune comparaison de la page : un candidat se compare aux quatre autres dans le même monde, ou à la moyenne des cinq.</p>
+    <p>En médiane, le tendanciel simulé atteint <span id="m-ref-debt" class="num"></span> % de dette et <span id="m-ref-def" class="num"></span> % de déficit en 2037, et <span id="m-ref-crisis" class="num"></span> des mondes y connaissent une tension ou une crise sur la dette. Sans aléa, il donne 5,8 % de déficit et 131,0 % de dette en 2031, pour 5,9 % et 129,1 % dans la projection à politique inchangée de la Commission et 5,9 % et 129,4 % dans le scénario de dérive de la Cour des comptes.</p>
+    <p>Le second repère est un programme vide : aucune mesure, et la même réaction budgétaire que pour les cinq candidats. Il finit à <span id="m-vide-debt" class="num"></span> % de dette et <span id="m-vide-def" class="num"></span> % de déficit en 2037, après <span id="m-vide-adj" class="num"></span> points de PIB d'effort cumulé. L'écart entre les deux repères mesure ce que la réaction budgétaire change à elle seule. Les deux tableaux suivants les placent à côté de deux projections publiées et des engagements de la France. Ils n'apparaissent nulle part ailleurs sur la page.</p>
+    <div class="scroll-x"><table id="m-rep-def"></table></div>
+    <div class="scroll-x" style="margin-top:10px"><table id="m-rep-debt"></table></div>
+
+    <h2>Comment un programme est lu</h2>
+    <p>Les cinq programmes sont traduits en 213 mesures datées, de 38 à 45 par candidat, à partir des documents publiés au 29 décembre 2026 et des chiffrages de tiers. Une mesure porte ses lignes budgétaires, ses effets attendus et ses obstacles : la voie d'adoption (loi, loi de finances, révision de la Constitution, référendum, accord européen, décret), le risque devant un juge, le type de contestation qu'elle peut déclencher et le nombre de familles politiques qui ont déjà défendu une mesure de ce genre.</p>
+    <p>Le barème de chiffrage est le même pour les cinq. Quand des tiers ont chiffré une mesure, la valeur centrale est la médiane de leurs chiffrages. Quand seule l'équipe de campagne donne un montant, une dépense est prise à ce montant avec un risque de dépassement, et une économie ou une recette reçoit un rendement tiré au sort : de 50 à 100 % si la mesure est détaillée, de 25 à 80 % si seul le principe est annoncé, de 10 à 50 % pour un objectif global sans mesure identifiée. Une baisse d'impôts conditionnée aux économies par une règle publiée suit les économies réalisées.</p>
+    <p>Aucune trajectoire de déficit annoncée n'est créditée. La règle budgétaire est la même pour tous : à partir du budget 2028, le solde se redresse chaque année de 0,28 point par point de déficit au-delà de 3,7 % du PIB, avec des fourchettes tirées par monde (0,14 à 0,42 pour la pente, 2,9 à 4,4 % pour le seuil). Cette fonction de réaction, de la famille proposée par Bohn en 1998, est estimée sur les budgets français de 1991 à 2025. Elle rend la part des ajustements annoncés que la France a tenue depuis 2001, soit 36 à 46 % à trois ans. L'effort se compose à 35 % d'économies et à 65 % de hausses de prélèvements, comme en 2011-2013 et en 2025-2026. La page l'appelle « réaction budgétaire commune ». L'onglet « Programmes » donne pour chaque candidat deux autres lectures : le programme chiffré seul, sans réaction, et la trajectoire annoncée tenue pour acquise.</p>
+
+    <h2>Un codage des obstacles fait en aveugle</h2>
+    <p>Dire qu'une mesure risque la censure ou la rue relève du jugement, et un jugement peut pencher d'un côté. Les 213 mesures ont donc été recodées sans nom de candidat ni de parti, dans un ordre mélangé, par trois codeurs indépendants qui appliquaient la même grille écrite. Chacun donnait le type de contestation parmi seize, la classe de risque juridique parmi quatre, la voie d'adoption minimale et les familles politiques favorables. Les règles de réconciliation (majorité, médiane à défaut) étaient fixées avant la lecture du troisième codage. Deux règles ajoutées après coup sont signalées comme telles dans le rapport d'audit.</p>
+    <p>L'accord entre codeurs, mesuré par l'alpha de Krippendorff, vaut 0,92 pour le type de contestation, 0,88 pour le risque juridique, 0,86 pour la voie minimale et 0,60 pour le nombre de familles politiques. Ce dernier accord est faible : le modèle n'en garde que la médiane, et une variante sans cet effet est testée. Le codage de la première version s'écartait du codage en aveugle (alpha de 0,57 pour la contestation, 0,56 pour le risque juridique). Il ne retenait que 2 mesures contestables chez Mélenchon et 3 chez Glucksmann, pour 20 et 15 après recodage, et sous-notait le risque juridique des programmes de Le Pen et de Lisnard.</p>
+    <p>Les trois codeurs sont des exécutions séparées d'un modèle de langage. Aucun juriste ni politiste n'a relu la grille : l'accord établit qu'elle s'applique de façon reproductible et ne dit rien de sa justesse. Les deux premiers codeurs ont lu deux descriptions qui trahissaient le genre du candidat ; le défaut a été corrigé avant le troisième codage.</p>
+
+    <h2>La politique</h2>
+    <p>L'Assemblée élue en 2024 siège jusqu'en 2029 : le président élu doit dissoudre pour chercher une majorité. Le modèle tire le résultat des législatives (majorité absolue, relative ou cohabitation) avec des probabilités propres à chaque candidat, construites à partir des législatives qui ont suivi une présidentielle et de modèles de projection en sièges ; l'onglet « Programmes » les affiche. Tous les autres paramètres politiques sont communs aux cinq : chance de faire voter un texte sans majorité absolue, censure, dissolution, popularité de départ. Les différences entre candidats passent par leurs mesures.</p>
+    <p>Les taux d'application visés viennent des études sur les promesses tenues (Thomson et ses coauteurs, 2017, douze pays) : environ 65 % d'un programme avec une majorité absolue, 50 % avec une majorité relative, 28 % en cohabitation. La simulation donne <span id="m-kept-abs" class="num"></span>, <span id="m-kept-rel" class="num"></span> et <span id="m-kept-cohab" class="num"></span> % en moyenne des cinq.</p>
+    <p>La contestation suit un barème en seize types, relevé sur 69 épisodes de 1981 à 2026 : pour chaque type, la fréquence d'une contestation organisée et la part de retraits. Un relèvement de l'âge de la retraite est contesté sept fois sur dix, un impôt sur les hauts patrimoines trois fois sur dix. Le barème sépare le mouvement de rue ou de grève de la fronde d'une profession, d'un secteur ou du patronat, qui pèse moins sur l'activité et adoucit plus souvent le texte. Il ne regarde ni le candidat ni le sens de la mesure : augmenter ou réduire le financement de l'école privée relève du même type.</p>
+    <p>La réélection de 2032 est un résultat du modèle, fonction de la popularité de fin de mandat et ajustée sur les six présidents sortants de 1981 à 2022. Elle va de <span id="m-reel-min" class="num"></span> à <span id="m-reel-max" class="num"></span> selon le candidat. La simulation joue le second mandat dans tous les mondes, puisque l'exercice porte sur deux mandats. Chaque classement est donc donné en 2032 et en 2037, et les barèmes thématiques sont recalculés en pesant chaque monde par la probabilité de réélection.</p>
+
+    <h2>Les marchés et l'Europe</h2>
+    <p>L'écart de taux avec l'Allemagne dépend de la dette, du déficit et de l'incertitude politique, avec deux régimes calés sur les pays de la zone euro depuis 1999 : environ 1 point de base par point de dette en temps calme, 6 en période de tension. Au-delà d'un seuil, la BCE peut intervenir si la France respecte le droit européen. Sinon une crise obligataire peut imposer un tournant de la rigueur de trois ans, sur le modèle de 1983.</p>
+
+    <h2>Ce que la page garantit</h2>
+    <p>La dépense publique, les prélèvements, l'immigration, l'effort de défense, les inégalités ou la relation avec tel pays ne sont ni bons ni mauvais en soi. La page ne colore aucun indicateur en bien ou en mal. Tant qu'aucun barème n'est posé, elle ne classe, ne trie et ne met en avant aucun candidat. Les classements qu'elle calcule elle-même, chacun sous un barème écrit, restent repliés jusqu'à ce que le lecteur les ouvre.</p>
+    <ul>
+      <li>L'ordre des candidats est tiré au sort à chaque visite et sert dans toutes les listes, tous les tableaux et tous les graphiques. L'avantage du premier nom d'une liste est mesuré sur les bulletins de vote (Miller et Krosnick, 1998 ; Ho et Imai, 2008).</li>
+      <li>Aucun candidat n'est présélectionné : celui qui s'affiche à l'ouverture est le premier du tirage.</li>
+      <li>Les fiches de l'accueil ne portent qu'un nom, un parti et un bouton. Les sondages n'ont servi qu'à retenir les cinq candidats ; leur fourchette et le résumé du programme ne figurent que dans l'onglet Programmes.</li>
+      <li>Les couleurs suivent le rang du tirage : aucune n'appartient à un candidat ou à un parti. La palette évite le vert et le rouge, qui se lisent comme un jugement sur un graphique.</li>
+      <li>Un candidat se compare aux quatre autres dans le même monde, ou à la moyenne des cinq.</li>
+      <li>Un tableau sans barème ne signale aucune valeur comme la meilleure.</li>
+      <li>Les indices qui dépendent de choix de position (entente européenne, démocratie libérale) n'ont pas de sens imposé, et chaque sens est nommé dans les termes de ceux qui le défendent. Les deux indices composites du modèle, l'influence et l'attractivité, ne servent pas de critère : leurs poids internes seraient une pondération cachée.</li>
+      <li>Il n'existe pas de barème « tous critères ». Des poids égaux sur des thèmes qui comptent deux, trois ou cinq indicateurs pèsent chaque thème par son nombre d'indicateurs, pondération que personne n'a choisie.</li>
+      <li>Le moteur ne lit ni le nom ni le parti. Renommer un programme, en échanger deux ou changer l'ordre de calcul donne les mêmes trajectoires, monde par monde ; onze tests le vérifient.</li>
+    </ul>
+    <p>Les règles d'affichage se contrôlent depuis la page, qui relit alors ses propres listes, tableaux et fiches. <button class="btn" id="run-autotest" style="padding:4px 10px;margin-left:6px">Lancer le contrôle</button></p>
+    <div id="autotest-out" class="muted" style="font-size:14px"></div>
+
+    <h2>Comment les classements sont établis</h2>
+    <p>Un classement n'existe que sous un barème : une liste de critères, chacun avec un sens et un poids. Sur 24 critères, 13 ont un sens que les cinq programmes revendiquent ou qu'aucun ne conteste (moins de chômage, moins de pauvreté, moins d'émissions, une dette plus basse) et 11 dépendent des convictions (dépense publique, immigration, âge de départ, inégalités de revenus). Les premiers ne sont proposés que dans leur sens consensuel. Les seconds le sont dans chaque sens qu'au moins un programme se donne pour objectif, mesure à l'appui : deux sens ne remplissent pas cette condition, des inégalités plus fortes et un effort de défense plus faible. Cela donne 33 barèmes à un seul critère. Dans son propre barème, le lecteur reste libre de tous les sens.</p>
+    <p>Le partage entre les deux groupes est un choix du projet. Il suit la distinction de Stokes (1963) entre les buts que tous les partis affichent et ceux sur lesquels ils s'opposent. Les cinq programmes annoncent une dette stabilisée, un déficit réduit ou des économies affectées à la dette ; l'égalité des revenus comme objectif divise l'éventail politique. Qui en juge autrement peut poser son propre barème.</p>
+    <p>La page calcule trois familles de classements, par des règles écrites avant de lire les résultats. La première prend chaque critère seul. La deuxième forme un barème par thème avec tous les critères consensuels du groupe, à poids égal. La troisième cherche pour chaque candidat le barème qui lui donne la plus grande avance moyenne sur son meilleur rival. C'est un calcul d'optimisation linéaire, résolu de façon exacte, d'abord sur les seuls critères consensuels, puis sur tous les sens admis. Quand aucun barème ne place un candidat en tête, la solution le montre et la fiche l'écrit. Quand un tel barème existe, chacun peut le charger et le vérifier.</p>
+    <p>Les valeurs sont ramenées en écarts-types autour de la moyenne des cinq candidats, selon le manuel de l'OCDE et du Centre commun de recherche sur les indicateurs composites (2008). Une seconde normalisation, faite monde par monde, sert de contrôle : le tableau signale les cas où elle change le premier. Une avance est dite établie quand elle dépasse trois erreurs types, mesurées sur les écarts monde par monde. En dessous, la page écrit « avance non établie » et n'encadre aucune case.</p>
+    <p>La page ne publie pas de probabilité d'être premier tous barèmes confondus. Un tel chiffre suppose une loi de probabilité sur les barèmes, donc une pondération cachée : avec des poids tirés au hasard, un thème qui compte plus de critères pèse plus lourd.</p>
+
+    <h2>Trois audits</h2>
+    <p>Cette version sort de trois audits successifs, dont les rapports sont dans le dépôt du projet (dossier docs/audits). Le premier a porté sur le moteur : tendanciel retiré des comparaisons, réaction budgétaire commune à la place des objectifs crédités, dix corrections d'élasticités après relecture des sources, séries de départ rectifiées (démographie, santé, défense, émissions). Le deuxième a porté sur les sources : trois indicateurs ajoutés (solde des retraites, âge moyen de départ, artificialisation des sols), barème de contestation refait sur 69 épisodes, codage en aveugle des 213 mesures. Le troisième a porté sur la neutralité de la page et sur les classements décrits plus haut. Il s'est terminé par une lecture à froid de la page, faite sur captures d'écran par un lecteur qui ne connaissait pas le projet. Elle a conduit à replier les classements calculés, à retirer le barème « tous critères » et les sondages des fiches d'accueil, à détacher les couleurs des candidats et à renommer les sens des critères de position.</p>
+
+    <h2>Limites</h2>
+    <ul>
+      <li>Les programmes sont incomplets fin décembre 2026. Plusieurs candidats n'ont publié ni chiffrage ni trajectoire, et certaines mesures sont chiffrées par le modèle faute de source.</li>
+      <li>Le programme vaut pour le premier mandat et reste en place pendant le second. Aucune mesure n'est inventée pour 2032 à 2037, et le second mandat est joué même quand le modèle juge la réélection peu probable.</li>
+      <li>Les effets des mesures viennent d'études qui isolent une mesure à la fois. Un programme en cumule des dizaines, et rien ne garantit que leurs effets s'additionnent.</li>
+      <li>Une partie des paramètres vient de résumés d'études qui n'ont pas pu être relus à la source ; le rapport du deuxième audit en donne la liste.</li>
+      <li>Le codage des obstacles est reproductible, sans validation par des experts. Le barème de contestation repose sur 69 épisodes, et trois de ses seize lignes sur deux cas au plus.</li>
+      <li>Depuis 1981, les mouvements de rue ont surtout visé des réformes des retraites, du travail, de l'école et de l'assurance chômage, quand les impôts sur le capital ont rencontré des frondes. Le barème reprend cette asymétrie : un programme riche en mesures du premier genre subit plus de mouvements de rue simulés. Une variante où la fronde coûte autant que la rue figure dans le premier audit.</li>
+      <li>Seules les mesures des programmes peuvent être contestées. La simulation compte donc moins de mouvements par an que l'histoire récente, où beaucoup de conflits sont nés de décisions prises en cours de mandat.</li>
+      <li>Les probabilités de majorité aux législatives sont des estimations raisonnées, sans série statistique pour les valider.</li>
+      <li>Le modèle est annuel et national. Il ignore les territoires, les secteurs et les ménages pris un par un.</li>
+      <li>Dix ans dépassent l'horizon de toute prévision économique. Les éventails décrivent ce que les hypothèses impliquent et s'élargissent vite.</li>
+      <li>Quatre angles restent hors du modèle faute d'élasticité sourcée : le taux d'emploi, la natalité, le solde courant et le poids du logement dans le budget des ménages.</li>
+    </ul>
+
+    <h2>Données</h2>
+    <p>Le calage s'appuie sur des séries publiques téléchargées en décembre 2026 : Banque mondiale, FMI, Eurostat, base Jordà, Schularick et Taylor, sondages agrégés par MieuxVoter. L'ensemble compte 50,7 millions de valeurs, dont le calage n'utilise qu'une petite partie (croissance, inflation, chômage, dette, taux d'intérêt par pays et par an). Les sources de chaque programme sont listées dans l'onglet « Programmes ». Le contour de la carte vient du projet france-geojson.</p>
+  </div>
+</section>
+
+<p class="foot">Simulation indépendante, sans lien avec un parti ni un candidat. Sondages et programmes arrêtés au 29 décembre 2026. Un résultat de simulation n'est ni un sondage ni une prévision, et aucun chiffre de cette page n'est un conseil de vote. <span class="order-note"></span></p>
+<p class="foot">Les recherches, le code et le codage des mesures ont été produits avec un assistant d'intelligence artificielle, puis contrôlés par les tests décrits dans l'onglet Méthode. Le code, les sources et les rapports d'audit sont publics : <a href="https://github.com/BetterCodeSo/deux-mandats" rel="noopener noreferrer">github.com/BetterCodeSo/deux-mandats</a>. Une erreur se signale par un ticket sur ce dépôt. La page ne dépose aucun cookie et n'appelle aucun serveur tiers.</p>
+</main>
+
+<script type="module" src="app/main.js"></script>
+</body>
+</html>

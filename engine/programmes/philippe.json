@@ -1,0 +1,1196 @@
+{
+ "id": "philippe",
+ "name": "Édouard Philippe",
+ "party": "Horizons",
+ "initials": "EP",
+ "summary": "Ancien Premier ministre et maire du Havre, Édouard Philippe défend un programme de centre droit : baisse de la dépense publique, retraite à 65 ans, baisse des impôts de production et immigration légale divisée par deux. Le premier volume de son programme, « Croire en nous », a été présenté le 18 novembre 2026 ; le second (culture, sport, santé, institutions) est attendu début 2027.",
+ "intl": "Il défend l'intégration européenne, la place de la France dans l'OTAN, le soutien à l'Ukraine, la protection du marché européen face à la Chine et la dénonciation de l'accord franco-algérien de 1968.",
+ "fiscal": {
+  "announced": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   2.5,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "note": "Déficit sous 2,5 % du PIB à la fin du quinquennat (2032), selon le programme présenté le 18 novembre 2026. Le candidat annonce près de 150 Md€ d'effort et ne publie pas de trajectoire annuelle."
+ },
+ "measures": [
+  {
+   "id": "retraite-65",
+   "title": "Âge légal porté à 65 ans, 45 annuités de cotisation",
+   "desc": "L'âge légal passe progressivement de 64 à 65 ans en moins de dix ans, et la durée de cotisation à 45 annuités. Un Français sur trois pourrait encore partir entre 60 et 64 ans. Le candidat annonce 30 Md€ d'économies par an à terme.",
+   "domain": "retraites",
+   "prio": 1,
+   "cert": 1,
+   "flag": true,
+   "veh": "loi",
+   "cline": 1,
+   "fam": 2,
+   "start": 2028,
+   "ramp": 6,
+   "lines": [
+    [
+     "tr_mid",
+     [
+      -30,
+      -8.3,
+      -8
+     ]
+    ]
+   ],
+   "lev": {
+    "ret_age": 1
+   },
+   "src": [
+    "ret-65",
+    "ret-45"
+   ]
+  },
+  {
+   "id": "capitalisation",
+   "title": "Capitalisation collective obligatoire, PER à 500 €",
+   "desc": "Un étage de capitalisation collective est généralisé à tous les salariés, alimenté au départ par des excédents de l'Agirc-Arrco. Le taux de cotisation n'est pas donné. L'État verse 500 € sur un plan d'épargne retraite au premier contrat de travail.",
+   "domain": "retraites",
+   "prio": 1,
+   "cert": 1,
+   "veh": "loi",
+   "cline": 16,
+   "fam": 2,
+   "start": 2028,
+   "ramp": 3,
+   "lines": [
+    [
+     "tr_mid",
+     [
+      0.4,
+      0.4,
+      0.4
+     ]
+    ],
+    [
+     "cot_sal",
+     [
+      0.1,
+      0.1,
+      0.1
+     ]
+    ]
+   ],
+   "lev": {
+    "capitalisation": 0.25
+   },
+   "src": [
+    "ret-capi",
+    "ret-per"
+   ]
+  },
+  {
+   "id": "duree-travail",
+   "title": "Durée du travail fixée par accord d'entreprise",
+   "desc": "Les entreprises peuvent sortir des 35 heures par accord. Les heures au-delà sont exonérées d'impôt sur le revenu et de cotisations salariales, et de cotisations patronales après 37 h. Une part non chiffrée des économies sociales serait rendue en salaire net.",
+   "domain": "travail",
+   "prio": 1,
+   "cert": 1,
+   "veh": "loi",
+   "cline": 6,
+   "fam": 2,
+   "start": 2028,
+   "ramp": 3,
+   "lines": [
+    [
+     "cot_sal",
+     [
+      4,
+      4,
+      4
+     ]
+    ],
+    [
+     "cot",
+     [
+      3,
+      3,
+      3
+     ]
+    ]
+   ],
+   "lev": {
+    "work_time": 1,
+    "labor_flex": 0.2
+   },
+   "src": [
+    "tr-35h",
+    "tr-heures",
+    "tr-37h",
+    "tr-net"
+   ]
+  },
+  {
+   "id": "chomage-12-mois",
+   "title": "Indemnisation chômage limitée à 12 mois avant 50 ans",
+   "desc": "La durée maximale d'indemnisation passe de 18 à 12 mois pour les moins de 50 ans.",
+   "domain": "travail",
+   "prio": 1,
+   "cert": 1,
+   "veh": "loi",
+   "cline": 15,
+   "fam": 2,
+   "start": 2028,
+   "ramp": 2,
+   "lines": [
+    [
+     "tr_mid",
+     [
+      -4.5,
+      -4.1,
+      -4
+     ]
+    ]
+   ],
+   "lev": {
+    "ui_tighten": 0.5
+   },
+   "src": [
+    "tr-chomage"
+   ]
+  },
+  {
+   "id": "pacte-fiscal",
+   "title": "50 Md€ d'impôts de production et 50 Md€ d'aides en moins",
+   "desc": "Les impôts de production baissent de 50 Md€ dès la première loi de finances. Le candidat finance la baisse par la suppression de 50 Md€ d'aides aux entreprises, dont la liste n'est pas publiée. Le crédit d'impôt recherche est préservé.",
+   "domain": "fiscalite",
+   "prio": 1,
+   "cert": 1,
+   "flag": true,
+   "veh": "plf",
+   "cline": 16,
+   "fam": 3,
+   "start": 2028,
+   "ramp": 1,
+   "lines": [
+    [
+     "tax_biz",
+     [
+      50,
+      50,
+      50
+     ]
+    ],
+    [
+     "sub_biz",
+     [
+      -50,
+      -12.5,
+      -12.5
+     ]
+    ]
+   ],
+   "src": [
+    "fi-prod",
+    "fi-aides"
+   ]
+  },
+  {
+   "id": "naissance-impot",
+   "title": "Impôt sur le revenu allégé trois ans après une naissance",
+   "desc": "Les foyers qui paient moins de 3 000 € d'impôt sur le revenu en sont exonérés pendant trois ans après une naissance. Les autres reçoivent une réduction de 3 000 € par an. Le candidat chiffre la mesure à 3 Md€ par an.",
+   "domain": "fiscalite",
+   "prio": 1,
+   "cert": 1,
+   "veh": "plf",
+   "fam": 2,
+   "start": 2028,
+   "ramp": 3,
+   "lines": [
+    [
+     "tax_hh",
+     [
+      1.7,
+      2.85,
+      4
+     ]
+    ]
+   ],
+   "src": [
+    "fi-ir"
+   ]
+  },
+  {
+   "id": "donations",
+   "title": "Plafonds de donation doublés pendant trois ans",
+   "desc": "Les plafonds de donation du vivant aux enfants et aux petits-enfants doublent pendant les trois premières années du mandat.",
+   "domain": "fiscalite",
+   "prio": 2,
+   "cert": 1,
+   "veh": "plf",
+   "fam": 3,
+   "start": 2028,
+   "ramp": 1,
+   "end": 2030,
+   "lines": [
+    [
+     "tax_top",
+     [
+      1,
+      1,
+      1
+     ]
+    ]
+   ],
+   "src": [
+    "fi-donations"
+   ]
+  },
+  {
+   "id": "allocation-unique",
+   "title": "Allocation familiale unique et plan pour la garde d'enfants",
+   "desc": "Une allocation dégressive avec le revenu, jusqu'à 350 € par mois et par enfant dès le premier, remplace une dizaine de prestations. Le candidat l'annonce à coût constant. Un plan pour la garde d'enfants s'y ajoute, sans nombre de places.",
+   "domain": "social",
+   "prio": 1,
+   "cert": 1,
+   "veh": "loi",
+   "fam": 3,
+   "start": 2028,
+   "ramp": 2,
+   "lines": [
+    [
+     "tr_mid",
+     [
+      0,
+      6,
+      6
+     ]
+    ],
+    [
+     "tr_mid",
+     [
+      0.8,
+      0.8,
+      0.8
+     ]
+    ]
+   ],
+   "lev": {
+    "family": 6.8
+   },
+   "src": [
+    "fam-alloc",
+    "fam-garde"
+   ]
+  },
+  {
+   "id": "regle-or",
+   "title": "Règle d'or budgétaire soumise à référendum",
+   "desc": "Une règle inscrite dans la Constitution impose une trajectoire de rétablissement des comptes publics. Le candidat veut la faire adopter par référendum dès le début du mandat. Son texte n'est pas publié.",
+   "domain": "institutions",
+   "prio": 1,
+   "cert": 1,
+   "flag": true,
+   "veh": "constit",
+   "fam": 2,
+   "pSenat": 0.75,
+   "start": 2027,
+   "ramp": 1,
+   "lev": {
+    "fiscal_rule": 1
+   },
+   "src": [
+    "dp-regle"
+   ]
+  },
+  {
+   "id": "postes-publics",
+   "title": "250 000 postes publics en moins",
+   "desc": "Un départ à la retraite sur trois n'est pas remplacé dans les fonctions de bureau, avec l'appui de l'intelligence artificielle et sans licenciement.",
+   "domain": "services-publics",
+   "prio": 1,
+   "cert": 1,
+   "flag": true,
+   "veh": "plf",
+   "cline": 5,
+   "fam": 2,
+   "start": 2028,
+   "ramp": 5,
+   "lines": [
+    [
+     "g_cons",
+     [
+      -16,
+      -11,
+      -7
+     ]
+    ]
+   ],
+   "lev": {
+    "public_jobs": -250
+   },
+   "src": [
+    "dp-postes"
+   ]
+  },
+  {
+   "id": "statut-fonction-publique",
+   "title": "Statut de fonctionnaire réservé au régalien et à l'enseignement",
+   "desc": "Les nouveaux agents de l'État hors fonctions régaliennes et enseignement sont recrutés sous contrat de droit privé. Les collectivités peuvent choisir ce régime.",
+   "domain": "services-publics",
+   "prio": 2,
+   "cert": 1,
+   "flag": true,
+   "veh": "loi",
+   "cline": 5,
+   "fam": 2,
+   "pLegal": 0.85,
+   "legal": "cc",
+   "start": 2028,
+   "ramp": 5,
+   "src": [
+    "dp-statut"
+   ]
+  },
+  {
+   "id": "agences",
+   "title": "Une trentaine d'agences fusionnées, supprimées ou privatisées",
+   "desc": "Une trentaine d'agences et d'opérateurs de l'État sont fusionnés, supprimés ou privatisés. Le programme cite la privatisation de France Travail et la suppression du CESE. Aucune économie n'est chiffrée.",
+   "domain": "services-publics",
+   "prio": 2,
+   "cert": 1,
+   "veh": "loi",
+   "cline": 15,
+   "fam": 2,
+   "pLegal": 0.85,
+   "legal": "cc",
+   "start": 2028,
+   "ramp": 3,
+   "lev": {
+    "dereg": 0.1
+   },
+   "src": [
+    "dp-agences"
+   ]
+  },
+  {
+   "id": "effort-150-reste",
+   "title": "Reste de l'effort de 150 Md€, sans nouvel impôt",
+   "desc": "Le candidat vise un déficit sous 2,5 % du PIB en 2032 par près de 150 Md€ d'effort, sans nouvel impôt. Cette mesure porte la part des économies qu'aucun chiffrage ne détaille : baisse du RSA, autres dépenses sociales, État et collectivités.",
+   "domain": "economie",
+   "prio": 1,
+   "cert": 1,
+   "flag": true,
+   "veh": "plf",
+   "cline": 15,
+   "fam": 2,
+   "start": 2028,
+   "ramp": 5,
+   "lines": [
+    [
+     "tr_mid",
+     [
+      -34.28,
+      -34.28,
+      -34.28
+     ],
+     [
+      0.1,
+      0.5
+     ]
+    ],
+    [
+     "g_cons",
+     [
+      -26.5,
+      -26.5,
+      -26.5
+     ],
+     [
+      0.1,
+      0.5
+     ]
+    ]
+   ],
+   "src": [
+    "dp-deficit",
+    "fi-zero",
+    "tr-rsa"
+   ]
+  },
+  {
+   "id": "logements-normes",
+   "title": "4 millions de logements en dix ans, moratoire sur les normes",
+   "desc": "L'objectif est de 400 000 logements par an, contre 274 000 mises en chantier en 2025. Un moratoire de cinq ans suspend les paliers de la RE2020 et l'interdiction de louer les passoires thermiques.",
+   "domain": "logement",
+   "prio": 1,
+   "cert": 1,
+   "veh": "loi",
+   "cline": 13,
+   "fam": 3,
+   "pLegal": 0.85,
+   "legal": "cc",
+   "start": 2028,
+   "ramp": 3,
+   "lev": {
+    "housing_dereg": 0.5
+   },
+   "src": [
+    "lo-4m",
+    "lo-normes"
+   ]
+  },
+  {
+   "id": "logement-fiscalite",
+   "title": "Premier achat, fiscalité locative, loyers HLM",
+   "desc": "Les moins de 35 ans ne paient plus de droits de mutation sur leur premier achat et un prêt à taux zéro est accordé à chaque naissance. Les loyers de longue durée passent au prélèvement forfaitaire unique. La réduction de loyer de solidarité est supprimée.",
+   "domain": "logement",
+   "prio": 2,
+   "cert": 1,
+   "veh": "plf",
+   "fam": 3,
+   "start": 2028,
+   "ramp": 2,
+   "lines": [
+    [
+     "tax_hh",
+     [
+      2,
+      2,
+      2
+     ]
+    ],
+    [
+     "tr_low",
+     [
+      0.9,
+      1.1,
+      1.3
+     ]
+    ]
+   ],
+   "lev": {
+    "housing_support": 1.6
+   },
+   "src": [
+    "lo-notaire",
+    "lo-locatif",
+    "lo-hlm"
+   ]
+  },
+  {
+   "id": "enseignants",
+   "title": "Rémunération des enseignants : +20 % en moyenne",
+   "desc": "La hausse s'étale sur le quinquennat, soit près de 7 000 € par an de plus en fin de mandat. Le candidat la présente comme financée par la baisse du nombre d'élèves.",
+   "domain": "education",
+   "prio": 1,
+   "cert": 1,
+   "veh": "plf",
+   "fam": 3,
+   "start": 2028,
+   "ramp": 5,
+   "lines": [
+    [
+     "g_cons",
+     [
+      7.1,
+      9.3,
+      12
+     ]
+    ]
+   ],
+   "lev": {
+    "edu_invest": 9.3
+   },
+   "src": [
+    "ed-prof"
+   ]
+  },
+  {
+   "id": "ecole-autonomie",
+   "title": "Autonomie des établissements, classes réduites, tutorat",
+   "desc": "Les établissements volontaires reçoivent un statut d'autonomie, y compris pour l'organisation des classes. Les effectifs baissent en maternelle et en primaire et un tutorat est généralisé. La carte scolaire est maintenue.",
+   "domain": "education",
+   "prio": 2,
+   "cert": 1,
+   "veh": "loi",
+   "cline": 15,
+   "fam": 2,
+   "start": 2027,
+   "ramp": 3,
+   "lines": [
+    [
+     "g_cons",
+     [
+      0.9,
+      0.9,
+      0.9
+     ]
+    ]
+   ],
+   "lev": {
+    "edu_reform": 0.3,
+    "edu_invest": 0.9
+   },
+   "src": [
+    "ed-auto",
+    "ed-classes"
+   ]
+  },
+  {
+   "id": "ingenieurs",
+   "title": "100 000 ingénieurs formés par an, université plus sélective",
+   "desc": "Le nombre d'ingénieurs formés chaque année passe d'environ 40 000 à 100 000. L'accès à l'université devient plus sélectif.",
+   "domain": "education",
+   "prio": 2,
+   "cert": 1,
+   "veh": "loi",
+   "cline": 15,
+   "fam": 2,
+   "start": 2028,
+   "ramp": 5,
+   "lines": [
+    [
+     "g_cons",
+     [
+      2,
+      2,
+      2
+     ]
+    ]
+   ],
+   "lev": {
+    "edu_invest": 2
+   },
+   "src": [
+    "ed-ing"
+   ]
+  },
+  {
+   "id": "assurance-maladie",
+   "title": "Assurance maladie à l'équilibre, trois jours de carence",
+   "desc": "Des recettes des branches retraite et chômage sont réorientées vers la maladie, dont les dépenses progressent ensuite au rythme du PIB. Trois jours de carence s'appliquent aux arrêts maladie, dans le privé comme dans le public.",
+   "domain": "sante",
+   "prio": 1,
+   "cert": 1,
+   "veh": "plf",
+   "cline": 16,
+   "fam": 2,
+   "start": 2028,
+   "ramp": 5,
+   "lines": [
+    [
+     "tr_mid",
+     [
+      -5,
+      -5,
+      -5
+     ]
+    ],
+    [
+     "tr_mid",
+     [
+      -0.6,
+      -0.6,
+      -0.6
+     ]
+    ]
+   ],
+   "lev": {
+    "health_invest": -5
+   },
+   "src": [
+    "sa-equilibre",
+    "tr-carence"
+   ]
+  },
+  {
+   "id": "soins-organisation",
+   "title": "Déserts médicaux, formation des soignants, autonomie des hôpitaux",
+   "desc": "Chaque médecin exerce une semaine par an en zone sous-dotée. 14 000 médecins sont formés par an, avec 20 000 assistants médicaux et 10 000 infirmiers en pratique avancée. Les hôpitaux publics recrutent eux-mêmes, avec une part de rémunération au mérite.",
+   "domain": "sante",
+   "prio": 2,
+   "cert": 1,
+   "veh": "loi",
+   "cline": 7,
+   "fam": 2,
+   "start": 2027,
+   "ramp": 4,
+   "lines": [
+    [
+     "tr_mid",
+     [
+      0.1,
+      0.1,
+      0.1
+     ]
+    ]
+   ],
+   "lev": {
+    "health_org": 0.5
+   },
+   "src": [
+    "sa-deserts",
+    "sa-form",
+    "sa-hop"
+   ]
+  },
+  {
+   "id": "prisons",
+   "title": "30 000 places de prison",
+   "desc": "Ces places sont destinées aux peines courtes. Le programme ne dit pas si elles s'ajoutent au plan de 15 000 places en cours.",
+   "domain": "justice",
+   "prio": 1,
+   "cert": 1,
+   "veh": "plf",
+   "fam": 3,
+   "start": 2028,
+   "ramp": 6,
+   "lines": [
+    [
+     "g_inv",
+     [
+      1.2,
+      1.5,
+      2.3
+     ]
+    ],
+    [
+     "g_cons",
+     [
+      1.2,
+      1.4,
+      2.2
+     ]
+    ]
+   ],
+   "lev": {
+    "prison": 30
+   },
+   "src": [
+    "ju-prison"
+   ]
+  },
+  {
+   "id": "peines-narcotrafic",
+   "title": "Peines planchers et état d'urgence contre le narcotrafic",
+   "desc": "Les peines planchers sont rétablies, des peines courtes sont prononcées dès la première infraction et le juge de l'application des peines est supprimé. Un régime d'exception vise les réseaux de narcotrafic, pour lesquels l'excuse de minorité est écartée.",
+   "domain": "justice",
+   "prio": 2,
+   "cert": 1,
+   "veh": "loi",
+   "cline": 16,
+   "fam": 2,
+   "pLegal": 0.7,
+   "legal": "cc",
+   "start": 2027,
+   "ramp": 2,
+   "pPartial": 0.6,
+   "lines": [
+    [
+     "g_cons",
+     [
+      1.3,
+      1.3,
+      1.3
+     ]
+    ]
+   ],
+   "lev": {
+    "penal_severity": 0.7
+   },
+   "src": [
+    "ju-peines",
+    "se-narco"
+   ]
+  },
+  {
+   "id": "maires-police-municipale",
+   "title": "Pouvoirs accrus des maires et des polices municipales",
+   "desc": "Les maires peuvent sanctionner les incivilités et les policiers municipaux contrôler davantage. Les amendes impayées peuvent être retenues sur les prestations. Le RSA est suspendu pour les délinquants condamnés, sauf avis contraire du maire.",
+   "domain": "securite",
+   "prio": 2,
+   "cert": 1,
+   "veh": "loi",
+   "cline": 15,
+   "fam": 2,
+   "pLegal": 0.6,
+   "legal": "cc",
+   "start": 2028,
+   "ramp": 2,
+   "pPartial": 0.6,
+   "lev": {
+    "proximity": 0.3
+   },
+   "src": [
+    "se-muni"
+   ]
+  },
+  {
+   "id": "parquet-magistrats",
+   "title": "Instructions au parquet, fin du syndicalisme des magistrats",
+   "desc": "Le garde des Sceaux peut donner des instructions individuelles aux procureurs et les magistrats ne peuvent plus se syndiquer. Le code de procédure pénale est refondu et les juges de paix sont rétablis.",
+   "domain": "justice",
+   "prio": 2,
+   "cert": 1,
+   "veh": "organique",
+   "cline": 16,
+   "fam": 2,
+   "pLegal": 0.6,
+   "legal": "cc",
+   "start": 2028,
+   "ramp": 1,
+   "pPartial": 0.6,
+   "lev": {
+    "counterpowers": -0.4
+   },
+   "src": [
+    "ju-parquet"
+   ]
+  },
+  {
+   "id": "immigration-moitie",
+   "title": "Immigration légale divisée par deux",
+   "desc": "L'objectif est de revenir au niveau d'il y a quinze ans, soit nettement moins de 200 000 titres de séjour par an, avec des quotas pour l'immigration de travail.",
+   "domain": "immigration",
+   "prio": 1,
+   "cert": 1,
+   "flag": true,
+   "veh": "loi",
+   "cline": 15,
+   "fam": 2,
+   "pLegal": 0.6,
+   "legal": "cc",
+   "start": 2028,
+   "ramp": 4,
+   "pPartial": 0.6,
+   "lev": {
+    "immig_restrict": 0.8
+   },
+   "src": [
+    "im-moitie"
+   ]
+  },
+  {
+   "id": "regroupement-familial",
+   "title": "Moratoire sur le regroupement familial",
+   "desc": "Le regroupement familial est suspendu pendant tout le quinquennat.",
+   "domain": "immigration",
+   "prio": 1,
+   "cert": 1,
+   "veh": "loi",
+   "cline": 15,
+   "fam": 2,
+   "pLegal": 0.2,
+   "legal": "cc",
+   "start": 2028,
+   "ramp": 1,
+   "lev": {
+    "immig_restrict": 0.1
+   },
+   "src": [
+    "im-famille"
+   ]
+  },
+  {
+   "id": "accord-algerie",
+   "title": "Dénonciation de l'accord franco-algérien de 1968",
+   "desc": "Les ressortissants algériens passent sous le droit commun du séjour.",
+   "domain": "immigration",
+   "prio": 1,
+   "cert": 1,
+   "veh": "diplo",
+   "cline": 15,
+   "fam": 3,
+   "start": 2027,
+   "ramp": 1,
+   "lev": {
+    "immig_restrict": 0.1,
+    "africa_reset": -0.3
+   },
+   "src": [
+    "im-algerie"
+   ]
+  },
+  {
+   "id": "aides-etrangers",
+   "title": "Aides sociales aux étrangers alignées sur la moyenne européenne",
+   "desc": "Les prestations versées aux étrangers sont ramenées à la moyenne de l'Union européenne.",
+   "domain": "immigration",
+   "prio": 2,
+   "cert": 1,
+   "veh": "loi",
+   "cline": 15,
+   "fam": 2,
+   "pLegal": 0.5,
+   "legal": "cc",
+   "start": 2028,
+   "ramp": 2,
+   "lines": [
+    [
+     "tr_low",
+     [
+      -1,
+      -1,
+      -1
+     ]
+    ]
+   ],
+   "lev": {
+    "natpref": 0.2
+   },
+   "src": [
+    "im-aides"
+   ]
+  },
+  {
+   "id": "asile-retours",
+   "title": "Asile restreint, centres de retour hors de France",
+   "desc": "Le Parlement vote chaque année la liste des pays sûrs et l'asile à vie prend fin. Les personnes sans droit au séjour sont éloignées vers des centres à l'étranger. La double peine est rétablie pour les étrangers condamnés.",
+   "domain": "immigration",
+   "prio": 2,
+   "cert": 1,
+   "veh": "loi",
+   "cline": 15,
+   "fam": 2,
+   "pLegal": 0.6,
+   "legal": "ue",
+   "start": 2028,
+   "ramp": 3,
+   "lines": [
+    [
+     "tr_low",
+     [
+      -0.09,
+      -0.02,
+      -0.02
+     ]
+    ]
+   ],
+   "lev": {
+    "asylum_restrict": 0.4,
+    "expel": 0.3
+   },
+   "src": [
+    "im-asile",
+    "im-retour"
+   ]
+  },
+  {
+   "id": "energie",
+   "title": "Quatorze EPR2, renouvelables sans objectif chiffré",
+   "desc": "Le candidat vise quatorze réacteurs EPR2, niveau déjà retenu par le Conseil de politique nucléaire du 8 décembre 2026. Les renouvelables continuent sans objectif chiffré, avec une obligation de stockage pour le solaire.",
+   "domain": "energie",
+   "prio": 2,
+   "cert": 1,
+   "veh": "loi",
+   "fam": 3,
+   "start": 2028,
+   "ramp": 3,
+   "lev": {
+    "renewables": -0.2
+   },
+   "src": [
+    "en-epr",
+    "en-enr"
+   ]
+  },
+  {
+   "id": "climat-adaptation",
+   "title": "Fonds d'adaptation de 2 Md€, fret ferroviaire à 20 %",
+   "desc": "Un fonds unique de 2 Md€ par an réunit le fonds Barnier et le Fonds vert. La part du fret ferroviaire doit passer de moins de 10 % à 20 % en fin de mandat, sans montant annoncé. L'aide au véhicule électrique d'occasion est alignée sur celle du neuf.",
+   "domain": "ecologie",
+   "prio": 2,
+   "cert": 1,
+   "veh": "plf",
+   "fam": 3,
+   "start": 2028,
+   "ramp": 2,
+   "lines": [
+    [
+     "g_inv",
+     [
+      0.8,
+      0.9,
+      1
+     ]
+    ],
+    [
+     "tr_mid",
+     [
+      0.3,
+      0.3,
+      0.3
+     ]
+    ]
+   ],
+   "lev": {
+    "transport_green": 0.3
+   },
+   "src": [
+    "cl-adapt",
+    "cl-fret",
+    "cl-carbone"
+   ]
+  },
+  {
+   "id": "normes-simplification",
+   "title": "Loi annuelle de suppression de normes, fin des surtranspositions",
+   "desc": "La déclaration remplace l'autorisation pour de nombreuses procédures et les délais sont divisés par deux. La CNDP est supprimée et l'industrie sort du zéro artificialisation nette. En agriculture, le stockage de l'eau est développé.",
+   "domain": "economie",
+   "prio": 2,
+   "cert": 1,
+   "veh": "loi",
+   "cline": 13,
+   "fam": 3,
+   "pLegal": 0.85,
+   "legal": "cc",
+   "start": 2028,
+   "ramp": 4,
+   "lines": [
+    [
+     "g_inv",
+     [
+      0.3,
+      0.3,
+      0.3
+     ]
+    ]
+   ],
+   "lev": {
+    "dereg": 0.4,
+    "green_rollback": 0.2,
+    "agri_green": -0.2,
+    "zan": 0.15
+   },
+   "src": [
+    "in-normes",
+    "ag-eau"
+   ]
+  },
+  {
+   "id": "defense-lpm",
+   "title": "Nouvelle loi de programmation militaire, réserve à 250 000",
+   "desc": "La loi finance plus de soldats, de munitions, de drones et de navires, sans part du PIB annoncée. La réserve passe de 45 000 à 250 000 personnes et une réserve civile de pompiers volontaires est créée.",
+   "domain": "defense",
+   "prio": 1,
+   "cert": 1,
+   "veh": "loi",
+   "fam": 4,
+   "start": 2028,
+   "ramp": 4,
+   "lines": [
+    [
+     "g_cons",
+     [
+      2,
+      2,
+      2
+     ]
+    ]
+   ],
+   "lev": {
+    "defense_target": 0.15
+   },
+   "src": [
+    "de-lpm",
+    "de-reserve"
+   ]
+  },
+  {
+   "id": "service-national",
+   "title": "Service national universel obligatoire",
+   "desc": "Le service concerne 600 000 jeunes par an, avec une option militaire et des options civiles. Son coût n'est pas donné.",
+   "domain": "defense",
+   "prio": 1,
+   "cert": 1,
+   "veh": "loi",
+   "cline": 16,
+   "fam": 3,
+   "pLegal": 0.85,
+   "legal": "cc",
+   "start": 2028,
+   "ramp": 4,
+   "est": true,
+   "lines": [
+    [
+     "g_cons",
+     [
+      2,
+      3.5,
+      5
+     ]
+    ]
+   ],
+   "src": [
+    "de-snu"
+   ]
+  },
+  {
+   "id": "europe-marche",
+   "title": "Marché unique, union des marchés de capitaux, armement européen",
+   "desc": "Le candidat veut achever le marché unique et l'union des marchés de capitaux, consacrer au moins 1 % du PIB de l'Union à des armements fabriqués en Europe et réserver une part des achats technologiques aux entreprises européennes.",
+   "domain": "europe",
+   "prio": 2,
+   "cert": 1,
+   "veh": "diplo",
+   "fam": 3,
+   "start": 2027,
+   "ramp": 2,
+   "lev": {
+    "eu_stance": 0.5
+   },
+   "src": [
+    "eu-marche",
+    "eu-armes",
+    "nu-ia"
+   ]
+  },
+  {
+   "id": "chine-protection",
+   "title": "Protection du marché européen face à la Chine",
+   "desc": "Transferts de technologie, quotas de production et coentreprises sont exigés dans les secteurs stratégiques. Le prix du carbone aux frontières de l'Union est renforcé.",
+   "domain": "europe",
+   "prio": 2,
+   "cert": 1,
+   "veh": "ue",
+   "fam": 5,
+   "pUE": 0.4,
+   "start": 2028,
+   "ramp": 3,
+   "lev": {
+    "china_firm": 0.5
+   },
+   "src": [
+    "co-chine",
+    "cl-carbone"
+   ]
+  },
+  {
+   "id": "ukraine",
+   "title": "Soutien à l'Ukraine et à son entrée dans l'OTAN",
+   "desc": "La France prend sa part du soutien financier et opérationnel à l'Ukraine, sans montant annoncé. Le candidat soutient son entrée dans l'OTAN et son arrimage à l'Union européenne.",
+   "domain": "international",
+   "prio": 1,
+   "cert": 1,
+   "veh": "diplo",
+   "fam": 3,
+   "start": 2027,
+   "ramp": 1,
+   "lev": {
+    "ukraine": 0.2
+   },
+   "src": [
+    "di-ukraine"
+   ]
+  },
+  {
+   "id": "ordonnances",
+   "title": "Réformes par ordonnances, habilitation possible par référendum",
+   "desc": "Après la dissolution et des législatives en juin 2027, la justice, l'école et la santé sont réformées par ordonnances dès l'été. L'habilitation pourrait être demandée par référendum plutôt qu'au Parlement. Des votations annuelles sont aussi évoquées.",
+   "domain": "institutions",
+   "prio": 1,
+   "cert": 0.6,
+   "flag": true,
+   "veh": "ref11",
+   "fam": 2,
+   "start": 2027,
+   "ramp": 1,
+   "lev": {
+    "direct_democracy": 0.3
+   },
+   "src": [
+    "is-dissol",
+    "is-ordo"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "Programme « Croire en nous », volume 1, site du candidat",
+   "url": "https://www.edouardphilippe.fr/programme"
+  },
+  {
+   "label": "Programme, page Comptes publics",
+   "url": "https://www.edouardphilippe.fr/programme/comptes-publics"
+  },
+  {
+   "label": "Programme, page Entreprises",
+   "url": "https://www.edouardphilippe.fr/programme/entreprises"
+  },
+  {
+   "label": "Programme, page Retraites",
+   "url": "https://www.edouardphilippe.fr/programme/retraites"
+  },
+  {
+   "label": "Assises de l'Afer, chiffrage de la réforme des retraites",
+   "url": "https://www.edouardphilippe.fr/actualites/assises-de-l-afer-sauver-nos-retraites"
+  },
+  {
+   "label": "Trois annonces à L'Heure de vérité, 8 octobre 2026",
+   "url": "https://www.edouardphilippe.fr/actualites/trois-principales-annonces-dedouard-philippe-a-lheure-de-verite"
+  },
+  {
+   "label": "Déchiffrer 2027, bilan chiffré du programme",
+   "url": "https://dechiffrer2027.fr/chiffrage/philippe"
+  },
+  {
+   "label": "monpresident2027.fr, estimations d'un modèle amateur (source faible)",
+   "url": "https://monpresident2027.fr/programme-edouard-philippe-2027.html"
+  },
+  {
+   "label": "Institut Montaigne, retraite à 65 ans, chiffrage de 2022",
+   "url": "https://www.institutmontaigne.org/presidentielle-2022/emmanuel-macron/repousser-lage-de-depart-a-la-retraite-a-65-ans/"
+  },
+  {
+   "label": "iFRAP, comparateur des programmes",
+   "url": "https://www.ifrap.org/comparateurs/presidentielle-2027"
+  },
+  {
+   "label": "Echos Plus, principales mesures du programme, 18 novembre 2026",
+   "url": "https://echosplus.com/2026/11/18/retraites-fonction-publique-ecole-les-principales-mesures-du-programme-dedouard-philippe/"
+  },
+  {
+   "label": "LCP, immigration, 9 octobre 2026",
+   "url": "https://lcp.fr/actualites/edouard-philippe-veut-diviser-par-deux-l-immigration-legale-et-propose-un-moratoire-sur"
+  },
+  {
+   "label": "Toute l'Europe, volet européen du programme, 1er décembre 2026",
+   "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-combative-d-edouard-philippe/"
+  },
+  {
+   "label": "Planet, référendums et ordonnances dès l'été 2027",
+   "url": "https://www.planet.fr/politique-strategie-flash-dedouard-philippe-referendums-et-ordonnances-des-lete-2027.2996997.29334.html"
+  }
+ ],
+ "notes": [
+  "Les montants suivent le barème commun. Quand un chiffrage tiers existe, le centre est la médiane des chiffrages tiers, monpresident2027.fr compris, alors que le fichier de recherche classe ce site comme une source faible (modèle de jeu amateur). Une quinzaine de lignes n'ont que ce chiffrage et portent trois fois la même valeur.",
+  "L'effort de 150 Md€ est un total et ne s'ajoute pas aux mesures. Le quart attendu de la croissance (37,5 Md€) n'a pas de ligne, puisque le moteur calcule lui-même les recettes tirées de l'activité. Les 112,5 Md€ restants se composent des économies identifiées, prises au montant annoncé ou au chiffrage tiers (retraites 30, chômage 4,1, assurance maladie 5, carence 0,6, aides aux étrangers 1, asile 0,02, postes publics 11), et de la mesure effort-150-reste (34,28 Md€ de dépenses sociales, 26,5 Md€ pour l'État et les collectivités) au rendement le plus bas du barème. Cette répartition suit les parts annoncées par le candidat, la moitié pour les dépenses sociales et un quart pour l'État et les collectivités. La baisse du RSA et les économies attendues des agences y sont comprises.",
+  "Pour les retraites, les 30 Md€ annoncés (10 pour les régimes, 20 pour les finances publiques) couvrent l'âge et la durée de cotisation et ne sont comptés qu'une fois. Le centre (8,3 Md€) est la médiane de trois chiffrages : Déchiffrer 2027 (8,3 pour l'âge et la durée, en 2032), monpresident2027.fr (8) et l'Institut Montaigne (18, calculé en 2022 pour un passage de 62 à 65 ans, périmètre différent). L'effet sur l'emploi et la croissance passe par ret_age, fixé à 1. La montée en charge est fixée à six ans à partir de 2028, le programme parlant de moins de dix ans.",
+  "La baisse de 50 Md€ des impôts de production est lue comme un montant annuel, lecture de la presse que le programme n'écrit pas. Pour les aides supprimées, le seul chiffrage tiers (monpresident2027.fr) retient 12,5 Md€, un quart du montant annoncé. La fourchette va de ce chiffre aux 50 Md€ du candidat.",
+  "La règle d'or est codée comme une révision par l'article 89, suivie d'un référendum dont le risque n'est pas modélisé. Le fichier de recherche du candidat indique un référendum de l'article 11, alors que la note sur les institutions rapporte qu'il refuse cette voie pour réviser la Constitution. L'accord du Sénat est estimé à 0,7, valeur qui ne vient pas de cette note.",
+  "Le taux de cotisation de la capitalisation obligatoire n'est pas donné et aucune source ne chiffre la transition. La mesure suit le seul chiffrage tiers, 0,5 Md€ par an avec le plan d'épargne retraite, dont 0,4 Md€ pour le versement de 500 €. Le reste est classé en cotisations des salariés, faute de catégorie neutre. La valeur de capitalisation, un quart de point, est une hypothèse. Si des cotisations étaient détournées de la répartition, un point représenterait 4,8 à 7,6 Md€ par an selon Déchiffrer 2027.",
+  "Aucune source du dossier ne chiffre le service national universel obligatoire. La ligne (2 à 5 Md€ par an) est une estimation propre à ce fichier, fondée sur l'ordre de grandeur d'une généralisation de l'ancien SNU, et reste à vérifier avant publication. Le rapport du Sénat sur la loi de programmation militaire évalue à 2,3 Md€ sur 2026-2030 le service national volontaire déjà voté.",
+  "Pour la rémunération des enseignants, la ligne suit les chiffrages tiers d'un coût brut (7,1 à 12 Md€). Le candidat la présente comme financée par la baisse du nombre d'élèves, sans montant. Cette économie n'a pas de ligne propre et relève du reste de l'effort.",
+  "Le programme ne donne pas de part du PIB pour la défense, et l'objectif de 3 % parfois attribué au candidat n'y figure pas. defense_target vaut 0,15 point, soit les 4,5 Md€ de monpresident2027.fr, seul chiffrage disponible. La réserve et la sécurité civile (2 Md€) ont leur propre ligne.",
+  "Trois engagements de priorité 1 n'ajoutent rien au scénario de référence et n'ont pas de ligne : les quatorze EPR2, déjà retenus par le Conseil de politique nucléaire du 8 décembre 2026, le maintien de l'aide à l'Ukraine et l'absence de nouvel impôt. La mesure sur l'énergie est classée en priorité 2 pour cette raison.",
+  "La part des économies sociales rendue en salaire net (tr-net) n'est chiffrée ni par le candidat ni par Déchiffrer 2027, et monpresident2027.fr retient zéro. Le programme parle d'« une partie » de ces économies sans en donner la règle, et aucune mesure conditionnée aux économies réalisées n'est donc créée. Cette part est rattachée à la mesure sur la durée du travail, sans ligne propre. Si elle était prélevée sur les 150 Md€, l'effort sur le déficit serait réduit d'autant.",
+  "L'équilibre de l'assurance maladie repose en partie sur des recettes déplacées depuis les branches retraite et chômage, ce qui ne change pas le solde public selon Déchiffrer 2027. La ligne retient les 5 Md€ de monpresident2027.fr, attribués à la norme de dépense, et health_invest vaut -5 par cohérence avec cette ligne.",
+  "La baisse de la durée d'indemnisation du chômage est classée en transferts larges. Son effet sur la pauvreté passe par ui_tighten et n'est pas compté une seconde fois.",
+  "Les 2 Md€ du fonds d'adaptation comprennent 1,22 Md€ de crédits existants. La ligne ne porte que l'écart, chiffré entre 0,8 et 1 Md€ par les tiers.",
+  "Le chiffrage des prisons suppose 30 000 places en plus du plan de 15 000 places en cours, lecture haute de Déchiffrer 2027.",
+  "La division par deux de l'immigration légale est répartie sur trois mesures (0,8 pour les quotas, 0,1 pour le regroupement familial, 0,1 pour l'accord de 1968), de sorte que immig_restrict totalise 1. Le risque de mouvement social d'une loi sur l'immigration est porté par les quotas et par l'asile, sans être répété pour le regroupement familial et les aides.",
+  "Deux probabilités de censure viennent du tableau de la note sur les institutions : capitalisation (0,85) et statut de la fonction publique (0,65). Neuf autres sont des estimations propres à ce fichier, fixées par analogie avec ce tableau pour des mesures où la recherche cite le Conseil constitutionnel ou le droit de l'Union : regroupement familial (0,2), aides aux étrangers (0,5), quotas d'immigration (0,6), asile et retours (0,6), pouvoirs des maires (0,6), parquet et syndicalisme des magistrats (0,45), peines et narcotrafic (0,7), service national (0,6), référendum d'habilitation (0,7). L'accord européen sur la Chine (0,4) est aussi une estimation.",
+  "Le moratoire sur les normes du logement et la loi de simplification n'ont pas de probabilité de censure. La recherche y cite le droit de l'Union sans obstacle précis.",
+  "Plusieurs valeurs sont des estimations sans source chiffrée : work_time à 1 % (le nombre d'entreprises qui sortiraient des 35 heures n'est pas connu), renewables à -0,2 (pas d'objectif chiffré, obligation de stockage pour le solaire), dereg à 0,5 au total, housing_dereg à 0,5, ui_tighten à 0,5.",
+  "La fusion, la suppression ou la privatisation d'une trentaine d'agences forme une mesure à part, sans montant, avec le risque de mouvement social du barème pour une privatisation (France Travail). La suppression du CESE demanderait une révision de la Constitution, qui n'est pas modélisée.",
+  "L'habilitation à légiférer par ordonnances est codée comme un référendum de l'article 11, voie que le fichier de recherche retient et que les sources présentent comme une possibilité, d'où une certitude de 0,6. La dissolution elle-même relève des paramètres politiques du moteur.",
+  "Les réformes de l'école, de la santé et de la justice pénale, annoncées par ordonnances dès l'été 2027, démarrent en 2027. Les autres lois démarrent en 2028.",
+  "Les mesures annoncées pour la durée du quinquennat (moratoire sur le regroupement familial, moratoire sur les normes du logement, absence de nouvel impôt) restent en place au second mandat, comme le reste du programme. Seul le doublement des plafonds de donation, annoncé pour trois ans, a une date de fin.",
+  "Sont laissés sans ligne, faute de chiffre, la fiscalité locative, le fret ferroviaire, la formation des soignants, le plan d'investissement hospitalier et le plan Horizon 2050.",
+  "Six mesures du fichier de recherche ne sont pas reprises, faute d'effet modélisable ou parce qu'elles prolongent l'existant : contribution accrue des retraités (ret-contrib, évoquée en juillet 2026 et absente du programme), refus d'un coup de pouce au SMIC (tr-smic), vaccinations obligatoires (sa-prev), loi de programmation pour l'outre-mer (om-eco), droit du sol à Mayotte (om-mayotte), audiovisuel public (cu-audio).",
+  "Le résumé se limite à la candidature et au projet. La procédure judiciaire citée dans le fichier de recherche n'y figure pas."
+ ]
+}

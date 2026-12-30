@@ -1,0 +1,15 @@
+
+Neutralité du moteur
+  ok      un programme renommé donne les mêmes trajectoires, monde par monde
+  ok      l'ordre de simulation ne change rien
+  ok      deux candidats au programme identique obtiennent le même résultat
+  ok      échanger deux programmes échange les résultats
+  ok      aucun nom de candidat ou de parti dans le moteur
+  ok      paramètres politiques communs identiques pour les cinq
+  ok      des mesures renommées donnent les mêmes trajectoires, monde par monde
+  ok      l'ordre des mesures dans un programme ne change rien
+  ok      la loterie commune de 2032 est la moyenne des cinq : écart 0.0000
+  ok      sans aléa ni mesure, le moteur rend le tendanciel : écart maximal 0.0e+0
+  ok      les indices composites qui agrègent des choix de position ne sont pas orientés
+
+4 s

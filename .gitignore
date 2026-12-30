@@ -1,0 +1,13 @@
+.venv/
+node_modules/
+data/raw/
+research/raw/
+.DS_Store
+__pycache__/
+.claude/*
+!.claude/launch.json
+_site/
+.env
+.env.*
+*.pem
+*.key

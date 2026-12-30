@@ -1,0 +1,34 @@
+
+Convergence : 20000 mondes, 20 lots de 1000
+  erreur type de la médiane 2037 (méthode des lots), au pire des cinq programmes
+    debt         0.186   (médiane 154.5)
+    def          0.017   (médiane 4.4)
+    u            0.020   (médiane 8.5)
+    pp           0.078   (médiane 101.5)
+    gdp          0.070   (médiane 107.6)
+    ghg          0.264   (médiane 247.6)
+    pov          0.016   (médiane 14.9)
+    influence    0.025   (médiane 70.5)
+  écarts de médianes entre programmes non distinguables du bruit (|écart| < 2 erreurs types)
+    g         lisnard et philippe         écart -0.005 ± 0.004
+    interest  lisnard et glucksmann       écart 0.002 ± 0.007
+    spread    lisnard et glucksmann       écart 0.537 ± 0.418
+    notch     le-pen et glucksmann        écart 0.150 ± 0.082
+    gini      le-pen et philippe          écart -0.001 ± 0.003
+    edu       melenchon et lisnard        écart 0.030 ± 0.018
+    edu       lisnard et glucksmann       écart 0.044 ± 0.022
+    crime     le-pen et philippe          écart -0.040 ± 0.046
+    prison    melenchon et glucksmann     écart 0.000 ± 0.000
+    land      melenchon et glucksmann     écart 0.000 ± 0.000
+    defense   le-pen et melenchon         écart 0.000 ± 0.000
+    defense   le-pen et glucksmann        écart 0.000 ± 0.000
+    defense   melenchon et glucksmann     écart 0.000 ± 0.000
+    mil       le-pen et glucksmann        écart 0.000 ± 0.000
+    oda       lisnard et glucksmann       écart 0.000 ± 0.000
+    oda       lisnard et philippe         écart 0.000 ± 0.000
+    oda       glucksmann et philippe      écart 0.000 ± 0.000
+    relUS     le-pen et melenchon         écart -0.037 ± 0.065
+    relCN     glucksmann et philippe      écart -0.047 ± 0.026
+  part de mondes (une proportion p) : erreur type au plus 0.35 point avec 20000 mondes, 1.1 point avec les 2 023 mondes de la page
+
+40 s

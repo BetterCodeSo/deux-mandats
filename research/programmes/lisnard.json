@@ -1,0 +1,2645 @@
+{
+ "candidate": "David Lisnard",
+ "slug": "lisnard",
+ "party": "Nouvelle Énergie",
+ "as_of": "2026-12-29",
+ "status": {
+  "declared": true,
+  "declaration_date": "2026-03-31",
+  "legal_or_political_caveats": "A quitté LR le jour de sa déclaration. Aucune condamnation connue trouvée. Aucune primaire n'est arrêtée au 29 décembre 2026 : Gabriel Attal en a pris acte le 14 décembre, un débat est annoncé pour le 12 janvier 2027, et Bruno Retailleau reste candidat. Le programme définitif et chiffré est annoncé pour janvier 2027 ; une partie des pages du site date de plusieurs années. Dans l'Ifop du 27 au 30 novembre, 54 % de ses électeurs disent pouvoir changer d'avis.",
+  "programme_documents": [
+   {
+    "title": "Pages « Notre programme » de Nouvelle Énergie",
+    "url": "https://www.unenouvelleenergie.fr/notre-programme/",
+    "date": "consulté en décembre 2026",
+    "type": "site"
+   },
+   {
+    "title": "Questions et réponses datées",
+    "url": "https://www.unenouvelleenergie.fr/questions/",
+    "date": "consulté en décembre 2026",
+    "type": "site"
+   },
+   {
+    "title": "Compte rendu du meeting de Lyon",
+    "url": "https://www.unenouvelleenergie.fr/a-lyon-le-souffle-de-lespoir-15-000-francais-reunis-autour-de-david-lisnard/",
+    "date": "2026-12-18",
+    "type": "discours"
+   },
+   {
+    "title": "Discours de Bayeux",
+    "url": "https://www.unenouvelleenergie.fr/api/media/file/Discours-de-David-Lisnard-a-Bayeux-17-juin-2026.pdf",
+    "date": "2026-06-17",
+    "type": "discours"
+   },
+   {
+    "title": "Livret santé",
+    "url": "https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/05/Livret-Sante-Nouvelle-Energie.pdf",
+    "date": "2026-05",
+    "type": "livre"
+   },
+   {
+    "title": "Carnet agriculture",
+    "url": "https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/06/AGRICULTURE.pdf",
+    "date": "2026-06",
+    "type": "livre"
+   },
+   {
+    "title": "Entretien au Grand Continent, republié par le parti",
+    "url": "https://www.unenouvelleenergie.fr/comment-david-lisnard-veut-presider-la-france/",
+    "date": "2026-12-29",
+    "type": "site"
+   }
+  ]
+ },
+ "team": {
+  "probable_prime_minister": "Non désigné : le candidat refuse de donner un nom avant l'élection.",
+  "key_figures": [
+   "Alexandra Martin, députée, secrétaire générale",
+   "Hervé Novelli, responsable du projet",
+   "Vincent Czeszynski, plan d'économies",
+   "René Proglio, association de financement",
+   "Xavier Melki, porte-parole",
+   "Thomas Elexhauser, porte-parole"
+  ],
+  "allies": [
+   "Hervé Morin",
+   "Christophe Naegelen",
+   "Charles de Courson",
+   "Guillaume Kasbarian",
+   "Nicolas Metzdorf",
+   "Alexandra Borchio Fontimp",
+   "Huit députés LR ralliés le 26 novembre 2026"
+  ]
+ },
+ "measures": [
+  {
+   "id": "economies-200",
+   "domain": "depense-publique",
+   "title": "200 Md€ d'économies par an en fin de mandat",
+   "description": "80 Md€ d'économies la première année, puis au moins 200 Md€ par an en fin de quinquennat, avec un objectif affiché de 300 Md€. La dépense publique baisserait de 8 points de PIB en dix ans. Le détail poste par poste n'est pas publié ; il est annoncé pour janvier 2027. LCP date les 80 Md€ de 2028.",
+   "certainty": "ferme",
+   "priority": 1,
+   "candidate_costing": {
+    "cost_bn_eur_per_year": null,
+    "revenue_bn_eur_per_year": 200,
+    "note": "80 Md€ dès le premier exercice plein, 200 Md€ en fin de mandat. Total qui recouvre les économies des autres mesures : ne pas additionner.",
+    "url": "https://www.unenouvelleenergie.fr/questions/que-ferait-david-lisnard-des-200-milliards-d-economies/"
+   },
+   "independent_costings": [
+    {
+     "institution": "monpresident2027.fr (site en ligne, statut non établi)",
+     "net_cost_bn_eur_per_year": -27.5,
+     "low": null,
+     "high": null,
+     "note": "Part retenue des seules économies non détaillées.",
+     "url": "https://monpresident2027.fr/programme-david-lisnard-2027.html",
+     "date": "2026-12-04"
+    },
+    {
+     "institution": "trajectoiresfrance.com (site en ligne, statut non établi)",
+     "net_cost_bn_eur_per_year": -38.7,
+     "low": -77.5,
+     "high": 0,
+     "note": "Part retenue des économies non détaillées (convention du site : environ 20 %).",
+     "url": "https://trajectoiresfrance.com/programmes/nouvelle-energie/",
+     "date": "2026-10-10"
+    },
+    {
+     "institution": "France Budget (simulateur en ligne, statut non établi)",
+     "net_cost_bn_eur_per_year": null,
+     "low": null,
+     "high": null,
+     "note": "43 Md€ détaillés et comptés sur 200 ; 157 Md€ non détaillés, non comptés.",
+     "url": "https://francebudget.fr/scenarios/nouvelle-energie-2027",
+     "date": "2026-12-24"
+    }
+   ],
+   "timing": "progressif sur le mandat",
+   "legal_vehicle": "loi de finances",
+   "obstacles": [
+    "majorité parlementaire",
+    "Sénat",
+    "Conseil constitutionnel"
+   ],
+   "expected_effects_claimed": "Baisse de la dépense sous 50 % du PIB et financement des baisses de prélèvements.",
+   "expected_effects_independent": "ING juge le détail des économies et le coût des baisses d'impôts insuffisants pour conclure. France Budget ne retrouve que 43 Md€ détaillés.",
+   "sources": [
+    "https://www.unenouvelleenergie.fr/questions/quelles-economies-david-lisnard-propose-t-il-et-ou-exactement/",
+    "https://lesprogrammes.org/mesures/david-lisnard/economies-200-milliards/",
+    "https://www.unenouvelleenergie.fr/a-lyon-le-souffle-de-lespoir-15-000-francais-reunis-autour-de-david-lisnard/",
+    "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793"
+   ]
+  },
+  {
+   "id": "cle-60-20-20",
+   "domain": "depense-publique",
+   "title": "Partage des économies : 60 % salaires, 20 % production, 20 % État",
+   "description": "60 % des économies iraient au salaire net (120 Md€), 20 % à la baisse des impôts de production (40 Md€) et 20 % à l'État (40 Md€). Cette dernière part est décrite comme une baisse de la dette en janvier 2026 et comme une modernisation de l'État en juillet 2026. Une tribune d'avril 2026 vise une baisse nette de 100 Md€ des prélèvements, et non 160.",
+   "certainty": "ferme",
+   "priority": 1,
+   "candidate_costing": {
+    "cost_bn_eur_per_year": 160,
+    "revenue_bn_eur_per_year": 200,
+    "note": "160 Md€ de baisses pour 200 Md€ d'économies. Mesure de cadrage : ne pas l'ajouter aux lignes « cotisations » et « production ».",
+    "url": "https://www.unenouvelleenergie.fr/questions/que-ferait-david-lisnard-des-200-milliards-d-economies/"
+   },
+   "independent_costings": [],
+   "timing": "progressif sur le mandat",
+   "legal_vehicle": "loi de finances",
+   "obstacles": [
+    "majorité parlementaire",
+    "marchés"
+   ],
+   "expected_effects_claimed": "40 Md€ par an de réduction du déficit si la dernière part va à la dette.",
+   "expected_effects_independent": "Le site trajectoiresfrance.com relève l'incohérence entre les trois versions de la clé.",
+   "sources": [
+    "https://www.unenouvelleenergie.fr/questions/que-ferait-david-lisnard-des-200-milliards-d-economies/",
+    "https://trajectoiresfrance.com/programmes/nouvelle-energie/"
+   ]
+  },
+  {
+   "id": "postes-450000",
+   "domain": "depense-publique",
+   "title": "450 000 postes publics en moins en cinq ans",
+   "description": "Environ 750 000 postes administratifs seraient supprimés par les départs naturels, dont 300 000 agents redéployés vers le terrain, soit 450 000 postes nets en moins. Des versions antérieures donnaient 400 000. Le programme écrit parle encore de 450 000 agents déplacés vers le terrain, sans suppression.",
+   "certainty": "ferme",
+   "priority": 1,
+   "candidate_costing": {
+    "cost_bn_eur_per_year": null,
+    "revenue_bn_eur_per_year": 30,
+    "note": "Près de 30 Md€ en année pleine, soit environ 67 000 € par poste.",
+    "url": "https://lesprogrammes.org/mesures/david-lisnard/suppression-450000-postes-agents-publics/"
+   },
+   "independent_costings": [
+    {
+     "institution": "France Budget (simulateur en ligne, statut non établi)",
+     "net_cost_bn_eur_per_year": -29.6,
+     "low": null,
+     "high": null,
+     "note": "En 2032.",
+     "url": "https://francebudget.fr/scenarios/nouvelle-energie-2027",
+     "date": "2026-12-24"
+    },
+    {
+     "institution": "monpresident2027.fr (site en ligne, statut non établi)",
+     "net_cost_bn_eur_per_year": -15,
+     "low": null,
+     "high": null,
+     "note": "Estimation faite avant la précision de décembre, sur le non-remplacement partiel des départs.",
+     "url": "https://monpresident2027.fr/programme-david-lisnard-2027.html",
+     "date": "2026-12-04"
+    }
+   ],
+   "timing": "progressif sur le mandat",
+   "legal_vehicle": "loi de finances",
+   "obstacles": [
+    "majorité parlementaire",
+    "Sénat",
+    "autre"
+   ],
+   "expected_effects_claimed": "30 Md€ par an, « presque un point de PIB ».",
+   "expected_effects_independent": "De 15 à 29,6 Md€ selon deux sites en ligne.",
+   "sources": [
+    "https://www.unenouvelleenergie.fr/lheure-de-verite-sortir-des-impasses-retrouver-la-maitrise-de-notre-destin/",
+    "https://www.unenouvelleenergie.fr/a-lyon-le-souffle-de-lespoir-15-000-francais-reunis-autour-de-david-lisnard/",
+    "https://lesprogrammes.org/mesures/david-lisnard/suppression-450000-postes-agents-publics/",
+    "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-reduire-le-nombre-de-fonctionnaires/"
+   ]
+  },
+  {
+   "id": "agences",
+   "domain": "depense-publique",
+   "title": "Suppression de la moitié des agences et opérateurs",
+   "description": "La moitié des quelque 1 200 agences et opérateurs seraient supprimés par ordonnance, dont les ARS, les DREAL, les MRAE et les DREETS. L'ADEME a été ajoutée devant France Industrie le 2 décembre 2026. Le candidat cite 1 153 entités, 500 000 agents et plus de 100 Md€ de budget.",
+   "certainty": "ferme",
+   "priority": 1,
+   "candidate_costing": {
+    "cost_bn_eur_per_year": null,
+    "revenue_bn_eur_per_year": null,
+    "note": "Économie par agence non publiée. Un porte-parole a évoqué 20 Md€ la première année.",
+    "url": "https://lesprogrammes.org/mesures/david-lisnard/agences-operateurs-publics/"
+   },
+   "independent_costings": [
+    {
+     "institution": "monpresident2027.fr (site en ligne, statut non établi)",
+     "net_cost_bn_eur_per_year": -5,
+     "low": null,
+     "high": null,
+     "note": "Agences et normes ensemble.",
+     "url": "https://monpresident2027.fr/programme-david-lisnard-2027.html",
+     "date": "2026-12-04"
+    }
+   ],
+   "timing": "100 premiers jours",
+   "legal_vehicle": "autre",
+   "obstacles": [
+    "majorité parlementaire",
+    "Sénat",
+    "droit de l'UE"
+   ],
+   "expected_effects_claimed": "Fin des doublons et procédures plus courtes.",
+   "expected_effects_independent": "5 Md€ par an selon monpresident2027.fr.",
+   "sources": [
+    "https://lesprogrammes.org/mesures/david-lisnard/agences-operateurs-publics/",
+    "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-supprimer-des-normes-et-des-agences-de-l-etat/",
+    "https://www.unenouvelleenergie.fr/face-a-france-industrie-david-lisnard-presente-ses-propositions-pour-refaire-de-la-france-une-grande-puissance-industrielle/"
+   ]
+  },
+  {
+   "id": "statut-contrat",
+   "domain": "depense-publique",
+   "title": "Contrat pour les fonctions non régaliennes et DRH de l'État",
+   "description": "Les recrutements hors fonctions régaliennes se feraient sous contrat. Un DRH de l'État serait nommé et les directeurs d'administration centrale auraient des contrats d'objectifs.",
+   "certainty": "ferme",
+   "priority": 2,
+   "candidate_costing": {
+    "cost_bn_eur_per_year": null,
+    "revenue_bn_eur_per_year": null,
+    "note": "Pas de chiffrage trouvé.",
+    "url": ""
+   },
+   "independent_costings": [],
+   "timing": "progressif sur le mandat",
+   "legal_vehicle": "loi ordinaire",
+   "obstacles": [
+    "majorité parlementaire",
+    "Sénat",
+    "Conseil constitutionnel"
+   ],
+   "expected_effects_claimed": "Pas d'effet chiffré trouvé.",
+   "expected_effects_independent": "Pas d'estimation indépendante trouvée.",
+   "sources": [
+    "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-reformer-le-statut-de-la-fonction-publique/",
+    "https://lesprogrammes.org/mesures/david-lisnard/drh-etat-gouvernement-meme-lieu/",
+    "https://www.unenouvelleenergie.fr/notre-programme/etre-maitre-de-notre-destin/"
+   ]
+  },
+  {
+   "id": "aides-entreprises",
+   "domain": "depense-publique",
+   "title": "Fin des subventions qui compensent les charges",
+   "description": "L'État cesserait de subventionner les entreprises pour compenser les charges, une fois les prélèvements baissés. Les dispositifs visés ne sont pas listés.",
+   "certainty": "ferme",
+   "priority": 2,
+   "candidate_costing": {
+    "cost_bn_eur_per_year": null,
+    "revenue_bn_eur_per_year": null,
+    "note": "Pas de chiffrage trouvé.",
+    "url": ""
+   },
+   "independent_costings": [
+    {
+     "institution": "monpresident2027.fr (site en ligne, statut non établi)",
+     "net_cost_bn_eur_per_year": -20,
+     "low": null,
+     "high": null,
+     "note": "Hypothèse du site, faute de liste.",
+     "url": "https://monpresident2027.fr/programme-david-lisnard-2027.html",
+     "date": "2026-12-04"
+    }
+   ],
+   "timing": "progressif sur le mandat",
+   "legal_vehicle": "loi de finances",
+   "obstacles": [
+    "majorité parlementaire"
+   ],
+   "expected_effects_claimed": "Pas d'effet chiffré trouvé.",
+   "expected_effects_independent": "20 Md€ par an d'économies selon monpresident2027.fr.",
+   "sources": [
+    "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-supprimer-les-subventions-aux-entreprises/"
+   ]
+  },
+  {
+   "id": "regle-or",
+   "domain": "depense-publique",
+   "title": "Règle d'or sur les dépenses de fonctionnement",
+   "description": "Une limite constitutionnelle des déficits s'appliquerait aux dépenses de fonctionnement, pas à l'investissement. Le seuil n'est pas donné.",
+   "certainty": "ferme",
+   "priority": 2,
+   "candidate_costing": {
+    "cost_bn_eur_per_year": null,
+    "revenue_bn_eur_per_year": null,
+    "note": "Pas de chiffrage trouvé.",
+    "url": ""
+   },
+   "independent_costings": [],
+   "timing": "non précisé",
+   "legal_vehicle": "revision constitutionnelle",
+   "obstacles": [
+    "majorité parlementaire",
+    "Sénat"
+   ],
+   "expected_effects_claimed": "Pas d'effet chiffré trouvé.",
+   "expected_effects_independent": "Pas d'estimation indépendante trouvée.",
+   "sources": [
+    "https://lesprogrammes.org/mesures/david-lisnard/regle-d-or-depenses-fonctionnement/",
+    "https://www.unenouvelleenergie.fr/notre-programme/etre-maitre-de-notre-destin/"
+   ]
+  },
+  {
+   "id": "cotisations-net",
+   "domain": "pouvoir-achat",
+   "title": "120 Md€ de baisse de cotisations pour le salaire net",
+   "description": "60 % des économies financeraient une baisse de cotisations salariales et patronales. Le candidat annonce plus de 200 € par mois pour un salaire net de 2 000 €, 250 € au salaire médian de 2 500 € et près de 400 € au salaire moyen. La répartition entre part salariale et part patronale n'est pas précisée.",
+   "certainty": "ferme",
+   "priority": 1,
+   "candidate_costing": {
+    "cost_bn_eur_per_year": 120,
+    "revenue_bn_eur_per_year": null,
+    "note": "En régime de croisière, conditionné aux 200 Md€ d'économies. 48 Md€ la première année si la clé s'applique aux 80 Md€.",
+    "url": "https://www.unenouvelleenergie.fr/questions/que-ferait-david-lisnard-des-200-milliards-d-economies/"
+   },
+   "independent_costings": [
+    {
+     "institution": "monpresident2027.fr (site en ligne, statut non établi)",
+     "net_cost_bn_eur_per_year": 120,
+     "low": null,
+     "high": null,
+     "note": "Estimation du site, fin de mandat.",
+     "url": "https://monpresident2027.fr/programme-david-lisnard-2027.html",
+     "date": "2026-12-04"
+    },
+    {
+     "institution": "trajectoiresfrance.com (site en ligne, statut non établi)",
+     "net_cost_bn_eur_per_year": 120,
+     "low": 90,
+     "high": 150,
+     "note": "Année pleine, avant effets sur la croissance.",
+     "url": "https://trajectoiresfrance.com/programmes/nouvelle-energie/",
+     "date": "2026-10-10"
+    },
+    {
+     "institution": "France Budget (simulateur en ligne, statut non établi)",
+     "net_cost_bn_eur_per_year": 26.6,
+     "low": null,
+     "high": null,
+     "note": "En 2032, baisse limitée aux économies détaillées.",
+     "url": "https://francebudget.fr/scenarios/nouvelle-energie-2027",
+     "date": "2026-12-24"
+    }
+   ],
+   "timing": "progressif sur le mandat",
+   "legal_vehicle": "loi de finances",
+   "obstacles": [
+    "majorité parlementaire",
+    "Conseil constitutionnel",
+    "marchés"
+   ],
+   "expected_effects_claimed": "+10 % de salaire net au revenu médian.",
+   "expected_effects_independent": "26,6 à 120 Md€ selon que l'on borne ou non la baisse aux économies identifiées.",
+   "sources": [
+    "https://lesprogrammes.org/mesures/david-lisnard/baisse-cotisations-salaire-net/",
+    "https://www.unenouvelleenergie.fr/questions/comment-david-lisnard-veut-il-augmenter-les-salaires-sans-augmenter-le-cout-du-travail/"
+   ]
+  },
+  {
+   "id": "csg-activite",
+   "domain": "pouvoir-achat",
+   "title": "CSG d'activité ramenée de 9,2 % à 6,2 %",
+   "description": "Baisse de trois points annoncée à Lyon le 13 décembre 2026. La version d'octobre à début décembre donnait 6,6 %. La mesure semble comprise dans les 120 Md€.",
+   "certainty": "ferme",
+   "priority": 1,
+   "candidate_costing": {
+    "cost_bn_eur_per_year": null,
+    "revenue_bn_eur_per_year": null,
+    "note": "Pas de coût donné.",
+    "url": "https://www.unenouvelleenergie.fr/a-lyon-le-souffle-de-lespoir-15-000-francais-reunis-autour-de-david-lisnard/"
+   },
+   "independent_costings": [
+    {
+     "institution": "electionpresidentielle2027.com (estimation de la rédaction)",
+     "net_cost_bn_eur_per_year": 30,
+     "low": null,
+     "high": null,
+     "note": "Pour un taux de 6,6 %, à 11 Md€ le point. À additionner avec prudence : comprise dans les 120 Md€.",
+     "url": "https://electionpresidentielle2027.com/actu/programme-lisnard-2027-economies-csg-retraites/",
+     "date": "non datée dans la source"
+    }
+   ],
+   "timing": "1re année",
+   "legal_vehicle": "loi de finances",
+   "obstacles": [
+    "majorité parlementaire",
+    "Conseil constitutionnel"
+   ],
+   "expected_effects_claimed": "Hausse directe du salaire net de trois points de salaire brut.",
+   "expected_effects_independent": "Environ 11 Md€ par point selon la même source, soit de l'ordre de 33 Md€ pour trois points (calcul de cette note).",
+   "sources": [
+    "https://www.unenouvelleenergie.fr/a-lyon-le-souffle-de-lespoir-15-000-francais-reunis-autour-de-david-lisnard/",
+    "https://lesprogrammes.org/mesures/david-lisnard/csg-activite-9-2-a-6-6-pourcent/",
+    "https://www.unenouvelleenergie.fr/face-a-france-industrie-david-lisnard-presente-ses-propositions-pour-refaire-de-la-france-une-grande-puissance-industrielle/"
+   ]
+  },
+  {
+   "id": "impots-production",
+   "domain": "fiscalite",
+   "title": "Impôts de production divisés par deux",
+   "description": "Baisse de 40 Md€, de 2 % à 1 % du PIB, en commençant par la C3S puis la CVAE.",
+   "certainty": "ferme",
+   "priority": 1,
+   "candidate_costing": {
+    "cost_bn_eur_per_year": 40,
+    "revenue_bn_eur_per_year": null,
+    "note": "La suppression de la C3S et de la CVAE pèse 11,5 Md€ selon le programme.",
+    "url": "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/"
+   },
+   "independent_costings": [
+    {
+     "institution": "monpresident2027.fr (site en ligne, statut non établi)",
+     "net_cost_bn_eur_per_year": 30,
+     "low": null,
+     "high": null,
+     "note": "Estimation du site, fin de mandat.",
+     "url": "https://monpresident2027.fr/programme-david-lisnard-2027.html",
+     "date": "2026-12-04"
+    },
+    {
+     "institution": "trajectoiresfrance.com (site en ligne, statut non établi)",
+     "net_cost_bn_eur_per_year": 40,
+     "low": 30,
+     "high": 50,
+     "note": "Année pleine, avant effets sur la croissance.",
+     "url": "https://trajectoiresfrance.com/programmes/nouvelle-energie/",
+     "date": "2026-10-10"
+    },
+    {
+     "institution": "France Budget (simulateur en ligne, statut non établi)",
+     "net_cost_bn_eur_per_year": 10.7,
+     "low": null,
+     "high": null,
+     "note": "En 2032, limité à 20 % des économies détaillées.",
+     "url": "https://francebudget.fr/scenarios/nouvelle-energie-2027",
+     "date": "2026-12-24"
+    },
+    {
+     "institution": "iFRAP (comparateur, cité par trajectoiresfrance.com)",
+     "net_cost_bn_eur_per_year": 11.5,
+     "low": null,
+     "high": null,
+     "note": "C3S et CVAE seules.",
+     "url": "https://trajectoiresfrance.com/programmes/nouvelle-energie/",
+     "date": "2026-10-10"
+    }
+   ],
+   "timing": "progressif sur le mandat",
+   "legal_vehicle": "loi de finances",
+   "obstacles": [
+    "majorité parlementaire",
+    "marchés"
+   ],
+   "expected_effects_claimed": "Industrie à 15 ou 16 % du PIB en cinq à dix ans.",
+   "expected_effects_independent": "10,7 à 40 Md€ selon le périmètre.",
+   "sources": [
+    "https://lesprogrammes.org/mesures/david-lisnard/impots-de-production/",
+    "https://www.unenouvelleenergie.fr/a-lyon-le-souffle-de-lespoir-15-000-francais-reunis-autour-de-david-lisnard/",
+    "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/",
+    "https://www.unenouvelleenergie.fr/face-a-france-industrie-david-lisnard-presente-ses-propositions-pour-refaire-de-la-france-une-grande-puissance-industrielle/"
+   ]
+  },
+  {
+   "id": "is-20",
+   "domain": "fiscalite",
+   "title": "Impôt sur les sociétés à 20 %",
+   "description": "Le taux national passerait de 25 % à 20 %, avec une part locale de 0 à 5 %.",
+   "certainty": "ferme",
+   "priority": 2,
+   "candidate_costing": {
+    "cost_bn_eur_per_year": null,
+    "revenue_bn_eur_per_year": null,
+    "note": "Pas de chiffrage trouvé.",
+    "url": ""
+   },
+   "independent_costings": [
+    {
+     "institution": "monpresident2027.fr (site en ligne, statut non établi)",
+     "net_cost_bn_eur_per_year": 12,
+     "low": null,
+     "high": null,
+     "note": "Estimation du site, fin de mandat.",
+     "url": "https://monpresident2027.fr/programme-david-lisnard-2027.html",
+     "date": "2026-12-04"
+    }
+   ],
+   "timing": "progressif sur le mandat",
+   "legal_vehicle": "loi de finances",
+   "obstacles": [
+    "majorité parlementaire",
+    "marchés"
+   ],
+   "expected_effects_claimed": "Pas d'effet chiffré trouvé.",
+   "expected_effects_independent": "12 Md€ par an selon monpresident2027.fr.",
+   "sources": [
+    "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/",
+    "https://monpresident2027.fr/programme-david-lisnard-2027.html"
+   ]
+  },
+  {
+   "id": "succession",
+   "domain": "fiscalite",
+   "title": "Suppression des droits de succession en ligne directe",
+   "description": "Annonce du 10 novembre 2026, qui prolonge l'exonération totale de la transmission d'entreprise annoncée le 25 septembre. En 2021 le candidat proposait un taux maximal de 20 %.",
+   "certainty": "ferme",
+   "priority": 1,
+   "candidate_costing": {
+    "cost_bn_eur_per_year": null,
+    "revenue_bn_eur_per_year": null,
+    "note": "Pas de chiffrage trouvé.",
+    "url": ""
+   },
+   "independent_costings": [
+    {
+     "institution": "electionpresidentielle2027.com (estimation de la rédaction)",
+     "net_cost_bn_eur_per_year": 10,
+     "low": null,
+     "high": null,
+     "note": "« Une dizaine de milliards » par an.",
+     "url": "https://electionpresidentielle2027.com/actu/programme-lisnard-2027-economies-csg-retraites/",
+     "date": "non datée dans la source"
+    }
+   ],
+   "timing": "non précisé",
+   "legal_vehicle": "loi de finances",
+   "obstacles": [
+    "majorité parlementaire",
+    "marchés"
+   ],
+   "expected_effects_claimed": "Pas d'effet chiffré trouvé.",
+   "expected_effects_independent": "Une dizaine de Md€ par an selon une estimation de presse en ligne.",
+   "sources": [
+    "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-supprimer-les-droits-de-succession/"
+   ]
+  },
+  {
+   "id": "ifi",
+   "domain": "fiscalite",
+   "title": "IFI remplacé par une fiscalité foncière",
+   "description": "L'IFI et les droits de mutation seraient remplacés par une taxation du foncier. Le prélèvement forfaitaire unique serait maintenu.",
+   "certainty": "ferme",
+   "priority": 3,
+   "candidate_costing": {
+    "cost_bn_eur_per_year": null,
+    "revenue_bn_eur_per_year": null,
+    "note": "Pas de chiffrage trouvé.",
+    "url": ""
+   },
+   "independent_costings": [
+    {
+     "institution": "monpresident2027.fr (site en ligne, statut non établi)",
+     "net_cost_bn_eur_per_year": 1,
+     "low": null,
+     "high": null,
+     "note": "Estimation du site, fin de mandat.",
+     "url": "https://monpresident2027.fr/programme-david-lisnard-2027.html",
+     "date": "2026-12-04"
+    }
+   ],
+   "timing": "non précisé",
+   "legal_vehicle": "loi de finances",
+   "obstacles": [
+    "majorité parlementaire"
+   ],
+   "expected_effects_claimed": "Pas d'effet chiffré trouvé.",
+   "expected_effects_independent": "1 Md€ par an selon monpresident2027.fr.",
+   "sources": [
+    "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/",
+    "https://monpresident2027.fr/programme-david-lisnard-2027.html"
+   ]
+  },
+  {
+   "id": "quotient-familial",
+   "domain": "famille",
+   "title": "Déplafonnement du quotient familial",
+   "description": "Mesure de relance de la politique familiale, avec des structures d'accueil et une politique du logement familial.",
+   "certainty": "ferme",
+   "priority": 2,
+   "candidate_costing": {
+    "cost_bn_eur_per_year": null,
+    "revenue_bn_eur_per_year": null,
+    "note": "Pas de chiffrage trouvé.",
+    "url": ""
+   },
+   "independent_costings": [
+    {
+     "institution": "monpresident2027.fr (site en ligne, statut non établi)",
+     "net_cost_bn_eur_per_year": 3,
+     "low": null,
+     "high": null,
+     "note": "Estimation du site, fin de mandat.",
+     "url": "https://monpresident2027.fr/programme-david-lisnard-2027.html",
+     "date": "2026-12-04"
+    }
+   ],
+   "timing": "non précisé",
+   "legal_vehicle": "loi de finances",
+   "obstacles": [
+    "majorité parlementaire"
+   ],
+   "expected_effects_claimed": "Soutien à la natalité, non chiffré.",
+   "expected_effects_independent": "3 Md€ par an selon monpresident2027.fr.",
+   "sources": [
+    "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/"
+   ]
+  },
+  {
+   "id": "accise-electricite",
+   "domain": "energie",
+   "title": "Suppression de la part de l'État dans l'accise sur l'électricité",
+   "description": "Annonce de Lyon. Le partage cité par la presse est de 2,5 Md€ pour les entreprises et environ 300 € par an et par foyer.",
+   "certainty": "ferme",
+   "priority": 1,
+   "candidate_costing": {
+    "cost_bn_eur_per_year": 5,
+    "revenue_bn_eur_per_year": null,
+    "note": "Environ 5 Md€ de fiscalité en moins par an.",
+    "url": "https://www.unenouvelleenergie.fr/a-lyon-le-souffle-de-lespoir-15-000-francais-reunis-autour-de-david-lisnard/"
+   },
+   "independent_costings": [
+    {
+     "institution": "France Budget (simulateur en ligne, statut non établi)",
+     "net_cost_bn_eur_per_year": 5,
+     "low": null,
+     "high": null,
+     "note": "Reprend le chiffre du parti.",
+     "url": "https://francebudget.fr/scenarios/nouvelle-energie-2027",
+     "date": "2026-12-24"
+    }
+   ],
+   "timing": "1re année",
+   "legal_vehicle": "loi de finances",
+   "obstacles": [
+    "majorité parlementaire",
+    "droit de l'UE"
+   ],
+   "expected_effects_claimed": "Environ 300 € par an et par foyer.",
+   "expected_effects_independent": "Pas d'estimation autonome trouvée.",
+   "sources": [
+    "https://www.unenouvelleenergie.fr/a-lyon-le-souffle-de-lespoir-15-000-francais-reunis-autour-de-david-lisnard/",
+    "https://www.le-rempart.org/articles/613"
+   ]
+  },
+  {
+   "id": "tva-competitivite",
+   "domain": "fiscalite",
+   "title": "TVA « compétitivité » à l'étude",
+   "description": "Le programme étudie une hausse de TVA qui financerait une baisse de charges, sans trancher.",
+   "certainty": "evoque",
+   "priority": 3,
+   "candidate_costing": {
+    "cost_bn_eur_per_year": null,
+    "revenue_bn_eur_per_year": null,
+    "note": "Pas de chiffrage trouvé.",
+    "url": ""
+   },
+   "independent_costings": [
+    {
+     "institution": "monpresident2027.fr (site en ligne, statut non établi)",
+     "net_cost_bn_eur_per_year": -8,
+     "low": null,
+     "high": null,
+     "note": "Recette supposée par le site.",
+     "url": "https://monpresident2027.fr/programme-david-lisnard-2027.html",
+     "date": "2026-12-04"
+    }
+   ],
+   "timing": "non précisé",
+   "legal_vehicle": "loi de finances",
+   "obstacles": [
+    "majorité parlementaire"
+   ],
+   "expected_effects_claimed": "Pas d'effet chiffré trouvé.",
+   "expected_effects_independent": "Pas d'estimation indépendante trouvée.",
+   "sources": [
+    "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/",
+    "https://monpresident2027.fr/programme-david-lisnard-2027.html"
+   ]
+  },
+  {
+   "id": "jeunes-entrepreneurs",
+   "domain": "travail",
+   "title": "Douze mois sans cotisations pour les jeunes entrepreneurs",
+   "description": "Exonération de cotisations sociales pendant douze mois. L'âge et le périmètre ne sont pas précisés.",
+   "certainty": "ferme",
+   "priority": 3,
+   "candidate_costing": {
+    "cost_bn_eur_per_year": null,
+    "revenue_bn_eur_per_year": null,
+    "note": "Pas de chiffrage trouvé.",
+    "url": ""
+   },
+   "independent_costings": [],
+   "timing": "non précisé",
+   "legal_vehicle": "loi de finances",
+   "obstacles": [
+    "majorité parlementaire"
+   ],
+   "expected_effects_claimed": "Pas d'effet chiffré trouvé.",
+   "expected_effects_independent": "Pas d'estimation indépendante trouvée.",
+   "sources": [
+    "https://www.unenouvelleenergie.fr/a-lyon-le-souffle-de-lespoir-15-000-francais-reunis-autour-de-david-lisnard/",
+    "https://lesprogrammes.org/mesures/david-lisnard/cotisations-sociales-supprimees-douze-mois-jeunes-entrepreneurs/"
+   ]
+  },
+  {
+   "id": "carburant-cee",
+   "domain": "pouvoir-achat",
+   "title": "Suspension de six mois des CEE sur les carburants",
+   "description": "L'obligation des certificats d'économies d'énergie serait suspendue six mois sur les carburants. La proposition date d'avril et de septembre 2026 et visait la situation du moment.",
+   "certainty": "evoque",
+   "priority": 3,
+   "candidate_costing": {
+    "cost_bn_eur_per_year": 0,
+    "revenue_bn_eur_per_year": null,
+    "note": "Sans incidence budgétaire selon lui.",
+    "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-faire-baisser-le-prix-du-carburant/"
+   },
+   "independent_costings": [],
+   "timing": "100 premiers jours",
+   "legal_vehicle": "decret",
+   "obstacles": [
+    "droit de l'UE"
+   ],
+   "expected_effects_claimed": "Baisse de 17 centimes par litre.",
+   "expected_effects_independent": "Pas d'estimation indépendante trouvée.",
+   "sources": [
+    "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-faire-baisser-le-prix-du-carburant/"
+   ]
+  },
+  {
+   "id": "retraite-65",
+   "domain": "retraites",
+   "title": "Âge légal à 65 ans et 43,5 ans de cotisation",
+   "description": "Le candidat a présenté l'âge de 65 ans comme un préalable le 22 novembre 2026. À Lyon il a mis en avant le libre choix de l'âge selon les cotisations. Le calendrier de montée en âge n'est pas donné.",
+   "certainty": "ferme",
+   "priority": 1,
+   "candidate_costing": {
+    "cost_bn_eur_per_year": null,
+    "revenue_bn_eur_per_year": null,
+    "note": "Pas de chiffrage trouvé.",
+    "url": ""
+   },
+   "independent_costings": [
+    {
+     "institution": "monpresident2027.fr (site en ligne, statut non établi)",
+     "net_cost_bn_eur_per_year": -7,
+     "low": null,
+     "high": null,
+     "note": "Estimation du site, fin de mandat.",
+     "url": "https://monpresident2027.fr/programme-david-lisnard-2027.html",
+     "date": "2026-12-04"
+    },
+    {
+     "institution": "France Budget (simulateur en ligne, statut non établi)",
+     "net_cost_bn_eur_per_year": null,
+     "low": null,
+     "high": null,
+     "note": "Âge et durée simulés par étapes de 2028 à 2032 ; effet isolé non relevé.",
+     "url": "https://francebudget.fr/scenarios/nouvelle-energie-2027",
+     "date": "2026-12-24"
+    }
+   ],
+   "timing": "progressif sur le mandat",
+   "legal_vehicle": "loi ordinaire",
+   "obstacles": [
+    "majorité parlementaire",
+    "Conseil constitutionnel",
+    "autre"
+   ],
+   "expected_effects_claimed": "Équilibre du régime et financement de la transition.",
+   "expected_effects_independent": "7 Md€ par an en fin de mandat selon monpresident2027.fr.",
+   "sources": [
+    "https://lesprogrammes.org/mesures/david-lisnard/retraite-capitalisation-obligatoire/",
+    "https://www.unenouvelleenergie.fr/questions/quel-age-de-depart-a-la-retraite-david-lisnard-defend-il/",
+    "https://www.unenouvelleenergie.fr/a-lyon-le-souffle-de-lespoir-15-000-francais-reunis-autour-de-david-lisnard/"
+   ]
+  },
+  {
+   "id": "capitalisation",
+   "domain": "retraites",
+   "title": "Étage obligatoire de retraite par capitalisation",
+   "description": "Sur 27 à 28 points de cotisation, 24 resteraient en répartition et 3 iraient à des comptes individuels transmissibles. Le programme écrit vise à long terme 116 Md€, environ 40 % des retraites, en huit tranches. Une sortie partielle pour la résidence principale est prévue.",
+   "certainty": "ferme",
+   "priority": 1,
+   "candidate_costing": {
+    "cost_bn_eur_per_year": 30,
+    "revenue_bn_eur_per_year": null,
+    "note": "Environ 30 Md€, un point de PIB par an, à trouver pendant la transition. Le candidat les relie aux économies sur les postes publics.",
+    "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-propose-la-retraite-par-capitalisation/"
+   },
+   "independent_costings": [
+    {
+     "institution": "monpresident2027.fr (site en ligne, statut non établi)",
+     "net_cost_bn_eur_per_year": 15,
+     "low": null,
+     "high": null,
+     "note": "Estimation du site, fin de mandat.",
+     "url": "https://monpresident2027.fr/programme-david-lisnard-2027.html",
+     "date": "2026-12-04"
+    }
+   ],
+   "timing": "progressif sur le mandat",
+   "legal_vehicle": "loi ordinaire",
+   "obstacles": [
+    "majorité parlementaire",
+    "marchés",
+    "Conseil constitutionnel"
+   ],
+   "expected_effects_claimed": "Financement de l'économie, droits transmissibles.",
+   "expected_effects_independent": "15 Md€ par an de coût de transition selon monpresident2027.fr. Aucun chiffrage du COR sur ce projet trouvé.",
+   "sources": [
+    "https://lesprogrammes.org/mesures/david-lisnard/retraite-capitalisation-obligatoire/",
+    "https://www.unenouvelleenergie.fr/questions/quel-candidat-propose-la-retraite-par-capitalisation/",
+    "https://www.unenouvelleenergie.fr/pour-une-reforme-des-retraites-qui-reconcilie-les-generations/"
+   ]
+  },
+  {
+   "id": "desindexation",
+   "domain": "retraites",
+   "title": "Désindexation partielle des pensions au-dessus de 2 200 €",
+   "description": "Revalorisation inférieure à l'inflation, partielle et provisoire, sans baisse nominale. Le seuil était de 2 000 € en octobre 2026. Selon l'AFP, le candidat a écarté le 10 décembre la suppression de l'abattement fiscal de 10 %, piste évoquée en novembre.",
+   "certainty": "evoque",
+   "priority": 1,
+   "candidate_costing": {
+    "cost_bn_eur_per_year": null,
+    "revenue_bn_eur_per_year": null,
+    "note": "Pas de chiffrage trouvé.",
+    "url": ""
+   },
+   "independent_costings": [
+    {
+     "institution": "monpresident2027.fr (site en ligne, statut non établi)",
+     "net_cost_bn_eur_per_year": -5,
+     "low": null,
+     "high": null,
+     "note": "Pour un seuil de 2 000 €.",
+     "url": "https://monpresident2027.fr/programme-david-lisnard-2027.html",
+     "date": "2026-12-04"
+    }
+   ],
+   "timing": "1re année",
+   "legal_vehicle": "loi de finances",
+   "obstacles": [
+    "majorité parlementaire",
+    "Conseil constitutionnel"
+   ],
+   "expected_effects_claimed": "Pas d'effet chiffré trouvé.",
+   "expected_effects_independent": "5 Md€ par an d'économies pour un seuil de 2 000 €, selon monpresident2027.fr.",
+   "sources": [
+    "https://www.unenouvelleenergie.fr/lheure-de-verite-sortir-des-impasses-retrouver-la-maitrise-de-notre-destin/",
+    "https://lesprogrammes.org/mesures/david-lisnard/desindexation-retraites/",
+    "https://lesprogrammes.org/mesures/david-lisnard/abattement-fiscal-10-pourcent-retraites/"
+   ]
+  },
+  {
+   "id": "agence-retraite",
+   "domain": "retraites",
+   "title": "Agence publique unique des retraites et socle",
+   "description": "Une agence centrale remplacerait les caisses existantes. Un socle par répartition serait versé dès 65 ans.",
+   "certainty": "ferme",
+   "priority": 2,
+   "candidate_costing": {
+    "cost_bn_eur_per_year": null,
+    "revenue_bn_eur_per_year": null,
+    "note": "Pas de chiffrage trouvé.",
+    "url": ""
+   },
+   "independent_costings": [
+    {
+     "institution": "monpresident2027.fr (site en ligne, statut non établi)",
+     "net_cost_bn_eur_per_year": 1.5,
+     "low": null,
+     "high": null,
+     "note": "2 Md€ pour le socle, moins 0,5 Md€ de gestion.",
+     "url": "https://monpresident2027.fr/programme-david-lisnard-2027.html",
+     "date": "2026-12-04"
+    }
+   ],
+   "timing": "fin de mandat",
+   "legal_vehicle": "loi ordinaire",
+   "obstacles": [
+    "majorité parlementaire",
+    "autre"
+   ],
+   "expected_effects_claimed": "Pas d'effet chiffré trouvé.",
+   "expected_effects_independent": "Pas d'estimation indépendante trouvée.",
+   "sources": [
+    "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/",
+    "https://monpresident2027.fr/programme-david-lisnard-2027.html"
+   ]
+  },
+  {
+   "id": "contrat-unique",
+   "domain": "travail",
+   "title": "Contrat de travail unique",
+   "description": "Un contrat unique remplacerait CDI et CDD, avec des droits croissants selon l'ancienneté. La cause réelle et sérieuse serait maintenue.",
+   "certainty": "ferme",
+   "priority": 1,
+   "candidate_costing": {
+    "cost_bn_eur_per_year": null,
+    "revenue_bn_eur_per_year": null,
+    "note": "Pas de chiffrage trouvé.",
+    "url": ""
+   },
+   "independent_costings": [
+    {
+     "institution": "monpresident2027.fr (site en ligne, statut non établi)",
+     "net_cost_bn_eur_per_year": 0,
+     "low": null,
+     "high": null,
+     "note": "Pas d'effet budgétaire notable.",
+     "url": "https://monpresident2027.fr/programme-david-lisnard-2027.html",
+     "date": "2026-12-04"
+    }
+   ],
+   "timing": "1re année",
+   "legal_vehicle": "autre",
+   "obstacles": [
+    "majorité parlementaire",
+    "Conseil constitutionnel",
+    "autre"
+   ],
+   "expected_effects_claimed": "Embauche facilitée, surtout des jeunes. Non chiffré.",
+   "expected_effects_independent": "Pas d'estimation indépendante trouvée.",
+   "sources": [
+    "https://www.unenouvelleenergie.fr/lheure-de-verite-sortir-des-impasses-retrouver-la-maitrise-de-notre-destin/",
+    "https://lesprogrammes.org/mesures/david-lisnard/contrat-travail-unique-fusion-cdi-cdd/",
+    "https://www.unenouvelleenergie.fr/a-lyon-le-souffle-de-lespoir-15-000-francais-reunis-autour-de-david-lisnard/"
+   ]
+  },
+  {
+   "id": "35-heures",
+   "domain": "travail",
+   "title": "Dérogation aux 35 heures par accord d'entreprise",
+   "description": "Les accords pourraient fixer la durée à la hausse ou à la baisse, avec onze heures de repos minimum. Les heures supplémentaires seraient majorées de 10 % par défaut, sans surcroît de charges patronales. Le code du travail serait réduit à des principes.",
+   "certainty": "ferme",
+   "priority": 1,
+   "candidate_costing": {
+    "cost_bn_eur_per_year": null,
+    "revenue_bn_eur_per_year": null,
+    "note": "Pas de chiffrage trouvé.",
+    "url": ""
+   },
+   "independent_costings": [],
+   "timing": "1re année",
+   "legal_vehicle": "autre",
+   "obstacles": [
+    "majorité parlementaire",
+    "droit de l'UE",
+    "autre"
+   ],
+   "expected_effects_claimed": "Pas d'effet chiffré trouvé.",
+   "expected_effects_independent": "Pas d'estimation indépendante trouvée.",
+   "sources": [
+    "https://lesprogrammes.org/mesures/david-lisnard/duree-travail-accords-entreprise-derogation-35-heures/",
+    "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-assouplir-les-35-heures/"
+   ]
+  },
+  {
+   "id": "allocation-unique",
+   "domain": "pouvoir-achat",
+   "title": "Allocation sociale unique plafonnée",
+   "description": "Les aides seraient réunies dans une allocation plafonnée à un pourcentage du SMIC, non précisé. Un temps plein devrait rapporter au moins 500 € de plus que le revenu d'assistance le plus élevé.",
+   "certainty": "ferme",
+   "priority": 1,
+   "candidate_costing": {
+    "cost_bn_eur_per_year": null,
+    "revenue_bn_eur_per_year": null,
+    "note": "Pas de chiffrage trouvé.",
+    "url": ""
+   },
+   "independent_costings": [
+    {
+     "institution": "monpresident2027.fr (site en ligne, statut non établi)",
+     "net_cost_bn_eur_per_year": -10,
+     "low": null,
+     "high": null,
+     "note": "Hypothèse du site, taux du plafond inconnu.",
+     "url": "https://monpresident2027.fr/programme-david-lisnard-2027.html",
+     "date": "2026-12-04"
+    }
+   ],
+   "timing": "progressif sur le mandat",
+   "legal_vehicle": "loi ordinaire",
+   "obstacles": [
+    "majorité parlementaire",
+    "Conseil constitutionnel"
+   ],
+   "expected_effects_claimed": "Écart d'au moins 500 € par mois entre travail à temps plein et assistance.",
+   "expected_effects_independent": "10 Md€ par an d'économies selon monpresident2027.fr.",
+   "sources": [
+    "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-regrouper-les-aides-sociales-en-une-allocation-unique/",
+    "https://www.unenouvelleenergie.fr/a-lyon-le-souffle-de-lespoir-15-000-francais-reunis-autour-de-david-lisnard/"
+   ]
+  },
+  {
+   "id": "rsa-charges",
+   "domain": "travail",
+   "title": "Charges négatives pour l'embauche d'allocataires du RSA",
+   "description": "Les employeurs qui recrutent une personne au RSA depuis plus de deux ans auraient des charges patronales négatives.",
+   "certainty": "ferme",
+   "priority": 3,
+   "candidate_costing": {
+    "cost_bn_eur_per_year": null,
+    "revenue_bn_eur_per_year": null,
+    "note": "Pas de chiffrage trouvé.",
+    "url": ""
+   },
+   "independent_costings": [
+    {
+     "institution": "monpresident2027.fr (site en ligne, statut non établi)",
+     "net_cost_bn_eur_per_year": 1,
+     "low": null,
+     "high": null,
+     "note": "Estimation du site, fin de mandat.",
+     "url": "https://monpresident2027.fr/programme-david-lisnard-2027.html",
+     "date": "2026-12-04"
+    }
+   ],
+   "timing": "non précisé",
+   "legal_vehicle": "loi de finances",
+   "obstacles": [
+    "majorité parlementaire"
+   ],
+   "expected_effects_claimed": "Pas d'effet chiffré trouvé.",
+   "expected_effects_independent": "Pas d'estimation indépendante trouvée.",
+   "sources": [
+    "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/",
+    "https://monpresident2027.fr/programme-david-lisnard-2027.html"
+   ]
+  },
+  {
+   "id": "chomage",
+   "domain": "travail",
+   "title": "Dégressivité de l'assurance chômage",
+   "description": "Position prise en février 2024, avec une formation des demandeurs d'emploi. Aucun paramètre n'est donné pour 2027.",
+   "certainty": "ancien",
+   "priority": 3,
+   "candidate_costing": {
+    "cost_bn_eur_per_year": null,
+    "revenue_bn_eur_per_year": null,
+    "note": "Pas de chiffrage trouvé.",
+    "url": ""
+   },
+   "independent_costings": [],
+   "timing": "non précisé",
+   "legal_vehicle": "decret",
+   "obstacles": [
+    "autre"
+   ],
+   "expected_effects_claimed": "Pas d'effet chiffré trouvé.",
+   "expected_effects_independent": "Pas d'estimation indépendante trouvée.",
+   "sources": [
+    "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-reformer-l-assurance-chomage/"
+   ]
+  },
+  {
+   "id": "prestations-residence",
+   "domain": "immigration",
+   "title": "Prestations non contributives après cinq ou dix ans de résidence",
+   "description": "Le programme écrit fixe cinq ans de résidence régulière. Le meeting de Lyon et LCP donnent dix ans. La liste des prestations n'est pas publiée.",
+   "certainty": "ferme",
+   "priority": 1,
+   "candidate_costing": {
+    "cost_bn_eur_per_year": null,
+    "revenue_bn_eur_per_year": 8,
+    "note": "Pour cinq ans de résidence.",
+    "url": "https://lesprogrammes.org/mesures/david-lisnard/prestations-cinq-ans-residence/"
+   },
+   "independent_costings": [
+    {
+     "institution": "monpresident2027.fr (site en ligne, statut non établi)",
+     "net_cost_bn_eur_per_year": -3,
+     "low": null,
+     "high": null,
+     "note": "Cinq ans.",
+     "url": "https://monpresident2027.fr/programme-david-lisnard-2027.html",
+     "date": "2026-12-04"
+    },
+    {
+     "institution": "trajectoiresfrance.com (site en ligne, statut non établi)",
+     "net_cost_bn_eur_per_year": -6.4,
+     "low": -9.6,
+     "high": -3.2,
+     "note": "Cinq ans.",
+     "url": "https://trajectoiresfrance.com/programmes/nouvelle-energie/",
+     "date": "2026-10-10"
+    }
+   ],
+   "timing": "progressif sur le mandat",
+   "legal_vehicle": "revision constitutionnelle",
+   "obstacles": [
+    "Conseil constitutionnel",
+    "droit de l'UE",
+    "majorité parlementaire"
+   ],
+   "expected_effects_claimed": "8 Md€ par an.",
+   "expected_effects_independent": "3 à 6,4 Md€ par an, fourchette totale 3 à 9,6.",
+   "sources": [
+    "https://www.unenouvelleenergie.fr/notre-programme/immigration/",
+    "https://www.unenouvelleenergie.fr/a-lyon-le-souffle-de-lespoir-15-000-francais-reunis-autour-de-david-lisnard/",
+    "https://lesprogrammes.org/mesures/david-lisnard/prestations-cinq-ans-residence/",
+    "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793"
+   ]
+  },
+  {
+   "id": "assurance-maladie-choix",
+   "domain": "sante",
+   "title": "Choix entre l'Assurance maladie et un autre organisme",
+   "description": "L'assuré choisirait entre la caisse publique en guichet unique et un organisme privé à but non lucratif, tenu d'accepter tout le monde. Un panier de soins serait garanti, sans franchise, et les affections de longue durée resteraient couvertes. Le modèle cité est néerlandais ; un porte-parole a dit que la position n'était pas arrêtée.",
+   "certainty": "evoque",
+   "priority": 1,
+   "candidate_costing": {
+    "cost_bn_eur_per_year": null,
+    "revenue_bn_eur_per_year": 18,
+    "note": "18 Md€ : surcoût de la double gestion selon le candidat, pas une économie datée. Il cite aussi un écart de 60 Md€ avec les Pays-Bas.",
+    "url": "https://www.unenouvelleenergie.fr/sur-rtl-david-lisnard-precise-son-projet-liberer-le-travail-sauver-notre-modele-social-et-restaurer-lautorite/"
+   },
+   "independent_costings": [],
+   "timing": "fin de mandat",
+   "legal_vehicle": "loi ordinaire",
+   "obstacles": [
+    "majorité parlementaire",
+    "Conseil constitutionnel",
+    "droit de l'UE",
+    "autre"
+   ],
+   "expected_effects_claimed": "Réduction des frais de gestion.",
+   "expected_effects_independent": "La presse relève que l'OCDE situe la dépense de santé à 10 % du PIB aux Pays-Bas et 11,5 % en France. Pas de chiffrage de la Drees ou de l'Irdes trouvé.",
+   "sources": [
+    "https://lesprogrammes.org/mesures/david-lisnard/securite-sociale-mise-en-concurrence-modele-neerlandais/",
+    "https://www.unenouvelleenergie.fr/sur-rtl-david-lisnard-precise-son-projet-liberer-le-travail-sauver-notre-modele-social-et-restaurer-lautorite/",
+    "https://www.unenouvelleenergie.fr/questions/david-lisnard-veut-il-supprimer-la-securite-sociale/"
+   ]
+  },
+  {
+   "id": "ars",
+   "domain": "sante",
+   "title": "Suppression des ARS",
+   "description": "Leurs missions iraient aux préfets et aux élus. Les maires présideraient de nouveau les conseils des hôpitaux.",
+   "certainty": "ferme",
+   "priority": 2,
+   "candidate_costing": {
+    "cost_bn_eur_per_year": null,
+    "revenue_bn_eur_per_year": null,
+    "note": "Pas de chiffrage trouvé.",
+    "url": ""
+   },
+   "independent_costings": [
+    {
+     "institution": "monpresident2027.fr (site en ligne, statut non établi)",
+     "net_cost_bn_eur_per_year": -0.2,
+     "low": null,
+     "high": null,
+     "note": "Estimation du site, fin de mandat.",
+     "url": "https://monpresident2027.fr/programme-david-lisnard-2027.html",
+     "date": "2026-12-04"
+    }
+   ],
+   "timing": "100 premiers jours",
+   "legal_vehicle": "loi ordinaire",
+   "obstacles": [
+    "majorité parlementaire",
+    "Sénat"
+   ],
+   "expected_effects_claimed": "Pas d'effet chiffré trouvé.",
+   "expected_effects_independent": "0,2 Md€ par an d'économies selon monpresident2027.fr.",
+   "sources": [
+    "https://www.unenouvelleenergie.fr/notre-programme/sante/",
+    "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-supprimer-les-agences-regionales-de-sante/"
+   ]
+  },
+  {
+   "id": "medecins",
+   "domain": "sante",
+   "title": "Doublement du nombre d'étudiants en médecine d'ici 2030",
+   "description": "Les étudiants pourraient exercer sous supervision dès la cinquième année.",
+   "certainty": "ferme",
+   "priority": 2,
+   "candidate_costing": {
+    "cost_bn_eur_per_year": null,
+    "revenue_bn_eur_per_year": null,
+    "note": "Pas de chiffrage trouvé.",
+    "url": ""
+   },
+   "independent_costings": [
+    {
+     "institution": "monpresident2027.fr (site en ligne, statut non établi)",
+     "net_cost_bn_eur_per_year": 1,
+     "low": null,
+     "high": null,
+     "note": "Estimation du site, fin de mandat.",
+     "url": "https://monpresident2027.fr/programme-david-lisnard-2027.html",
+     "date": "2026-12-04"
+    }
+   ],
+   "timing": "progressif sur le mandat",
+   "legal_vehicle": "loi ordinaire",
+   "obstacles": [
+    "autre"
+   ],
+   "expected_effects_claimed": "Doublement des étudiants d'ici 2030.",
+   "expected_effects_independent": "Pas d'estimation indépendante trouvée.",
+   "sources": [
+    "https://www.unenouvelleenergie.fr/notre-programme/sante/",
+    "https://monpresident2027.fr/programme-david-lisnard-2027.html"
+   ]
+  },
+  {
+   "id": "acces-soins",
+   "domain": "sante",
+   "title": "Accès direct et conventionnement différencié",
+   "description": "Accès direct aux spécialistes et aux paramédicaux, actes mieux remboursés dans les zones sous-dotées, maisons de santé dans chaque canton. L'installation des médecins resterait libre.",
+   "certainty": "ferme",
+   "priority": 2,
+   "candidate_costing": {
+    "cost_bn_eur_per_year": null,
+    "revenue_bn_eur_per_year": null,
+    "note": "Pas de chiffrage trouvé.",
+    "url": ""
+   },
+   "independent_costings": [
+    {
+     "institution": "monpresident2027.fr (site en ligne, statut non établi)",
+     "net_cost_bn_eur_per_year": 0.5,
+     "low": null,
+     "high": null,
+     "note": "Estimation du site, fin de mandat.",
+     "url": "https://monpresident2027.fr/programme-david-lisnard-2027.html",
+     "date": "2026-12-04"
+    }
+   ],
+   "timing": "progressif sur le mandat",
+   "legal_vehicle": "autre",
+   "obstacles": [
+    "majorité parlementaire"
+   ],
+   "expected_effects_claimed": "Pas d'effet chiffré trouvé.",
+   "expected_effects_independent": "Pas d'estimation indépendante trouvée.",
+   "sources": [
+    "https://www.unenouvelleenergie.fr/notre-programme/sante/",
+    "https://www.unenouvelleenergie.fr/a-lyon-le-souffle-de-lespoir-15-000-francais-reunis-autour-de-david-lisnard/",
+    "https://www.unenouvelleenergie.fr/questions/comment-david-lisnard-compte-t-il-lutter-contre-les-deserts-medicaux/"
+   ]
+  },
+  {
+   "id": "ame",
+   "domain": "sante",
+   "title": "AME remplacée par une aide d'urgence",
+   "description": "L'aide serait limitée aux soins vitaux. L'économie serait affectée aux déserts médicaux.",
+   "certainty": "ferme",
+   "priority": 2,
+   "candidate_costing": {
+    "cost_bn_eur_per_year": null,
+    "revenue_bn_eur_per_year": 0.7,
+    "note": "700 M€ dans le programme.",
+    "url": "https://www.unenouvelleenergie.fr/notre-programme/immigration/"
+   },
+   "independent_costings": [
+    {
+     "institution": "monpresident2027.fr (site en ligne, statut non établi)",
+     "net_cost_bn_eur_per_year": -0.5,
+     "low": null,
+     "high": null,
+     "note": "Estimation du site, fin de mandat.",
+     "url": "https://monpresident2027.fr/programme-david-lisnard-2027.html",
+     "date": "2026-12-04"
+    },
+    {
+     "institution": "France Budget (simulateur en ligne, statut non établi)",
+     "net_cost_bn_eur_per_year": -0.45,
+     "low": null,
+     "high": null,
+     "note": "Ramené au coût budgétaire actuel, 1,2 Md€.",
+     "url": "https://francebudget.fr/scenarios/nouvelle-energie-2027",
+     "date": "2026-12-24"
+    }
+   ],
+   "timing": "1re année",
+   "legal_vehicle": "loi de finances",
+   "obstacles": [
+    "majorité parlementaire",
+    "Conseil constitutionnel"
+   ],
+   "expected_effects_claimed": "700 M€ d'économies.",
+   "expected_effects_independent": "0,45 à 0,5 Md€ selon deux sites.",
+   "sources": [
+    "https://www.unenouvelleenergie.fr/notre-programme/immigration/",
+    "https://www.unenouvelleenergie.fr/questions/quel-candidat-propose-de-supprimer-l-aide-medicale-d-etat/"
+   ]
+  },
+  {
+   "id": "carte-scolaire",
+   "domain": "education",
+   "title": "Fin de la carte scolaire et crédit scolarité",
+   "description": "La carte scolaire serait supprimée en milieu urbain, sur trois ans. Un crédit par enfant suivrait l'élève dans le public ou le privé agréé, plus élevé pour les familles modestes.",
+   "certainty": "ferme",
+   "priority": 1,
+   "candidate_costing": {
+    "cost_bn_eur_per_year": 0,
+    "revenue_bn_eur_per_year": null,
+    "note": "Mesure dite neutre pour les budgets publics.",
+    "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-propose-le-credit-scolarite/"
+   },
+   "independent_costings": [
+    {
+     "institution": "monpresident2027.fr (site en ligne, statut non établi)",
+     "net_cost_bn_eur_per_year": 0.5,
+     "low": null,
+     "high": null,
+     "note": "Estimation du site, fin de mandat.",
+     "url": "https://monpresident2027.fr/programme-david-lisnard-2027.html",
+     "date": "2026-12-04"
+    }
+   ],
+   "timing": "progressif sur le mandat",
+   "legal_vehicle": "loi ordinaire",
+   "obstacles": [
+    "majorité parlementaire",
+    "Conseil constitutionnel",
+    "autre"
+   ],
+   "expected_effects_claimed": "Rang visé : dix premiers pays européens en cinq ans, trois premiers en dix ans.",
+   "expected_effects_independent": "Pas d'estimation indépendante trouvée.",
+   "sources": [
+    "https://www.unenouvelleenergie.fr/notre-programme/education/",
+    "https://lesprogrammes.org/mesures/david-lisnard/suppression-carte-scolaire-financement-suit-eleve/",
+    "https://www.unenouvelleenergie.fr/questions/quel-candidat-propose-le-credit-scolarite/"
+   ]
+  },
+  {
+   "id": "enseignants-20",
+   "domain": "education",
+   "title": "Rémunération des enseignants : +20 % en cinq ans",
+   "description": "La hausse est conditionnée à une réorganisation, avec plus de présence et une évaluation régulière. Les nouveaux enseignants seraient recrutés sous contrat.",
+   "certainty": "ferme",
+   "priority": 1,
+   "candidate_costing": {
+    "cost_bn_eur_per_year": null,
+    "revenue_bn_eur_per_year": null,
+    "note": "Au moins 2 Md€ issus de la baisse du nombre d'élèves seraient affectés à la réforme.",
+    "url": "https://francebudget.fr/scenarios/nouvelle-energie-2027"
+   },
+   "independent_costings": [
+    {
+     "institution": "monpresident2027.fr (site en ligne, statut non établi)",
+     "net_cost_bn_eur_per_year": 10,
+     "low": null,
+     "high": null,
+     "note": "Estimation du site, fin de mandat.",
+     "url": "https://monpresident2027.fr/programme-david-lisnard-2027.html",
+     "date": "2026-12-04"
+    }
+   ],
+   "timing": "progressif sur le mandat",
+   "legal_vehicle": "loi de finances",
+   "obstacles": [
+    "majorité parlementaire"
+   ],
+   "expected_effects_claimed": "Attractivité du métier.",
+   "expected_effects_independent": "10 Md€ par an selon monpresident2027.fr.",
+   "sources": [
+    "https://www.unenouvelleenergie.fr/notre-programme/education/",
+    "https://www.unenouvelleenergie.fr/a-lyon-le-souffle-de-lespoir-15-000-francais-reunis-autour-de-david-lisnard/",
+    "https://monpresident2027.fr/programme-david-lisnard-2027.html"
+   ]
+  },
+  {
+   "id": "autonomie-ecoles",
+   "domain": "education",
+   "title": "Autonomie des établissements",
+   "description": "Les chefs d'établissement recruteraient leurs équipes et géreraient leur budget.",
+   "certainty": "ferme",
+   "priority": 2,
+   "candidate_costing": {
+    "cost_bn_eur_per_year": null,
+    "revenue_bn_eur_per_year": null,
+    "note": "Pas de chiffrage trouvé.",
+    "url": ""
+   },
+   "independent_costings": [],
+   "timing": "progressif sur le mandat",
+   "legal_vehicle": "loi ordinaire",
+   "obstacles": [
+    "majorité parlementaire",
+    "autre"
+   ],
+   "expected_effects_claimed": "Pas d'effet chiffré trouvé.",
+   "expected_effects_independent": "Pas d'estimation indépendante trouvée.",
+   "sources": [
+    "https://www.unenouvelleenergie.fr/notre-programme/education/",
+    "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-donner-leur-autonomie-aux-etablissements-scolaires/"
+   ]
+  },
+  {
+   "id": "examen-sixieme",
+   "domain": "education",
+   "title": "Examen d'entrée en sixième et trois filières dès la quatrième",
+   "description": "Des filières générale, technologique et professionnelle commenceraient en quatrième, avec un tronc commun et des passerelles.",
+   "certainty": "ferme",
+   "priority": 2,
+   "candidate_costing": {
+    "cost_bn_eur_per_year": null,
+    "revenue_bn_eur_per_year": null,
+    "note": "Pas de chiffrage trouvé.",
+    "url": ""
+   },
+   "independent_costings": [],
+   "timing": "progressif sur le mandat",
+   "legal_vehicle": "loi ordinaire",
+   "obstacles": [
+    "majorité parlementaire"
+   ],
+   "expected_effects_claimed": "Pas d'effet chiffré trouvé.",
+   "expected_effects_independent": "Pas d'estimation indépendante trouvée.",
+   "sources": [
+    "https://lesprogrammes.org/mesures/david-lisnard/examen-passage-sixieme-trois-filieres-quatrieme/",
+    "https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/"
+   ]
+  },
+  {
+   "id": "handicap",
+   "domain": "education",
+   "title": "20 000 enfants handicapés de plus pris en charge",
+   "description": "Développement des classes Ulis, financé par la baisse du nombre d'élèves.",
+   "certainty": "ferme",
+   "priority": 3,
+   "candidate_costing": {
+    "cost_bn_eur_per_year": 1,
+    "revenue_bn_eur_per_year": 6,
+    "note": "Environ 1 Md€ de dépense, pris sur environ 6 Md€ liés à la démographie scolaire en 2032.",
+    "url": "https://lesprogrammes.org/mesures/david-lisnard/handicap-20000-enfants-supplementaires-quinquennat/"
+   },
+   "independent_costings": [
+    {
+     "institution": "France Budget (simulateur en ligne, statut non établi)",
+     "net_cost_bn_eur_per_year": -5,
+     "low": null,
+     "high": null,
+     "note": "Solde démographie moins handicap, en 2032.",
+     "url": "https://francebudget.fr/scenarios/nouvelle-energie-2027",
+     "date": "2026-12-24"
+    }
+   ],
+   "timing": "progressif sur le mandat",
+   "legal_vehicle": "loi de finances",
+   "obstacles": [
+    "majorité parlementaire"
+   ],
+   "expected_effects_claimed": "20 000 enfants sur le quinquennat.",
+   "expected_effects_independent": "5 Md€ d'économie nette retenus par France Budget.",
+   "sources": [
+    "https://lesprogrammes.org/mesures/david-lisnard/handicap-20000-enfants-supplementaires-quinquennat/"
+   ]
+  },
+  {
+   "id": "sru-zan",
+   "domain": "logement",
+   "title": "Suppression de l'article 55 de la loi SRU et du ZAN",
+   "description": "Le quota communal de logements sociaux et l'objectif de zéro artificialisation nette seraient supprimés. La RE2020 serait revue.",
+   "certainty": "ferme",
+   "priority": 2,
+   "candidate_costing": {
+    "cost_bn_eur_per_year": null,
+    "revenue_bn_eur_per_year": null,
+    "note": "Pas de chiffrage trouvé.",
+    "url": ""
+   },
+   "independent_costings": [
+    {
+     "institution": "monpresident2027.fr (site en ligne, statut non établi)",
+     "net_cost_bn_eur_per_year": 0,
+     "low": null,
+     "high": null,
+     "note": "Pas d'effet budgétaire notable.",
+     "url": "https://monpresident2027.fr/programme-david-lisnard-2027.html",
+     "date": "2026-12-04"
+    }
+   ],
+   "timing": "non précisé",
+   "legal_vehicle": "loi ordinaire",
+   "obstacles": [
+    "majorité parlementaire",
+    "Conseil constitutionnel"
+   ],
+   "expected_effects_claimed": "Plus de foncier et de construction, non chiffré.",
+   "expected_effects_independent": "Pas d'estimation indépendante trouvée.",
+   "sources": [
+    "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/",
+    "https://lesprogrammes.org/mesures/david-lisnard/logement-suppression-article-55-sru/",
+    "https://monpresident2027.fr/programme-david-lisnard-2027.html"
+   ]
+  },
+  {
+   "id": "zfe",
+   "domain": "climat",
+   "title": "Suppression des ZFE",
+   "description": "Une loi dédiée supprimerait les zones à faibles émissions, après la censure de mai 2026 pour cavalier législatif.",
+   "certainty": "ferme",
+   "priority": 2,
+   "candidate_costing": {
+    "cost_bn_eur_per_year": null,
+    "revenue_bn_eur_per_year": null,
+    "note": "Pas de chiffrage trouvé.",
+    "url": ""
+   },
+   "independent_costings": [],
+   "timing": "100 premiers jours",
+   "legal_vehicle": "loi ordinaire",
+   "obstacles": [
+    "Conseil constitutionnel",
+    "droit de l'UE",
+    "majorité parlementaire"
+   ],
+   "expected_effects_claimed": "Pas d'effet chiffré trouvé.",
+   "expected_effects_independent": "Pas d'estimation indépendante trouvée.",
+   "sources": [
+    "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-supprimer-les-zones-a-faibles-emissions-zfe/"
+   ]
+  },
+  {
+   "id": "transports",
+   "domain": "logement",
+   "title": "Plan routier, ferroviaire et numérique",
+   "description": "Investissements dans les routes, le rail et la fibre, avec chaque zone rurale à 20 minutes d'une ville moyenne.",
+   "certainty": "ferme",
+   "priority": 3,
+   "candidate_costing": {
+    "cost_bn_eur_per_year": null,
+    "revenue_bn_eur_per_year": null,
+    "note": "Pas de chiffrage trouvé.",
+    "url": ""
+   },
+   "independent_costings": [
+    {
+     "institution": "monpresident2027.fr (site en ligne, statut non établi)",
+     "net_cost_bn_eur_per_year": 1,
+     "low": null,
+     "high": null,
+     "note": "Estimation du site, fin de mandat.",
+     "url": "https://monpresident2027.fr/programme-david-lisnard-2027.html",
+     "date": "2026-12-04"
+    }
+   ],
+   "timing": "progressif sur le mandat",
+   "legal_vehicle": "loi de finances",
+   "obstacles": [
+    "majorité parlementaire"
+   ],
+   "expected_effects_claimed": "Pas d'effet chiffré trouvé.",
+   "expected_effects_independent": "Pas d'estimation indépendante trouvée.",
+   "sources": [
+    "https://monpresident2027.fr/programme-david-lisnard-2027.html",
+    "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/"
+   ]
+  },
+  {
+   "id": "nucleaire",
+   "domain": "energie",
+   "title": "Réacteurs à 60 ans, nouveaux EPR et SMR",
+   "description": "Prolongation du parc, construction d'EPR de nouvelle génération et de petits réacteurs. Le programme 2027 ne donne pas de nombre ; une tribune de 2021 en proposait six.",
+   "certainty": "ferme",
+   "priority": 1,
+   "candidate_costing": {
+    "cost_bn_eur_per_year": null,
+    "revenue_bn_eur_per_year": null,
+    "note": "Pas de chiffrage trouvé.",
+    "url": ""
+   },
+   "independent_costings": [
+    {
+     "institution": "monpresident2027.fr (site en ligne, statut non établi)",
+     "net_cost_bn_eur_per_year": 1,
+     "low": null,
+     "high": null,
+     "note": "Estimation du site, fin de mandat.",
+     "url": "https://monpresident2027.fr/programme-david-lisnard-2027.html",
+     "date": "2026-12-04"
+    }
+   ],
+   "timing": "fin de mandat",
+   "legal_vehicle": "autre",
+   "obstacles": [
+    "droit de l'UE",
+    "marchés",
+    "autre"
+   ],
+   "expected_effects_claimed": "Énergie abondante et moins chère, non chiffré.",
+   "expected_effects_independent": "Pas d'estimation indépendante trouvée.",
+   "sources": [
+    "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/",
+    "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-construire-de-nouveaux-reacteurs-nucleaires/",
+    "https://monpresident2027.fr/programme-david-lisnard-2027.html"
+   ]
+  },
+  {
+   "id": "enr",
+   "domain": "energie",
+   "title": "Renouvelables sans soutien particulier",
+   "description": "Les renouvelables passeraient au droit commun et seraient orientées vers l'autoconsommation.",
+   "certainty": "ferme",
+   "priority": 2,
+   "candidate_costing": {
+    "cost_bn_eur_per_year": null,
+    "revenue_bn_eur_per_year": null,
+    "note": "Pas de chiffrage trouvé.",
+    "url": ""
+   },
+   "independent_costings": [],
+   "timing": "1re année",
+   "legal_vehicle": "decret",
+   "obstacles": [
+    "droit de l'UE",
+    "autre"
+   ],
+   "expected_effects_claimed": "Pas d'effet chiffré trouvé.",
+   "expected_effects_independent": "Pas d'estimation indépendante trouvée.",
+   "sources": [
+    "https://monpresident2027.fr/programme-david-lisnard-2027.html",
+    "https://www.unenouvelleenergie.fr/face-a-france-industrie-david-lisnard-presente-ses-propositions-pour-refaire-de-la-france-une-grande-puissance-industrielle/"
+   ]
+  },
+  {
+   "id": "prix-nucleaire",
+   "domain": "energie",
+   "title": "Nucléaire hors des règles tarifaires européennes",
+   "description": "Le nucléaire sortirait des règles européennes de tarification et les entreprises auraient des contrats de trois à cinq ans.",
+   "certainty": "ferme",
+   "priority": 2,
+   "candidate_costing": {
+    "cost_bn_eur_per_year": null,
+    "revenue_bn_eur_per_year": null,
+    "note": "Pas de chiffrage trouvé.",
+    "url": ""
+   },
+   "independent_costings": [],
+   "timing": "non précisé",
+   "legal_vehicle": "negociation europeenne",
+   "obstacles": [
+    "droit de l'UE"
+   ],
+   "expected_effects_claimed": "Pas d'effet chiffré trouvé.",
+   "expected_effects_independent": "Pas d'estimation indépendante trouvée.",
+   "sources": [
+    "https://www.unenouvelleenergie.fr/face-a-france-industrie-david-lisnard-presente-ses-propositions-pour-refaire-de-la-france-une-grande-puissance-industrielle/"
+   ]
+  },
+  {
+   "id": "carbone",
+   "domain": "climat",
+   "title": "Prix du carbone à fiscalité constante et réciprocité",
+   "description": "Le candidat admet la part humaine du réchauffement et veut donner un prix aux externalités. Les règles environnementales vaudraient aussi pour les importations.",
+   "certainty": "evoque",
+   "priority": 2,
+   "candidate_costing": {
+    "cost_bn_eur_per_year": null,
+    "revenue_bn_eur_per_year": null,
+    "note": "Pas de chiffrage trouvé.",
+    "url": ""
+   },
+   "independent_costings": [],
+   "timing": "non précisé",
+   "legal_vehicle": "negociation europeenne",
+   "obstacles": [
+    "droit de l'UE"
+   ],
+   "expected_effects_claimed": "« Leader bas carbone du G20 », sans cible d'émissions trouvée.",
+   "expected_effects_independent": "Pas d'estimation indépendante trouvée.",
+   "sources": [
+    "https://www.unenouvelleenergie.fr/questions/que-pense-david-lisnard-du-rechauffement-climatique/",
+    "https://www.unenouvelleenergie.fr/sur-rtl-david-lisnard-precise-son-projet-liberer-le-travail-sauver-notre-modele-social-et-restaurer-lautorite/"
+   ]
+  },
+  {
+   "id": "normes",
+   "domain": "industrie",
+   "title": "Moratoire sur les normes et fin des surtranspositions",
+   "description": "Moratoire et arrêt des surtranspositions dès les premiers jours, silence de l'administration valant accord, contrôle a posteriori. L'autorisation d'un site industriel prendrait moins d'un an.",
+   "certainty": "ferme",
+   "priority": 1,
+   "candidate_costing": {
+    "cost_bn_eur_per_year": null,
+    "revenue_bn_eur_per_year": null,
+    "note": "Pas de chiffrage trouvé.",
+    "url": ""
+   },
+   "independent_costings": [
+    {
+     "institution": "monpresident2027.fr (site en ligne, statut non établi)",
+     "net_cost_bn_eur_per_year": -5,
+     "low": null,
+     "high": null,
+     "note": "Agences et normes ensemble, déjà compté à la ligne agences.",
+     "url": "https://monpresident2027.fr/programme-david-lisnard-2027.html",
+     "date": "2026-12-04"
+    }
+   ],
+   "timing": "100 premiers jours",
+   "legal_vehicle": "autre",
+   "obstacles": [
+    "majorité parlementaire",
+    "droit de l'UE",
+    "Conseil constitutionnel"
+   ],
+   "expected_effects_claimed": "Pas d'effet chiffré trouvé.",
+   "expected_effects_independent": "Pas d'estimation indépendante trouvée.",
+   "sources": [
+    "https://lesprogrammes.org/mesures/david-lisnard/fin-surtransposition-moratoire-normatif/",
+    "https://www.unenouvelleenergie.fr/face-a-france-industrie-david-lisnard-presente-ses-propositions-pour-refaire-de-la-france-une-grande-puissance-industrielle/",
+    "https://www.unenouvelleenergie.fr/questions/que-veut-faire-david-lisnard-contre-l-exces-de-normes/"
+   ]
+  },
+  {
+   "id": "precaution",
+   "domain": "numerique",
+   "title": "Principe de responsabilité à la place du principe de précaution",
+   "description": "Révision de la Charte de l'environnement pour lever les freins à la recherche et à la production.",
+   "certainty": "ferme",
+   "priority": 2,
+   "candidate_costing": {
+    "cost_bn_eur_per_year": null,
+    "revenue_bn_eur_per_year": null,
+    "note": "Pas de chiffrage trouvé.",
+    "url": ""
+   },
+   "independent_costings": [],
+   "timing": "non précisé",
+   "legal_vehicle": "revision constitutionnelle",
+   "obstacles": [
+    "majorité parlementaire",
+    "Sénat",
+    "droit de l'UE"
+   ],
+   "expected_effects_claimed": "Pas d'effet chiffré trouvé.",
+   "expected_effects_independent": "Pas d'estimation indépendante trouvée.",
+   "sources": [
+    "https://lesprogrammes.org/mesures/david-lisnard/institutions-referendum/",
+    "https://www.unenouvelleenergie.fr/sur-rtl-david-lisnard-precise-son-projet-liberer-le-travail-sauver-notre-modele-social-et-restaurer-lautorite/"
+   ]
+  },
+  {
+   "id": "robotique-amortissement",
+   "domain": "industrie",
+   "title": "Amortissement accéléré de la robotique",
+   "description": "Amortissement accéléré, voire immédiat, des investissements en innovation et en robotique.",
+   "certainty": "ferme",
+   "priority": 2,
+   "candidate_costing": {
+    "cost_bn_eur_per_year": null,
+    "revenue_bn_eur_per_year": null,
+    "note": "Pas de chiffrage trouvé.",
+    "url": ""
+   },
+   "independent_costings": [],
+   "timing": "1re année",
+   "legal_vehicle": "loi de finances",
+   "obstacles": [
+    "majorité parlementaire"
+   ],
+   "expected_effects_claimed": "50 millions de robots en France en 2050, 250 Md€ de marché potentiel.",
+   "expected_effects_independent": "Pas d'estimation indépendante trouvée.",
+   "sources": [
+    "https://www.unenouvelleenergie.fr/face-a-france-industrie-david-lisnard-presente-ses-propositions-pour-refaire-de-la-france-une-grande-puissance-industrielle/"
+   ]
+  },
+  {
+   "id": "agriculture",
+   "domain": "agriculture",
+   "title": "Fin des surtranspositions agricoles et NTG",
+   "description": "Autorisation des nouvelles techniques génomiques, PAC recentrée sur la production, compte épargne aléas, statut unique d'exploitation et ouvrages de stockage d'eau.",
+   "certainty": "ferme",
+   "priority": 2,
+   "candidate_costing": {
+    "cost_bn_eur_per_year": null,
+    "revenue_bn_eur_per_year": null,
+    "note": "Pas de chiffrage trouvé.",
+    "url": ""
+   },
+   "independent_costings": [
+    {
+     "institution": "monpresident2027.fr (site en ligne, statut non établi)",
+     "net_cost_bn_eur_per_year": 0.2,
+     "low": null,
+     "high": null,
+     "note": "Estimation du site, fin de mandat.",
+     "url": "https://monpresident2027.fr/programme-david-lisnard-2027.html",
+     "date": "2026-12-04"
+    }
+   ],
+   "timing": "progressif sur le mandat",
+   "legal_vehicle": "loi ordinaire",
+   "obstacles": [
+    "droit de l'UE",
+    "majorité parlementaire"
+   ],
+   "expected_effects_claimed": "Pas d'effet chiffré trouvé.",
+   "expected_effects_independent": "Pas d'estimation indépendante trouvée.",
+   "sources": [
+    "https://www.unenouvelleenergie.fr/notre-programme/agriculture/",
+    "https://www.unenouvelleenergie.fr/questions/quel-candidat-defend-les-agriculteurs/"
+   ]
+  },
+  {
+   "id": "reciprocite",
+   "domain": "commerce",
+   "title": "Réciprocité commerciale et clauses miroirs",
+   "description": "Un produit dont la fabrication est interdite en France ne pourrait plus être importé. Le candidat soutient aussi une préférence européenne dans la commande publique, à l'image du Buy American Act.",
+   "certainty": "ferme",
+   "priority": 2,
+   "candidate_costing": {
+    "cost_bn_eur_per_year": null,
+    "revenue_bn_eur_per_year": null,
+    "note": "Pas de chiffrage trouvé.",
+    "url": ""
+   },
+   "independent_costings": [],
+   "timing": "non précisé",
+   "legal_vehicle": "negociation europeenne",
+   "obstacles": [
+    "droit de l'UE",
+    "autre"
+   ],
+   "expected_effects_claimed": "Pas d'effet chiffré trouvé.",
+   "expected_effects_independent": "Pas d'estimation indépendante trouvée.",
+   "sources": [
+    "https://lesprogrammes.org/mesures/david-lisnard/reciprocite-commerciale-produits-interdits-en-france/",
+    "https://www.unenouvelleenergie.fr/notre-programme/agriculture/",
+    "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-des-projets-de-david-lisnard/",
+    "https://www.unenouvelleenergie.fr/face-a-france-industrie-david-lisnard-presente-ses-propositions-pour-refaire-de-la-france-une-grande-puissance-industrielle/"
+   ]
+  },
+  {
+   "id": "titres-sejour",
+   "domain": "immigration",
+   "title": "Titres de séjour divisés par huit",
+   "description": "Moins de 100 000 entrées par an, étudiants compris. Un compte rendu du parti cite 70 000 à 80 000. Des quotas de travail qualifié seraient fixés et le regroupement familial restreint.",
+   "certainty": "ferme",
+   "priority": 1,
+   "candidate_costing": {
+    "cost_bn_eur_per_year": null,
+    "revenue_bn_eur_per_year": null,
+    "note": "Pas de chiffrage trouvé.",
+    "url": ""
+   },
+   "independent_costings": [
+    {
+     "institution": "monpresident2027.fr (site en ligne, statut non établi)",
+     "net_cost_bn_eur_per_year": 0,
+     "low": null,
+     "high": null,
+     "note": "Pas d'effet budgétaire notable.",
+     "url": "https://monpresident2027.fr/programme-david-lisnard-2027.html",
+     "date": "2026-12-04"
+    }
+   ],
+   "timing": "progressif sur le mandat",
+   "legal_vehicle": "revision constitutionnelle",
+   "obstacles": [
+    "Conseil constitutionnel",
+    "droit de l'UE",
+    "majorité parlementaire"
+   ],
+   "expected_effects_claimed": "D'environ 384 000 à 400 000 titres par an à moins de 100 000.",
+   "expected_effects_independent": "Pas d'estimation de l'effet sur l'emploi ou la croissance trouvée.",
+   "sources": [
+    "https://www.unenouvelleenergie.fr/notre-programme/immigration/",
+    "https://www.unenouvelleenergie.fr/lheure-de-verite-sortir-des-impasses-retrouver-la-maitrise-de-notre-destin/",
+    "https://lesprogrammes.org/mesures/david-lisnard/titres-sejour-moins-100000-green-card/"
+   ]
+  },
+  {
+   "id": "charte-immigration",
+   "domain": "immigration",
+   "title": "Charte de l'immigration dans la Constitution",
+   "description": "Une charte ajoutée au Préambule et une révision de l'article 55 feraient primer la règle nationale sur les traités. La voie choisie est l'article 89 suivi d'un référendum, puis l'article 11 en cas d'échec.",
+   "certainty": "ferme",
+   "priority": 1,
+   "candidate_costing": {
+    "cost_bn_eur_per_year": null,
+    "revenue_bn_eur_per_year": null,
+    "note": "Pas de chiffrage trouvé.",
+    "url": ""
+   },
+   "independent_costings": [],
+   "timing": "1re année",
+   "legal_vehicle": "revision constitutionnelle",
+   "obstacles": [
+    "Sénat",
+    "majorité parlementaire",
+    "droit de l'UE",
+    "Conseil constitutionnel"
+   ],
+   "expected_effects_claimed": "Pas d'effet chiffré trouvé.",
+   "expected_effects_independent": "Pas d'estimation indépendante trouvée.",
+   "sources": [
+    "https://www.unenouvelleenergie.fr/comment-david-lisnard-veut-presider-la-france/",
+    "https://lesprogrammes.org/mesures/david-lisnard/charte-immigration-preambule-constitution/",
+    "https://www.unenouvelleenergie.fr/dans-lexpress-david-lisnard-devoile-sa-vision-de-la-politique-etrangere/"
+   ]
+  },
+  {
+   "id": "derogation-danoise",
+   "domain": "europe",
+   "title": "Dérogation danoise sur l'asile et l'immigration",
+   "description": "La France demanderait une exemption sur la justice et les affaires intérieures. Une sortie de la CEDH resterait un dernier recours.",
+   "certainty": "ferme",
+   "priority": 2,
+   "candidate_costing": {
+    "cost_bn_eur_per_year": null,
+    "revenue_bn_eur_per_year": null,
+    "note": "Pas de chiffrage trouvé.",
+    "url": ""
+   },
+   "independent_costings": [],
+   "timing": "non précisé",
+   "legal_vehicle": "negociation europeenne",
+   "obstacles": [
+    "droit de l'UE",
+    "autre"
+   ],
+   "expected_effects_claimed": "Pas d'effet chiffré trouvé.",
+   "expected_effects_independent": "Une telle dérogation relève des traités et suppose l'accord des autres États.",
+   "sources": [
+    "https://www.unenouvelleenergie.fr/dans-lexpress-david-lisnard-devoile-sa-vision-de-la-politique-etrangere/",
+    "https://lesprogrammes.org/mesures/david-lisnard/derogation-danoise-asile-immigration-ue/",
+    "https://www.unenouvelleenergie.fr/notre-programme/immigration/"
+   ]
+  },
+  {
+   "id": "retention",
+   "domain": "immigration",
+   "title": "Rétention jusqu'à 24 mois et délit de séjour irrégulier",
+   "description": "Nouveaux centres, demande d'asile dans les consulats, expulsion systématique des étrangers condamnés.",
+   "certainty": "ferme",
+   "priority": 2,
+   "candidate_costing": {
+    "cost_bn_eur_per_year": null,
+    "revenue_bn_eur_per_year": null,
+    "note": "Pas de chiffrage trouvé.",
+    "url": ""
+   },
+   "independent_costings": [
+    {
+     "institution": "monpresident2027.fr (site en ligne, statut non établi)",
+     "net_cost_bn_eur_per_year": 0.4,
+     "low": null,
+     "high": null,
+     "note": "Estimation du site, fin de mandat.",
+     "url": "https://monpresident2027.fr/programme-david-lisnard-2027.html",
+     "date": "2026-12-04"
+    }
+   ],
+   "timing": "progressif sur le mandat",
+   "legal_vehicle": "loi ordinaire",
+   "obstacles": [
+    "Conseil constitutionnel",
+    "droit de l'UE",
+    "majorité parlementaire"
+   ],
+   "expected_effects_claimed": "Pas d'effet chiffré trouvé.",
+   "expected_effects_independent": "Pas d'estimation indépendante trouvée.",
+   "sources": [
+    "https://www.unenouvelleenergie.fr/notre-programme/immigration/",
+    "https://www.unenouvelleenergie.fr/questions/david-lisnard-veut-il-retablir-le-delit-de-sejour-irregulier/",
+    "https://www.unenouvelleenergie.fr/a-lyon-le-souffle-de-lespoir-15-000-francais-reunis-autour-de-david-lisnard/"
+   ]
+  },
+  {
+   "id": "nationalite",
+   "domain": "immigration",
+   "title": "Fin du droit du sol automatique et déchéance élargie",
+   "description": "La déchéance viserait des binationaux naturalisés depuis peu et condamnés pour des faits graves ou répétés.",
+   "certainty": "ferme",
+   "priority": 2,
+   "candidate_costing": {
+    "cost_bn_eur_per_year": null,
+    "revenue_bn_eur_per_year": null,
+    "note": "Pas de chiffrage trouvé.",
+    "url": ""
+   },
+   "independent_costings": [],
+   "timing": "non précisé",
+   "legal_vehicle": "revision constitutionnelle",
+   "obstacles": [
+    "Conseil constitutionnel",
+    "majorité parlementaire",
+    "Sénat"
+   ],
+   "expected_effects_claimed": "Pas d'effet chiffré trouvé.",
+   "expected_effects_independent": "Pas d'estimation indépendante trouvée.",
+   "sources": [
+    "https://www.unenouvelleenergie.fr/a-lyon-le-souffle-de-lespoir-15-000-francais-reunis-autour-de-david-lisnard/",
+    "https://www.unenouvelleenergie.fr/sur-rtl-david-lisnard-precise-son-projet-liberer-le-travail-sauver-notre-modele-social-et-restaurer-lautorite/",
+    "https://lesprogrammes.org/mesures/david-lisnard/decheance-nationalite-binationaux-recemment-naturalises/"
+   ]
+  },
+  {
+   "id": "accord-1968",
+   "domain": "diplomatie",
+   "title": "Abrogation de l'accord franco-algérien de 1968",
+   "description": "Des mesures de rétorsion (visas, transferts, aide) viseraient les pays qui refusent leurs ressortissants.",
+   "certainty": "ferme",
+   "priority": 2,
+   "candidate_costing": {
+    "cost_bn_eur_per_year": null,
+    "revenue_bn_eur_per_year": null,
+    "note": "Pas de chiffrage trouvé.",
+    "url": ""
+   },
+   "independent_costings": [],
+   "timing": "1re année",
+   "legal_vehicle": "traite",
+   "obstacles": [
+    "autre",
+    "Conseil constitutionnel"
+   ],
+   "expected_effects_claimed": "Pas d'effet chiffré trouvé.",
+   "expected_effects_independent": "Pas d'estimation indépendante trouvée.",
+   "sources": [
+    "https://www.unenouvelleenergie.fr/dans-lexpress-david-lisnard-devoile-sa-vision-de-la-politique-etrangere/",
+    "https://www.unenouvelleenergie.fr/notre-programme/immigration/"
+   ]
+  },
+  {
+   "id": "prisons",
+   "domain": "justice",
+   "title": "20 000 places de prison",
+   "description": "Construction par délégation de service public, avec participation financière des détenus. Le compte rendu de Lyon donne 20 000 à 30 000. Des places seraient louées à l'étranger en attendant.",
+   "certainty": "ferme",
+   "priority": 1,
+   "candidate_costing": {
+    "cost_bn_eur_per_year": null,
+    "revenue_bn_eur_per_year": null,
+    "note": "Coût non chiffré. Place à l'étranger visée à moins de 130 € par jour.",
+    "url": "https://lesprogrammes.org/mesures/david-lisnard/detenus-dangereux-prisons-pays-partenaires/"
+   },
+   "independent_costings": [
+    {
+     "institution": "monpresident2027.fr (site en ligne, statut non établi)",
+     "net_cost_bn_eur_per_year": 1.5,
+     "low": null,
+     "high": null,
+     "note": "Estimation du site, fin de mandat.",
+     "url": "https://monpresident2027.fr/programme-david-lisnard-2027.html",
+     "date": "2026-12-04"
+    }
+   ],
+   "timing": "progressif sur le mandat",
+   "legal_vehicle": "loi de finances",
+   "obstacles": [
+    "majorité parlementaire",
+    "autre"
+   ],
+   "expected_effects_claimed": "20 000 à 30 000 places.",
+   "expected_effects_independent": "1,5 Md€ par an selon monpresident2027.fr.",
+   "sources": [
+    "https://www.unenouvelleenergie.fr/questions/quel-candidat-propose-de-construire-des-places-de-prison/",
+    "https://www.unenouvelleenergie.fr/a-lyon-le-souffle-de-lespoir-15-000-francais-reunis-autour-de-david-lisnard/",
+    "https://lesprogrammes.org/mesures/david-lisnard/detenus-dangereux-prisons-pays-partenaires/"
+   ]
+  },
+  {
+   "id": "justice-budget",
+   "domain": "justice",
+   "title": "Budget de la justice à la moyenne européenne",
+   "description": "Le nombre de procureurs et les effectifs correctionnels doubleraient.",
+   "certainty": "ferme",
+   "priority": 2,
+   "candidate_costing": {
+    "cost_bn_eur_per_year": null,
+    "revenue_bn_eur_per_year": null,
+    "note": "Pas de chiffrage trouvé.",
+    "url": ""
+   },
+   "independent_costings": [
+    {
+     "institution": "monpresident2027.fr (site en ligne, statut non établi)",
+     "net_cost_bn_eur_per_year": 2,
+     "low": null,
+     "high": null,
+     "note": "Estimation du site, fin de mandat.",
+     "url": "https://monpresident2027.fr/programme-david-lisnard-2027.html",
+     "date": "2026-12-04"
+    }
+   ],
+   "timing": "progressif sur le mandat",
+   "legal_vehicle": "loi de finances",
+   "obstacles": [
+    "majorité parlementaire"
+   ],
+   "expected_effects_claimed": "Délais de jugement réduits, non chiffré.",
+   "expected_effects_independent": "Pas d'estimation indépendante trouvée.",
+   "sources": [
+    "https://www.unenouvelleenergie.fr/notre-programme/securite/",
+    "https://www.unenouvelleenergie.fr/a-lyon-le-souffle-de-lespoir-15-000-francais-reunis-autour-de-david-lisnard/",
+    "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-une-justice-plus-rapide/"
+   ]
+  },
+  {
+   "id": "peines",
+   "domain": "justice",
+   "title": "Peines planchers et fin des réductions automatiques",
+   "description": "Peines planchers pour les récidivistes et les agresseurs des forces de l'ordre, perpétuité réelle, délit de pillage.",
+   "certainty": "ferme",
+   "priority": 2,
+   "candidate_costing": {
+    "cost_bn_eur_per_year": null,
+    "revenue_bn_eur_per_year": null,
+    "note": "Pas de chiffrage trouvé.",
+    "url": ""
+   },
+   "independent_costings": [
+    {
+     "institution": "monpresident2027.fr (site en ligne, statut non établi)",
+     "net_cost_bn_eur_per_year": 0.5,
+     "low": null,
+     "high": null,
+     "note": "Estimation du site, fin de mandat.",
+     "url": "https://monpresident2027.fr/programme-david-lisnard-2027.html",
+     "date": "2026-12-04"
+    }
+   ],
+   "timing": "1re année",
+   "legal_vehicle": "loi ordinaire",
+   "obstacles": [
+    "Conseil constitutionnel",
+    "majorité parlementaire"
+   ],
+   "expected_effects_claimed": "Pas d'effet chiffré trouvé.",
+   "expected_effects_independent": "Pas d'estimation indépendante trouvée.",
+   "sources": [
+    "https://www.unenouvelleenergie.fr/notre-programme/securite/",
+    "https://www.unenouvelleenergie.fr/a-lyon-le-souffle-de-lespoir-15-000-francais-reunis-autour-de-david-lisnard/",
+    "https://lesprogrammes.org/mesures/david-lisnard/creer-delit-de-pillage/"
+   ]
+  },
+  {
+   "id": "mineurs",
+   "domain": "justice",
+   "title": "Majorité pénale à 16 ans",
+   "description": "L'atténuation de peine pour minorité serait limitée à 20 %. Des établissements disciplinaires fermés seraient créés et les parents paieraient les dégâts.",
+   "certainty": "ferme",
+   "priority": 1,
+   "candidate_costing": {
+    "cost_bn_eur_per_year": null,
+    "revenue_bn_eur_per_year": null,
+    "note": "Pas de chiffrage trouvé.",
+    "url": ""
+   },
+   "independent_costings": [
+    {
+     "institution": "monpresident2027.fr (site en ligne, statut non établi)",
+     "net_cost_bn_eur_per_year": 0.4,
+     "low": null,
+     "high": null,
+     "note": "Estimation du site, fin de mandat.",
+     "url": "https://monpresident2027.fr/programme-david-lisnard-2027.html",
+     "date": "2026-12-04"
+    }
+   ],
+   "timing": "1re année",
+   "legal_vehicle": "loi ordinaire",
+   "obstacles": [
+    "Conseil constitutionnel",
+    "majorité parlementaire",
+    "autre"
+   ],
+   "expected_effects_claimed": "Pas d'effet chiffré trouvé.",
+   "expected_effects_independent": "Pas d'estimation indépendante trouvée.",
+   "sources": [
+    "https://www.unenouvelleenergie.fr/notre-programme/securite/",
+    "https://www.unenouvelleenergie.fr/securite-immigration-david-lisnard-revele-son-programme-presidentiel-au-figaro-magazine/",
+    "https://lesprogrammes.org/mesures/david-lisnard/mineurs-excuse-minorite-20-pourcent-responsabilite-16-ans/",
+    "https://lesprogrammes.org/mesures/david-lisnard/mineurs-parents-paient-degats-retenue-aides-sociales/"
+   ]
+  },
+  {
+   "id": "police",
+   "domain": "securite",
+   "title": "50 % des forces sur le terrain",
+   "description": "La présence sur le terrain passerait de 37 % à 50 %, avec un plan d'équipement sur dix ans et des polices municipales aux pouvoirs élargis.",
+   "certainty": "ferme",
+   "priority": 2,
+   "candidate_costing": {
+    "cost_bn_eur_per_year": null,
+    "revenue_bn_eur_per_year": null,
+    "note": "Pas de chiffrage trouvé.",
+    "url": ""
+   },
+   "independent_costings": [
+    {
+     "institution": "monpresident2027.fr (site en ligne, statut non établi)",
+     "net_cost_bn_eur_per_year": 1.2,
+     "low": null,
+     "high": null,
+     "note": "1 Md€ pour l'équipement, 0,2 Md€ pour les polices locales.",
+     "url": "https://monpresident2027.fr/programme-david-lisnard-2027.html",
+     "date": "2026-12-04"
+    }
+   ],
+   "timing": "progressif sur le mandat",
+   "legal_vehicle": "loi de finances",
+   "obstacles": [
+    "majorité parlementaire"
+   ],
+   "expected_effects_claimed": "Présence de 37 % à 50 %.",
+   "expected_effects_independent": "Pas d'estimation indépendante trouvée.",
+   "sources": [
+    "https://www.unenouvelleenergie.fr/notre-programme/securite/",
+    "https://www.unenouvelleenergie.fr/questions/quel-candidat-propose-de-redonner-des-moyens-aux-forces-de-l-ordre/",
+    "https://monpresident2027.fr/programme-david-lisnard-2027.html"
+   ]
+  },
+  {
+   "id": "islamisme",
+   "domain": "securite",
+   "title": "Interdiction des Frères musulmans",
+   "description": "Contrôle des écoles hors contrat, voile interdit à l'université et pour les petites filles dans l'espace public.",
+   "certainty": "ferme",
+   "priority": 2,
+   "candidate_costing": {
+    "cost_bn_eur_per_year": null,
+    "revenue_bn_eur_per_year": null,
+    "note": "Pas de chiffrage trouvé.",
+    "url": ""
+   },
+   "independent_costings": [],
+   "timing": "non précisé",
+   "legal_vehicle": "loi ordinaire",
+   "obstacles": [
+    "Conseil constitutionnel",
+    "droit de l'UE",
+    "majorité parlementaire"
+   ],
+   "expected_effects_claimed": "Pas d'effet chiffré trouvé.",
+   "expected_effects_independent": "Pas d'estimation indépendante trouvée.",
+   "sources": [
+    "https://www.unenouvelleenergie.fr/notre-programme/securite/",
+    "https://lesprogrammes.org/mesures/david-lisnard/interdire-voile-petites-filles-tenues-politiques/",
+    "https://www.unenouvelleenergie.fr/questions/quel-candidat-defend-la-laicite-face-a-l-islamisme/"
+   ]
+  },
+  {
+   "id": "ordonnances",
+   "domain": "institutions",
+   "title": "Gouverner par ordonnances dès l'été 2027",
+   "description": "Un gouvernement resserré lancerait les réformes en 200 jours, par ordonnances, décrets et référendums. Les comptes publics et la production passeraient en premier.",
+   "certainty": "ferme",
+   "priority": 1,
+   "candidate_costing": {
+    "cost_bn_eur_per_year": null,
+    "revenue_bn_eur_per_year": null,
+    "note": "Pas de chiffrage trouvé.",
+    "url": ""
+   },
+   "independent_costings": [],
+   "timing": "100 premiers jours",
+   "legal_vehicle": "autre",
+   "obstacles": [
+    "majorité parlementaire",
+    "Conseil constitutionnel"
+   ],
+   "expected_effects_claimed": "Pas d'effet chiffré trouvé.",
+   "expected_effects_independent": "Une loi d'habilitation exige un vote du Parlement (article 38).",
+   "sources": [
+    "https://www.unenouvelleenergie.fr/comment-david-lisnard-veut-presider-la-france/",
+    "https://lesprogrammes.org/mesures/david-lisnard/gouverner-par-ordonnances-ete-2027/",
+    "https://www.unenouvelleenergie.fr/a-lyon-le-souffle-de-lespoir-15-000-francais-reunis-autour-de-david-lisnard/",
+    "https://lcp.fr/actualites/moins-de-lois-recours-large-aux-ordonnances-david-lisnard-precise-sa-vision-de-l"
+   ]
+  },
+  {
+   "id": "referendum",
+   "domain": "institutions",
+   "title": "Référendum élargi et d'initiative populaire",
+   "description": "L'article 11 couvrirait toute loi ordinaire. Le référendum d'initiative populaire serait valide avec la moitié du corps électoral.",
+   "certainty": "ferme",
+   "priority": 1,
+   "candidate_costing": {
+    "cost_bn_eur_per_year": null,
+    "revenue_bn_eur_per_year": null,
+    "note": "Pas de chiffrage trouvé.",
+    "url": ""
+   },
+   "independent_costings": [],
+   "timing": "1re année",
+   "legal_vehicle": "revision constitutionnelle",
+   "obstacles": [
+    "Sénat",
+    "majorité parlementaire",
+    "Conseil constitutionnel"
+   ],
+   "expected_effects_claimed": "Pas d'effet chiffré trouvé.",
+   "expected_effects_independent": "Pas d'estimation indépendante trouvée.",
+   "sources": [
+    "https://www.unenouvelleenergie.fr/comment-david-lisnard-veut-presider-la-france/",
+    "https://lesprogrammes.org/mesures/david-lisnard/institutions-referendum/"
+   ]
+  },
+  {
+   "id": "septennat",
+   "domain": "institutions",
+   "title": "Septennat renouvelable une fois",
+   "description": "L'application au mandat ouvert en 2027 n'est pas précisée.",
+   "certainty": "ferme",
+   "priority": 2,
+   "candidate_costing": {
+    "cost_bn_eur_per_year": null,
+    "revenue_bn_eur_per_year": null,
+    "note": "Pas de chiffrage trouvé.",
+    "url": ""
+   },
+   "independent_costings": [],
+   "timing": "non précisé",
+   "legal_vehicle": "revision constitutionnelle",
+   "obstacles": [
+    "Sénat",
+    "majorité parlementaire"
+   ],
+   "expected_effects_claimed": "Pas d'effet chiffré trouvé.",
+   "expected_effects_independent": "Une adoption changerait l'horizon du second mandat simulé.",
+   "sources": [
+    "https://www.unenouvelleenergie.fr/comment-david-lisnard-veut-presider-la-france/",
+    "https://lesprogrammes.org/mesures/david-lisnard/septennat-renouvelable-une-fois/"
+   ]
+  },
+  {
+   "id": "provinces",
+   "domain": "institutions",
+   "title": "40 à 50 provinces à la place des départements et régions",
+   "description": "Trois niveaux subsisteraient : État, province, bloc communal. Les décrets d'application passeraient aux collectivités hors domaine régalien.",
+   "certainty": "ferme",
+   "priority": 1,
+   "candidate_costing": {
+    "cost_bn_eur_per_year": null,
+    "revenue_bn_eur_per_year": null,
+    "note": "Pas de chiffrage trouvé.",
+    "url": ""
+   },
+   "independent_costings": [
+    {
+     "institution": "monpresident2027.fr (site en ligne, statut non établi)",
+     "net_cost_bn_eur_per_year": -1,
+     "low": null,
+     "high": null,
+     "note": "Estimation du site, fin de mandat.",
+     "url": "https://monpresident2027.fr/programme-david-lisnard-2027.html",
+     "date": "2026-12-04"
+    }
+   ],
+   "timing": "fin de mandat",
+   "legal_vehicle": "revision constitutionnelle",
+   "obstacles": [
+    "Sénat",
+    "majorité parlementaire",
+    "autre"
+   ],
+   "expected_effects_claimed": "Pas d'effet chiffré trouvé.",
+   "expected_effects_independent": "1 Md€ par an d'économies selon monpresident2027.fr.",
+   "sources": [
+    "https://www.unenouvelleenergie.fr/notre-programme/etre-maitre-de-notre-destin/",
+    "https://www.unenouvelleenergie.fr/comment-david-lisnard-veut-presider-la-france/",
+    "https://lesprogrammes.org/mesures/david-lisnard/provinces-consultation-elus-referendum/",
+    "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-remplacer-les-departements-et-les-regions/"
+   ]
+  },
+  {
+   "id": "france2",
+   "domain": "culture",
+   "title": "Privatisation de France 2",
+   "description": "Certaines chaînes publiques seraient fermées, d'autres fusionnées ou vendues.",
+   "certainty": "evoque",
+   "priority": 3,
+   "candidate_costing": {
+    "cost_bn_eur_per_year": null,
+    "revenue_bn_eur_per_year": null,
+    "note": "Pas de chiffrage trouvé.",
+    "url": ""
+   },
+   "independent_costings": [],
+   "timing": "non précisé",
+   "legal_vehicle": "loi ordinaire",
+   "obstacles": [
+    "majorité parlementaire",
+    "Conseil constitutionnel",
+    "autre"
+   ],
+   "expected_effects_claimed": "Pas d'effet chiffré trouvé.",
+   "expected_effects_independent": "Pas d'estimation indépendante trouvée.",
+   "sources": [
+    "https://www.unenouvelleenergie.fr/questions/david-lisnard-veut-il-privatiser-les-services-publics/"
+   ]
+  },
+  {
+   "id": "outre-mer",
+   "domain": "outre-mer",
+   "title": "Souplesse normative outre-mer",
+   "description": "Assouplissement des règles européennes et forces dédiées contre le narcotrafic. La Nouvelle-Calédonie et Mayotte resteraient françaises.",
+   "certainty": "evoque",
+   "priority": 3,
+   "candidate_costing": {
+    "cost_bn_eur_per_year": null,
+    "revenue_bn_eur_per_year": null,
+    "note": "Pas de chiffrage trouvé.",
+    "url": ""
+   },
+   "independent_costings": [],
+   "timing": "non précisé",
+   "legal_vehicle": "negociation europeenne",
+   "obstacles": [
+    "droit de l'UE",
+    "autre"
+   ],
+   "expected_effects_claimed": "Pas d'effet chiffré trouvé.",
+   "expected_effects_independent": "Pas d'estimation indépendante trouvée.",
+   "sources": [
+    "https://www.unenouvelleenergie.fr/a-lyon-le-souffle-de-lespoir-15-000-francais-reunis-autour-de-david-lisnard/",
+    "https://www.unenouvelleenergie.fr/notre-programme/securite/",
+    "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-des-projets-de-david-lisnard/"
+   ]
+  },
+  {
+   "id": "traite-ue",
+   "domain": "europe",
+   "title": "Traité de démocratisation de l'Europe",
+   "description": "Compétences redéfinies, Conseil européen et Parlement renforcés, Commission ramenée à l'exécution. Le candidat vise d'abord une majorité qualifiée d'États et l'union des marchés de capitaux.",
+   "certainty": "ferme",
+   "priority": 2,
+   "candidate_costing": {
+    "cost_bn_eur_per_year": null,
+    "revenue_bn_eur_per_year": null,
+    "note": "Pas de chiffrage trouvé.",
+    "url": ""
+   },
+   "independent_costings": [],
+   "timing": "non précisé",
+   "legal_vehicle": "traite",
+   "obstacles": [
+    "droit de l'UE",
+    "autre"
+   ],
+   "expected_effects_claimed": "Pas d'effet chiffré trouvé.",
+   "expected_effects_independent": "Une révision des traités demande l'unanimité des États membres.",
+   "sources": [
+    "https://www.unenouvelleenergie.fr/notre-programme/generer-un-renouveau-civique/",
+    "https://www.unenouvelleenergie.fr/dans-lexpress-david-lisnard-devoile-sa-vision-de-la-politique-etrangere/",
+    "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-des-projets-de-david-lisnard/"
+   ]
+  },
+  {
+   "id": "defense-3",
+   "domain": "defense",
+   "title": "Effort de défense à 3 % du PIB en trois ans",
+   "description": "Annonce de Lyon, avec des commandes pluriannuelles, une défense antimissile multicouche, des drones et l'indépendance de la dissuasion. Le financement n'est pas donné.",
+   "certainty": "ferme",
+   "priority": 1,
+   "candidate_costing": {
+    "cost_bn_eur_per_year": null,
+    "revenue_bn_eur_per_year": null,
+    "note": "Montant et financement non précisés.",
+    "url": "https://lesprogrammes.org/mesures/david-lisnard/effort-defense-3-pourcent-pib-trois-ans/"
+   },
+   "independent_costings": [
+    {
+     "institution": "France Budget (simulateur en ligne, statut non établi)",
+     "net_cost_bn_eur_per_year": null,
+     "low": null,
+     "high": null,
+     "note": "Mesure annoncée sans montant, non comptée.",
+     "url": "https://francebudget.fr/scenarios/nouvelle-energie-2027",
+     "date": "2026-12-24"
+    }
+   ],
+   "timing": "progressif sur le mandat",
+   "legal_vehicle": "loi ordinaire",
+   "obstacles": [
+    "majorité parlementaire",
+    "marchés"
+   ],
+   "expected_effects_claimed": "3 % du PIB en trois ans.",
+   "expected_effects_independent": "Pas de chiffrage trouvé ; la mesure s'ajoute aux 160 Md€ de baisses.",
+   "sources": [
+    "https://www.unenouvelleenergie.fr/a-lyon-le-souffle-de-lespoir-15-000-francais-reunis-autour-de-david-lisnard/",
+    "https://lesprogrammes.org/mesures/david-lisnard/effort-defense-3-pourcent-pib-trois-ans/",
+    "https://www.unenouvelleenergie.fr/dans-lexpress-david-lisnard-devoile-sa-vision-de-la-politique-etrangere/"
+   ]
+  }
+ ],
+ "international_stance": {
+  "eu": {
+   "summary": "Reste dans l'Union. Veut un traité de démocratisation, la subsidiarité, une dérogation danoise sur l'immigration et une Commission ramenée à l'exécution. Se dit confédéral et refuse le fédéralisme. N'exclut pas de soutenir une censure de la Commission.",
+   "sources": [
+    "https://www.unenouvelleenergie.fr/dans-lexpress-david-lisnard-devoile-sa-vision-de-la-politique-etrangere/",
+    "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-des-projets-de-david-lisnard/",
+    "https://www.unenouvelleenergie.fr/comment-david-lisnard-veut-presider-la-france/"
+   ]
+  },
+  "nato": {
+   "summary": "Reste dans l'OTAN et son commandement intégré, avec une place européenne renforcée. Met en garde contre les « discours anti-Otan démagogiques ». Des agrégateurs lui prêtent à tort une sortie.",
+   "sources": [
+    "https://www.unenouvelleenergie.fr/dans-lexpress-david-lisnard-devoile-sa-vision-de-la-politique-etrangere/"
+   ]
+  },
+  "ukraine_russia": {
+   "summary": "Soutien à la souveraineté de l'Ukraine. Refuse une paix qui validerait les conquêtes russes et laisse Kiev décider des termes. Pas de troupes françaises au combat. Invoque les articles 42.7 et 5 en cas d'attaque contre un allié.",
+   "sources": [
+    "https://www.unenouvelleenergie.fr/dans-lexpress-david-lisnard-devoile-sa-vision-de-la-politique-etrangere/",
+    "https://www.unenouvelleenergie.fr/questions/quelle-est-la-position-de-david-lisnard-sur-la-guerre-en-ukraine/"
+   ]
+  },
+  "usa": {
+   "summary": "Allié, avec moins de dépendance technologique et militaire. Refuse de placer la Chine à égale distance des États-Unis.",
+   "sources": [
+    "https://www.unenouvelleenergie.fr/dans-lexpress-david-lisnard-devoile-sa-vision-de-la-politique-etrangere/"
+   ]
+  },
+  "china": {
+   "summary": "Dialogue et commerce, avec réciprocité, transferts de technologie et diversification négociés à l'échelle européenne. Qualifie le régime de dictature totalitaire.",
+   "sources": [
+    "https://www.unenouvelleenergie.fr/dans-lexpress-david-lisnard-devoile-sa-vision-de-la-politique-etrangere/"
+   ]
+  },
+  "africa_maghreb": {
+   "summary": "Abrogation de l'accord de 1968 et pas de développement des relations avec Alger sans libération du journaliste Christophe Gleizes. Partenariat renforcé avec le Maroc et coopération économique avec l'Afrique.",
+   "sources": [
+    "https://www.unenouvelleenergie.fr/dans-lexpress-david-lisnard-devoile-sa-vision-de-la-politique-etrangere/",
+    "https://www.unenouvelleenergie.fr/a-lyon-le-souffle-de-lespoir-15-000-francais-reunis-autour-de-david-lisnard/"
+   ]
+  },
+  "middle_east": {
+   "summary": "Favorable à deux États à terme. Juge la reconnaissance de la Palestine en 2025 comme une « faute lourde ». Désigne l'islamisme comme premier ennemi.",
+   "sources": [
+    "https://www.unenouvelleenergie.fr/dans-lexpress-david-lisnard-devoile-sa-vision-de-la-politique-etrangere/"
+   ]
+  },
+  "trade": {
+   "summary": "Libre-échange avec réciprocité. Aurait accepté l'accord Mercosur en excluant une partie de l'élevage bovin. Demande une préférence européenne.",
+   "sources": [
+    "https://www.unenouvelleenergie.fr/dans-lexpress-david-lisnard-devoile-sa-vision-de-la-politique-etrangere/",
+    "https://www.unenouvelleenergie.fr/face-a-france-industrie-david-lisnard-presente-ses-propositions-pour-refaire-de-la-france-une-grande-puissance-industrielle/"
+   ]
+  },
+  "defense_budget": {
+   "summary": "3 % du PIB en trois ans. Relève 8 Md€ de crédits manquants dans le budget précédent. Dissuasion strictement nationale dans la décision.",
+   "sources": [
+    "https://www.unenouvelleenergie.fr/a-lyon-le-souffle-de-lespoir-15-000-francais-reunis-autour-de-david-lisnard/",
+    "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-renforcer-l-armee/"
+   ]
+  },
+  "development_aid": {
+   "summary": "Aide utilisée comme moyen de pression migratoire. Un comparateur lui attribue la suppression, dès 2027, des aides « non documentées ». Aucun montant trouvé.",
+   "sources": [
+    "https://www.unenouvelleenergie.fr/notre-programme/immigration/",
+    "https://monvote2027.fr/candidat/lisnard"
+   ]
+  },
+  "climate_diplomacy": {
+   "summary": "Régulation « à l'échelle planétaire », prix des externalités et réciprocité. Aucune position trouvée sur l'Accord de Paris ni sur l'objectif européen 2040.",
+   "sources": [
+    "https://www.unenouvelleenergie.fr/questions/que-pense-david-lisnard-du-rechauffement-climatique/"
+   ]
+  }
+ },
+ "macro_framework": {
+  "claimed_deficit_path": "Pas de trajectoire annuelle publiée. Dépense publique en baisse de 8 points de PIB en dix ans et 40 Md€ par an pour la dette dans la version de janvier 2026.",
+  "claimed_total_new_spending_bn": null,
+  "claimed_total_savings_or_revenue_bn": 200,
+  "independent_net_balance_bn": -102,
+  "notes": "Convention de ce fichier : un net_cost négatif est une recette ou une économie. Le solde de -102 Md€ par an vient de monpresident2027.fr ; trajectoiresfrance.com donne -114,9 (de -196,8 à -33,0). Les deux créditent peu les économies non détaillées et comptent les baisses en entier. Projections 2032 : déficit 10,3 % et dette 147 % du PIB (monpresident2027.fr, contre 8,1 % de déficit sans le programme) ; 10,3 % et 145,9 % (trajectoiresfrance.com, contre 7,6 % et 139,8 %) ; déficit 7,0 %, dette 140 %, chômage 8,1 %, croissance moyenne 1,2 % (France Budget, qui borne les baisses aux économies détaillées). Aucun chiffrage de l'OFCE, de Rexecode, de l'IPP ou de l'Institut Montaigne trouvé. Marchés : début décembre, l'écart OAT-Bund est revenu vers 125 à 129 points de base après 178 en octobre, mouvement qu'ING relie en partie à sa progression. Ne pas additionner les lignes de cadrage (economies-200, cle-60-20-20) avec les mesures qu'elles contiennent, ni csg-activite avec cotisations-net.",
+  "sources": [
+   "https://monpresident2027.fr/programme-david-lisnard-2027.html",
+   "https://trajectoiresfrance.com/programmes/nouvelle-energie/",
+   "https://francebudget.fr/scenarios/nouvelle-energie-2027",
+   "https://www.etatdesfinances.fr/presidentielle-2027/lisnard",
+   "https://tafs.uz/en/2026/12/03/rise-in-polls-of-cannes-mayor-lisnard-lowers-french-bond-yields",
+   "https://oneplanete.com/actualite-en-continu/les-erreurs-economiques-de-lisnard-par-gabriel-zucman/"
+  ]
+ },
+ "legislative_prospects": {
+  "summary": "Le candidat attend des législatives après son élection et table sur l'appui du Sénat. Modèle du Millénaire du 29 décembre 2026 (20 000 simulations) : s'il gagne, majorité absolue du centre et de la droite dans 38 % des cas, de la gauche 15 %, du RN 5 %, aucune majorité 43 %. Sièges médians : centre et droite 266, gauche 170, RN 101. Il exclut de gouverner avec le RN et se dit prêt à gouverner avec Bruno Retailleau. Une seule source, un cercle de réflexion.",
+  "sources": [
+   "https://forecast.lemillenaire.org/france/legislatives/2027/",
+   "https://www.unenouvelleenergie.fr/comment-david-lisnard-veut-presider-la-france/",
+   "https://www.unenouvelleenergie.fr/sur-rtl-david-lisnard-precise-son-projet-liberer-le-travail-sauver-notre-modele-social-et-restaurer-lautorite/"
+  ]
+ },
+ "second_round": {
+  "summary": "Contre Marine Le Pen, dix sondages publiés : 45 % (OpinionWay, 26 novembre), 47 (Ifop, 30 novembre), 50 (Harris) et 53 (Odoxa) le 3 décembre, 50 (Ifop, 9), 50,5 (Elabe, 11), 51 (OpinionWay) et 47 (YouGov) le 15, 49 (Ifop, 16), 50 (Harris, 17). Aucun duel contre Jean-Luc Mélenchon trouvé.",
+  "sources": [
+   "https://www.loupepolitique.fr/tableau-de-bord/sondages/second-tour/david-lisnard-contre-marine-le-pen"
+  ]
+ },
+ "uncertainties": [
+  "157 des 200 Md€ d'économies ne sont pas détaillés selon France Budget.",
+  "Programme définitif annoncé pour janvier 2027 : les paramètres peuvent changer.",
+  "Durée de résidence pour les prestations : cinq ans (programme) ou dix ans (Lyon).",
+  "Taux de CSG : 6,6 % ou 6,2 %.",
+  "Affectation des derniers 20 % : dette ou modernisation de l'État.",
+  "Taille de la capitalisation : 3 points de cotisation ou 40 % des retraites à long terme.",
+  "Âge légal de 65 ans et libre choix de l'âge : articulation non expliquée.",
+  "Réforme de l'assurance maladie : modèle, calendrier et coût non arrêtés.",
+  "Financement des 3 % du PIB de défense absent.",
+  "Taux du plafond de l'allocation unique inconnu.",
+  "Nombre de réacteurs et cible d'émissions absents.",
+  "Issue de la recomposition à droite et maintien des autres candidats."
+ ]
+}

@@ -1,0 +1,1343 @@
+{
+ "id": "lisnard",
+ "name": "David Lisnard",
+ "party": "Nouvelle Énergie",
+ "initials": "DL",
+ "summary": "Maire de Cannes et président de l'Association des maires de France, David Lisnard a quitté LR en se déclarant candidat le 31 mars 2026. Son projet associe 200 Md€ d'économies par an en fin de mandat, des baisses de cotisations et d'impôts de production, la retraite à 65 ans avec un étage de capitalisation et une forte baisse des titres de séjour. État au 29 décembre 2026 : le programme définitif et chiffré est annoncé pour janvier 2027 et le détail des économies n'est pas publié.",
+ "intl": "Maintien dans l'Union européenne sur une ligne confédérale et dans l'OTAN, soutien à la souveraineté de l'Ukraine sans troupes françaises au combat, effort de défense porté à 3 % du PIB, libre-échange sous condition de réciprocité.",
+ "fiscal": {
+  "announced": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "note": "Aucune trajectoire annuelle de déficit n'est publiée, ni date de stabilisation de la dette. Le candidat annonce 80 Md€ d'économies dès le premier exercice plein (2028 selon LCP), 200 Md€ par an en fin de mandat et une dépense publique en baisse de 8 points de PIB en dix ans. La version de janvier 2026 affecte 40 Md€ par an à la baisse de la dette."
+ },
+ "measures": [
+  {
+   "id": "postes-450000",
+   "title": "450 000 postes publics en moins en cinq ans",
+   "desc": "Environ 750 000 postes administratifs disparaîtraient au fil des départs, dont 300 000 agents redéployés vers le terrain, soit 450 000 postes nets en moins. Les recrutements hors fonctions régaliennes se feraient sous contrat.",
+   "domain": "services-publics",
+   "prio": 1,
+   "cert": 1,
+   "flag": true,
+   "veh": "plf",
+   "cline": 5,
+   "fam": 1,
+   "start": 2028,
+   "ramp": 5,
+   "lines": [
+    [
+     "g_cons",
+     [
+      -30,
+      -22.3,
+      -15
+     ]
+    ]
+   ],
+   "lev": {
+    "public_jobs": -450
+   },
+   "src": [
+    "postes-450000",
+    "statut-contrat"
+   ]
+  },
+  {
+   "id": "agences",
+   "title": "Suppression de la moitié des agences et opérateurs",
+   "desc": "La moitié des quelque 1 200 agences et opérateurs de l'État seraient supprimés par ordonnance, dont les ARS, les DREAL, les DREETS et l'ADEME. Les missions des ARS iraient aux préfets et aux élus.",
+   "domain": "services-publics",
+   "prio": 1,
+   "cert": 1,
+   "veh": "loi",
+   "cline": 16,
+   "fam": 2,
+   "start": 2027,
+   "ramp": 3,
+   "lines": [
+    [
+     "g_cons",
+     [
+      -20,
+      -5.2,
+      -5.2
+     ]
+    ]
+   ],
+   "lev": {
+    "dereg": 0.2
+   },
+   "src": [
+    "agences",
+    "ars"
+   ]
+  },
+  {
+   "id": "aides-entreprises",
+   "title": "Fin des subventions qui compensent les charges",
+   "desc": "Une fois les prélèvements baissés, l'État cesserait de subventionner les entreprises pour compenser les charges. Les dispositifs visés ne sont pas listés.",
+   "domain": "economie",
+   "prio": 2,
+   "cert": 1,
+   "veh": "plf",
+   "cline": 16,
+   "fam": 2,
+   "start": 2029,
+   "ramp": 3,
+   "lines": [
+    [
+     "sub_biz",
+     [
+      -20,
+      -20,
+      -20
+     ]
+    ]
+   ],
+   "src": [
+    "aides-entreprises"
+   ]
+  },
+  {
+   "id": "allocation-unique",
+   "title": "Allocation sociale unique plafonnée",
+   "desc": "Les aides sociales seraient réunies dans une allocation plafonnée à une part du SMIC, non précisée. Un temps plein rapporterait au moins 500 € de plus que l'assistance. Charges patronales négatives pour l'embauche d'un allocataire du RSA de longue durée.",
+   "domain": "social",
+   "prio": 1,
+   "cert": 1,
+   "veh": "loi",
+   "cline": 15,
+   "fam": 2,
+   "pLegal": 0.85,
+   "legal": "cc",
+   "start": 2028,
+   "ramp": 3,
+   "lines": [
+    [
+     "tr_low",
+     [
+      -10,
+      -10,
+      -10
+     ]
+    ],
+    [
+     "cot",
+     [
+      1,
+      1,
+      1
+     ]
+    ]
+   ],
+   "src": [
+    "allocation-unique",
+    "rsa-charges"
+   ]
+  },
+  {
+   "id": "prestations-residence",
+   "title": "Prestations non contributives après cinq ans de résidence",
+   "desc": "Les prestations sociales non contributives seraient réservées aux étrangers en séjour régulier depuis au moins cinq ans, par une révision de la Constitution. Le candidat en attend 8 Md€ par an. Le meeting de Lyon a évoqué dix ans.",
+   "domain": "immigration",
+   "prio": 1,
+   "cert": 1,
+   "veh": "constit",
+   "cline": 15,
+   "fam": 2,
+   "pLegal": 0.6,
+   "legal": "ue",
+   "pSenat": 0.5,
+   "start": 2028,
+   "ramp": 4,
+   "lines": [
+    [
+     "tr_low",
+     [
+      -9.6,
+      -4.7,
+      -3
+     ]
+    ]
+   ],
+   "lev": {
+    "natpref": 0.5
+   },
+   "src": [
+    "prestations-residence"
+   ]
+  },
+  {
+   "id": "ame",
+   "title": "AME remplacée par une aide médicale d'urgence",
+   "desc": "L'aide médicale d'État serait limitée aux soins vitaux. Le programme chiffre l'économie à 700 M€ et l'affecte aux déserts médicaux.",
+   "domain": "sante",
+   "prio": 2,
+   "cert": 1,
+   "veh": "plf",
+   "cline": 15,
+   "fam": 2,
+   "pLegal": 0.85,
+   "legal": "cc",
+   "start": 2028,
+   "ramp": 1,
+   "lines": [
+    [
+     "tr_low",
+     [
+      -0.7,
+      -0.475,
+      -0.45
+     ]
+    ]
+   ],
+   "lev": {
+    "ame_cut": 1
+   },
+   "src": [
+    "ame"
+   ]
+  },
+  {
+   "id": "eleves-handicap",
+   "title": "Baisse du nombre d'élèves : économies et classes Ulis",
+   "desc": "À encadrement constant, la baisse du nombre d'élèves dégagerait environ 6 Md€ en 2032 selon le candidat. Environ 1 Md€ financerait l'accueil de 20 000 enfants handicapés de plus en classes Ulis.",
+   "domain": "education",
+   "prio": 3,
+   "cert": 1,
+   "veh": "plf",
+   "cline": 16,
+   "fam": 2,
+   "start": 2028,
+   "ramp": 5,
+   "lines": [
+    [
+     "g_cons",
+     [
+      -6,
+      -6,
+      -6
+     ]
+    ],
+    [
+     "g_cons",
+     [
+      1,
+      1,
+      1
+     ]
+    ]
+   ],
+   "lev": {
+    "edu_invest": 1
+   },
+   "src": [
+    "handicap"
+   ]
+  },
+  {
+   "id": "desindexation",
+   "title": "Désindexation partielle des pensions au-dessus de 2 200 €",
+   "desc": "Les pensions supérieures à 2 200 € par mois seraient revalorisées moins que l'inflation, de façon partielle et provisoire, sans baisse nominale. Le seuil évoqué en octobre 2026 était de 2 000 €.",
+   "domain": "retraites",
+   "prio": 1,
+   "cert": 0.6,
+   "veh": "plf",
+   "cline": 4,
+   "fam": 2,
+   "start": 2028,
+   "ramp": 2,
+   "lines": [
+    [
+     "tr_mid",
+     [
+      -5,
+      -5,
+      -5
+     ]
+    ]
+   ],
+   "src": [
+    "desindexation"
+   ]
+  },
+  {
+   "id": "retraite-65",
+   "title": "Âge légal porté à 65 ans, 43,5 ans de cotisation",
+   "desc": "L'âge légal passerait de 64 à 65 ans et la durée de cotisation à 43,5 ans. Le calendrier n'est pas donné. À Lyon, le candidat a aussi mis en avant le libre choix de l'âge de départ selon les cotisations.",
+   "domain": "retraites",
+   "prio": 1,
+   "cert": 1,
+   "flag": true,
+   "veh": "loi",
+   "cline": 1,
+   "fam": 2,
+   "start": 2028,
+   "ramp": 6,
+   "lines": [
+    [
+     "tr_mid",
+     [
+      -7,
+      -7,
+      -7
+     ]
+    ]
+   ],
+   "lev": {
+    "ret_age": 1
+   },
+   "src": [
+    "retraite-65"
+   ]
+  },
+  {
+   "id": "capitalisation",
+   "title": "Étage obligatoire de retraite par capitalisation",
+   "desc": "Sur 27 à 28 points de cotisation, 3 iraient à des comptes individuels transmissibles et 24 resteraient en répartition. Une agence publique unique remplacerait les caisses et verserait un socle dès 65 ans. Le programme vise 40 % des retraites à long terme.",
+   "domain": "retraites",
+   "prio": 1,
+   "cert": 1,
+   "flag": true,
+   "veh": "loi",
+   "cline": 16,
+   "fam": 2,
+   "pLegal": 0.85,
+   "legal": "cc",
+   "start": 2029,
+   "ramp": 3,
+   "lines": [
+    [
+     "cot_sal",
+     [
+      15,
+      15,
+      30
+     ]
+    ],
+    [
+     "tr_low",
+     [
+      2,
+      2,
+      2
+     ]
+    ],
+    [
+     "eco",
+     [
+      -0.5,
+      -0.5,
+      -0.5
+     ]
+    ]
+   ],
+   "lev": {
+    "capitalisation": 3
+   },
+   "src": [
+    "capitalisation",
+    "agence-retraite"
+   ]
+  },
+  {
+   "id": "economies-residuel",
+   "title": "Autres économies annoncées, non détaillées",
+   "desc": "Le candidat annonce 80 Md€ d'économies le premier exercice plein et 200 Md€ par an en fin de mandat. Cette ligne porte la part de l'objectif que les mesures chiffrées ne couvrent pas. Le détail est annoncé pour janvier 2027.",
+   "domain": "economie",
+   "prio": 1,
+   "cert": 1,
+   "veh": "plf",
+   "fam": 1,
+   "start": 2028,
+   "ramp": 5,
+   "lines": [
+    [
+     "tr_mid",
+     [
+      -49.9,
+      -49.9,
+      -49.9
+     ],
+     [
+      0.1,
+      0.5
+     ]
+    ],
+    [
+     "g_cons",
+     [
+      -49.9,
+      -49.9,
+      -49.9
+     ],
+     [
+      0.1,
+      0.5
+     ]
+    ]
+   ],
+   "src": [
+    "economies-200",
+    "cle-60-20-20"
+   ]
+  },
+  {
+   "id": "csg-activite",
+   "title": "CSG sur les revenus d'activité ramenée de 9,2 % à 6,2 %",
+   "desc": "Baisse de trois points annoncée à Lyon le 13 décembre 2026, après un taux de 6,6 % donné à l'automne. Elle est comprise dans les 120 Md€ que la règle de partage du candidat (60 % des économies réalisées) destine au salaire net.",
+   "domain": "fiscalite",
+   "prio": 1,
+   "cert": 1,
+   "flag": true,
+   "veh": "plf",
+   "fam": 3,
+   "tied": true,
+   "start": 2028,
+   "ramp": 1,
+   "lines": [
+    [
+     "cot_sal",
+     [
+      30,
+      33,
+      33
+     ]
+    ]
+   ],
+   "src": [
+    "csg-activite"
+   ]
+  },
+  {
+   "id": "cotisations-net",
+   "title": "Baisse de cotisations pour le salaire net",
+   "desc": "60 % des économies financeraient une baisse de cotisations salariales et patronales, soit 120 Md€ à terme avec la CSG. Le candidat annonce 250 € nets de plus par mois au salaire médian. Le partage entre salariés et employeurs n'est pas précisé.",
+   "domain": "fiscalite",
+   "prio": 1,
+   "cert": 1,
+   "flag": true,
+   "veh": "plf",
+   "fam": 3,
+   "tied": true,
+   "start": 2028,
+   "ramp": 5,
+   "lines": [
+    [
+     "cot_sal",
+     [
+      30,
+      43.5,
+      43.5
+     ]
+    ],
+    [
+     "cot",
+     [
+      30,
+      43.5,
+      43.5
+     ]
+    ]
+   ],
+   "src": [
+    "cotisations-net",
+    "cle-60-20-20"
+   ]
+  },
+  {
+   "id": "impots-production",
+   "title": "Impôts de production divisés par deux",
+   "desc": "Les impôts de production passeraient de 2 % à 1 % du PIB, soit 40 Md€ selon le candidat, en commençant par la C3S puis la CVAE (11,5 Md€). 20 % des économies financeraient cette baisse.",
+   "domain": "fiscalite",
+   "prio": 1,
+   "cert": 1,
+   "veh": "plf",
+   "fam": 3,
+   "tied": true,
+   "start": 2028,
+   "ramp": 5,
+   "lines": [
+    [
+     "tax_biz",
+     [
+      11.5,
+      30,
+      40
+     ]
+    ]
+   ],
+   "src": [
+    "impots-production",
+    "cle-60-20-20"
+   ]
+  },
+  {
+   "id": "is-20",
+   "title": "Impôt sur les sociétés à 20 %",
+   "desc": "Le taux national de l'impôt sur les sociétés passerait de 25 % à 20 %, avec une part locale de 0 à 5 %.",
+   "domain": "fiscalite",
+   "prio": 2,
+   "cert": 1,
+   "veh": "plf",
+   "fam": 2,
+   "start": 2028,
+   "ramp": 4,
+   "lines": [
+    [
+     "tax_biz",
+     [
+      12,
+      12,
+      12
+     ]
+    ]
+   ],
+   "src": [
+    "is-20"
+   ]
+  },
+  {
+   "id": "succession",
+   "title": "Droits de succession en ligne directe supprimés, IFI remplacé",
+   "desc": "Les droits de succession en ligne directe seraient supprimés, après l'exonération de la transmission d'entreprise annoncée en septembre 2026. L'IFI et les droits de mutation seraient remplacés par une fiscalité foncière.",
+   "domain": "fiscalite",
+   "prio": 1,
+   "cert": 1,
+   "veh": "plf",
+   "fam": 2,
+   "start": 2028,
+   "ramp": 1,
+   "lines": [
+    [
+     "tax_top",
+     [
+      11,
+      11,
+      11
+     ]
+    ]
+   ],
+   "src": [
+    "succession",
+    "ifi"
+   ]
+  },
+  {
+   "id": "quotient-familial",
+   "title": "Déplafonnement du quotient familial",
+   "desc": "Le plafond de l'avantage fiscal lié aux enfants serait supprimé. La mesure s'accompagne de structures d'accueil et d'une politique du logement familial, non chiffrées.",
+   "domain": "fiscalite",
+   "prio": 2,
+   "cert": 1,
+   "veh": "plf",
+   "fam": 2,
+   "start": 2028,
+   "ramp": 1,
+   "lines": [
+    [
+     "tax_top",
+     [
+      3,
+      3,
+      3
+     ]
+    ]
+   ],
+   "src": [
+    "quotient-familial"
+   ]
+  },
+  {
+   "id": "accise-electricite",
+   "title": "Fin de la part de l'État dans l'accise sur l'électricité",
+   "desc": "La part de l'État dans l'accise sur l'électricité serait supprimée, soit environ 5 Md€ de fiscalité en moins par an selon le candidat, dont 2,5 Md€ pour les entreprises d'après la presse.",
+   "domain": "energie",
+   "prio": 1,
+   "cert": 1,
+   "veh": "plf",
+   "fam": 2,
+   "start": 2028,
+   "ramp": 1,
+   "lines": [
+    [
+     "vat",
+     [
+      4.5,
+      5,
+      7
+     ]
+    ]
+   ],
+   "src": [
+    "accise-electricite"
+   ]
+  },
+  {
+   "id": "contrat-unique",
+   "title": "Contrat de travail unique",
+   "desc": "Un contrat unique remplacerait le CDI et le CDD, avec des droits croissants selon l'ancienneté. La cause réelle et sérieuse de licenciement serait maintenue.",
+   "domain": "travail",
+   "prio": 1,
+   "cert": 1,
+   "veh": "loi",
+   "cline": 6,
+   "fam": 2,
+   "start": 2028,
+   "ramp": 2,
+   "lev": {
+    "labor_flex": 0.4
+   },
+   "src": [
+    "contrat-unique"
+   ]
+  },
+  {
+   "id": "35-heures",
+   "title": "Durée du travail fixée par accord d'entreprise",
+   "desc": "Les accords d'entreprise pourraient fixer la durée du travail au-dessus ou en dessous de 35 heures, avec onze heures de repos minimum. Heures supplémentaires majorées de 10 % par défaut. Le code du travail serait réduit à des principes.",
+   "domain": "travail",
+   "prio": 1,
+   "cert": 1,
+   "veh": "loi",
+   "cline": 6,
+   "fam": 2,
+   "start": 2028,
+   "ramp": 3,
+   "lev": {
+    "work_time": 1,
+    "labor_flex": 0.2
+   },
+   "src": [
+    "35-heures"
+   ]
+  },
+  {
+   "id": "chomage",
+   "title": "Dégressivité de l'assurance chômage",
+   "desc": "Position de février 2024 : allocations dégressives et formation des demandeurs d'emploi. Aucun paramètre n'est donné pour 2027.",
+   "domain": "travail",
+   "prio": 3,
+   "cert": 0.35,
+   "veh": "decret",
+   "cline": 15,
+   "fam": 2,
+   "start": 2028,
+   "ramp": 2,
+   "lev": {
+    "ui_tighten": 0.3
+   },
+   "src": [
+    "chomage"
+   ]
+  },
+  {
+   "id": "assurance-maladie-choix",
+   "title": "Libre choix entre l'Assurance maladie et un autre organisme",
+   "desc": "L'assuré choisirait entre la caisse publique et un organisme privé à but non lucratif, tenu d'accepter tout le monde, avec un panier de soins garanti. Le candidat chiffre à 18 Md€ le surcoût de la double gestion actuelle. La position n'est pas arrêtée.",
+   "domain": "sante",
+   "prio": 1,
+   "cert": 0.6,
+   "veh": "loi",
+   "cline": 16,
+   "fam": 1,
+   "pLegal": 0.85,
+   "legal": "cc",
+   "start": 2031,
+   "ramp": 3,
+   "lines": [
+    [
+     "eco",
+     [
+      -18,
+      -18,
+      -18
+     ],
+     [
+      0.1,
+      0.5
+     ]
+    ]
+   ],
+   "src": [
+    "assurance-maladie-choix"
+   ]
+  },
+  {
+   "id": "sante-acces",
+   "title": "Deux fois plus d'étudiants en médecine, accès direct aux soins",
+   "desc": "Le nombre d'étudiants en médecine doublerait d'ici 2030, avec un exercice supervisé dès la cinquième année. Accès direct aux spécialistes et aux paramédicaux, actes mieux remboursés en zone sous-dotée, maison de santé dans chaque canton.",
+   "domain": "sante",
+   "prio": 2,
+   "cert": 1,
+   "veh": "loi",
+   "fam": 3,
+   "start": 2028,
+   "ramp": 4,
+   "lines": [
+    [
+     "g_cons",
+     [
+      1,
+      1,
+      1
+     ]
+    ],
+    [
+     "tr_mid",
+     [
+      0.5,
+      0.5,
+      0.5
+     ]
+    ]
+   ],
+   "lev": {
+    "health_invest": 1.5,
+    "health_org": 0.3
+   },
+   "src": [
+    "medecins",
+    "acces-soins"
+   ]
+  },
+  {
+   "id": "carte-scolaire",
+   "title": "Fin de la carte scolaire, crédit scolarité, autonomie",
+   "desc": "La carte scolaire serait supprimée en ville en trois ans et un crédit par enfant suivrait l'élève dans le public ou le privé agréé. Les chefs d'établissement recruteraient leurs équipes. Examen d'entrée en sixième et trois filières dès la quatrième.",
+   "domain": "education",
+   "prio": 1,
+   "cert": 1,
+   "veh": "loi",
+   "cline": 2,
+   "fam": 2,
+   "pLegal": 0.85,
+   "legal": "cc",
+   "start": 2028,
+   "ramp": 4,
+   "lines": [
+    [
+     "g_cons",
+     [
+      0,
+      0.5,
+      0.5
+     ]
+    ]
+   ],
+   "lev": {
+    "edu_reform": 0.7
+   },
+   "src": [
+    "carte-scolaire",
+    "autonomie-ecoles",
+    "examen-sixieme"
+   ]
+  },
+  {
+   "id": "enseignants-20",
+   "title": "Rémunération des enseignants : +20 % en cinq ans",
+   "desc": "La hausse est conditionnée à une réorganisation, avec plus de présence dans l'établissement et une évaluation régulière. Les nouveaux enseignants seraient recrutés sous contrat. Au moins 2 Md€ viendraient de la baisse du nombre d'élèves.",
+   "domain": "education",
+   "prio": 1,
+   "cert": 1,
+   "veh": "plf",
+   "cline": 15,
+   "fam": 2,
+   "start": 2028,
+   "ramp": 5,
+   "lines": [
+    [
+     "g_cons",
+     [
+      7.1,
+      9.3,
+      12
+     ]
+    ]
+   ],
+   "lev": {
+    "edu_invest": 9.3
+   },
+   "src": [
+    "enseignants-20"
+   ]
+  },
+  {
+   "id": "sru-zan",
+   "title": "Suppression du ZAN, des ZFE et de l'article 55 de la loi SRU",
+   "desc": "Le quota communal de logements sociaux, l'objectif de zéro artificialisation nette et les zones à faibles émissions seraient supprimés. La norme RE2020 serait revue.",
+   "domain": "logement",
+   "prio": 2,
+   "cert": 1,
+   "veh": "loi",
+   "cline": 13,
+   "fam": 2,
+   "pLegal": 0.85,
+   "legal": "cc",
+   "start": 2028,
+   "ramp": 2,
+   "lev": {
+    "housing_dereg": 0.6,
+    "green_rollback": 0.15,
+    "zan": 1
+   },
+   "src": [
+    "sru-zan",
+    "zfe"
+   ]
+  },
+  {
+   "id": "normes",
+   "title": "Moratoire sur les normes et fin des surtranspositions",
+   "desc": "Par ordonnances dès l'été 2027 : moratoire sur les normes, arrêt des surtranspositions, silence de l'administration valant accord et autorisation d'un site industriel en moins d'un an. Un gouvernement resserré lancerait les réformes en 200 jours.",
+   "domain": "economie",
+   "prio": 1,
+   "cert": 1,
+   "flag": true,
+   "veh": "loi",
+   "fam": 3,
+   "pLegal": 0.85,
+   "legal": "cc",
+   "start": 2027,
+   "ramp": 3,
+   "lev": {
+    "dereg": 0.5,
+    "green_rollback": 0.1
+   },
+   "src": [
+    "normes",
+    "ordonnances"
+   ]
+  },
+  {
+   "id": "precaution",
+   "title": "Principe de responsabilité à la place du principe de précaution",
+   "desc": "La Charte de l'environnement serait révisée pour remplacer le principe de précaution par un principe de responsabilité, afin de lever des freins à la recherche et à la production.",
+   "domain": "ecologie",
+   "prio": 2,
+   "cert": 1,
+   "veh": "constit",
+   "cline": 13,
+   "fam": 2,
+   "pSenat": 0.5,
+   "start": 2029,
+   "ramp": 2,
+   "lev": {
+    "green_rollback": 0.1
+   },
+   "src": [
+    "precaution"
+   ]
+  },
+  {
+   "id": "nucleaire",
+   "title": "Réacteurs prolongés à 60 ans, nouveaux EPR et SMR",
+   "desc": "Le parc existant serait prolongé à 60 ans, de nouveaux EPR et des petits réacteurs modulaires seraient construits. Le programme ne donne pas de nombre de réacteurs.",
+   "domain": "energie",
+   "prio": 1,
+   "cert": 1,
+   "veh": "loi",
+   "fam": 3,
+   "start": 2028,
+   "ramp": 5,
+   "lines": [
+    [
+     "g_inv",
+     [
+      1,
+      1,
+      1
+     ]
+    ]
+   ],
+   "lev": {
+    "nuclear": 0.3
+   },
+   "src": [
+    "nucleaire"
+   ]
+  },
+  {
+   "id": "enr",
+   "title": "Renouvelables sans soutien public particulier",
+   "desc": "Les énergies renouvelables passeraient au droit commun, sans soutien spécifique, et seraient orientées vers l'autoconsommation.",
+   "domain": "energie",
+   "prio": 2,
+   "cert": 1,
+   "veh": "decret",
+   "cline": 16,
+   "fam": 2,
+   "start": 2028,
+   "ramp": 2,
+   "lev": {
+    "renewables": -0.5
+   },
+   "src": [
+    "enr"
+   ]
+  },
+  {
+   "id": "prix-nucleaire",
+   "title": "Nucléaire sorti des règles européennes de tarification",
+   "desc": "Le nucléaire sortirait des règles européennes de tarification de l'électricité et les entreprises auraient accès à des contrats de trois à cinq ans. La mesure dépend d'une négociation européenne.",
+   "domain": "energie",
+   "prio": 2,
+   "cert": 1,
+   "veh": "ue",
+   "fam": 2,
+   "pUE": 0.3,
+   "start": 2028,
+   "ramp": 2,
+   "lev": {
+    "elec_market": 0.5
+   },
+   "src": [
+    "prix-nucleaire"
+   ]
+  },
+  {
+   "id": "agriculture",
+   "title": "Agriculture : fin des surtranspositions, NTG, stockage d'eau",
+   "desc": "Les surtranspositions seraient supprimées, les nouvelles techniques génomiques autorisées et la PAC recentrée sur la production. Compte épargne aléas, statut unique d'exploitation et ouvrages de stockage d'eau.",
+   "domain": "agriculture",
+   "prio": 2,
+   "cert": 1,
+   "veh": "loi",
+   "cline": 13,
+   "fam": 3,
+   "pLegal": 0.85,
+   "legal": "cc",
+   "start": 2028,
+   "ramp": 3,
+   "lines": [
+    [
+     "sub_biz",
+     [
+      0.2,
+      0.2,
+      0.2
+     ]
+    ]
+   ],
+   "lev": {
+    "agri_green": -0.4
+   },
+   "src": [
+    "agriculture"
+   ]
+  },
+  {
+   "id": "charte-immigration",
+   "title": "Charte de l'immigration et titres de séjour sous 100 000",
+   "desc": "Une charte ajoutée au Préambule et une révision de l'article 55 feraient primer la loi sur les traités et les arrêts de la CEDH. Moins de 100 000 titres de séjour par an, étudiants compris, et des quotas de travail qualifié. Fin du droit du sol automatique.",
+   "domain": "immigration",
+   "prio": 1,
+   "cert": 1,
+   "flag": true,
+   "veh": "constit",
+   "cline": 15,
+   "fam": 2,
+   "pLegal": 0.3,
+   "legal": "ue",
+   "pSenat": 0.5,
+   "start": 2028,
+   "ramp": 4,
+   "lev": {
+    "immig_restrict": 0.9,
+    "eu_disobey": 0.25,
+    "openness": -0.4
+   },
+   "src": [
+    "charte-immigration",
+    "titres-sejour",
+    "nationalite"
+   ]
+  },
+  {
+   "id": "retention",
+   "title": "Rétention jusqu'à 24 mois et délit de séjour irrégulier",
+   "desc": "La rétention administrative pourrait durer 24 mois et de nouveaux centres seraient construits. Le délit de séjour irrégulier serait rétabli, l'asile demandé dans les consulats et les étrangers condamnés expulsés.",
+   "domain": "immigration",
+   "prio": 2,
+   "cert": 1,
+   "veh": "loi",
+   "cline": 15,
+   "fam": 2,
+   "pLegal": 0.6,
+   "legal": "ue",
+   "start": 2028,
+   "ramp": 3,
+   "lines": [
+    [
+     "g_cons",
+     [
+      0.4,
+      0.4,
+      0.4
+     ]
+    ]
+   ],
+   "lev": {
+    "expel": 0.5,
+    "asylum_restrict": 0.3
+   },
+   "src": [
+    "retention"
+   ]
+  },
+  {
+   "id": "derogation-danoise",
+   "title": "Dérogation de type danois sur l'asile et l'immigration",
+   "desc": "La France demanderait à ses partenaires une exemption des règles européennes sur la justice et les affaires intérieures. Une telle dérogation relève des traités. La sortie de la CEDH resterait un dernier recours.",
+   "domain": "europe",
+   "prio": 2,
+   "cert": 1,
+   "veh": "ue",
+   "cline": 15,
+   "fam": 2,
+   "pUE": 0.1,
+   "start": 2028,
+   "ramp": 2,
+   "lev": {
+    "asylum_restrict": 0.5
+   },
+   "src": [
+    "derogation-danoise"
+   ]
+  },
+  {
+   "id": "prisons",
+   "title": "20 000 places de prison, justice à la moyenne européenne",
+   "desc": "20 000 places seraient construites par délégation de service public, avec des places louées à l'étranger en attendant. Le budget de la justice rejoindrait la moyenne européenne ; le nombre de procureurs et les effectifs correctionnels doubleraient.",
+   "domain": "justice",
+   "prio": 1,
+   "cert": 1,
+   "veh": "plf",
+   "fam": 3,
+   "start": 2028,
+   "ramp": 6,
+   "lines": [
+    [
+     "g_inv",
+     [
+      1.5,
+      1.5,
+      1.5
+     ]
+    ],
+    [
+     "g_cons",
+     [
+      2,
+      2,
+      2
+     ]
+    ]
+   ],
+   "lev": {
+    "prison": 20,
+    "justice": 2
+   },
+   "src": [
+    "prisons",
+    "justice-budget"
+   ]
+  },
+  {
+   "id": "mineurs",
+   "title": "Majorité pénale à 16 ans et peines planchers",
+   "desc": "L'atténuation de peine pour minorité serait limitée à 20 % et des établissements disciplinaires fermés seraient créés. Peines planchers pour les récidivistes et les agresseurs des forces de l'ordre, fin des réductions automatiques, perpétuité réelle.",
+   "domain": "justice",
+   "prio": 1,
+   "cert": 1,
+   "veh": "loi",
+   "fam": 2,
+   "pLegal": 0.6,
+   "legal": "cc",
+   "start": 2028,
+   "ramp": 2,
+   "lines": [
+    [
+     "g_cons",
+     [
+      0.9,
+      0.9,
+      0.9
+     ]
+    ]
+   ],
+   "lev": {
+    "penal_severity": 0.7
+   },
+   "src": [
+    "mineurs",
+    "peines"
+   ]
+  },
+  {
+   "id": "police",
+   "title": "La moitié des forces de sécurité sur le terrain",
+   "desc": "La part des policiers et gendarmes présents sur le terrain passerait de 37 % à 50 %, avec un plan d'équipement sur dix ans et des polices municipales aux pouvoirs élargis.",
+   "domain": "securite",
+   "prio": 2,
+   "cert": 1,
+   "veh": "plf",
+   "fam": 3,
+   "start": 2028,
+   "ramp": 5,
+   "lines": [
+    [
+     "g_inv",
+     [
+      1,
+      1,
+      1
+     ]
+    ],
+    [
+     "g_cons",
+     [
+      0.2,
+      0.2,
+      0.2
+     ]
+    ]
+   ],
+   "lev": {
+    "police": 15,
+    "proximity": 0.3
+   },
+   "src": [
+    "police"
+   ]
+  },
+  {
+   "id": "referendum",
+   "title": "Référendum élargi, initiative populaire et septennat",
+   "desc": "L'article 11 couvrirait toute loi ordinaire et un référendum d'initiative populaire serait créé, valide avec la moitié du corps électoral. Le mandat présidentiel passerait à sept ans, renouvelable une fois, sans date d'application précisée.",
+   "domain": "institutions",
+   "prio": 1,
+   "cert": 1,
+   "veh": "constit",
+   "fam": 2,
+   "pSenat": 0.35,
+   "start": 2028,
+   "ramp": 1,
+   "lev": {
+    "direct_democracy": 0.7
+   },
+   "src": [
+    "referendum",
+    "septennat"
+   ]
+  },
+  {
+   "id": "provinces",
+   "title": "40 à 50 provinces à la place des départements et régions",
+   "desc": "Trois niveaux subsisteraient : l'État, la province et le bloc communal. Hors domaine régalien, les collectivités prendraient les décrets d'application. La réforme passerait par une révision de la Constitution.",
+   "domain": "institutions",
+   "prio": 1,
+   "cert": 1,
+   "veh": "constit",
+   "cline": 16,
+   "fam": 1,
+   "pSenat": 0.2,
+   "start": 2030,
+   "ramp": 3,
+   "lines": [
+    [
+     "g_cons",
+     [
+      -1,
+      -1,
+      -1
+     ]
+    ]
+   ],
+   "lev": {
+    "decentral": 0.8
+   },
+   "src": [
+    "provinces"
+   ]
+  },
+  {
+   "id": "regle-or",
+   "title": "Règle d'or sur les dépenses de fonctionnement",
+   "desc": "Une limite constitutionnelle des déficits s'appliquerait aux dépenses de fonctionnement et laisserait l'investissement hors du champ. Le seuil n'est pas donné.",
+   "domain": "institutions",
+   "prio": 2,
+   "cert": 1,
+   "veh": "constit",
+   "fam": 2,
+   "pSenat": 0.75,
+   "start": 2028,
+   "ramp": 1,
+   "lev": {
+    "fiscal_rule": 1
+   },
+   "src": [
+    "regle-or"
+   ]
+  },
+  {
+   "id": "defense-3",
+   "title": "Effort de défense à 3 % du PIB en trois ans",
+   "desc": "Annonce de Lyon : 3 % du PIB en trois ans, avec des commandes pluriannuelles, une défense antimissile multicouche et des drones. La dissuasion resterait nationale. Le financement n'est pas précisé.",
+   "domain": "defense",
+   "prio": 1,
+   "cert": 1,
+   "flag": true,
+   "veh": "loi",
+   "fam": 3,
+   "start": 2028,
+   "ramp": 3,
+   "lev": {
+    "defense_target": 0.5
+   },
+   "src": [
+    "defense-3"
+   ]
+  },
+  {
+   "id": "ligne-internationale",
+   "title": "Europe confédérale, alliance atlantique, accord de 1968 abrogé",
+   "desc": "Traité de démocratisation de l'Union, avec une Commission ramenée à l'exécution. Maintien dans l'OTAN. Réciprocité commerciale et clauses miroirs. Abrogation de l'accord franco-algérien de 1968 et rétorsions envers les pays qui refusent leurs ressortissants.",
+   "domain": "international",
+   "prio": 2,
+   "cert": 1,
+   "veh": "diplo",
+   "cline": 15,
+   "fam": 2,
+   "start": 2027,
+   "ramp": 2,
+   "lev": {
+    "eu_stance": -0.4,
+    "africa_reset": -0.3,
+    "immig_restrict": 0.1
+   },
+   "src": [
+    "traite-ue",
+    "reciprocite",
+    "accord-1968"
+   ]
+  },
+  {
+   "id": "transports",
+   "title": "Plan routier, ferroviaire et numérique",
+   "desc": "Investissements dans les routes, le rail et la fibre, avec l'objectif de placer chaque zone rurale à 20 minutes d'une ville moyenne.",
+   "domain": "services-publics",
+   "prio": 3,
+   "cert": 1,
+   "veh": "plf",
+   "fam": 5,
+   "start": 2028,
+   "ramp": 5,
+   "lines": [
+    [
+     "g_inv",
+     [
+      1,
+      1,
+      1
+     ]
+    ]
+   ],
+   "src": [
+    "transports"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "Nouvelle Énergie, pages « Notre programme »",
+   "url": "https://www.unenouvelleenergie.fr/notre-programme/"
+  },
+  {
+   "label": "Nouvelle Énergie, questions et réponses datées",
+   "url": "https://www.unenouvelleenergie.fr/questions/"
+  },
+  {
+   "label": "Nouvelle Énergie, emploi des 200 Md€ d'économies",
+   "url": "https://www.unenouvelleenergie.fr/questions/que-ferait-david-lisnard-des-200-milliards-d-economies/"
+  },
+  {
+   "label": "Nouvelle Énergie, compte rendu du meeting de Lyon du 13 décembre 2026",
+   "url": "https://www.unenouvelleenergie.fr/a-lyon-le-souffle-de-lespoir-15-000-francais-reunis-autour-de-david-lisnard/"
+  },
+  {
+   "label": "Entretien au Grand Continent du 28 décembre 2026, republié par le parti",
+   "url": "https://www.unenouvelleenergie.fr/comment-david-lisnard-veut-presider-la-france/"
+  },
+  {
+   "label": "Entretien à L'Express sur la politique étrangère, republié par le parti",
+   "url": "https://www.unenouvelleenergie.fr/dans-lexpress-david-lisnard-devoile-sa-vision-de-la-politique-etrangere/"
+  },
+  {
+   "label": "LCP, retraites, immigration, santé : ce que propose David Lisnard",
+   "url": "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793"
+  },
+  {
+   "label": "monpresident2027.fr, chiffrage mesure par mesure (4 décembre 2026)",
+   "url": "https://monpresident2027.fr/programme-david-lisnard-2027.html"
+  },
+  {
+   "label": "trajectoiresfrance.com, chiffrage du programme (10 octobre 2026)",
+   "url": "https://trajectoiresfrance.com/programmes/nouvelle-energie/"
+  },
+  {
+   "label": "France Budget, simulation du programme (24 décembre 2026)",
+   "url": "https://francebudget.fr/scenarios/nouvelle-energie-2027"
+  },
+  {
+   "label": "electionpresidentielle2027.com, économies, CSG et retraites",
+   "url": "https://electionpresidentielle2027.com/actu/programme-lisnard-2027-economies-csg-retraites/"
+  },
+  {
+   "label": "lesprogrammes.org, fiche sur les 200 Md€ d'économies",
+   "url": "https://lesprogrammes.org/mesures/david-lisnard/economies-200-milliards/"
+  }
+ ],
+ "notes": [
+  "L'objectif de 200 Md€ d'économies est un total. Il se découpe en douze lignes identifiées, qui totalisent 100,2 Md€ à leur valeur centrale, et en une mesure résiduelle de 99,8 Md€ au rendement le plus bas du barème, classée en économies de gestion faute de répartition publiée. Lignes identifiées : postes 22,3, agences 5,2, aides aux entreprises 20, allocation unique 10, prestations après cinq ans 4,7, AME 0,475, baisse du nombre d'élèves 6, désindexation 5, âge légal 7, agence des retraites 0,5, provinces 1, gestion de l'assurance maladie 18.",
+  "Pour les postes, les agences, les prestations et l'AME, la valeur centrale suit les chiffrages tiers et reste sous le montant du candidat ou de son équipe (30, 20, 8 et 0,7 Md€). L'écart, 26 Md€, est compris dans le résiduel : les lignes d'économies totalisent ainsi les 200 Md€ annoncés, base de la règle de partage. Avec un résiduel limité aux économies sans mesure (73,8 Md€), le total annoncé lu par le moteur serait de 174 Md€ et les baisses conditionnées en feraient 86 %.",
+  "Les économies de l'âge légal, de la désindexation, de la baisse du nombre d'élèves et de la gestion de l'assurance maladie sont comptées dans les 200 Md€ : le fichier de recherche indique que ce total recouvre les économies des autres mesures. Le candidat ne dit pas si elles s'y ajoutent.",
+  "La règle de partage publiée (60 % des économies au salaire net, 20 % aux impôts de production) conditionne trois mesures aux économies réalisées : la baisse de la CSG, la baisse des cotisations et la baisse des impôts de production. Elles portent le champ tied, et le moteur leur applique chaque année la part des économies annoncées qui est réalisée. Les autres baisses (impôt sur les sociétés, successions, quotient familial, accise sur l'électricité) sont annoncées sans lien avec cette règle et restent hors de ce champ, comme le coût de transition de la capitalisation, que le candidat relie aux économies sur les postes sans règle chiffrée.",
+  "Les lignes conditionnées totalisent 150 Md€ au centre pour 200 Md€ d'économies annoncées, soit 75 %, sous le plafond de 80 % que fixe la règle : 120 Md€ pour le salaire net (60 %) et 30 Md€ pour les impôts de production (15 %, le candidat annonçant 40 Md€). Les montants annoncés (120 et 40 Md€) égalent les parts de la règle et ne les dépassent pas. Les bornes hautes sont plafonnées à ces parts, alors que trajectoiresfrance.com monte à 150 et 50 Md€.",
+  "France Budget chiffre les baisses de cotisations à 26,6 Md€ et celle des impôts de production à 10,7 Md€ parce qu'il les limite aux économies détaillées. Ces deux montants n'entrent ni dans les médianes ni dans les bornes des lignes conditionnées, où la même condition s'appliquerait deux fois.",
+  "La CSG (33 Md€ pour trois points, à 11 Md€ le point selon electionpresidentielle2027.com, qui donnait 30 Md€ pour un taux de 6,6 %) est retranchée des 120 Md€ destinés au salaire net. Les 87 Md€ restants sont partagés à parts égales entre cotisations salariales et patronales, faute de précision du candidat. La borne basse de l'ensemble (90 Md€) vient de trajectoiresfrance.com.",
+  "Pour les impôts de production, le centre (30 Md€) est la médiane de trois chiffrages : 30 Md€ pour monpresident2027.fr, 40 Md€ pour trajectoiresfrance.com et 11,5 Md€ pour l'iFRAP, qui ne compte que la C3S et la CVAE et donne la borne basse.",
+  "Pour la capitalisation, le coût de transition suit le seul chiffrage tiers (15 Md€). Le candidat l'évalue à 30 Md€, borne haute de la fourchette. La ligne est classée en cotisations des salariés faute de catégorie neutre : les sommes versées sur les comptes individuels n'augmentent pourtant pas le revenu disponible.",
+  "Pour les postes publics, le chiffrage bas (15 Md€) date d'avant la précision de décembre sur les 450 000 postes. Le parti ne dit pas si les postes d'enseignants liés à la baisse du nombre d'élèves et les agents des agences supprimées sont compris dans ce nombre. Le recrutement sous contrat hors fonctions régaliennes est rattaché à cette mesure.",
+  "Pour les agences, le centre additionne le seul chiffrage tiers (5 Md€, agences et normes ensemble) et celui des ARS (0,2 Md€). La borne large reprend les 20 Md€ évoqués par un porte-parole pour la première année.",
+  "Plusieurs lignes reposent sur un seul chiffrage tiers sans fourchette, celui de monpresident2027.fr, site dont le fichier de recherche juge le statut non établi. Leurs trois valeurs sont alors identiques. C'est le cas des aides aux entreprises et de l'allocation unique, que ce site chiffre par hypothèse faute de détail, et de l'âge légal, chiffré pour la fin du mandat, avant le plein effet de la mesure.",
+  "Pour l'accise sur l'électricité, France Budget reprend le chiffre du parti et la ligne suit la règle du chiffre du candidat seul. Pour la baisse du nombre d'élèves, le solde de France Budget (5 Md€ d'économie nette en 2032) égale celui du candidat (6 Md€ d'économie, 1 Md€ de dépense pour les classes Ulis).",
+  "Pour l'assurance maladie, les 18 Md€ désignent le surcoût de la double gestion selon le candidat, qui ne les présente pas comme une économie datée. Ils sont portés au rendement le plus bas, sur une mesure classée comme évoquée.",
+  "Pour la désindexation, le chiffrage tiers vaut pour un seuil de 2 000 €, alors que le seuil annoncé en décembre est de 2 200 €. Le risque de mouvement social est fixé à 0,3 : le barème donne 0,5 pour un gel général des pensions, et la mesure est partielle et provisoire.",
+  "Le dernier cinquième de la règle de partage va à la dette dans la version de janvier 2026 et à la modernisation de l'État dans celle de juillet. Aucune dépense n'est inscrite à ce titre.",
+  "La charte de l'immigration, les quotas de titres de séjour et la fin du droit du sol automatique forment une seule mesure, adoptée par l'article 89. Le recours à l'article 11 en cas d'échec, annoncé par le candidat, n'est pas modélisé. La restriction de l'immigration légale totalise 1, le maximum de l'échelle (entrées divisées par deux) : 0,9 pour la charte et 0,1 pour l'abrogation de l'accord de 1968. La cible annoncée, moins de 100 000 titres contre 377 000 en 2025, va au-delà. L'ouverture aux étudiants est réglée à -0,4 parce que la cible inclut les étudiants.",
+  "Selon LCP, la révision de l'article 55 vise les arrêts de la CEDH, et le modèle n'a pas de paramètre pour la CEDH. La mesure est codée à 0,25 sur l'indice de désobéissance aux règles européennes, le fichier de recherche citant le droit de l'Union parmi les obstacles à la charte et aux quotas. La primauté générale sur le droit de l'Union, qui vaut 0 ou 1, reste à 0.",
+  "La durée de résidence retenue pour les prestations est de cinq ans, seule version chiffrée. La priorité nationale est réglée à 0,5 sur une échelle de 0 à 1.",
+  "Pour l'accord du Sénat, la note de contexte donne 0,25 (0,10 à 0,50) à une révision sur l'immigration par l'article 89. Le haut de la fourchette (0,5) est retenu pour la charte et pour les prestations, la majorité sénatoriale venant de la famille politique d'origine du candidat. Les autres valeurs sont des estimations : règle d'or 0,8, principe de précaution 0,5, référendum et septennat 0,35, provinces 0,2.",
+  "Le risque de censure (pLegal) n'est renseigné que pour la capitalisation (0,85), seule mesure dont la note de contexte chiffre le blocage. La recherche cite le Conseil constitutionnel ou le droit de l'Union, sans probabilité, pour la majorité pénale à 16 ans, la rétention à 24 mois, l'allocation unique, l'AME et le choix de l'assureur maladie. Le risque de 0,35 donné pour la fin du statut des futurs agents n'est pas appliqué aux suppressions de postes.",
+  "L'accord des partenaires européens est estimé à 0,3 pour la tarification du nucléaire et à 0,1 pour la dérogation de type danois, qui relève des traités.",
+  "Plusieurs réglages n'ont pas de chiffre du candidat : durée du travail (+1 %), simplification (0,7 au total), droit du travail (0,6 au total), nucléaire (0,3), renouvelables (-0,5), recul des normes environnementales (0,35 au total), orientation européenne (-0,4), relation avec le Maghreb (-0,3). La présence policière vaut 15 000 agents, environ la moitié de l'équivalent d'un passage de 37 % à 50 % sur 258 800 agents, aucun recrutement n'étant annoncé. L'élargissement des pouvoirs des polices municipales est codé à 0,3 sur l'indice de police de proximité.",
+  "Sous majorité relative, les chances de vote s'écartent de la valeur par défaut pour huit mesures, par estimation : 0,8 pour l'âge légal, 0,6 pour la désindexation, 0,5 pour l'assurance maladie, 1,2 pour les enseignants, la justice, la police, le nucléaire et la défense.",
+  "Le passage de la défense à 3 % du PIB est porté par le paramètre d'effort de défense (0,5 point au-dessus de la loi de programmation), dont le moteur ajoute le coût. La mesure n'a pas de ligne budgétaire, et ce coût, environ 15 Md€ par an, ne figure pas dans les totaux du fichier.",
+  "Les positions du candidat sur l'OTAN, l'Ukraine, les États-Unis, la Chine et le commerce prolongent la politique en vigueur fin 2026 et ne sont pas codées.",
+  "Huit mesures du fichier de recherche ne sont pas modélisées, faute de montant ou d'effet mesurable : TVA « compétitivité » à l'étude, amortissement accéléré de la robotique, exonération des jeunes entrepreneurs, suspension des CEE sur les carburants, prix du carbone, interdiction des Frères musulmans, privatisation de France 2, souplesse normative outre-mer. Le partage 60-20-20 et le total de 200 Md€ sont des lignes de cadrage, réparties sur les mesures.",
+  "Les économies non détaillées sont réparties pour moitié entre les transferts sociaux et le fonctionnement des administrations, faute de composition publiée. Le fichier d'Édouard Philippe suit la même convention, pour que les deux résidus pèsent de la même façon sur les ménages."
+ ]
+}

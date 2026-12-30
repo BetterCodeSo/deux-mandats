@@ -1,0 +1,2710 @@
+[
+ {
+  "code": "M001",
+  "titre": "Justice de proximité, plan contre les violences sexuelles",
+  "description": "Le projet de 2025 double les maisons de justice et du droit, développe les travaux d'intérêt général et consacre 1 Md€ à la lutte contre les violences sexistes et sexuelles. Ces positions ne figurent pas dans les documents de 2026.",
+  "domaine": "justice",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "g_cons",
+    "montant_central_MdEUR": 1.1
+   }
+  ]
+ },
+ {
+  "code": "M002",
+  "titre": "Aide médicale d'urgence à la place de l'aide médicale d'État",
+  "description": "L'aide médicale d'État est limitée aux soins urgents. Le visa pour soins est supprimé.",
+  "domaine": "immigration",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "tr_low",
+    "montant_central_MdEUR": -0.7
+   },
+   {
+    "categorie": "tr_low",
+    "montant_central_MdEUR": -1
+   }
+  ]
+ },
+ {
+  "code": "M003",
+  "titre": "Plan hôpital et 100 000 soignants",
+  "description": "Le budget des hôpitaux augmente et 10 000 postes sont créés la première année, pour 3 Md€ selon le contre-budget. L'objectif est de 100 000 soignants et médecins de plus.",
+  "domaine": "sante",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "tr_mid",
+    "montant_central_MdEUR": 3
+   }
+  ]
+ },
+ {
+  "code": "M004",
+  "titre": "Baisse de cotisations pour le salaire net",
+  "description": "60 % des économies financeraient une baisse de cotisations salariales et patronales, soit 120 Md€ à terme avec la CSG. Le candidat annonce 250 € nets de plus par mois au salaire médian. Le partage entre salariés et employeurs n'est pas précisé.",
+  "domaine": "fiscalite",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "cot_sal",
+    "montant_central_MdEUR": 43.5
+   },
+   {
+    "categorie": "cot",
+    "montant_central_MdEUR": 43.5
+   }
+  ]
+ },
+ {
+  "code": "M005",
+  "titre": "Baisse du nombre d'élèves : économies et classes Ulis",
+  "description": "À encadrement constant, la baisse du nombre d'élèves dégagerait environ 6 Md€ en 2032 selon le candidat. Environ 1 Md€ financerait l'accueil de 20 000 enfants handicapés de plus en classes Ulis.",
+  "domaine": "education",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "g_cons",
+    "montant_central_MdEUR": -6
+   },
+   {
+    "categorie": "g_cons",
+    "montant_central_MdEUR": 1
+   }
+  ]
+ },
+ {
+  "code": "M006",
+  "titre": "Fin du droit de veto et traité refondateur d'ici 2030",
+  "description": "Un nouveau traité européen, d'ici 2030, met fin au droit de veto. Chaque État garde la décision d'engager ses troupes. La révision des traités exige l'unanimité des États membres.",
+  "domaine": "europe",
+  "referendum_annonce": false,
+  "lignes": []
+ },
+ {
+  "code": "M007",
+  "titre": "Objectif de 420 000 logements et encadrement des loyers",
+  "description": "Une loi de programmation sur cinq ans vise 420 000 logements, sans période précisée dans les sources consultées. Les loyers sont encadrés, les aides au logement maintenues et le Logement d'abord généralisé. Aucun moyen budgétaire n'est publié.",
+  "domaine": "logement",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "g_inv",
+    "montant_central_MdEUR": 2.65
+   }
+  ]
+ },
+ {
+  "code": "M008",
+  "titre": "Asile restreint, centres de retour hors de France",
+  "description": "Le Parlement vote chaque année la liste des pays sûrs et l'asile à vie prend fin. Les personnes sans droit au séjour sont éloignées vers des centres à l'étranger. La double peine est rétablie pour les étrangers condamnés.",
+  "domaine": "immigration",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "tr_low",
+    "montant_central_MdEUR": -0.02
+   }
+  ]
+ },
+ {
+  "code": "M009",
+  "titre": "Pouvoirs accrus des maires et des polices municipales",
+  "description": "Les maires peuvent sanctionner les incivilités et les policiers municipaux contrôler davantage. Les amendes impayées peuvent être retenues sur les prestations. Le RSA est suspendu pour les délinquants condamnés, sauf avis contraire du maire.",
+  "domaine": "securite",
+  "referendum_annonce": false,
+  "lignes": []
+ },
+ {
+  "code": "M010",
+  "titre": "Pass mobilité à 1 € par jour pour les moins de 25 ans",
+  "description": "Les moins de 25 ans accèdent aux transports collectifs pour 1 € par jour. Le livret prévoit aussi 5 000 lignes de covoiturage d'ici 2035.",
+  "domaine": "ecologie",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "tr_mid",
+    "montant_central_MdEUR": 1.5
+   }
+  ]
+ },
+ {
+  "code": "M011",
+  "titre": "Retraite à 60 ans pour 40 annuités, pensions au moins au SMIC",
+  "description": "L'âge légal passe de 62 à 60 ans au cours du mandat, la durée requise revient à 40 annuités et la décote disparaît. Une carrière complète donne droit à une pension au moins égale au SMIC. Le candidat ne publie pas de coût pour cette étape.",
+  "domaine": "retraites",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "tr_mid",
+    "montant_central_MdEUR": 58.8
+   }
+  ]
+ },
+ {
+  "code": "M012",
+  "titre": "Moratoire sur le regroupement familial",
+  "description": "Le regroupement familial est suspendu pendant tout le quinquennat.",
+  "domaine": "immigration",
+  "referendum_annonce": false,
+  "lignes": []
+ },
+ {
+  "code": "M013",
+  "titre": "Ukraine : cessez-le-feu recherché, aide et livraisons maintenues",
+  "description": "Le livre demande un cessez-le-feu, le retrait des troupes russes et des garanties de sécurité. L'accord avec Les Écologistes maintient l'aide financière, les livraisons d'armes et les sanctions. Selon Vert, le programme refuse les missiles à longue portée.",
+  "domaine": "international",
+  "referendum_annonce": false,
+  "lignes": []
+ },
+ {
+  "code": "M014",
+  "titre": "Fonds d'adaptation de 2 Md€, fret ferroviaire à 20 %",
+  "description": "Un fonds unique de 2 Md€ par an réunit le fonds Barnier et le Fonds vert. La part du fret ferroviaire doit passer de moins de 10 % à 20 % en fin de mandat, sans montant annoncé. L'aide au véhicule électrique d'occasion est alignée sur celle du neuf.",
+  "domaine": "ecologie",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "g_inv",
+    "montant_central_MdEUR": 0.9
+   },
+   {
+    "categorie": "tr_mid",
+    "montant_central_MdEUR": 0.3
+   }
+  ]
+ },
+ {
+  "code": "M015",
+  "titre": "Police de proximité, suppression des BAC et de la BRAV-M",
+  "description": "La police est réorganisée autour de la proximité. Les BAC et la BRAV-M sont supprimées, le LBD et les tasers interdits, un récépissé de contrôle d'identité créé et la formation portée à deux ans.",
+  "domaine": "securite",
+  "referendum_annonce": false,
+  "lignes": []
+ },
+ {
+  "code": "M016",
+  "titre": "Prix planchers agricoles et 500 000 emplois agricoles",
+  "description": "Des prix rémunérateurs sont garantis aux agriculteurs et les dettes des fermes converties au bio sont reprises. Le candidat vise 500 000 emplois agricoles de plus. Aucun montant n'est publié.",
+  "domaine": "agriculture",
+  "referendum_annonce": false,
+  "lignes": []
+ },
+ {
+  "code": "M017",
+  "titre": "Indemnisation chômage limitée à 12 mois avant 50 ans",
+  "description": "La durée maximale d'indemnisation passe de 18 à 12 mois pour les moins de 50 ans.",
+  "domaine": "travail",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "tr_mid",
+    "montant_central_MdEUR": -4.1
+   }
+  ]
+ },
+ {
+  "code": "M018",
+  "titre": "SMIC porté à 1 700 € net par mois",
+  "description": "Le SMIC net atteint 1 700 € par une hausse du brut jusqu'à environ 2 040 € et par la baisse de CSG. Une conférence salariale est annoncée. Le calendrier et une éventuelle compensation pour les petites entreprises ne sont pas publiés.",
+  "domaine": "travail",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "sub_biz",
+    "montant_central_MdEUR": 10
+   }
+  ]
+ },
+ {
+  "code": "M019",
+  "titre": "Dérogations aux règles européennes, dette détenue par la BCE",
+  "description": "Le livre suspend les règles européennes jugées bloquantes, le temps de négocier un traité soumis à référendum. L'accord avec Les Écologistes retient des dérogations temporaires. Le candidat demande le gel ou l'annulation de la dette détenue par la BCE.",
+  "domaine": "europe",
+  "referendum_annonce": false,
+  "lignes": []
+ },
+ {
+  "code": "M020",
+  "titre": "Régularisation des travailleurs, étudiants et parents sans papiers",
+  "description": "Les travailleurs, étudiants et parents d'enfants scolarisés sans papiers sont régularisés, avec la carte de dix ans comme titre de référence et un droit du sol intégral. Le candidat refuse le pacte européen sur l'asile et ferme les centres de rétention.",
+  "domaine": "immigration",
+  "referendum_annonce": false,
+  "lignes": []
+ },
+ {
+  "code": "M021",
+  "titre": "Suppression ou réintégration des agences de l'État",
+  "description": "La plus grande partie des agences et des opérateurs de l'État est supprimée ou réintégrée dans les ministères.",
+  "domaine": "services-publics",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "g_cons",
+    "montant_central_MdEUR": -5.05
+   }
+  ]
+ },
+ {
+  "code": "M022",
+  "titre": "Parcoursup abrogé, aide à l'école privée liée à la mixité sociale",
+  "description": "Des états généraux de l'orientation préparent le remplacement de Parcoursup et la réforme du lycée est revue. Les quelque 10 Md€ versés à l'enseignement privé sous contrat dépendraient d'objectifs de mixité sociale.",
+  "domaine": "education",
+  "referendum_annonce": false,
+  "lignes": []
+ },
+ {
+  "code": "M023",
+  "titre": "Abrogation de la réforme de 2023 et retour à 62 ans",
+  "description": "Le report de l'âge légal à 64 ans est abrogé dès la première loi de finances rectificative. Le candidat présente ce retour à 62 ans comme une étape vers la retraite à 60 ans et le chiffre à 9 Md€ la première année.",
+  "domaine": "retraites",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "tr_mid",
+    "montant_central_MdEUR": 9.95
+   }
+  ]
+ },
+ {
+  "code": "M024",
+  "titre": "Renouvelables sans soutien public particulier",
+  "description": "Les énergies renouvelables passeraient au droit commun, sans soutien spécifique, et seraient orientées vers l'autoconsommation.",
+  "domaine": "energie",
+  "referendum_annonce": false,
+  "lignes": []
+ },
+ {
+  "code": "M025",
+  "titre": "Aide publique au développement à 0,7 % du revenu national",
+  "description": "Le projet de 2025 prévoit un retour progressif vers 0,7 % du revenu national brut, contre 0,42 % en 2025, et un partenariat entre égaux avec l'Afrique. Le livret de novembre 2026 confirme la solidarité climatique sans reprendre ce pourcentage.",
+  "domaine": "international",
+  "referendum_annonce": false,
+  "lignes": []
+ },
+ {
+  "code": "M026",
+  "titre": "Conscription citoyenne de neuf mois, payée au SMIC",
+  "description": "Les jeunes effectuent un service de neuf mois, payé au SMIC, tourné vers le climat et la sécurité civile. Le candidat ne publie ni coût ni effectifs, et ne fixe pas de budget de défense.",
+  "domaine": "defense",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "g_cons",
+    "montant_central_MdEUR": 12
+   }
+  ]
+ },
+ {
+  "code": "M027",
+  "titre": "Service civique obligatoire de dix mois",
+  "description": "Toute une classe d'âge effectue dix mois de missions en Ehpad, à l'école, dans les services publics ou les associations. Le volet militaire reste volontaire. Le candidat ne publie pas de coût.",
+  "domaine": "education",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "g_cons",
+    "montant_central_MdEUR": 6
+   }
+  ]
+ },
+ {
+  "code": "M028",
+  "titre": "Europe des nations",
+  "description": "La Commission est ramenée à un rôle d'exécution au service des États. La France refuse l'élargissement, un impôt européen et une nouvelle dette commune, et reste dans l'Union et dans l'euro.",
+  "domaine": "europe",
+  "referendum_annonce": false,
+  "lignes": []
+ },
+ {
+  "code": "M029",
+  "titre": "Âge légal porté à 65 ans, 45 annuités de cotisation",
+  "description": "L'âge légal passe progressivement de 64 à 65 ans en moins de dix ans, et la durée de cotisation à 45 annuités. Un Français sur trois pourrait encore partir entre 60 et 64 ans. Le candidat annonce 30 Md€ d'économies par an à terme.",
+  "domaine": "retraites",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "tr_mid",
+    "montant_central_MdEUR": -8.3
+   }
+  ]
+ },
+ {
+  "code": "M030",
+  "titre": "Lois El Khomri et Pénicaud abrogées, 32 heures et sixième semaine",
+  "description": "Les ordonnances Pénicaud et la loi El Khomri sont abrogées, les contrats précaires plafonnés à 10 % dans les PME et 5 % dans les grands groupes. Les métiers pénibles ou de nuit passent à 32 heures. Tous les salariés obtiennent une sixième semaine de congés.",
+  "domaine": "travail",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "g_cons",
+    "montant_central_MdEUR": 1.6
+   }
+  ]
+ },
+ {
+  "code": "M031",
+  "titre": "Assurance maladie à l'équilibre, trois jours de carence",
+  "description": "Des recettes des branches retraite et chômage sont réorientées vers la maladie, dont les dépenses progressent ensuite au rythme du PIB. Trois jours de carence s'appliquent aux arrêts maladie, dans le privé comme dans le public.",
+  "domaine": "sante",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "tr_mid",
+    "montant_central_MdEUR": -5
+   },
+   {
+    "categorie": "tr_mid",
+    "montant_central_MdEUR": -0.6
+   }
+  ]
+ },
+ {
+  "code": "M032",
+  "titre": "SMIC à 1 700 € net par mois",
+  "description": "Le SMIC mensuel net passe par décret de 1 501,94 € à 1 700 €, soit environ 13 % de hausse. [le parti] juge le coût marginal pour les finances publiques. Les tiers l'évaluent entre 0 et 20 Md€, selon que les allègements de cotisations suivent ou non le SMIC.",
+  "domaine": "travail",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "sub_biz",
+    "montant_central_MdEUR": 19.5
+   }
+  ]
+ },
+ {
+  "code": "M033",
+  "titre": "Prêt aux jeunes ménages français, effacé au troisième enfant",
+  "description": "Un prêt public à taux zéro est accordé aux jeunes ménages français et transformé en subvention à la naissance du troisième enfant.",
+  "domaine": "social",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "tr_mid",
+    "montant_central_MdEUR": 12.6
+   }
+  ]
+ },
+ {
+  "code": "M034",
+  "titre": "Planification écologique et plans d'investissement par filière",
+  "description": "Des plans d'investissement par filière visent une baisse de 65 % des émissions d'ici 2033, avec 700 000 logements isolés et 500 000 véhicules électriques de plus par an. Le contre-budget inscrit 10 Md€ la première année, les tiers 15,2 à 29 Md€ par an.",
+  "domaine": "ecologie",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "g_inv",
+    "montant_central_MdEUR": 5.3
+   },
+   {
+    "categorie": "sub_biz",
+    "montant_central_MdEUR": 1.4
+   },
+   {
+    "categorie": "g_inv",
+    "montant_central_MdEUR": 12.4
+   }
+  ]
+ },
+ {
+  "code": "M035",
+  "titre": "Impôt sur les sociétés à 20 %",
+  "description": "Le taux national de l'impôt sur les sociétés passerait de 25 % à 20 %, avec une part locale de 0 à 5 %.",
+  "domaine": "fiscalite",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "tax_biz",
+    "montant_central_MdEUR": 12
+   }
+  ]
+ },
+ {
+  "code": "M036",
+  "titre": "Rétention jusqu'à 24 mois et délit de séjour irrégulier",
+  "description": "La rétention administrative pourrait durer 24 mois et de nouveaux centres seraient construits. Le délit de séjour irrégulier serait rétabli, l'asile demandé dans les consulats et les étrangers condamnés expulsés.",
+  "domaine": "immigration",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "g_cons",
+    "montant_central_MdEUR": 0.4
+   }
+  ]
+ },
+ {
+  "code": "M037",
+  "titre": "Non-alignement, aide au développement à 0,7 % du revenu national",
+  "description": "La France refuse de porter la défense à 5 % du PIB et toute alliance militaire permanente en Asie-Pacifique. Elle sanctionne le gouvernement israélien et soutient l'État de Palestine. L'aide au développement vise 0,7 % du revenu national, sans échéance.",
+  "domaine": "international",
+  "referendum_annonce": false,
+  "lignes": []
+ },
+ {
+  "code": "M038",
+  "titre": "Sécurité civile, fonds pour les sinistrés, droit à la fraîcheur",
+  "description": "1 Md€ d'investissement va à la sécurité civile dès juin 2027. Un fonds avance le paiement des dommages aux sinistrés et un plan national, mené avec les collectivités, garantit l'accès à des lieux frais en été.",
+  "domaine": "ecologie",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "g_inv",
+    "montant_central_MdEUR": 1
+   }
+  ]
+ },
+ {
+  "code": "M039",
+  "titre": "50 Md€ d'impôts de production et 50 Md€ d'aides en moins",
+  "description": "Les impôts de production baissent de 50 Md€ dès la première loi de finances. Le candidat finance la baisse par la suppression de 50 Md€ d'aides aux entreprises, dont la liste n'est pas publiée. Le crédit d'impôt recherche est préservé.",
+  "domaine": "fiscalite",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "tax_biz",
+    "montant_central_MdEUR": 50
+   },
+   {
+    "categorie": "sub_biz",
+    "montant_central_MdEUR": -12.5
+   }
+  ]
+ },
+ {
+  "code": "M040",
+  "titre": "Taxe sur les plus grosses successions",
+  "description": "Le taux marginal en ligne directe passe de 45 à 50 % au-delà de 1,8 M€, le pacte Dutreil est restreint et les plus-values latentes sont taxées à la transmission. Le candidat en attend 15 Md€ par an, prélevés sur 1 % des successions.",
+  "domaine": "fiscalite",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "tax_top",
+    "montant_central_MdEUR": -10.5
+   }
+  ]
+ },
+ {
+  "code": "M041",
+  "titre": "Fin de la part de l'État dans l'accise sur l'électricité",
+  "description": "La part de l'État dans l'accise sur l'électricité serait supprimée, soit environ 5 Md€ de fiscalité en moins par an selon le candidat, dont 2,5 Md€ pour les entreprises d'après la presse.",
+  "domaine": "energie",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "vat",
+    "montant_central_MdEUR": 5
+   }
+  ]
+ },
+ {
+  "code": "M042",
+  "titre": "20 000 places de prison, justice à la moyenne européenne",
+  "description": "20 000 places seraient construites par délégation de service public, avec des places louées à l'étranger en attendant. Le budget de la justice rejoindrait la moyenne européenne ; le nombre de procureurs et les effectifs correctionnels doubleraient.",
+  "domaine": "justice",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "g_inv",
+    "montant_central_MdEUR": 1.5
+   },
+   {
+    "categorie": "g_cons",
+    "montant_central_MdEUR": 2
+   }
+  ]
+ },
+ {
+  "code": "M043",
+  "titre": "Régularisation d'environ 300 000 travailleurs sans papiers",
+  "description": "Les travailleurs sans papiers sont régularisés par le travail, selon des critères, dans les secteurs qui les emploient déjà.",
+  "domaine": "immigration",
+  "referendum_annonce": false,
+  "lignes": []
+ },
+ {
+  "code": "M044",
+  "titre": "Soutien à l'Ukraine et à son entrée dans l'OTAN",
+  "description": "La France prend sa part du soutien financier et opérationnel à l'Ukraine, sans montant annoncé. Le candidat soutient son entrée dans l'OTAN et son arrimage à l'Union européenne.",
+  "domaine": "international",
+  "referendum_annonce": false,
+  "lignes": []
+ },
+ {
+  "code": "M045",
+  "titre": "Salaires indexés sur l'inflation",
+  "description": "Les salaires du privé et de la fonction publique suivent la hausse des prix. Une conférence sociale sur les salaires accompagne la mesure. Aucun coût n'est publié.",
+  "domaine": "travail",
+  "referendum_annonce": false,
+  "lignes": []
+ },
+ {
+  "code": "M046",
+  "titre": "Assemblée constituante pour une VIe République",
+  "description": "Un référendum convoque une Assemblée constituante, puis un second soumet la nouvelle Constitution aux électeurs. Le projet comprend le référendum d'initiative citoyenne, y compris révocatoire. La Constitution actuelle reste en vigueur pendant les travaux.",
+  "domaine": "institutions",
+  "referendum_annonce": true,
+  "lignes": []
+ },
+ {
+  "code": "M047",
+  "titre": "Abrogation de la loi immigration de 2024",
+  "description": "La loi de 2024 est abrogée. Les titres de séjour deviennent pluriannuels, le travail est autorisé dès la demande d'asile et les obligations de quitter le territoire prononcées sont exécutées. Une convention citoyenne prépare les textes suivants.",
+  "domaine": "immigration",
+  "referendum_annonce": false,
+  "lignes": []
+ },
+ {
+  "code": "M048",
+  "titre": "30 000 places de prison",
+  "description": "Ces places sont destinées aux peines courtes. Le programme ne dit pas si elles s'ajoutent au plan de 15 000 places en cours.",
+  "domaine": "justice",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "g_inv",
+    "montant_central_MdEUR": 1.5
+   },
+   {
+    "categorie": "g_cons",
+    "montant_central_MdEUR": 1.4
+   }
+  ]
+ },
+ {
+  "code": "M049",
+  "titre": "Soutien accru à l'Ukraine, fin du gaz russe et des liens avec Rosatom",
+  "description": "L'aide militaire à l'Ukraine augmente, avec un bouclier aérien et des garanties de sécurité. Le gaz russe est interdit et EDF, Framatome et Orano se retirent des partenariats avec Rosatom.",
+  "domaine": "international",
+  "referendum_annonce": false,
+  "lignes": []
+ },
+ {
+  "code": "M050",
+  "titre": "Protection du marché européen face à la Chine",
+  "description": "Transferts de technologie, quotas de production et coentreprises sont exigés dans les secteurs stratégiques. Le prix du carbone aux frontières de l'Union est renforcé.",
+  "domaine": "europe",
+  "referendum_annonce": false,
+  "lignes": []
+ },
+ {
+  "code": "M051",
+  "titre": "Part fiscale au deuxième enfant, aide aux familles, AAH, aidants",
+  "description": "Le deuxième enfant ouvre droit à une part fiscale entière et une aide vise les familles de travailleurs. L'AAH est relevée, le congé de proche aidant revalorisé, les soins dentaires mieux remboursés et le cumul emploi retraite allégé de cotisations.",
+  "domaine": "social",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "tax_hh",
+    "montant_central_MdEUR": 3.4
+   },
+   {
+    "categorie": "tr_mid",
+    "montant_central_MdEUR": 5.3
+   },
+   {
+    "categorie": "tr_low",
+    "montant_central_MdEUR": 0.95
+   },
+   {
+    "categorie": "tr_mid",
+    "montant_central_MdEUR": 0
+   },
+   {
+    "categorie": "tr_mid",
+    "montant_central_MdEUR": 1.4
+   },
+   {
+    "categorie": "cot_sal",
+    "montant_central_MdEUR": 0.95
+   }
+  ]
+ },
+ {
+  "code": "M052",
+  "titre": "Budget européen renforcé, emprunts communs, union de l'épargne",
+  "description": "Le budget 2028-2034 augmente grâce à de nouvelles ressources propres et à des emprunts communs, la politique de cohésion est maintenue et l'épargne européenne est orientée vers l'investissement dans l'Union. La part française n'est pas chiffrée.",
+  "domaine": "europe",
+  "referendum_annonce": false,
+  "lignes": []
+ },
+ {
+  "code": "M053",
+  "titre": "Règle d'or sur les dépenses de fonctionnement",
+  "description": "Une limite constitutionnelle des déficits s'appliquerait aux dépenses de fonctionnement et laisserait l'investissement hors du champ. Le seuil n'est pas donné.",
+  "domaine": "institutions",
+  "referendum_annonce": false,
+  "lignes": []
+ },
+ {
+  "code": "M054",
+  "titre": "« République écologique » inscrite dans la Constitution",
+  "description": "Le mot « écologique » est ajouté à l'article 1er par une révision votée par les deux chambres. Un état d'urgence écologique est déclaré.",
+  "domaine": "institutions",
+  "referendum_annonce": false,
+  "lignes": []
+ },
+ {
+  "code": "M055",
+  "titre": "Salaires des enseignants relevés de 10 à 25 %, postes rétablis",
+  "description": "Tous les enseignants gagnent au moins 10 % de plus, et jusqu'à 25 % en milieu de carrière, pour 6 Md€ par an selon le candidat. Les suppressions de postes prévues en 2027 sont annulées et des postes sont créés, surtout dans le supérieur.",
+  "domaine": "education",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "g_cons",
+    "montant_central_MdEUR": 5.5
+   }
+  ]
+ },
+ {
+  "code": "M056",
+  "titre": "Instructions au parquet, fin du syndicalisme des magistrats",
+  "description": "Le garde des Sceaux peut donner des instructions individuelles aux procureurs et les magistrats ne peuvent plus se syndiquer. Le code de procédure pénale est refondu et les juges de paix sont rétablis.",
+  "domaine": "justice",
+  "referendum_annonce": false,
+  "lignes": []
+ },
+ {
+  "code": "M057",
+  "titre": "CSG progressive sur les salaires jusqu'à 4 000 € net",
+  "description": "La CSG sur les revenus du travail baisse pour les salaires inférieurs à 4 000 € net, pour un gain annoncé de 85 à 150 € par mois. La prime d'activité est recalibrée à coût constant. L'entrée en vigueur est annoncée pour le 1er septembre 2027.",
+  "domaine": "fiscalite",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "cot_sal",
+    "montant_central_MdEUR": 15
+   }
+  ]
+ },
+ {
+  "code": "M058",
+  "titre": "Cotisation sociale universelle progressive",
+  "description": "Les cotisations sociales et la CSG fusionnent en un prélèvement progressif affecté à la Sécurité sociale. Le candidat ne publie ni barème ni montant.",
+  "domaine": "fiscalite",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "cot_sal",
+    "montant_central_MdEUR": 39
+   }
+  ]
+ },
+ {
+  "code": "M059",
+  "titre": "Déplafonnement du quotient familial",
+  "description": "Le plafond de l'avantage fiscal lié aux enfants serait supprimé. La mesure s'accompagne de structures d'accueil et d'une politique du logement familial, non chiffrées.",
+  "domaine": "fiscalite",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "tax_top",
+    "montant_central_MdEUR": 3
+   }
+  ]
+ },
+ {
+  "code": "M060",
+  "titre": "Europe confédérale, alliance atlantique, accord de 1968 abrogé",
+  "description": "Traité de démocratisation de l'Union, avec une Commission ramenée à l'exécution. Maintien dans l'OTAN. Réciprocité commerciale et clauses miroirs. Abrogation de l'accord franco-algérien de 1968 et rétorsions envers les pays qui refusent leurs ressortissants.",
+  "domaine": "international",
+  "referendum_annonce": false,
+  "lignes": []
+ },
+ {
+  "code": "M061",
+  "titre": "Loi de programme pour les outre-mer",
+  "description": "L'effort de l'État augmente de 10 %, soit près de 3 Md€. L'octroi de mer est recentré avec une compensation intégrale. Un plan d'urgence pour l'eau complète la loi.",
+  "domaine": "services-publics",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "g_cons",
+    "montant_central_MdEUR": 3
+   },
+   {
+    "categorie": "vat",
+    "montant_central_MdEUR": 1.8
+   }
+  ]
+ },
+ {
+  "code": "M062",
+  "titre": "30 000 places de prison",
+  "description": "30 000 places de prison sont construites pendant le mandat.",
+  "domaine": "justice",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "g_inv",
+    "montant_central_MdEUR": 1.5
+   },
+   {
+    "categorie": "g_cons",
+    "montant_central_MdEUR": 1.4
+   }
+  ]
+ },
+ {
+  "code": "M063",
+  "titre": "Pôle public bancaire, 100 Md€ de financements de plus par an",
+  "description": "La part centralisée de l'épargne réglementée passe de 60 à 80 % et le plafond du livret A à 30 000 €. Le pôle public porte ses financements de 100 à 200 Md€ par an, hors budget de l'État. Ces prêts financent une partie des plans d'investissement.",
+  "domaine": "economie",
+  "referendum_annonce": false,
+  "lignes": []
+ },
+ {
+  "code": "M064",
+  "titre": "Confiance obligatoire, censure constructive, référendum citoyen",
+  "description": "Une révision de la Constitution impose au gouvernement d'obtenir la confiance de l'Assemblée, exige une majorité de remplacement pour le censurer, supprime ensuite le 49.3 et crée un référendum d'initiative citoyenne précédé d'une délibération.",
+  "domaine": "institutions",
+  "referendum_annonce": false,
+  "lignes": []
+ },
+ {
+  "code": "M065",
+  "titre": "Fin de la carte scolaire, crédit scolarité, autonomie",
+  "description": "La carte scolaire serait supprimée en ville en trois ans et un crédit par enfant suivrait l'élève dans le public ou le privé agréé. Les chefs d'établissement recruteraient leurs équipes. Examen d'entrée en sixième et trois filières dès la quatrième.",
+  "domaine": "education",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "g_cons",
+    "montant_central_MdEUR": 0.5
+   }
+  ]
+ },
+ {
+  "code": "M066",
+  "titre": "Aides sociales aux étrangers alignées sur la moyenne européenne",
+  "description": "Les prestations versées aux étrangers sont ramenées à la moyenne de l'Union européenne.",
+  "domaine": "immigration",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "tr_low",
+    "montant_central_MdEUR": -1
+   }
+  ]
+ },
+ {
+  "code": "M067",
+  "titre": "TVA prélevée à la source et lutte contre les ententes",
+  "description": "La TVA est retenue au moment du paiement, sur le modèle belge selon le site de campagne. Les contrôles et les sanctions contre les cartels dans les marchés publics sont renforcés.",
+  "domaine": "fiscalite",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "eco",
+    "montant_central_MdEUR": -8.35
+   }
+  ]
+ },
+ {
+  "code": "M068",
+  "titre": "Charte de l'immigration et titres de séjour sous 100 000",
+  "description": "Une charte ajoutée au Préambule et une révision de l'article 55 feraient primer la loi sur les traités et les arrêts de la CEDH. Moins de 100 000 titres de séjour par an, étudiants compris, et des quotas de travail qualifié. Fin du droit du sol automatique.",
+  "domaine": "immigration",
+  "referendum_annonce": false,
+  "lignes": []
+ },
+ {
+  "code": "M069",
+  "titre": "Marché unique, union des marchés de capitaux, armement européen",
+  "description": "Le candidat veut achever le marché unique et l'union des marchés de capitaux, consacrer au moins 1 % du PIB de l'Union à des armements fabriqués en Europe et réserver une part des achats technologiques aux entreprises européennes.",
+  "domaine": "europe",
+  "referendum_annonce": false,
+  "lignes": []
+ },
+ {
+  "code": "M070",
+  "titre": "Blocage des prix de première nécessité, carburant à 1,70 € le litre",
+  "description": "Les prix de l'alimentation, de l'énergie et du carburant sont bloqués puis encadrés, avec un plafond de 1,70 € par litre fixé par décret. Outre-mer, les prix et les marges des produits de première nécessité sont encadrés. Aucun coût n'est publié.",
+  "domaine": "economie",
+  "referendum_annonce": false,
+  "lignes": []
+ },
+ {
+  "code": "M071",
+  "titre": "Aide au développement réduite, accord de 1968 dénoncé",
+  "description": "L'aide publique au développement baisse de 2,1 Md€ et dépend de la reprise des ressortissants expulsés. L'accord de 1968 sur le séjour des Algériens est supprimé.",
+  "domaine": "international",
+  "referendum_annonce": false,
+  "lignes": []
+ },
+ {
+  "code": "M072",
+  "titre": "Autres baisses d'impôts et dépenses de l'annexe budgétaire",
+  "description": "Prélèvement forfaitaire à 30 %, demi-part des veufs, permis de conduire gratuit, prime d'activité des étudiants, moyens des pompiers, TVA réduite chez le vétérinaire, fin de la contribution de vie étudiante.",
+  "domaine": "fiscalite",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "tax_top",
+    "montant_central_MdEUR": 1.5
+   },
+   {
+    "categorie": "tax_hh",
+    "montant_central_MdEUR": 0.5
+   },
+   {
+    "categorie": "tax_hh",
+    "montant_central_MdEUR": 0.29
+   },
+   {
+    "categorie": "tr_mid",
+    "montant_central_MdEUR": 0.7
+   },
+   {
+    "categorie": "tr_low",
+    "montant_central_MdEUR": 0.6
+   },
+   {
+    "categorie": "g_cons",
+    "montant_central_MdEUR": 1.2
+   },
+   {
+    "categorie": "g_inv",
+    "montant_central_MdEUR": 0.1
+   },
+   {
+    "categorie": "vat",
+    "montant_central_MdEUR": 0.42
+   }
+  ]
+ },
+ {
+  "code": "M073",
+  "titre": "ISF climatique, revenus du capital imposés au barème",
+  "description": "Un impôt sur la fortune est rétabli, avec un volet lié à l'empreinte carbone, et le prélèvement forfaitaire unique est supprimé. Le contre-budget en attend 10 et 9 Md€. Les tiers retiennent 3,5 à 8,2 Md€ pour l'ISF et 1 à 2,1 Md€ pour les revenus du capital.",
+  "domaine": "fiscalite",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "tax_top",
+    "montant_central_MdEUR": -5.85
+   },
+   {
+    "categorie": "tax_top",
+    "montant_central_MdEUR": -1.55
+   }
+  ]
+ },
+ {
+  "code": "M074",
+  "titre": "Recherche publique : 0,3 point de PIB en plus",
+  "description": "Les crédits de la recherche publique augmentent de 0,3 point de PIB avant 2032.",
+  "domaine": "education",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "g_cons",
+    "montant_central_MdEUR": 9.6
+   }
+  ]
+ },
+ {
+  "code": "M075",
+  "titre": "Taxe européenne sur les superprofits pétroliers et gaziers",
+  "description": "Un prélèvement européen sur les bénéfices exceptionnels des groupes fossiles, à négocier avec les partenaires, financerait les chèques énergie et une partie de la transition.",
+  "domaine": "fiscalite",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "tax_biz",
+    "montant_central_MdEUR": -1.25
+   }
+  ]
+ },
+ {
+  "code": "M076",
+  "titre": "École publique gratuite, à commencer par la cantine",
+  "description": "La cantine, le transport, les fournitures et le périscolaire deviennent gratuits. La cantine gratuite démarre la première année, pour 3,6 Md€ selon le contre-budget. Les tiers chiffrent la mesure entre 7 et 9 Md€.",
+  "domaine": "education",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "tr_mid",
+    "montant_central_MdEUR": 7.6
+   }
+  ]
+ },
+ {
+  "code": "M077",
+  "titre": "Héritage plafonné à 12 M€, barème des successions plus progressif",
+  "description": "La part d'une succession qui dépasse 12 M€ est prélevée en totalité. Les transmissions sont exonérées sous 150 000 € et limitées à cinq logements. Le contre-budget en attend 20 Md€, l'Institut Montaigne 9 Md€.",
+  "domaine": "fiscalite",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "tax_top",
+    "montant_central_MdEUR": -9
+   }
+  ]
+ },
+ {
+  "code": "M078",
+  "titre": "Économies sur l'assurance maladie et l'hôpital",
+  "description": "Les dépenses indues sont récupérées, les coûts hospitaliers et les parcours de soins réorganisés. S'y ajoutent la révision des affections de longue durée, les mutuelles, la carte Vitale biométrique et l'accès direct au kinésithérapeute.",
+  "domaine": "sante",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "eco",
+    "montant_central_MdEUR": -6.26
+   },
+   {
+    "categorie": "tr_mid",
+    "montant_central_MdEUR": -7.13
+   },
+   {
+    "categorie": "eco",
+    "montant_central_MdEUR": -3.05
+   }
+  ]
+ },
+ {
+  "code": "M079",
+  "titre": "Dégressivité de l'assurance chômage",
+  "description": "Position de février 2024 : allocations dégressives et formation des demandeurs d'emploi. Aucun paramètre n'est donné pour 2027.",
+  "domaine": "travail",
+  "referendum_annonce": false,
+  "lignes": []
+ },
+ {
+  "code": "M080",
+  "titre": "Rémunération des enseignants : +20 % en moyenne",
+  "description": "La hausse s'étale sur le quinquennat, soit près de 7 000 € par an de plus en fin de mandat. Le candidat la présente comme financée par la baisse du nombre d'élèves.",
+  "domaine": "education",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "g_cons",
+    "montant_central_MdEUR": 9.3
+   }
+  ]
+ },
+ {
+  "code": "M081",
+  "titre": "Moratoire sur les taxes de l'électricité",
+  "description": "Les taxes sur l'électricité n'augmentent pas pendant le mandat, le prix ne progresse pas plus vite que l'inflation et les heures creuses sont étendues en journée. Seul le moratoire fiscal est chiffré.",
+  "domaine": "energie",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "vat",
+    "montant_central_MdEUR": 0.5
+   }
+  ]
+ },
+ {
+  "code": "M082",
+  "titre": "Droits de succession en ligne directe supprimés, IFI remplacé",
+  "description": "Les droits de succession en ligne directe seraient supprimés, après l'exonération de la transmission d'entreprise annoncée en septembre 2026. L'IFI et les droits de mutation seraient remplacés par une fiscalité foncière.",
+  "domaine": "fiscalite",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "tax_top",
+    "montant_central_MdEUR": 11
+   }
+  ]
+ },
+ {
+  "code": "M083",
+  "titre": "Déserts médicaux, formation des soignants, autonomie des hôpitaux",
+  "description": "Chaque médecin exerce une semaine par an en zone sous-dotée. 14 000 médecins sont formés par an, avec 20 000 assistants médicaux et 10 000 infirmiers en pratique avancée. Les hôpitaux publics recrutent eux-mêmes, avec une part de rémunération au mérite.",
+  "domaine": "sante",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "tr_mid",
+    "montant_central_MdEUR": 0.1
+   }
+  ]
+ },
+ {
+  "code": "M084",
+  "titre": "Pensions et allocations indexées, APL relevées, AAH au SMIC",
+  "description": "Les sous-indexations prévues au budget 2027 sont annulées et les aides au logement augmentent de 10 %, pour 8 Md€ selon le contre-budget. L'allocation aux adultes handicapés est portée au niveau du SMIC, mesure que le candidat ne chiffre pas.",
+  "domaine": "social",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "tr_mid",
+    "montant_central_MdEUR": 3.4
+   },
+   {
+    "categorie": "tr_low",
+    "montant_central_MdEUR": 1.6
+   },
+   {
+    "categorie": "tr_low",
+    "montant_central_MdEUR": 11.7
+   }
+  ]
+ },
+ {
+  "code": "M085",
+  "titre": "Contribution exceptionnelle sur les patrimoines de plus de 100 M€",
+  "description": "Un prélèvement de 5 % sur les patrimoines supérieurs à 100 M€ est perçu une seule année et affecté à un fonds d'investissement climatique. Le candidat en attend 50 Md€.",
+  "domaine": "fiscalite",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "tax_top",
+    "montant_central_MdEUR": -31.25
+   }
+  ]
+ },
+ {
+  "code": "M086",
+  "titre": "Allocation sociale unique plafonnée",
+  "description": "Les aides sociales seraient réunies dans une allocation plafonnée à une part du SMIC, non précisée. Un temps plein rapporterait au moins 500 € de plus que l'assistance. Charges patronales négatives pour l'embauche d'un allocataire du RSA de longue durée.",
+  "domaine": "social",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "tr_low",
+    "montant_central_MdEUR": -10
+   },
+   {
+    "categorie": "cot",
+    "montant_central_MdEUR": 1
+   }
+  ]
+ },
+ {
+  "code": "M087",
+  "titre": "AME remplacée par une aide médicale d'urgence",
+  "description": "L'aide médicale d'État serait limitée aux soins vitaux. Le programme chiffre l'économie à 700 M€ et l'affecte aux déserts médicaux.",
+  "domaine": "sante",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "tr_low",
+    "montant_central_MdEUR": -0.475
+   }
+  ]
+ },
+ {
+  "code": "M088",
+  "titre": "Économies de l'annexe sans mesure identifiée",
+  "description": "Une part des 244 Md€ de gains affichés pour 2031 ne correspond à aucune mesure décrite dans les documents consultés. S'y ajoutent 2 Md€ attendus de la baisse du coût de l'insécurité.",
+  "domaine": "services-publics",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "tr_mid",
+    "montant_central_MdEUR": -4.7
+   },
+   {
+    "categorie": "g_cons",
+    "montant_central_MdEUR": -4.7
+   }
+  ]
+ },
+ {
+  "code": "M089",
+  "titre": "Scrutin proportionnel avant une dissolution",
+  "description": "L'Assemblée élue en 2024 vote une proportionnelle régionale, puis le président dissout et des législatives ont lieu. À défaut de vote, le candidat évoque un référendum. L'échéance mentionnée est la fin de l'été 2027.",
+  "domaine": "institutions",
+  "referendum_annonce": false,
+  "lignes": []
+ },
+ {
+  "code": "M090",
+  "titre": "Impôts de production divisés par deux",
+  "description": "Les impôts de production passeraient de 2 % à 1 % du PIB, soit 40 Md€ selon le candidat, en commençant par la C3S puis la CVAE (11,5 Md€). 20 % des économies financeraient cette baisse.",
+  "domaine": "fiscalite",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "tax_biz",
+    "montant_central_MdEUR": 30
+   }
+  ]
+ },
+ {
+  "code": "M091",
+  "titre": "Arrêt des EPR2, 100 % renouvelables, pôle public de l'énergie",
+  "description": "Le programme EPR2 est abandonné et les réacteurs ferment à 60 ans au plus. Le candidat vise 100 % d'énergies renouvelables en 2060 au plus tard. Un pôle public rétablit des tarifs réglementés pour tous et sort du marché européen de l'électricité.",
+  "domaine": "energie",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "g_inv",
+    "montant_central_MdEUR": 3
+   }
+  ]
+ },
+ {
+  "code": "M092",
+  "titre": "4 millions de logements en dix ans, moratoire sur les normes",
+  "description": "L'objectif est de 400 000 logements par an, contre 274 000 mises en chantier en 2025. Un moratoire de cinq ans suspend les paliers de la RE2020 et l'interdiction de louer les passoires thermiques.",
+  "domaine": "logement",
+  "referendum_annonce": false,
+  "lignes": []
+ },
+ {
+  "code": "M093",
+  "titre": "Fonds européen de défense de 500 Md€",
+  "description": "Un emprunt commun européen de 500 Md€ est réservé aux productions européennes, proposition défendue depuis février 2025. Ni calendrier ni part française ne sont publiés. Aucun objectif national de dépense de défense n'a été trouvé dans ses documents.",
+  "domaine": "defense",
+  "referendum_annonce": false,
+  "lignes": []
+ },
+ {
+  "code": "M094",
+  "titre": "État d'urgence industrielle et loi Florange 2",
+  "description": "L'objectif est une industrie à 12 % du PIB contre 10 %, avec des fonds régionaux en capital et un soutien aux batteries et aux pompes à chaleur. Les groupes qui délocalisent remboursent les aides reçues. Aucun montant n'est publié.",
+  "domaine": "economie",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "sub_biz",
+    "montant_central_MdEUR": 4
+   }
+  ]
+ },
+ {
+  "code": "M095",
+  "titre": "Impôt sur les sociétés assis sur le chiffre d'affaires en France",
+  "description": "Les multinationales sont imposées en partie sur le chiffre d'affaires réalisé en France. Une taxe courante sur les rachats d'actions s'y ajoute.",
+  "domaine": "fiscalite",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "tax_biz",
+    "montant_central_MdEUR": -5.63
+   },
+   {
+    "categorie": "tax_biz",
+    "montant_central_MdEUR": -0.3
+   }
+  ]
+ },
+ {
+  "code": "M096",
+  "titre": "Peines planchers, majorité pénale à 16 ans, effectifs de police",
+  "description": "Positions de 2022 et de 2024 non confirmées pour 2027 : peines minimales pour les récidivistes, majorité pénale à 16 ans, 7 000 policiers et gendarmes et 3 000 postes administratifs. En 2026, le candidat promet la tolérance zéro sans détail.",
+  "domaine": "securite",
+  "referendum_annonce": false,
+  "lignes": []
+ },
+ {
+  "code": "M097",
+  "titre": "Plan routier, ferroviaire et numérique",
+  "description": "Investissements dans les routes, le rail et la fibre, avec l'objectif de placer chaque zone rurale à 20 minutes d'une ville moyenne.",
+  "domaine": "services-publics",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "g_inv",
+    "montant_central_MdEUR": 1
+   }
+  ]
+ },
+ {
+  "code": "M098",
+  "titre": "Fin de la loi SRU et du zéro artificialisation nette",
+  "description": "Les quotas de logements sociaux de la loi SRU et l'objectif de zéro artificialisation nette sont supprimés. L'État met du foncier public à disposition, des bureaux vides sont convertis et l'objectif est de 100 000 logements sociaux par an.",
+  "domaine": "logement",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "eco",
+    "montant_central_MdEUR": -4.03
+   }
+  ]
+ },
+ {
+  "code": "M099",
+  "titre": "Taxe universelle sur les multinationales, taxe GAFAM à 15 %",
+  "description": "Les multinationales sont imposées selon leur activité en France et la taxe sur les services numériques passe de 3 à 15 %. Le contre-budget en attend 8,9 Md€. L'Institut Montaigne chiffrait l'impôt universel du programme de 2022 à 18 Md€.",
+  "domaine": "fiscalite",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "tax_biz",
+    "montant_central_MdEUR": -18
+   },
+   {
+    "categorie": "tax_biz",
+    "montant_central_MdEUR": -3.1
+   }
+  ]
+ },
+ {
+  "code": "M100",
+  "titre": "TVA à 5,5 % sur l'énergie et nulle sur cent produits essentiels",
+  "description": "La TVA passe de 20 à 5,5 % sur l'électricité, le gaz, les carburants, le fioul et le bois. Elle est supprimée sur une centaine de produits alimentaires et d'hygiène.",
+  "domaine": "fiscalite",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "vat",
+    "montant_central_MdEUR": 11.3
+   },
+   {
+    "categorie": "vat",
+    "montant_central_MdEUR": 5.9
+   }
+  ]
+ },
+ {
+  "code": "M101",
+  "titre": "Moins de 19 élèves par classe, école obligatoire jusqu'à 18 ans",
+  "description": "10 000 postes d'enseignants sont créés la première année, pour 0,5 Md€. L'Institut Montaigne chiffrait en 2022 l'objectif de 19 élèves par classe à 6,8 Md€ par an. L'Hémicycle évoque 160 000 recrutements d'ici la fin du mandat.",
+  "domaine": "education",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "g_cons",
+    "montant_central_MdEUR": 6.8
+   }
+  ]
+ },
+ {
+  "code": "M102",
+  "titre": "Projets territoriaux de santé, fin de la tarification à l'activité",
+  "description": "Le projet de 2025 remplace la tarification à l'activité par un financement pluriannuel global des hôpitaux et organise l'accès aux soins par territoire. La prévention sortirait de l'objectif annuel de dépenses. Un second livret doit traiter de la santé.",
+  "domaine": "sante",
+  "referendum_annonce": false,
+  "lignes": []
+ },
+ {
+  "code": "M103",
+  "titre": "Étage obligatoire de retraite par capitalisation",
+  "description": "Sur 27 à 28 points de cotisation, 3 iraient à des comptes individuels transmissibles et 24 resteraient en répartition. Une agence publique unique remplacerait les caisses et verserait un socle dès 65 ans. Le programme vise 40 % des retraites à long terme.",
+  "domaine": "retraites",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "cot_sal",
+    "montant_central_MdEUR": 15
+   },
+   {
+    "categorie": "tr_low",
+    "montant_central_MdEUR": 2
+   },
+   {
+    "categorie": "eco",
+    "montant_central_MdEUR": -0.5
+   }
+  ]
+ },
+ {
+  "code": "M104",
+  "titre": "Deux fois plus d'étudiants en médecine, accès direct aux soins",
+  "description": "Le nombre d'étudiants en médecine doublerait d'ici 2030, avec un exercice supervisé dès la cinquième année. Accès direct aux spécialistes et aux paramédicaux, actes mieux remboursés en zone sous-dotée, maison de santé dans chaque canton.",
+  "domaine": "sante",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "g_cons",
+    "montant_central_MdEUR": 1
+   },
+   {
+    "categorie": "tr_mid",
+    "montant_central_MdEUR": 0.5
+   }
+  ]
+ },
+ {
+  "code": "M105",
+  "titre": "Reste de l'effort de 150 Md€, sans nouvel impôt",
+  "description": "Le candidat vise un déficit sous 2,5 % du PIB en 2032 par près de 150 Md€ d'effort, sans nouvel impôt. Cette mesure porte la part des économies qu'aucun chiffrage ne détaille : baisse du RSA, autres dépenses sociales, État et collectivités.",
+  "domaine": "economie",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "tr_mid",
+    "montant_central_MdEUR": -34.28
+   },
+   {
+    "categorie": "g_cons",
+    "montant_central_MdEUR": -26.5
+   }
+  ]
+ },
+ {
+  "code": "M106",
+  "titre": "Protectionnisme écologique, refus des accords de libre-échange",
+  "description": "Des droits de douane fondés sur des critères écologiques, une clause de sauvegarde et une taxe kilométrique s'appliquent aux importations. La France oppose son veto aux nouveaux accords de libre-échange, dont celui avec le Mercosur.",
+  "domaine": "economie",
+  "referendum_annonce": false,
+  "lignes": []
+ },
+ {
+  "code": "M107",
+  "titre": "Réforme de la PAC, prix planchers, sortie de pesticides",
+  "description": "Les aides de la PAC seraient calculées selon l'emploi et plafonnées, avec des prix planchers. Le projet de 2025 prévoit la sortie du glyphosate, des néonicotinoïdes et des PFAS et le refus des mégabassines. Un livret agricole est annoncé.",
+  "domaine": "agriculture",
+  "referendum_annonce": false,
+  "lignes": []
+ },
+ {
+  "code": "M108",
+  "titre": "Réformes par ordonnances, habilitation possible par référendum",
+  "description": "Après la dissolution et des législatives en juin 2027, la justice, l'école et la santé sont réformées par ordonnances dès l'été. L'habilitation pourrait être demandée par référendum plutôt qu'au Parlement. Des votations annuelles sont aussi évoquées.",
+  "domaine": "institutions",
+  "referendum_annonce": true,
+  "lignes": []
+ },
+ {
+  "code": "M109",
+  "titre": "Nationalisation des autoroutes et fonds souverain",
+  "description": "Les autoroutes reviennent à l'État à partir de 2028. Un fonds souverain géré par la Caisse des dépôts oriente l'épargne vers les entreprises françaises.",
+  "domaine": "economie",
+  "referendum_annonce": false,
+  "lignes": []
+ },
+ {
+  "code": "M110",
+  "titre": "Allègement des droits de succession et de donation",
+  "description": "La résidence principale est exclue des droits de succession jusqu'à 850 000 € (version de décembre 2026, contre 300 000 € d'immobilier dans l'annexe d'octobre). Les donations sont exonérées jusqu'à 100 000 € par enfant tous les dix ans.",
+  "domaine": "fiscalite",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "tax_top",
+    "montant_central_MdEUR": 2
+   }
+  ]
+ },
+ {
+  "code": "M111",
+  "titre": "Impôt plancher de 2 % sur les patrimoines de plus de 100 M€",
+  "description": "Position défendue en 2025. Les documents publiés par le candidat depuis octobre 2026 citent la contribution exceptionnelle et ne mentionnent plus cet impôt, que plusieurs chiffrages tiers continuent de compter.",
+  "domaine": "fiscalite",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "tax_top",
+    "montant_central_MdEUR": -5
+   }
+  ]
+ },
+ {
+  "code": "M112",
+  "titre": "Agriculture : fin des surtranspositions, NTG, stockage d'eau",
+  "description": "Les surtranspositions seraient supprimées, les nouvelles techniques génomiques autorisées et la PAC recentrée sur la production. Compte épargne aléas, statut unique d'exploitation et ouvrages de stockage d'eau.",
+  "domaine": "agriculture",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "sub_biz",
+    "montant_central_MdEUR": 0.2
+   }
+  ]
+ },
+ {
+  "code": "M113",
+  "titre": "Financement des retraites : « réparation » du système actuel",
+  "description": "L'annexe budgétaire inscrit 15 Md€ de gains en 2031 au titre de corrections du système actuel. En novembre, le parti cite la moitié des excédents de l'Unédic et la suspension de l'APA et de l'ASPA au-dessus de 3 000 € de pension. Les pensions restent indexées.",
+  "domaine": "retraites",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "tr_mid",
+    "montant_central_MdEUR": -5.25
+   }
+  ]
+ },
+ {
+  "code": "M114",
+  "titre": "Autres économies et recettes de l'annexe budgétaire",
+  "description": "Baisse des subventions aux associations, cessions d'immobilier de l'État, APL plafonnées à 90 % du loyer, taxe de 14 % sur les transferts d'argent, frais des étudiants étrangers, aides à l'apprentissage recentrées, taxe sur les plateformes numériques.",
+  "domaine": "services-publics",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "g_cons",
+    "montant_central_MdEUR": -3.2
+   },
+   {
+    "categorie": "eco",
+    "montant_central_MdEUR": -7.1
+   },
+   {
+    "categorie": "tr_mid",
+    "montant_central_MdEUR": -1.05
+   },
+   {
+    "categorie": "tr_low",
+    "montant_central_MdEUR": -1
+   },
+   {
+    "categorie": "tax_biz",
+    "montant_central_MdEUR": -2
+   },
+   {
+    "categorie": "g_cons",
+    "montant_central_MdEUR": -1.75
+   },
+   {
+    "categorie": "sub_biz",
+    "montant_central_MdEUR": -1.6
+   },
+   {
+    "categorie": "tax_hh",
+    "montant_central_MdEUR": -1.92
+   }
+  ]
+ },
+ {
+  "code": "M115",
+  "titre": "Scrutin proportionnel avec prime majoritaire",
+  "description": "Les députés sont élus à la proportionnelle avec une prime à la liste arrivée en tête (discours d'Orléans, octobre 2026).",
+  "domaine": "institutions",
+  "referendum_annonce": false,
+  "lignes": []
+ },
+ {
+  "code": "M116",
+  "titre": "Impôt sur la fortune financière à la place de l'IFI",
+  "description": "L'impôt sur la fortune immobilière est remplacé par un impôt sur les actifs financiers. L'immobilier et les biens professionnels en sont exclus.",
+  "domaine": "fiscalite",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "tax_top",
+    "montant_central_MdEUR": -4
+   }
+  ]
+ },
+ {
+  "code": "M117",
+  "titre": "Contrat de travail unique",
+  "description": "Un contrat unique remplacerait le CDI et le CDD, avec des droits croissants selon l'ancienneté. La cause réelle et sérieuse de licenciement serait maintenue.",
+  "domaine": "travail",
+  "referendum_annonce": false,
+  "lignes": []
+ },
+ {
+  "code": "M118",
+  "titre": "Règle d'or budgétaire soumise à référendum",
+  "description": "Une règle inscrite dans la Constitution impose une trajectoire de rétablissement des comptes publics. Le candidat veut la faire adopter par référendum dès le début du mandat. Son texte n'est pas publié.",
+  "domaine": "institutions",
+  "referendum_annonce": false,
+  "lignes": []
+ },
+ {
+  "code": "M119",
+  "titre": "Buy European Act et protection commerciale face à la Chine",
+  "description": "La commande publique et les aides sont réservées aux productions européennes dans les secteurs stratégiques. S'y ajoutent des mesures antidumping, une taxe carbone aux frontières renforcée, des clauses miroirs et le refus de l'accord avec le Mercosur.",
+  "domaine": "europe",
+  "referendum_annonce": false,
+  "lignes": []
+ },
+ {
+  "code": "M120",
+  "titre": "Principe de responsabilité à la place du principe de précaution",
+  "description": "La Charte de l'environnement serait révisée pour remplacer le principe de précaution par un principe de responsabilité, afin de lever des freins à la recherche et à la production.",
+  "domaine": "ecologie",
+  "referendum_annonce": false,
+  "lignes": []
+ },
+ {
+  "code": "M121",
+  "titre": "Âge légal de la retraite ramené à 62 ans",
+  "description": "La réforme de 2023 est abrogée. L'âge légal revient à 62 ans, avec décote, départs plus précoces pour les métiers pénibles et plus tardifs pour certains cadres. La durée de cotisation n'est pas fixée et le candidat ne publie pas de coût.",
+  "domaine": "retraites",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "tr_mid",
+    "montant_central_MdEUR": 17.1
+   }
+  ]
+ },
+ {
+  "code": "M122",
+  "titre": "Majorité pénale à 16 ans et peines planchers",
+  "description": "L'atténuation de peine pour minorité serait limitée à 20 % et des établissements disciplinaires fermés seraient créés. Peines planchers pour les récidivistes et les agresseurs des forces de l'ordre, fin des réductions automatiques, perpétuité réelle.",
+  "domaine": "justice",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "g_cons",
+    "montant_central_MdEUR": 0.9
+   }
+  ]
+ },
+ {
+  "code": "M123",
+  "titre": "100 % Sécu : remboursement intégral des soins prescrits",
+  "description": "La Sécurité sociale absorbe les complémentaires santé et rembourse en totalité les soins prescrits. Franchises et dépassements d'honoraires disparaissent. Le candidat ne publie pas de coût. L'Institut Montaigne y voyait en 2022 une économie de 17,1 Md€.",
+  "domaine": "sante",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "eco",
+    "montant_central_MdEUR": -17.1
+   }
+  ]
+ },
+ {
+  "code": "M124",
+  "titre": "Règle d'or budgétaire dans la Constitution",
+  "description": "Le déficit doit rester sous le niveau qui stabilise la dette, avec un ajustement d'au moins 0,5 point de PIB par an en cas d'écart. Une dérogation d'un an exige les trois cinquièmes du Parlement, puis un référendum.",
+  "domaine": "institutions",
+  "referendum_annonce": false,
+  "lignes": []
+ },
+ {
+  "code": "M125",
+  "titre": "Prêt à taux zéro pour la rénovation et plan de climatisation",
+  "description": "Un prêt à taux zéro remplace MaPrimeRénov' et les obligations liées au diagnostic de performance énergétique sont levées. Un plan de 20 Md€ sur dix ans climatise en priorité les écoles, les hôpitaux et les EHPAD.",
+  "domaine": "ecologie",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "tr_mid",
+    "montant_central_MdEUR": -3.4
+   },
+   {
+    "categorie": "g_inv",
+    "montant_central_MdEUR": 0.87
+   }
+  ]
+ },
+ {
+  "code": "M126",
+  "titre": "Moratoire sur l'éolien et le solaire, fin des subventions",
+  "description": "Un moratoire bloque les nouveaux projets éoliens et solaires et le soutien public s'arrête (annonce d'octobre 2026). Le programme de 2024 laissait les parcs existants aller à leur terme.",
+  "domaine": "energie",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "sub_biz",
+    "montant_central_MdEUR": -7.8
+   },
+   {
+    "categorie": "tax_biz",
+    "montant_central_MdEUR": -0.2
+   }
+  ]
+ },
+ {
+  "code": "M127",
+  "titre": "Capitalisation collective obligatoire, PER à 500 €",
+  "description": "Un étage de capitalisation collective est généralisé à tous les salariés, alimenté au départ par des excédents de l'Agirc-Arrco. Le taux de cotisation n'est pas donné. L'État verse 500 € sur un plan d'épargne retraite au premier contrat de travail.",
+  "domaine": "retraites",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "tr_mid",
+    "montant_central_MdEUR": 0.4
+   },
+   {
+    "categorie": "cot_sal",
+    "montant_central_MdEUR": 0.1
+   }
+  ]
+ },
+ {
+  "code": "M128",
+  "titre": "Durée du travail fixée par accord d'entreprise",
+  "description": "Les entreprises peuvent sortir des 35 heures par accord. Les heures au-delà sont exonérées d'impôt sur le revenu et de cotisations salariales, et de cotisations patronales après 37 h. Une part non chiffrée des économies sociales serait rendue en salaire net.",
+  "domaine": "travail",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "cot_sal",
+    "montant_central_MdEUR": 4
+   },
+   {
+    "categorie": "cot",
+    "montant_central_MdEUR": 3
+   }
+  ]
+ },
+ {
+  "code": "M129",
+  "titre": "Suppression de la moitié des agences et opérateurs",
+  "description": "La moitié des quelque 1 200 agences et opérateurs de l'État seraient supprimés par ordonnance, dont les ARS, les DREAL, les DREETS et l'ADEME. Les missions des ARS iraient aux préfets et aux élus.",
+  "domaine": "services-publics",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "g_cons",
+    "montant_central_MdEUR": -5.2
+   }
+  ]
+ },
+ {
+  "code": "M130",
+  "titre": "Suppression du ZAN, des ZFE et de l'article 55 de la loi SRU",
+  "description": "Le quota communal de logements sociaux, l'objectif de zéro artificialisation nette et les zones à faibles émissions seraient supprimés. La norme RE2020 serait revue.",
+  "domaine": "logement",
+  "referendum_annonce": false,
+  "lignes": []
+ },
+ {
+  "code": "M131",
+  "titre": "Majorité qualifiée étendue et coopérations renforcées en Europe",
+  "description": "La France propose d'étendre la majorité qualifiée par les clauses passerelles et d'avancer par coopérations renforcées. Elle défend un emprunt vert européen et confirme ses engagements de solidarité climatique.",
+  "domaine": "europe",
+  "referendum_annonce": false,
+  "lignes": []
+ },
+ {
+  "code": "M132",
+  "titre": "Provision pour les mesures sectorielles du programme",
+  "description": "La trajectoire budgétaire réserve 15 Md€ par an en 2031 à des mesures sectorielles du programme présidentiel, qui ne sont pas encore décrites.",
+  "domaine": "services-publics",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "g_cons",
+    "montant_central_MdEUR": 15
+   }
+  ]
+ },
+ {
+  "code": "M133",
+  "titre": "Durée du travail fixée par accord d'entreprise",
+  "description": "Les accords d'entreprise pourraient fixer la durée du travail au-dessus ou en dessous de 35 heures, avec onze heures de repos minimum. Heures supplémentaires majorées de 10 % par défaut. Le code du travail serait réduit à des principes.",
+  "domaine": "travail",
+  "referendum_annonce": false,
+  "lignes": []
+ },
+ {
+  "code": "M134",
+  "titre": "Prestations non contributives après cinq ans de résidence",
+  "description": "Les prestations sociales non contributives seraient réservées aux étrangers en séjour régulier depuis au moins cinq ans, par une révision de la Constitution. Le candidat en attend 8 Md€ par an. Le meeting de Lyon a évoqué dix ans.",
+  "domaine": "immigration",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "tr_low",
+    "montant_central_MdEUR": -4.7
+   }
+  ]
+ },
+ {
+  "code": "M135",
+  "titre": "22 Md€ de niches fiscales et sociales supprimées",
+  "description": "Le crédit d'impôt recherche, le pacte Dutreil et d'autres dispositifs sont supprimés, de même que les exonérations de cotisations au-dessus de 2 SMIC. L'Institut Montaigne chiffrait en 2022 un périmètre voisin à 16,5 Md€.",
+  "domaine": "fiscalite",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "tax_biz",
+    "montant_central_MdEUR": -8.25
+   },
+   {
+    "categorie": "cot",
+    "montant_central_MdEUR": -8.25
+   }
+  ]
+ },
+ {
+  "code": "M136",
+  "titre": "Université gratuite, 250 000 places, recherche publique doublée",
+  "description": "L'université devient gratuite et sans sélection, Parcoursup est supprimé, 250 000 places et 40 000 postes sont créés en cinq ans. L'effort public de recherche passe de 0,75 à 1,5 % du PIB en 2032, objectif que le candidat ne chiffre pas.",
+  "domaine": "education",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "g_cons",
+    "montant_central_MdEUR": 3.5
+   },
+   {
+    "categorie": "g_cons",
+    "montant_central_MdEUR": 0.4
+   },
+   {
+    "categorie": "g_cons",
+    "montant_central_MdEUR": 26.2
+   }
+  ]
+ },
+ {
+  "code": "M137",
+  "titre": "CSG sur les revenus d'activité ramenée de 9,2 % à 6,2 %",
+  "description": "Baisse de trois points annoncée à Lyon le 13 décembre 2026, après un taux de 6,6 % donné à l'automne. Elle est comprise dans les 120 Md€ que le candidat destine au salaire net.",
+  "domaine": "fiscalite",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "cot_sal",
+    "montant_central_MdEUR": 33
+   }
+  ]
+ },
+ {
+  "code": "M138",
+  "titre": "Une trentaine d'agences fusionnées, supprimées ou privatisées",
+  "description": "Une trentaine d'agences et d'opérateurs de l'État sont fusionnés, supprimés ou privatisés. Le programme cite la privatisation de France Travail et la suppression du CESE. Aucune économie n'est chiffrée.",
+  "domaine": "services-publics",
+  "referendum_annonce": false,
+  "lignes": []
+ },
+ {
+  "code": "M139",
+  "titre": "Petite enfance, protection de l'enfance, violences faites aux femmes",
+  "description": "Un service public de la petite enfance crée 500 000 places d'accueil, avec des crèches publiques gratuites et un congé de 20 semaines par parent. Un plan contre les violences sexistes et sexuelles et pour la protection de l'enfance reçoit 4,6 Md€.",
+  "domaine": "social",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "tr_mid",
+    "montant_central_MdEUR": 5.7
+   },
+   {
+    "categorie": "g_cons",
+    "montant_central_MdEUR": 4.6
+   }
+  ]
+ },
+ {
+  "code": "M140",
+  "titre": "Dissuasion avancée et fin des achats d'armes américaines",
+  "description": "La dissuasion prend une dimension européenne, avec une décision et une mise en œuvre exclusivement françaises. Le candidat veut cesser les achats d'armes américaines et réduire la dépendance numérique envers les États-Unis.",
+  "domaine": "defense",
+  "referendum_annonce": false,
+  "lignes": []
+ },
+ {
+  "code": "M141",
+  "titre": "450 000 postes publics en moins en cinq ans",
+  "description": "Environ 750 000 postes administratifs disparaîtraient au fil des départs, dont 300 000 agents redéployés vers le terrain, soit 450 000 postes nets en moins. Les recrutements hors fonctions régaliennes se feraient sous contrat.",
+  "domaine": "services-publics",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "g_cons",
+    "montant_central_MdEUR": -22.3
+   }
+  ]
+ },
+ {
+  "code": "M142",
+  "titre": "Arrêt de l'aide financière bilatérale à l'Ukraine",
+  "description": "L'aide financière bilatérale cesse dans les six mois. La formation, les armes défensives et l'aide humanitaire continuent, et l'engagement sur le prêt européen de 90 Md€ est tenu.",
+  "domaine": "international",
+  "referendum_annonce": false,
+  "lignes": []
+ },
+ {
+  "code": "M143",
+  "titre": "Rémunération des enseignants : +20 % en cinq ans",
+  "description": "La hausse est conditionnée à une réorganisation, avec plus de présence dans l'établissement et une évaluation régulière. Les nouveaux enseignants seraient recrutés sous contrat. Au moins 2 Md€ viendraient de la baisse du nombre d'élèves.",
+  "domaine": "education",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "g_cons",
+    "montant_central_MdEUR": 9.3
+   }
+  ]
+ },
+ {
+  "code": "M144",
+  "titre": "Sortie du commandement intégré de l'OTAN après la guerre",
+  "description": "La France quitte le commandement intégré une fois la guerre en Ukraine terminée et reste membre de l'Alliance. La loi de programmation militaire est respectée et la dissuasion reste strictement nationale.",
+  "domaine": "defense",
+  "referendum_annonce": false,
+  "lignes": []
+ },
+ {
+  "code": "M145",
+  "titre": "Peines planchers et état d'urgence contre le narcotrafic",
+  "description": "Les peines planchers sont rétablies, des peines courtes sont prononcées dès la première infraction et le juge de l'application des peines est supprimé. Un régime d'exception vise les réseaux de narcotrafic, pour lesquels l'excuse de minorité est écartée.",
+  "domaine": "justice",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "g_cons",
+    "montant_central_MdEUR": 1.3
+   }
+  ]
+ },
+ {
+  "code": "M146",
+  "titre": "Service national universel obligatoire",
+  "description": "Le service concerne 600 000 jeunes par an, avec une option militaire et des options civiles. Son coût n'est pas donné.",
+  "domaine": "defense",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "g_cons",
+    "montant_central_MdEUR": 3.5
+   }
+  ]
+ },
+ {
+  "code": "M147",
+  "titre": "Cannabis légalisé sous monopole d'État",
+  "description": "La production et la vente de cannabis sont légalisées et encadrées par un monopole public. Le candidat ne publie pas de recette. Le Conseil d'analyse économique évalue les recettes fiscales d'une légalisation entre 1 et 2,8 Md€ par an.",
+  "domaine": "justice",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "vat",
+    "montant_central_MdEUR": -2
+   }
+  ]
+ },
+ {
+  "code": "M148",
+  "titre": "Plan de relance du nucléaire",
+  "description": "Le plan Marie Curie prévoit des EPR, de petits réacteurs et des réacteurs à neutrons rapides. En 2022, le candidat visait vingt EPR. Aucun nombre n'est confirmé pour 2027.",
+  "domaine": "energie",
+  "referendum_annonce": false,
+  "lignes": []
+ },
+ {
+  "code": "M149",
+  "titre": "Location sociale de voitures électriques et de pompes à chaleur",
+  "description": "Un million de voitures électriques sont proposées à 100 € par mois en cinq ans, dont 100 000 pour les soignants et aides à domicile en zone rurale. Un million de pompes à chaleur sont louées 1 € par jour aux ménages modestes.",
+  "domaine": "ecologie",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "tr_low",
+    "montant_central_MdEUR": 2.4
+   }
+  ]
+ },
+ {
+  "code": "M150",
+  "titre": "Contribution nette au budget européen plafonnée à 5 Md€",
+  "description": "La France réduit seule sa contribution au budget européen pour ramener sa contribution nette à 5 Md€. Le parti inscrit 8,9 Md€ de baisse dès 2027 et 13,1 Md€ en 2031.",
+  "domaine": "europe",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "eu",
+    "montant_central_MdEUR": -6.55
+   }
+  ]
+ },
+ {
+  "code": "M151",
+  "titre": "Nationalisation des autoroutes, d'aéroports, d'Engie et d'autres",
+  "description": "Les autoroutes, les aéroports stratégiques, Engie, ArcelorMittal France et la Française des jeux reviennent dans le secteur public, de même que certaines banques de détail. Le candidat ne publie aucun montant de rachat.",
+  "domaine": "economie",
+  "referendum_annonce": false,
+  "lignes": []
+ },
+ {
+  "code": "M152",
+  "titre": "Proportionnelle, vote à 16 ans, vote obligatoire",
+  "description": "Les députés sont élus à la proportionnelle par une loi ordinaire. Le vote devient obligatoire et ouvert dès 16 ans. La fin du 49.3 est renvoyée à la nouvelle Constitution.",
+  "domaine": "institutions",
+  "referendum_annonce": false,
+  "lignes": []
+ },
+ {
+  "code": "M153",
+  "titre": "Privatisation de l'audiovisuel public",
+  "description": "La dotation baisse puis l'audiovisuel public est privatisé, à l'exception notamment de franceinfo et d'Arte. Les aides à la presse sont réduites.",
+  "domaine": "culture",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "g_cons",
+    "montant_central_MdEUR": -2
+   }
+  ]
+ },
+ {
+  "code": "M154",
+  "titre": "Révision des niches et des aides aux entreprises",
+  "description": "Audit des dépenses, fin des niches défavorables au climat, crédit d'impôt recherche plafonné pour les grands groupes. Position de 2025. L'iFRAP rapporte 2,3 à 3 Md€ d'économies de fonctionnement, sans source primaire retrouvée.",
+  "domaine": "fiscalite",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "eco",
+    "montant_central_MdEUR": -2.65
+   }
+  ]
+ },
+ {
+  "code": "M155",
+  "titre": "Impôt sur le revenu à 14 tranches, fin du quotient conjugal",
+  "description": "Le barème passe de 5 à 14 tranches. Le quotient conjugal disparaît et un crédit d'impôt par enfant est créé. La réforme est prévue au cours du mandat et le contre-budget ne la chiffre pas.",
+  "domaine": "fiscalite",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "tax_top",
+    "montant_central_MdEUR": -4.7
+   },
+   {
+    "categorie": "tax_hh",
+    "montant_central_MdEUR": -7.2
+   }
+  ]
+ },
+ {
+  "code": "M156",
+  "titre": "Agriculture sortie des accords de libre-échange",
+  "description": "Position de 2024 : l'agriculture est exclue des traités commerciaux, les importations hors normes françaises sont contrôlées et les cantines servent 80 % de produits français.",
+  "domaine": "agriculture",
+  "referendum_annonce": false,
+  "lignes": []
+ },
+ {
+  "code": "M157",
+  "titre": "250 000 postes publics en moins",
+  "description": "Un départ à la retraite sur trois n'est pas remplacé dans les fonctions de bureau, avec l'appui de l'intelligence artificielle et sans licenciement.",
+  "domaine": "services-publics",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "g_cons",
+    "montant_central_MdEUR": -11
+   }
+  ]
+ },
+ {
+  "code": "M158",
+  "titre": "Réformes de l'assurance chômage abrogées, garantie d'emploi",
+  "description": "Les réformes récentes de l'assurance chômage et la loi France Travail, avec ses 15 heures d'activité, sont abrogées. Tout chômeur de longue durée peut se voir proposer un emploi payé au moins au SMIC dans un secteur d'urgence.",
+  "domaine": "travail",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "tr_mid",
+    "montant_central_MdEUR": 9
+   },
+   {
+    "categorie": "g_cons",
+    "montant_central_MdEUR": 14.3
+   }
+  ]
+ },
+ {
+  "code": "M159",
+  "titre": "Ordonnances de simplification, fin des surtranspositions",
+  "description": "Un décret et des ordonnances suppriment les normes qui vont au-delà du minimum européen.",
+  "domaine": "economie",
+  "referendum_annonce": false,
+  "lignes": []
+ },
+ {
+  "code": "M160",
+  "titre": "Baisse de 20 centimes par litre de carburant",
+  "description": "Les marges de raffinage et de distribution sont encadrées pour réduire les prix à la pompe de 20 centimes. Le code de commerce limite un tel encadrement à six mois.",
+  "domaine": "economie",
+  "referendum_annonce": false,
+  "lignes": []
+ },
+ {
+  "code": "M161",
+  "titre": "Point d'indice relevé de 10 %, budgets des ministères indexés",
+  "description": "Les traitements de la fonction publique augmentent de 10 % et les agents précaires sont titularisés. Les coupes budgétaires sont annulées et les crédits des ministères suivent l'inflation. Le contre-budget chiffre l'ensemble à 24 Md€.",
+  "domaine": "services-publics",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "g_cons",
+    "montant_central_MdEUR": 17
+   },
+   {
+    "categorie": "g_cons",
+    "montant_central_MdEUR": 7
+   }
+  ]
+ },
+ {
+  "code": "M162",
+  "titre": "Dérogation de type danois sur l'asile et l'immigration",
+  "description": "La France demanderait à ses partenaires une exemption des règles européennes sur la justice et les affaires intérieures. Une telle dérogation relève des traités. La sortie de la CEDH resterait un dernier recours.",
+  "domaine": "europe",
+  "referendum_annonce": false,
+  "lignes": []
+ },
+ {
+  "code": "M163",
+  "titre": "Prix national de l'électricité et EDF réunifiée",
+  "description": "La France fixe un prix intérieur proche des coûts de production et renégocie les règles européennes. EDF réintègre RTE et Enedis. Les certificats d'économie d'énergie passent au budget de l'État et le tarif de réseau contribue aux recettes.",
+  "domaine": "energie",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "eco",
+    "montant_central_MdEUR": -6.99
+   },
+   {
+    "categorie": "eco",
+    "montant_central_MdEUR": -3.7
+   },
+   {
+    "categorie": "vat",
+    "montant_central_MdEUR": 0
+   },
+   {
+    "categorie": "vat",
+    "montant_central_MdEUR": -2
+   }
+  ]
+ },
+ {
+  "code": "M164",
+  "titre": "Garantie d'autonomie de 1 337 € par mois, les jeunes d'abord",
+  "description": "Le revenu mensuel de toute personne seule est porté au seuil de pauvreté, 1 337 €. Les jeunes sont servis en premier, pour 9,5 Md€ selon le contre-budget. Le candidat ne chiffre pas l'extension à tous.",
+  "domaine": "social",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "tr_low",
+    "montant_central_MdEUR": 12.3
+   }
+  ]
+ },
+ {
+  "code": "M165",
+  "titre": "300 000 postes dans le secteur médicosocial",
+  "description": "Le plan santé du candidat ajoute 300 000 postes dans le médicosocial. Ni leur coût ni leur calendrier ne sont publiés.",
+  "domaine": "sante",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "tr_mid",
+    "montant_central_MdEUR": 12
+   }
+  ]
+ },
+ {
+  "code": "M166",
+  "titre": "Livret de souveraineté écologique et sociale",
+  "description": "Le Livret A et le LDDS fusionnent, avec un plafond doublé et un taux de 2,5 %. L'épargne collectée finance la transition, le logement social et des prêts aux collectivités.",
+  "domaine": "economie",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "g_cons",
+    "montant_central_MdEUR": 0.3
+   }
+  ]
+ },
+ {
+  "code": "M167",
+  "titre": "Police de proximité et lutte contre le narcotrafic",
+  "description": "La police de proximité est rétablie et les armes mutilantes sont retirées des manifestations. Le renseignement criminel et les moyens d'enquête sont renforcés. Une convention citoyenne examinerait la politique des drogues, dont le statut du cannabis.",
+  "domaine": "securite",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "g_cons",
+    "montant_central_MdEUR": 0.1
+   }
+  ]
+ },
+ {
+  "code": "M168",
+  "titre": "Avoirs russes gelés affectés à l'Ukraine",
+  "description": "Les 210 Md€ d'avoirs russes gelés en Europe sont saisis au profit de l'Ukraine. La décision dépend d'un accord des partenaires européens.",
+  "domaine": "international",
+  "referendum_annonce": false,
+  "lignes": []
+ },
+ {
+  "code": "M169",
+  "titre": "Fonds de capitalisation obligatoire géré par la Caisse des dépôts",
+  "description": "Un fonds collectif obligatoire couvre les salariés de moins de 52 ans. Il reçoit au moins 12 Md€ par an de cotisations patronales existantes (1 % logement, FNAL, moitié de la formation professionnelle) et le Fonds de réserve pour les retraites.",
+  "domaine": "retraites",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "sub_biz",
+    "montant_central_MdEUR": 6
+   }
+  ]
+ },
+ {
+  "code": "M170",
+  "titre": "Budget de la culture porté à 1 % du PIB",
+  "description": "La dépense publique pour la culture passe d'environ 0,65 % à 1 % du PIB. Le candidat ne publie ni montant ni échéance. France Budget chiffre l'écart à 12,6 Md€ par an en 2032.",
+  "domaine": "culture",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "g_cons",
+    "montant_central_MdEUR": 12.6
+   }
+  ]
+ },
+ {
+  "code": "M171",
+  "titre": "200 000 logements publics par an, objectif zéro sans-abri",
+  "description": "200 000 logements publics sont produits chaque année pendant cinq ans, neufs ou acquis, avec 30 000 logements pour les jeunes. Des logements d'urgence sont créés et des logements vacants réquisitionnés. Le pôle public bancaire finance la plus grande part.",
+  "domaine": "logement",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "g_inv",
+    "montant_central_MdEUR": 3
+   },
+   {
+    "categorie": "tr_low",
+    "montant_central_MdEUR": 3
+   }
+  ]
+ },
+ {
+  "code": "M172",
+  "titre": "Âge légal porté à 65 ans, 43,5 ans de cotisation",
+  "description": "L'âge légal passerait de 64 à 65 ans et la durée de cotisation à 43,5 ans. Le calendrier n'est pas donné. À Lyon, le candidat a aussi mis en avant le libre choix de l'âge de départ selon les cotisations.",
+  "domaine": "retraites",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "tr_mid",
+    "montant_central_MdEUR": -7
+   }
+  ]
+ },
+ {
+  "code": "M173",
+  "titre": "Autres économies annoncées, non détaillées",
+  "description": "Le candidat annonce 80 Md€ d'économies le premier exercice plein et 200 Md€ par an en fin de mandat. Cette ligne porte la part de l'objectif que les mesures chiffrées ne couvrent pas. Le détail est annoncé pour janvier 2027.",
+  "domaine": "economie",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "tr_mid",
+    "montant_central_MdEUR": -49.9
+   },
+   {
+    "categorie": "g_cons",
+    "montant_central_MdEUR": -49.9
+   }
+  ]
+ },
+ {
+  "code": "M174",
+  "titre": "Départ à la retraite entre 60 et 62 ans",
+  "description": "La réforme de 2023 est abrogée en 2028. Le départ se fait à 60 ans avec 40 annuités pour un premier emploi stable avant 20 ans, puis par paliers jusqu'à 62 ans et 42 annuités. Un plancher de 160 trimestres et une décote resserrent les droits.",
+  "domaine": "retraites",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "tr_mid",
+    "montant_central_MdEUR": 23
+   },
+   {
+    "categorie": "tr_mid",
+    "montant_central_MdEUR": -8.5
+   }
+  ]
+ },
+ {
+  "code": "M175",
+  "titre": "Référendum sur l'immigration et la priorité nationale",
+  "description": "Un référendum de l'article 11 inscrit dans la Constitution la priorité nationale, la maîtrise de l'immigration et la primauté du droit français. Les prestations de solidarité exigent cinq ans de travail, les allocations familiales un parent français.",
+  "domaine": "immigration",
+  "referendum_annonce": true,
+  "lignes": [
+   {
+    "categorie": "tr_low",
+    "montant_central_MdEUR": -2.35
+   },
+   {
+    "categorie": "tr_mid",
+    "montant_central_MdEUR": -3.8
+   },
+   {
+    "categorie": "cot",
+    "montant_central_MdEUR": -1
+   }
+  ]
+ },
+ {
+  "code": "M176",
+  "titre": "Taxe sur les carburants ramenée au niveau de 2017",
+  "description": "L'accise sur les carburants revient à son niveau de 2017. L'annexe budgétaire du parti ne chiffre la mesure que pour 2027.",
+  "domaine": "fiscalite",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "vat",
+    "montant_central_MdEUR": 3.9
+   }
+  ]
+ },
+ {
+  "code": "M177",
+  "titre": "Asile demandé dans les ambassades, expulsions, délit de séjour",
+  "description": "Les demandes d'asile sont déposées hors du territoire. Les étrangers condamnés sont expulsés, le séjour irrégulier redevient un délit et les étrangers sans emploi doivent partir.",
+  "domaine": "immigration",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "tr_low",
+    "montant_central_MdEUR": -1.2
+   },
+   {
+    "categorie": "tr_low",
+    "montant_central_MdEUR": -0.9
+   }
+  ]
+ },
+ {
+  "code": "M178",
+  "titre": "Pas d'impôt sur le revenu pour les actifs de moins de 30 ans",
+  "description": "Les actifs de moins de 30 ans sont exonérés d'impôt sur le revenu jusqu'à quatre SMIC.",
+  "domaine": "fiscalite",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "tax_hh",
+    "montant_central_MdEUR": 3.3
+   }
+  ]
+ },
+ {
+  "code": "M179",
+  "titre": "Économies sur les collectivités et fin des intercommunalités",
+  "description": "Les intercommunalités et les métropoles sont supprimées, les 35 heures s'appliquent dans la fonction publique territoriale et des postes ne sont pas renouvelés. La TVA affectée aux collectivités est écrêtée et leur cotisation retraite augmente.",
+  "domaine": "services-publics",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "g_cons",
+    "montant_central_MdEUR": -2.1
+   }
+  ]
+ },
+ {
+  "code": "M180",
+  "titre": "200 Md€ d'argent public en cinq ans pour sortir des fossiles",
+  "description": "Une loi de programmation écologique engage 200 Md€ de l'État, des collectivités et de la Sécurité sociale en cinq ans, soit 40 Md€ par an. Cette mesure porte la part non détaillée, dont la rénovation des logements et des écoles et le rail.",
+  "domaine": "ecologie",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "g_inv",
+    "montant_central_MdEUR": 26.6
+   }
+  ]
+ },
+ {
+  "code": "M181",
+  "titre": "Premier achat, fiscalité locative, loyers HLM",
+  "description": "Les moins de 35 ans ne paient plus de droits de mutation sur leur premier achat et un prêt à taux zéro est accordé à chaque naissance. Les loyers de longue durée passent au prélèvement forfaitaire unique. La réduction de loyer de solidarité est supprimée.",
+  "domaine": "logement",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "tax_hh",
+    "montant_central_MdEUR": 2
+   },
+   {
+    "categorie": "tr_low",
+    "montant_central_MdEUR": 1.1
+   }
+  ]
+ },
+ {
+  "code": "M182",
+  "titre": "Immigration légale divisée par deux",
+  "description": "L'objectif est de revenir au niveau d'il y a quinze ans, soit nettement moins de 200 000 titres de séjour par an, avec des quotas pour l'immigration de travail.",
+  "domaine": "immigration",
+  "referendum_annonce": false,
+  "lignes": []
+ },
+ {
+  "code": "M183",
+  "titre": "Taxation du transport aérien, des jets privés et des yachts",
+  "description": "L'exonération du kérosène prend fin sur les vols intérieurs, la taxe sur les billets d'avion augmente et la fiscalité des jets privés et des yachts est alourdie.",
+  "domaine": "fiscalite",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "vat",
+    "montant_central_MdEUR": -1.5
+   }
+  ]
+ },
+ {
+  "code": "M184",
+  "titre": "Loi annuelle de suppression de normes, fin des surtranspositions",
+  "description": "La déclaration remplace l'autorisation pour de nombreuses procédures et les délais sont divisés par deux. La CNDP est supprimée et l'industrie sort du zéro artificialisation nette. En agriculture, le stockage de l'eau est développé.",
+  "domaine": "economie",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "g_inv",
+    "montant_central_MdEUR": 0.3
+   }
+  ]
+ },
+ {
+  "code": "M185",
+  "titre": "Nouvelle loi de programmation militaire, réserve à 250 000",
+  "description": "La loi finance plus de soldats, de munitions, de drones et de navires, sans part du PIB annoncée. La réserve passe de 45 000 à 250 000 personnes et une réserve civile de pompiers volontaires est créée.",
+  "domaine": "defense",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "g_cons",
+    "montant_central_MdEUR": 2
+   }
+  ]
+ },
+ {
+  "code": "M186",
+  "titre": "Impôt sur le revenu allégé trois ans après une naissance",
+  "description": "Les foyers qui paient moins de 3 000 € d'impôt sur le revenu en sont exonérés pendant trois ans après une naissance. Les autres reçoivent une réduction de 3 000 € par an. Le candidat chiffre la mesure à 3 Md€ par an.",
+  "domaine": "fiscalite",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "tax_hh",
+    "montant_central_MdEUR": 2.85
+   }
+  ]
+ },
+ {
+  "code": "M187",
+  "titre": "Effort de défense à 3 % du PIB en trois ans",
+  "description": "Annonce de Lyon : 3 % du PIB en trois ans, avec des commandes pluriannuelles, une défense antimissile multicouche et des drones. La dissuasion resterait nationale. Le financement n'est pas précisé.",
+  "domaine": "defense",
+  "referendum_annonce": false,
+  "lignes": []
+ },
+ {
+  "code": "M188",
+  "titre": "Taxe sur les superprofits des grandes entreprises",
+  "description": "Une taxe s'applique quand les bénéfices des grandes entreprises montent brusquement en période de crise. Le contre-budget en attend 5 Md€ en 2027. La recette est inscrite pour une seule année.",
+  "domaine": "fiscalite",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "tax_biz",
+    "montant_central_MdEUR": -5
+   }
+  ]
+ },
+ {
+  "code": "M189",
+  "titre": "Autonomie des établissements, classes réduites, tutorat",
+  "description": "Les établissements volontaires reçoivent un statut d'autonomie, y compris pour l'organisation des classes. Les effectifs baissent en maternelle et en primaire et un tutorat est généralisé. La carte scolaire est maintenue.",
+  "domaine": "education",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "g_cons",
+    "montant_central_MdEUR": 0.9
+   }
+  ]
+ },
+ {
+  "code": "M190",
+  "titre": "Désindexation partielle des pensions au-dessus de 2 200 €",
+  "description": "Les pensions supérieures à 2 200 € par mois seraient revalorisées moins que l'inflation, de façon partielle et provisoire, sans baisse nominale. Le seuil évoqué en octobre 2026 était de 2 000 €.",
+  "domaine": "retraites",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "tr_mid",
+    "montant_central_MdEUR": -5
+   }
+  ]
+ },
+ {
+  "code": "M191",
+  "titre": "Quatorze EPR2, renouvelables sans objectif chiffré",
+  "description": "Le candidat vise quatorze réacteurs EPR2, niveau déjà retenu par le Conseil de politique nucléaire du 8 décembre 2026. Les renouvelables continuent sans objectif chiffré, avec une obligation de stockage pour le solaire.",
+  "domaine": "energie",
+  "referendum_annonce": false,
+  "lignes": []
+ },
+ {
+  "code": "M192",
+  "titre": "Commande publique, droits de douane, accises : demandes à l'Union",
+  "description": "La France demande une préférence nationale et européenne dans les marchés publics, la conservation de sa part des droits de douane, l'harmonisation des taxes sur le tabac et l'alcool et une taxe carbone aux frontières étendue aux produits finis.",
+  "domaine": "europe",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "eu",
+    "montant_central_MdEUR": -3.38
+   },
+   {
+    "categorie": "vat",
+    "montant_central_MdEUR": -3
+   }
+  ]
+ },
+ {
+  "code": "M193",
+  "titre": "Dénonciation de l'accord franco-algérien de 1968",
+  "description": "Les ressortissants algériens passent sous le droit commun du séjour.",
+  "domaine": "immigration",
+  "referendum_annonce": false,
+  "lignes": []
+ },
+ {
+  "code": "M194",
+  "titre": "Renouvelables au moins doublées d'ici 2035, nucléaire prolongé",
+  "description": "Les capacités renouvelables doivent au moins doubler d'ici 2035, surtout par des financements privés. Les réacteurs existants sont prolongés. L'ampleur d'un programme de nouveaux réacteurs serait fixée après une expertise de la Cour des comptes.",
+  "domaine": "energie",
+  "referendum_annonce": false,
+  "lignes": []
+ },
+ {
+  "code": "M195",
+  "titre": "Impôt plancher de 2 % sur les patrimoines de plus de 100 M€",
+  "description": "Les foyers dont le patrimoine dépasse 100 M€ paient chaque année au moins 2 % de sa valeur, tous impôts compris. L'impôt de sortie est renforcé. Le contre-budget en attend 15 Md€, les tiers entre 2 et 19,4 Md€.",
+  "domaine": "fiscalite",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "tax_top",
+    "montant_central_MdEUR": -6.1
+   }
+  ]
+ },
+ {
+  "code": "M196",
+  "titre": "Suppression de la CFE, de la CVAE et de la C3S",
+  "description": "Les trois impôts de production sont supprimés. Le pacte Dutreil est élargi et un suramortissement de 150 % soutient la robotisation des TPE, des PME et des exploitations agricoles.",
+  "domaine": "economie",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "tax_biz",
+    "montant_central_MdEUR": 13.1
+   },
+   {
+    "categorie": "tax_biz",
+    "montant_central_MdEUR": 2.1
+   },
+   {
+    "categorie": "tax_top",
+    "montant_central_MdEUR": 5.3
+   }
+  ]
+ },
+ {
+  "code": "M197",
+  "titre": "Taxe exceptionnelle sur les rachats d'actions et superdividendes",
+  "description": "Une taxe perçue une seule année frappe les rachats d'actions et les superdividendes des grands groupes. Le parti en attend 12,1 Md€.",
+  "domaine": "fiscalite",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "tax_biz",
+    "montant_central_MdEUR": -12.1
+   }
+  ]
+ },
+ {
+  "code": "M198",
+  "titre": "La moitié des forces de sécurité sur le terrain",
+  "description": "La part des policiers et gendarmes présents sur le terrain passerait de 37 % à 50 %, avec un plan d'équipement sur dix ans et des polices municipales aux pouvoirs élargis.",
+  "domaine": "securite",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "g_inv",
+    "montant_central_MdEUR": 1
+   },
+   {
+    "categorie": "g_cons",
+    "montant_central_MdEUR": 0.2
+   }
+  ]
+ },
+ {
+  "code": "M199",
+  "titre": "Sortie graduelle de l'OTAN, après un vote de l'Assemblée",
+  "description": "Le livre prévoit de quitter aussitôt le commandement intégré, puis l'organisation par étapes. L'accord avec Les Écologistes, plus récent, retient une sortie graduelle, liée à la construction de capacités européennes et à un vote de l'Assemblée.",
+  "domaine": "defense",
+  "referendum_annonce": false,
+  "lignes": []
+ },
+ {
+  "code": "M200",
+  "titre": "Impôt sur les sociétés progressif, CVAE, taxes sur la finance",
+  "description": "L'impôt sur les sociétés devient progressif et la CVAE est rétablie pour les plus grandes entreprises. La taxe sur les transactions financières augmente, les rachats d'actions et les cryptoactifs sont taxés et le contrôle fiscal reçoit plus de moyens.",
+  "domaine": "fiscalite",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "tax_biz",
+    "montant_central_MdEUR": -3
+   },
+   {
+    "categorie": "tax_biz",
+    "montant_central_MdEUR": -3
+   },
+   {
+    "categorie": "tax_biz",
+    "montant_central_MdEUR": -9
+   },
+   {
+    "categorie": "tax_biz",
+    "montant_central_MdEUR": -3.5
+   },
+   {
+    "categorie": "eco",
+    "montant_central_MdEUR": -1.6
+   }
+  ]
+ },
+ {
+  "code": "M201",
+  "titre": "100 000 ingénieurs formés par an, université plus sélective",
+  "description": "Le nombre d'ingénieurs formés chaque année passe d'environ 40 000 à 100 000. L'accès à l'université devient plus sélectif.",
+  "domaine": "education",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "g_cons",
+    "montant_central_MdEUR": 2
+   }
+  ]
+ },
+ {
+  "code": "M202",
+  "titre": "Référendum élargi, initiative populaire et septennat",
+  "description": "L'article 11 couvrirait toute loi ordinaire et un référendum d'initiative populaire serait créé, valide avec la moitié du corps électoral. Le mandat présidentiel passerait à sept ans, renouvelable une fois, sans date d'application précisée.",
+  "domaine": "institutions",
+  "referendum_annonce": false,
+  "lignes": []
+ },
+ {
+  "code": "M203",
+  "titre": "Libre choix entre l'Assurance maladie et un autre organisme",
+  "description": "L'assuré choisirait entre la caisse publique et un organisme privé à but non lucratif, tenu d'accepter tout le monde, avec un panier de soins garanti. Le candidat chiffre à 18 Md€ le surcoût de la double gestion actuelle. La position n'est pas arrêtée.",
+  "domaine": "sante",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "eco",
+    "montant_central_MdEUR": -18
+   }
+  ]
+ },
+ {
+  "code": "M204",
+  "titre": "Loyers gelés puis encadrés dans tout le pays",
+  "description": "Les loyers sont gelés, puis encadrés sur tout le territoire, à la baisse dans les grandes villes. Une garantie universelle des loyers est créée et le seuil de logements sociaux de la loi SRU passe à 30 %.",
+  "domaine": "logement",
+  "referendum_annonce": false,
+  "lignes": []
+ },
+ {
+  "code": "M205",
+  "titre": "40 à 50 provinces à la place des départements et régions",
+  "description": "Trois niveaux subsisteraient : l'État, la province et le bloc communal. Hors domaine régalien, les collectivités prendraient les décrets d'application. La réforme passerait par une révision de la Constitution.",
+  "domaine": "institutions",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "g_cons",
+    "montant_central_MdEUR": -1
+   }
+  ]
+ },
+ {
+  "code": "M206",
+  "titre": "Chèques énergie exceptionnels de 500 € et de 200 €",
+  "description": "Six millions de familles reçoivent 500 € et dix millions de ménages des classes moyennes 200 €, soit environ 5 Md€ par versement. La récurrence n'est pas précisée. Le livret range la mesure parmi les usages des 200 Md€ du plan climat.",
+  "domaine": "social",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "tr_low",
+    "montant_central_MdEUR": 2.7
+   },
+   {
+    "categorie": "tr_mid",
+    "montant_central_MdEUR": 1.8
+   }
+  ]
+ },
+ {
+  "code": "M207",
+  "titre": "Statut de fonctionnaire réservé au régalien et à l'enseignement",
+  "description": "Les nouveaux agents de l'État hors fonctions régaliennes et enseignement sont recrutés sous contrat de droit privé. Les collectivités peuvent choisir ce régime.",
+  "domaine": "services-publics",
+  "referendum_annonce": false,
+  "lignes": []
+ },
+ {
+  "code": "M208",
+  "titre": "Fin des subventions qui compensent les charges",
+  "description": "Une fois les prélèvements baissés, l'État cesserait de subventionner les entreprises pour compenser les charges. Les dispositifs visés ne sont pas listés.",
+  "domaine": "economie",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "sub_biz",
+    "montant_central_MdEUR": -20
+   }
+  ]
+ },
+ {
+  "code": "M209",
+  "titre": "Nucléaire sorti des règles européennes de tarification",
+  "description": "Le nucléaire sortirait des règles européennes de tarification de l'électricité et les entreprises auraient accès à des contrats de trois à cinq ans. La mesure dépend d'une négociation européenne.",
+  "domaine": "energie",
+  "referendum_annonce": false,
+  "lignes": []
+ },
+ {
+  "code": "M210",
+  "titre": "Allocation familiale unique et plan pour la garde d'enfants",
+  "description": "Une allocation dégressive avec le revenu, jusqu'à 350 € par mois et par enfant dès le premier, remplace une dizaine de prestations. Le candidat l'annonce à coût constant. Un plan pour la garde d'enfants s'y ajoute, sans nombre de places.",
+  "domaine": "social",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "tr_mid",
+    "montant_central_MdEUR": 6
+   },
+   {
+    "categorie": "tr_mid",
+    "montant_central_MdEUR": 0.8
+   }
+  ]
+ },
+ {
+  "code": "M211",
+  "titre": "Moratoire sur les normes et fin des surtranspositions",
+  "description": "Par ordonnances dès l'été 2027 : moratoire sur les normes, arrêt des surtranspositions, silence de l'administration valant accord et autorisation d'un site industriel en moins d'un an. Un gouvernement resserré lancerait les réformes en 200 jours.",
+  "domaine": "economie",
+  "referendum_annonce": false,
+  "lignes": []
+ },
+ {
+  "code": "M212",
+  "titre": "Réacteurs prolongés à 60 ans, nouveaux EPR et SMR",
+  "description": "Le parc existant serait prolongé à 60 ans, de nouveaux EPR et des petits réacteurs modulaires seraient construits. Le programme ne donne pas de nombre de réacteurs.",
+  "domaine": "energie",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "g_inv",
+    "montant_central_MdEUR": 1
+   }
+  ]
+ },
+ {
+  "code": "M213",
+  "titre": "Plafonds de donation doublés pendant trois ans",
+  "description": "Les plafonds de donation du vivant aux enfants et aux petits-enfants doublent pendant les trois premières années du mandat.",
+  "domaine": "fiscalite",
+  "referendum_annonce": false,
+  "lignes": [
+   {
+    "categorie": "tax_top",
+    "montant_central_MdEUR": 1
+   }
+  ]
+ }
+]

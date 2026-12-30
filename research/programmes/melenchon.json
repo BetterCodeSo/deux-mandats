@@ -1,0 +1,2730 @@
+{
+  "candidate": "Jean-Luc Mélenchon",
+  "slug": "melenchon",
+  "party": "La France insoumise (LFI)",
+  "as_of": "2026-12-29",
+  "status": {
+    "declared": true,
+    "declaration_date": "2026-05-03",
+    "legal_or_political_caveats": "Les 500 parrainages d'élus ne sont pas confirmés : le recueil officiel n'a pas commencé et les sources parlent de 200 à 250 promesses. Les 550 000 parrainages citoyens annoncés n'ont pas de valeur légale. Fabien Roussel (PCF) maintient sa candidature. François Ruffin s'est retiré le 21 novembre 2026 sans soutenir personne.",
+    "programme_documents": [
+      {
+        "title": "L'Avenir en commun, édition 2027",
+        "url": "https://melenchon2027.fr/programme/livre/",
+        "date": "2026-11-06",
+        "type": "livre"
+      },
+      {
+        "title": "Comment nous allons remettre de l'ordre dans les comptes publics",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf",
+        "date": "2026-10-14",
+        "type": "contre-budget"
+      },
+      {
+        "title": "Pour un pôle public bancaire au service des besoins",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/10/DP-POLE-PUBLIC-BANCAIRE_ST.pdf",
+        "date": "2026-10",
+        "type": "programme"
+      },
+      {
+        "title": "Accords de coalition, dont celui avec Les Écologistes",
+        "url": "https://melenchon2027.fr/programme/les-accords-de-coalition/",
+        "date": "2026-12",
+        "type": "programme"
+      },
+      {
+        "title": "Plan d'investissement bâtiment et logement",
+        "url": "https://melenchon2027.fr/programme/plans-investissement/btp-logement/",
+        "date": "2026-12-17",
+        "type": "site"
+      },
+      {
+        "title": "Plan d'investissement automobile",
+        "url": "https://melenchon2027.fr/programme/plans-investissement/automobile/",
+        "date": "2026",
+        "type": "site"
+      },
+      {
+        "title": "Plan santé",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/sante/",
+        "date": "2026",
+        "type": "site"
+      },
+      {
+        "title": "Plan enseignement supérieur et recherche",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "date": "2026",
+        "type": "site"
+      }
+    ]
+  },
+  "team": {
+    "probable_prime_minister": "Aucun nom annoncé. L'accord avec Les Écologistes prévoit une personne proposée par LFI.",
+    "key_figures": [
+      "Manuel Bompard",
+      "Mathilde Panot",
+      "Clémence Guetté",
+      "Sophia Chikirou",
+      "Éric Coquerel",
+      "Hadrien Clouet",
+      "Manon Aubry",
+      "Antoine Léaument"
+    ],
+    "allies": [
+      "Les Écologistes (accord ratifié le 13 décembre 2026)",
+      "Génération·s",
+      "L'Après",
+      "Parti de gauche",
+      "REV",
+      "NPA-l'Anticapitaliste",
+      "FLNKS",
+      "neuf des dix-sept députés du groupe GDR"
+    ]
+  },
+  "measures": [
+    {
+      "id": "retraite-62",
+      "domain": "retraites",
+      "title": "Abroger la réforme de 2023 et revenir à 62 ans",
+      "description": "Abrogation du report à 64 ans dès la première loi de finances rectificative. Le candidat présente ce retour comme une étape vers 60 ans.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": 9,
+        "revenue_bn_eur_per_year": null,
+        "note": "Contre-budget pour 2027, première année.",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf"
+      },
+      "independent_costings": [
+        {
+          "institution": "Cour des comptes",
+          "net_cost_bn_eur_per_year": 10.4,
+          "low": null,
+          "high": null,
+          "note": "Coût annuel du retour à 62 ans à l'horizon 2035, repris par Atelier insoumis.",
+          "url": "https://atelier-insoumis.fr/blog/chiffrage-programme-lfi-2027/",
+          "date": "non datée dans la source"
+        },
+        {
+          "institution": "France Budget (simulateur en ligne)",
+          "net_cost_bn_eur_per_year": 9.5,
+          "low": null,
+          "high": null,
+          "note": "Le simulateur donne 9,5 Md€ en 2032 pour l'ensemble du volet retraites, y compris le passage à 60 ans.",
+          "url": "https://francebudget.fr/scenarios/lfi-2027",
+          "date": "2026-12-24"
+        }
+      ],
+      "timing": "100 premiers jours",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "majorité parlementaire",
+        "Sénat",
+        "marchés"
+      ],
+      "expected_effects_claimed": "Première étape vers 60 ans.",
+      "expected_effects_independent": "Deux tiers retiennent un coût proche de 10 Md€ par an.",
+      "sources": [
+        "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1/",
+        "https://carriva.fr/blog/programme-retraite-melenchon-lfi-2027",
+        "https://atelier-insoumis.fr/blog/chiffrage-programme-lfi-2027/",
+        "https://francebudget.fr/scenarios/lfi-2027",
+        "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf"
+      ]
+    },
+    {
+      "id": "retraite-60",
+      "domain": "retraites",
+      "title": "Retraite à 60 ans à taux plein pour 40 annuités",
+      "description": "Baisse de l'âge légal de 62 à 60 ans au cours du mandat, durée requise ramenée à 40 annuités, suppression de la décote.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Objectif sur un mandat selon le contre-budget. Aucun coût publié pour cette étape. En 2022 la campagne avançait 71,5 Md€ pour le volet retraites complet.",
+        "url": "https://carriva.fr/blog/programme-retraite-melenchon-lfi-2027"
+      },
+      "independent_costings": [
+        {
+          "institution": "Institut Montaigne",
+          "net_cost_bn_eur_per_year": 85.8,
+          "low": 36,
+          "high": 112.8,
+          "note": "Chiffrage du programme de 2022, sans actualisation. Ensemble du volet retraites, à l'horizon 2027.",
+          "url": "https://www.institutmontaigne.org/presidentielle-2022/candidats/jean-luc-melenchon/",
+          "date": "2022"
+        },
+        {
+          "institution": "Institut Montaigne",
+          "net_cost_bn_eur_per_year": 58,
+          "low": 49,
+          "high": 67,
+          "note": "Programme du Nouveau Front populaire, avec 40 annuités par hypothèse, horizon 2027.",
+          "url": "https://carriva.fr/blog/programme-retraite-melenchon-lfi-2027",
+          "date": "2024"
+        },
+        {
+          "institution": "Fondation iFRAP",
+          "net_cost_bn_eur_per_year": 68.8,
+          "low": null,
+          "high": null,
+          "note": "Programme du Nouveau Front populaire, montant brut en 2027, hors cotisations nouvelles.",
+          "url": "https://carriva.fr/blog/programme-retraite-melenchon-lfi-2027",
+          "date": "2024-06-24"
+        }
+      ],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "majorité parlementaire",
+        "Sénat",
+        "marchés"
+      ],
+      "expected_effects_claimed": "",
+      "expected_effects_independent": "Les tiers retiennent de 36 à 113 Md€ par an selon la durée de cotisation et le calendrier.",
+      "sources": [
+        "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1/",
+        "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf",
+        "https://carriva.fr/blog/programme-retraite-melenchon-lfi-2027",
+        "https://www.institutmontaigne.org/presidentielle-2022/candidats/jean-luc-melenchon/"
+      ]
+    },
+    {
+      "id": "pension-min-smic",
+      "domain": "retraites",
+      "title": "Pension minimale au niveau du SMIC pour une carrière complète",
+      "description": "Toutes les pensions de carrière complète portées au moins au SMIC revalorisé. Minimum vieillesse porté au seuil de pauvreté.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun montant publié par le candidat.",
+        "url": ""
+      },
+      "independent_costings": [],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "majorité parlementaire",
+        "Sénat",
+        "marchés"
+      ],
+      "expected_effects_claimed": "",
+      "expected_effects_independent": "Compris dans le volet retraites de l'Institut Montaigne en 2022, sans montant isolé ici. France Budget classe la mesure parmi celles annoncées sans montant.",
+      "sources": [
+        "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1/",
+        "https://www.institutmontaigne.org/presidentielle-2022/candidats/jean-luc-melenchon/",
+        "https://francebudget.fr/scenarios/lfi-2027"
+      ]
+    },
+    {
+      "id": "smic-1700",
+      "domain": "travail",
+      "title": "SMIC à 1 700 euros net par mois",
+      "description": "Hausse immédiate du SMIC mensuel, d'environ 13 à 15 % selon la base retenue. Les minima sociaux augmentent aussi.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "LFI juge le coût « marginal » pour les finances publiques (cité par Bourse en direct). Le contre-budget ne dit pas si les allègements de cotisations suivraient le SMIC ; il supprime ceux au-dessus de 2 SMIC.",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf"
+      },
+      "independent_costings": [
+        {
+          "institution": "Bourse en direct (Fabien Raquidel, auteur individuel)",
+          "net_cost_bn_eur_per_year": 20,
+          "low": 0,
+          "high": 20,
+          "note": "Environ 0 si les allègements de cotisations sont gelés, environ 20 Md€ s'ils suivent le SMIC.",
+          "url": "https://bourseendirect.com/mag/contre-budget-lfi-2027-106-milliards-recettes-verification",
+          "date": "2026-12-20"
+        },
+        {
+          "institution": "Institut Montaigne",
+          "net_cost_bn_eur_per_year": 19,
+          "low": 3.5,
+          "high": 19,
+          "note": "Programme du Nouveau Front populaire, SMIC à 1 600 euros net : 3,5 Md€ au départ puis 19 Md€. Repris par Atelier insoumis.",
+          "url": "https://atelier-insoumis.fr/blog/chiffrage-programme-lfi-2027/",
+          "date": "2024"
+        },
+        {
+          "institution": "France Budget (simulateur en ligne)",
+          "net_cost_bn_eur_per_year": 34.4,
+          "low": null,
+          "high": null,
+          "note": "Montant commun au SMIC et au point d'indice (+10 %), en 2028. Ne pas l'additionner avec les autres lignes.",
+          "url": "https://francebudget.fr/scenarios/lfi-2027",
+          "date": "2026-12-24"
+        }
+      ],
+      "timing": "100 premiers jours",
+      "legal_vehicle": "decret",
+      "obstacles": [
+        "autre",
+        "marchés"
+      ],
+      "expected_effects_claimed": "Hausse du pouvoir d'achat et de la consommation.",
+      "expected_effects_independent": "Emplois détruits : plus de 230 000 selon le ministre du Travail, estimation jugée réaliste par Gilbert Cette. Éric Heyer (OFCE) : 34 500 si les allègements restent indexés sur le SMIC, 217 500 sans cette indexation (franceinfo).",
+      "sources": [
+        "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2/",
+        "https://www.franceinfo.fr/vrai-ou-fake/vrai-ou-faux-une-hausse-du-smic-a-1-700-euros-entrainerait-elle-la-destruction-de-230-000-emplois-comme-l-affirme-le-gouvernement_8274335.html",
+        "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf",
+        "https://bourseendirect.com/mag/contre-budget-lfi-2027-106-milliards-recettes-verification",
+        "https://atelier-insoumis.fr/blog/chiffrage-programme-lfi-2027/",
+        "https://francebudget.fr/scenarios/lfi-2027"
+      ]
+    },
+    {
+      "id": "indexation-salaires",
+      "domain": "travail",
+      "title": "Indexer les salaires sur l'inflation",
+      "description": "Indexation dans le privé et dans la fonction publique, accompagnée d'une conférence sociale sur les salaires.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun montant publié par le candidat.",
+        "url": ""
+      },
+      "independent_costings": [],
+      "timing": "1re année",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "majorité parlementaire",
+        "Sénat",
+        "Conseil constitutionnel",
+        "autre"
+      ],
+      "expected_effects_claimed": "Protéger les salaires réels lors des chocs de prix.",
+      "expected_effects_independent": "Aucun chiffrage trouvé pour 2027. Le risque de boucle prix salaires est à modéliser à partir des expériences belge et française d'avant 1983.",
+      "sources": [
+        "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2/"
+      ]
+    },
+    {
+      "id": "35h-32h",
+      "domain": "travail",
+      "title": "35 heures effectives et 32 heures pour les métiers pénibles ou de nuit",
+      "description": "Majoration dissuasive des heures supplémentaires et baisse du temps de travail pour les métiers pénibles et le travail de nuit.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun montant publié par le candidat.",
+        "url": ""
+      },
+      "independent_costings": [],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "majorité parlementaire",
+        "Sénat"
+      ],
+      "expected_effects_claimed": "Partage du travail et créations d'emplois.",
+      "expected_effects_independent": "Aucune estimation indépendante trouvée.",
+      "sources": [
+        "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1/"
+      ]
+    },
+    {
+      "id": "sixieme-semaine",
+      "domain": "travail",
+      "title": "Sixième semaine de congés payés",
+      "description": "Une semaine de congés supplémentaire pour tous les salariés.",
+      "certainty": "ferme",
+      "priority": 3,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun montant publié par le candidat.",
+        "url": ""
+      },
+      "independent_costings": [
+        {
+          "institution": "Institut Montaigne",
+          "net_cost_bn_eur_per_year": 1.6,
+          "low": null,
+          "high": null,
+          "note": "Chiffrage du programme de 2022, sans actualisation. Coût pour les finances publiques.",
+          "url": "https://www.institutmontaigne.org/presidentielle-2022/candidats/jean-luc-melenchon/",
+          "date": "2022"
+        }
+      ],
+      "timing": "non précisé",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "majorité parlementaire",
+        "Sénat"
+      ],
+      "expected_effects_claimed": "",
+      "expected_effects_independent": "Baisse mécanique d'environ 2 % des heures annuelles d'un temps plein, calcul de l'auteur de cette fiche, sans effet de productivité.",
+      "sources": [
+        "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1/",
+        "https://www.institutmontaigne.org/presidentielle-2022/candidats/jean-luc-melenchon/"
+      ]
+    },
+    {
+      "id": "droit-travail",
+      "domain": "travail",
+      "title": "Abroger les ordonnances Pénicaud et la loi El Khomri, encadrer les contrats précaires",
+      "description": "Retour au principe de faveur. Quotas de contrats précaires de 10 % dans les PME et de 5 % dans les grandes entreprises. Interdiction des licenciements économiques dans les groupes qui versent des dividendes ou reçoivent des aides.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun montant publié par le candidat.",
+        "url": ""
+      },
+      "independent_costings": [],
+      "timing": "1re année",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "majorité parlementaire",
+        "Sénat",
+        "Conseil constitutionnel"
+      ],
+      "expected_effects_claimed": "",
+      "expected_effects_independent": "Aucune estimation indépendante trouvée.",
+      "sources": [
+        "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1/",
+        "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre3/"
+      ]
+    },
+    {
+      "id": "assurance-chomage",
+      "domain": "travail",
+      "title": "Abroger les réformes de l'assurance chômage",
+      "description": "Annulation des réformes récentes et abrogation de la loi France Travail avec ses 15 heures d'activité.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": 3,
+        "revenue_bn_eur_per_year": null,
+        "note": "Contre-budget pour 2027, première année.",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf"
+      },
+      "independent_costings": [
+        {
+          "institution": "Unédic",
+          "net_cost_bn_eur_per_year": 9,
+          "low": null,
+          "high": null,
+          "note": "Ordre de grandeur annuel des économies des réformes à partir de 2028, repris dans les vérifications du contre-budget.",
+          "url": "https://bourseendirect.com/mag/contre-budget-lfi-2027-106-milliards-recettes-verification",
+          "date": "2026"
+        }
+      ],
+      "timing": "1re année",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "majorité parlementaire",
+        "Sénat"
+      ],
+      "expected_effects_claimed": "",
+      "expected_effects_independent": "Aucune estimation indépendante trouvée.",
+      "sources": [
+        "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1/",
+        "https://bourseendirect.com/mag/contre-budget-lfi-2027-106-milliards-recettes-verification",
+        "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf"
+      ]
+    },
+    {
+      "id": "garantie-emploi",
+      "domain": "travail",
+      "title": "Garantie d'emploi pour les chômeurs de longue durée",
+      "description": "Tout chômeur de longue durée peut se voir proposer un emploi, au moins au SMIC revalorisé, dans un secteur d'urgence.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun montant publié par le candidat.",
+        "url": ""
+      },
+      "independent_costings": [
+        {
+          "institution": "Institut Montaigne",
+          "net_cost_bn_eur_per_year": 14.3,
+          "low": null,
+          "high": null,
+          "note": "Chiffrage du programme de 2022, sans actualisation. Calculé avec un SMIC à 1 400 euros net.",
+          "url": "https://www.institutmontaigne.org/presidentielle-2022/candidats/jean-luc-melenchon/",
+          "date": "2022"
+        }
+      ],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "majorité parlementaire",
+        "Sénat"
+      ],
+      "expected_effects_claimed": "Plein emploi.",
+      "expected_effects_independent": "Aucune estimation indépendante trouvée.",
+      "sources": [
+        "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1/",
+        "https://www.institutmontaigne.org/presidentielle-2022/candidats/jean-luc-melenchon/"
+      ]
+    },
+    {
+      "id": "blocage-prix",
+      "domain": "pouvoir-achat",
+      "title": "Bloquer les prix de première nécessité et le carburant à 1,70 euro le litre",
+      "description": "Blocage puis encadrement des prix de l'alimentation, de l'énergie et du carburant. Le contre-budget cite un plafond par décret de 1,70 euro par litre.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Plafond de carburant annoncé sans montant.",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf"
+      },
+      "independent_costings": [],
+      "timing": "100 premiers jours",
+      "legal_vehicle": "decret",
+      "obstacles": [
+        "droit de l'UE",
+        "autre"
+      ],
+      "expected_effects_claimed": "Baisse immédiate de la facture des ménages.",
+      "expected_effects_independent": "Aucun chiffrage propre trouvé. France Budget classe le carburant parmi les mesures sans montant.",
+      "sources": [
+        "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2/",
+        "https://francebudget.fr/scenarios/lfi-2027",
+        "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf"
+      ]
+    },
+    {
+      "id": "garantie-autonomie",
+      "domain": "pouvoir-achat",
+      "title": "Garantie d'autonomie au seuil de pauvreté, 1 337 euros par mois",
+      "description": "Le revenu mensuel de chaque personne seule atteint au moins 1 337 euros. Les jeunes sont servis d'abord.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": 9.5,
+        "revenue_bn_eur_per_year": null,
+        "note": "Contre-budget pour 2027, première année. Montant limité aux jeunes, extension à tous non chiffrée.",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf"
+      },
+      "independent_costings": [
+        {
+          "institution": "Institut Montaigne",
+          "net_cost_bn_eur_per_year": 12.3,
+          "low": null,
+          "high": null,
+          "note": "Chiffrage du programme de 2022, sans actualisation. Garantie fixée alors à 1 063 euros.",
+          "url": "https://www.institutmontaigne.org/presidentielle-2022/candidats/jean-luc-melenchon/",
+          "date": "2022"
+        }
+      ],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "majorité parlementaire",
+        "Sénat",
+        "marchés"
+      ],
+      "expected_effects_claimed": "Éradiquer la pauvreté monétaire.",
+      "expected_effects_independent": "Aucune estimation indépendante trouvée.",
+      "sources": [
+        "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1/",
+        "https://www.institutmontaigne.org/presidentielle-2022/candidats/jean-luc-melenchon/",
+        "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf"
+      ]
+    },
+    {
+      "id": "indexation-prestations",
+      "domain": "pouvoir-achat",
+      "title": "Indexer pensions et allocations, augmenter les APL de 10 %",
+      "description": "Fin des sous-indexations prévues au budget 2027 et hausse des aides au logement.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": 8,
+        "revenue_bn_eur_per_year": null,
+        "note": "Contre-budget pour 2027, première année.",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf"
+      },
+      "independent_costings": [
+        {
+          "institution": "Bourse en direct (Fabien Raquidel, auteur individuel)",
+          "net_cost_bn_eur_per_year": null,
+          "low": null,
+          "high": null,
+          "note": "La fin de la sous-indexation des pensions est évaluée à 3,4 Md€ et les APL à 1,6 Md€.",
+          "url": "https://bourseendirect.com/mag/contre-budget-lfi-2027-106-milliards-recettes-verification",
+          "date": "2026-12-20"
+        },
+        {
+          "institution": "France Budget (simulateur en ligne)",
+          "net_cost_bn_eur_per_year": 1.6,
+          "low": null,
+          "high": null,
+          "note": "Le simulateur ne compte que la hausse des APL en 2028.",
+          "url": "https://francebudget.fr/scenarios/lfi-2027",
+          "date": "2026-12-24"
+        }
+      ],
+      "timing": "100 premiers jours",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "majorité parlementaire",
+        "Sénat"
+      ],
+      "expected_effects_claimed": "",
+      "expected_effects_independent": "Aucune estimation indépendante trouvée.",
+      "sources": [
+        "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf",
+        "https://bourseendirect.com/mag/contre-budget-lfi-2027-106-milliards-recettes-verification",
+        "https://francebudget.fr/scenarios/lfi-2027"
+      ]
+    },
+    {
+      "id": "ir-14",
+      "domain": "fiscalite",
+      "title": "Impôt sur le revenu à 14 tranches et fin du quotient conjugal",
+      "description": "Barème de 14 tranches contre 5 aujourd'hui. Le quotient conjugal disparaît et un crédit d'impôt par enfant est créé.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Réforme prévue au cours du mandat, non chiffrée dans le contre-budget.",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf"
+      },
+      "independent_costings": [
+        {
+          "institution": "Institut Montaigne",
+          "net_cost_bn_eur_per_year": -11.9,
+          "low": null,
+          "high": null,
+          "note": "Chiffrage du programme de 2022, sans actualisation. Somme du barème (4,7 Md€) et de la fin du quotient conjugal (7,2 Md€).",
+          "url": "https://www.institutmontaigne.org/presidentielle-2022/candidats/jean-luc-melenchon/",
+          "date": "2022"
+        }
+      ],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "Conseil constitutionnel",
+        "majorité parlementaire",
+        "Sénat"
+      ],
+      "expected_effects_claimed": "",
+      "expected_effects_independent": "Aucune estimation indépendante trouvée.",
+      "sources": [
+        "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2/",
+        "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf",
+        "https://www.institutmontaigne.org/presidentielle-2022/candidats/jean-luc-melenchon/"
+      ]
+    },
+    {
+      "id": "csu",
+      "domain": "fiscalite",
+      "title": "Cotisation sociale universelle progressive",
+      "description": "Fusion des cotisations sociales et de la CSG dans un prélèvement progressif affecté à la Sécurité sociale.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun montant publié par le candidat.",
+        "url": ""
+      },
+      "independent_costings": [
+        {
+          "institution": "Institut Montaigne",
+          "net_cost_bn_eur_per_year": 39,
+          "low": null,
+          "high": null,
+          "note": "Chiffrage du programme de 2022, sans actualisation. Mesure voisine de 2022 : CSG progressive sur 14 tranches. Coût pour les finances publiques.",
+          "url": "https://www.institutmontaigne.org/presidentielle-2022/candidats/jean-luc-melenchon/",
+          "date": "2022"
+        }
+      ],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "Conseil constitutionnel",
+        "majorité parlementaire",
+        "Sénat"
+      ],
+      "expected_effects_claimed": "",
+      "expected_effects_independent": "Aucune estimation indépendante trouvée.",
+      "sources": [
+        "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1/",
+        "https://www.institutmontaigne.org/presidentielle-2022/candidats/jean-luc-melenchon/"
+      ]
+    },
+    {
+      "id": "isf",
+      "domain": "fiscalite",
+      "title": "ISF climatique",
+      "description": "Rétablissement d'un impôt sur la fortune, avec un volet lié à l'empreinte carbone du patrimoine.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": 10,
+        "note": "Contre-budget pour 2027, première année.",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf"
+      },
+      "independent_costings": [
+        {
+          "institution": "Institut Montaigne",
+          "net_cost_bn_eur_per_year": -3.5,
+          "low": null,
+          "high": null,
+          "note": "Chiffrage du programme de 2022, sans actualisation. Par rapport à l'IFI en vigueur.",
+          "url": "https://www.institutmontaigne.org/presidentielle-2022/candidats/jean-luc-melenchon/",
+          "date": "2022"
+        },
+        {
+          "institution": "France Budget (simulateur en ligne)",
+          "net_cost_bn_eur_per_year": -8.2,
+          "low": null,
+          "high": null,
+          "note": "Rendement modélisé en 2029.",
+          "url": "https://francebudget.fr/scenarios/lfi-2027",
+          "date": "2026-12-24"
+        }
+      ],
+      "timing": "100 premiers jours",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "Conseil constitutionnel",
+        "majorité parlementaire",
+        "Sénat"
+      ],
+      "expected_effects_claimed": "Justice fiscale et financement de la planification.",
+      "expected_effects_independent": "L'IFI rapporte environ 2,7 Md€ et l'ISF rapportait 4,2 Md€ en 2017 (Bourse en direct). Xavier Timbeau (OFCE) signale un recoupement avec la taxe Zucman (Atelier insoumis).",
+      "sources": [
+        "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2/",
+        "https://bourseendirect.com/mag/contre-budget-lfi-2027-106-milliards-recettes-verification",
+        "https://atelier-insoumis.fr/blog/chiffrage-programme-lfi-2027/",
+        "https://www.institutmontaigne.org/presidentielle-2022/candidats/jean-luc-melenchon/",
+        "https://francebudget.fr/scenarios/lfi-2027",
+        "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf"
+      ]
+    },
+    {
+      "id": "zucman",
+      "domain": "fiscalite",
+      "title": "Impôt plancher de 2 % sur les patrimoines de plus de 100 millions d'euros",
+      "description": "Contribution différentielle dite taxe Zucman, avec un impôt de sortie renforcé.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": 15,
+        "note": "Contre-budget pour 2027, première année.",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf"
+      },
+      "independent_costings": [
+        {
+          "institution": "Antoine Levy, audition au Sénat",
+          "net_cost_bn_eur_per_year": -2.5,
+          "low": -3,
+          "high": -2,
+          "note": "Milieu de fourchette calculé ici.",
+          "url": "https://bourseendirect.com/mag/contre-budget-lfi-2027-106-milliards-recettes-verification",
+          "date": "non datée dans la source"
+        },
+        {
+          "institution": "Sept économistes dont Philippe Aghion",
+          "net_cost_bn_eur_per_year": -5,
+          "low": null,
+          "high": null,
+          "note": "Rendement après réactions des contribuables.",
+          "url": "https://bourseendirect.com/mag/contre-budget-lfi-2027-106-milliards-recettes-verification",
+          "date": "non datée dans la source"
+        },
+        {
+          "institution": "Gabriel Zucman",
+          "net_cost_bn_eur_per_year": -19.4,
+          "low": null,
+          "high": null,
+          "note": "Estimation de l'auteur de la proposition.",
+          "url": "https://bourseendirect.com/mag/contre-budget-lfi-2027-106-milliards-recettes-verification",
+          "date": "non datée dans la source"
+        },
+        {
+          "institution": "France Budget (simulateur en ligne)",
+          "net_cost_bn_eur_per_year": -7.2,
+          "low": null,
+          "high": null,
+          "note": "Rendement modélisé en 2029, avec 35 % d'évitement.",
+          "url": "https://francebudget.fr/scenarios/lfi-2027",
+          "date": "2026-12-24"
+        }
+      ],
+      "timing": "100 premiers jours",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "Conseil constitutionnel",
+        "majorité parlementaire",
+        "Sénat",
+        "droit de l'UE"
+      ],
+      "expected_effects_claimed": "",
+      "expected_effects_independent": "Rendement estimé entre 2 et 19 Md€ selon l'ampleur de l'évitement et de l'exil fiscal.",
+      "sources": [
+        "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2/",
+        "https://atelier-insoumis.fr/blog/chiffrage-programme-lfi-2027/",
+        "https://bourseendirect.com/mag/contre-budget-lfi-2027-106-milliards-recettes-verification",
+        "https://francebudget.fr/scenarios/lfi-2027",
+        "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf"
+      ]
+    },
+    {
+      "id": "flat-tax",
+      "domain": "fiscalite",
+      "title": "Imposer les revenus du capital comme ceux du travail",
+      "description": "Suppression du prélèvement forfaitaire unique.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": 9,
+        "note": "Contre-budget pour 2027, première année.",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf"
+      },
+      "independent_costings": [
+        {
+          "institution": "Institut Montaigne",
+          "net_cost_bn_eur_per_year": -2.1,
+          "low": null,
+          "high": null,
+          "note": "Chiffrage du programme de 2022, sans actualisation.",
+          "url": "https://www.institutmontaigne.org/presidentielle-2022/candidats/jean-luc-melenchon/",
+          "date": "2022"
+        },
+        {
+          "institution": "Bourse en direct (Fabien Raquidel, auteur individuel)",
+          "net_cost_bn_eur_per_year": -1,
+          "low": null,
+          "high": null,
+          "note": "Coût net du prélèvement forfaitaire estimé à environ 1 Md€. Le prélèvement a rapporté 7,2 Md€ en 2022.",
+          "url": "https://bourseendirect.com/mag/contre-budget-lfi-2027-106-milliards-recettes-verification",
+          "date": "2026-12-20"
+        }
+      ],
+      "timing": "100 premiers jours",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "majorité parlementaire",
+        "Sénat"
+      ],
+      "expected_effects_claimed": "",
+      "expected_effects_independent": "Les deux chiffrages trouvés sont très inférieurs aux 9 Md€ annoncés.",
+      "sources": [
+        "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2/",
+        "https://www.institutmontaigne.org/presidentielle-2022/candidats/jean-luc-melenchon/",
+        "https://bourseendirect.com/mag/contre-budget-lfi-2027-106-milliards-recettes-verification",
+        "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf"
+      ]
+    },
+    {
+      "id": "successions",
+      "domain": "fiscalite",
+      "title": "Héritage maximal de 12 millions d'euros et barème de succession plus progressif",
+      "description": "Au-delà de 12 millions d'euros la transmission est prélevée en totalité. Exonération sous 150 000 euros et plafond de cinq logements transmissibles.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": 20,
+        "note": "Contre-budget pour 2027, première année.",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf"
+      },
+      "independent_costings": [
+        {
+          "institution": "Institut Montaigne",
+          "net_cost_bn_eur_per_year": -9,
+          "low": null,
+          "high": null,
+          "note": "Chiffrage du programme de 2022, sans actualisation.",
+          "url": "https://www.institutmontaigne.org/presidentielle-2022/candidats/jean-luc-melenchon/",
+          "date": "2022"
+        },
+        {
+          "institution": "Institut Montaigne",
+          "net_cost_bn_eur_per_year": -9,
+          "low": null,
+          "high": null,
+          "note": "Réforme du Nouveau Front populaire, annoncée alors à 17 Md€. Repris par la vérification du contre-budget.",
+          "url": "https://bourseendirect.com/mag/contre-budget-lfi-2027-106-milliards-recettes-verification",
+          "date": "2024"
+        }
+      ],
+      "timing": "1re année",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "Conseil constitutionnel",
+        "majorité parlementaire",
+        "Sénat"
+      ],
+      "expected_effects_claimed": "",
+      "expected_effects_independent": "Les droits de succession ont rapporté 20,9 Md€ en 2024 : l'objectif revient à les doubler (Bourse en direct).",
+      "sources": [
+        "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2/",
+        "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre3/",
+        "https://www.institutmontaigne.org/presidentielle-2022/candidats/jean-luc-melenchon/",
+        "https://bourseendirect.com/mag/contre-budget-lfi-2027-106-milliards-recettes-verification",
+        "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf"
+      ]
+    },
+    {
+      "id": "niches",
+      "domain": "fiscalite",
+      "title": "Supprimer 22 milliards d'euros de niches fiscales et sociales",
+      "description": "Suppression du crédit d'impôt recherche, du pacte Dutreil et d'autres dispositifs, arrêt des exonérations de cotisations au-dessus de 2 SMIC.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": 22,
+        "note": "Contre-budget pour 2027, première année.",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf"
+      },
+      "independent_costings": [
+        {
+          "institution": "Institut Montaigne",
+          "net_cost_bn_eur_per_year": -16.5,
+          "low": null,
+          "high": null,
+          "note": "Chiffrage du programme de 2022, sans actualisation. Annulation des avantages accordés aux grandes entreprises, périmètre différent.",
+          "url": "https://www.institutmontaigne.org/presidentielle-2022/candidats/jean-luc-melenchon/",
+          "date": "2022"
+        }
+      ],
+      "timing": "100 premiers jours",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "majorité parlementaire",
+        "Sénat",
+        "autre"
+      ],
+      "expected_effects_claimed": "",
+      "expected_effects_independent": "Les niches fiscales totalisent 105,6 Md€ et les exonérations de cotisations 75,6 Md€ en 2025.",
+      "sources": [
+        "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf",
+        "https://bourseendirect.com/mag/contre-budget-lfi-2027-106-milliards-recettes-verification",
+        "https://www.institutmontaigne.org/presidentielle-2022/candidats/jean-luc-melenchon/"
+      ]
+    },
+    {
+      "id": "superprofits",
+      "domain": "fiscalite",
+      "title": "Taxe sur les superprofits des grandes entreprises",
+      "description": "Taxe activée lorsque les bénéfices montent brusquement en période de crise.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": 5,
+        "note": "Contre-budget pour 2027, première année.",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf"
+      },
+      "independent_costings": [
+        {
+          "institution": "France Budget (simulateur en ligne)",
+          "net_cost_bn_eur_per_year": -5,
+          "low": null,
+          "high": null,
+          "note": "Compté une seule fois, en 2028.",
+          "url": "https://francebudget.fr/scenarios/lfi-2027",
+          "date": "2026-12-24"
+        }
+      ],
+      "timing": "100 premiers jours",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "Conseil constitutionnel",
+        "majorité parlementaire",
+        "Sénat"
+      ],
+      "expected_effects_claimed": "",
+      "expected_effects_independent": "Aucune estimation indépendante trouvée.",
+      "sources": [
+        "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2/",
+        "https://francebudget.fr/scenarios/lfi-2027",
+        "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf"
+      ]
+    },
+    {
+      "id": "is-progressif",
+      "domain": "fiscalite",
+      "title": "Impôt sur les sociétés progressif et modulé",
+      "description": "Barème progressif et taux modulé selon l'usage des bénéfices.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": 3,
+        "note": "Contre-budget pour 2027, première année.",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf"
+      },
+      "independent_costings": [
+        {
+          "institution": "France Budget (simulateur en ligne)",
+          "net_cost_bn_eur_per_year": -3,
+          "low": null,
+          "high": null,
+          "note": "Équivalent à un taux unique de 26,39 % au lieu de 25 %.",
+          "url": "https://francebudget.fr/scenarios/lfi-2027",
+          "date": "2026-12-24"
+        }
+      ],
+      "timing": "1re année",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "majorité parlementaire",
+        "Sénat"
+      ],
+      "expected_effects_claimed": "",
+      "expected_effects_independent": "Aucune estimation indépendante trouvée.",
+      "sources": [
+        "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2/",
+        "https://francebudget.fr/scenarios/lfi-2027",
+        "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf"
+      ]
+    },
+    {
+      "id": "impot-universel",
+      "domain": "fiscalite",
+      "title": "Taxe universelle sur les multinationales et taxe GAFAM à 15 %",
+      "description": "Imposition selon l'activité réalisée en France. La taxe sur les services numériques passe de 3 à 15 %.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": 8.9,
+        "note": "Contre-budget pour 2027, première année. 5 Md€ pour les multinationales et 3,9 Md€ pour les services numériques.",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf"
+      },
+      "independent_costings": [
+        {
+          "institution": "Institut Montaigne",
+          "net_cost_bn_eur_per_year": -18,
+          "low": null,
+          "high": null,
+          "note": "Chiffrage du programme de 2022, sans actualisation. Impôt universel sur les entreprises.",
+          "url": "https://www.institutmontaigne.org/presidentielle-2022/candidats/jean-luc-melenchon/",
+          "date": "2022"
+        },
+        {
+          "institution": "Bourse en direct (Fabien Raquidel, auteur individuel)",
+          "net_cost_bn_eur_per_year": -3.1,
+          "low": null,
+          "high": null,
+          "note": "Gain maximal pour la seule taxe sur les services numériques.",
+          "url": "https://bourseendirect.com/mag/contre-budget-lfi-2027-106-milliards-recettes-verification",
+          "date": "2026-12-20"
+        }
+      ],
+      "timing": "1re année",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "droit de l'UE",
+        "majorité parlementaire",
+        "autre"
+      ],
+      "expected_effects_claimed": "",
+      "expected_effects_independent": "Risque de rétorsion commerciale des États-Unis sur la taxe numérique.",
+      "sources": [
+        "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2/",
+        "https://www.institutmontaigne.org/presidentielle-2022/candidats/jean-luc-melenchon/",
+        "https://bourseendirect.com/mag/contre-budget-lfi-2027-106-milliards-recettes-verification",
+        "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf"
+      ]
+    },
+    {
+      "id": "ttf",
+      "domain": "fiscalite",
+      "title": "Taxer davantage les transactions financières, les rachats d'actions et les cryptoactifs",
+      "description": "Hausse de la taxe sur les transactions financières et taxes sur les rachats d'actions et les cryptoactifs.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": 8.5,
+        "note": "Contre-budget pour 2027, première année. 5, 2,5 et 1 Md€.",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf"
+      },
+      "independent_costings": [
+        {
+          "institution": "Institut Montaigne",
+          "net_cost_bn_eur_per_year": -9,
+          "low": null,
+          "high": null,
+          "note": "Chiffrage du programme de 2022, sans actualisation. Transactions financières seules.",
+          "url": "https://www.institutmontaigne.org/presidentielle-2022/candidats/jean-luc-melenchon/",
+          "date": "2022"
+        },
+        {
+          "institution": "Bourse en direct (Fabien Raquidel, auteur individuel)",
+          "net_cost_bn_eur_per_year": null,
+          "low": null,
+          "high": null,
+          "note": "La taxe actuelle rapporte 2,6 Md€ et celle sur les rachats d'actions 0,2 Md€.",
+          "url": "https://bourseendirect.com/mag/contre-budget-lfi-2027-106-milliards-recettes-verification",
+          "date": "2026-12-20"
+        }
+      ],
+      "timing": "1re année",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "marchés",
+        "majorité parlementaire"
+      ],
+      "expected_effects_claimed": "",
+      "expected_effects_independent": "Aucune estimation indépendante trouvée.",
+      "sources": [
+        "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre3/",
+        "https://www.institutmontaigne.org/presidentielle-2022/candidats/jean-luc-melenchon/",
+        "https://bourseendirect.com/mag/contre-budget-lfi-2027-106-milliards-recettes-verification",
+        "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf"
+      ]
+    },
+    {
+      "id": "cvae",
+      "domain": "fiscalite",
+      "title": "Rétablir un impôt de production sur les grandes entreprises",
+      "description": "CVAE rétablie pour les plus grandes entreprises, puis remplacée par un impôt progressif affecté aux éco-régions.",
+      "certainty": "ferme",
+      "priority": 3,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": 3,
+        "note": "Contre-budget pour 2027, première année.",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf"
+      },
+      "independent_costings": [
+        {
+          "institution": "Bourse en direct (Fabien Raquidel, auteur individuel)",
+          "net_cost_bn_eur_per_year": null,
+          "low": null,
+          "high": null,
+          "note": "La CVAE a rapporté 4,3 Md€ en 2024.",
+          "url": "https://bourseendirect.com/mag/contre-budget-lfi-2027-106-milliards-recettes-verification",
+          "date": "2026-12-20"
+        }
+      ],
+      "timing": "1re année",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "majorité parlementaire",
+        "Sénat"
+      ],
+      "expected_effects_claimed": "",
+      "expected_effects_independent": "Aucune estimation indépendante trouvée.",
+      "sources": [
+        "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2/",
+        "https://bourseendirect.com/mag/contre-budget-lfi-2027-106-milliards-recettes-verification",
+        "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf"
+      ]
+    },
+    {
+      "id": "fraude",
+      "domain": "fiscalite",
+      "title": "Renforcer la lutte contre la fraude fiscale",
+      "description": "Hausse des moyens du contrôle fiscal, doublement des services financiers, fin du verrou de Bercy et de la convention judiciaire d'intérêt public.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": 2,
+        "note": "Contre-budget pour 2027, première année.",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf"
+      },
+      "independent_costings": [
+        {
+          "institution": "France Budget (simulateur en ligne)",
+          "net_cost_bn_eur_per_year": -1.6,
+          "low": null,
+          "high": null,
+          "note": "Rendement modélisé en 2032.",
+          "url": "https://francebudget.fr/scenarios/lfi-2027",
+          "date": "2026-12-24"
+        }
+      ],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "majorité parlementaire"
+      ],
+      "expected_effects_claimed": "",
+      "expected_effects_independent": "Aucune estimation indépendante trouvée.",
+      "sources": [
+        "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2/",
+        "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2/",
+        "https://francebudget.fr/scenarios/lfi-2027",
+        "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf"
+      ]
+    },
+    {
+      "id": "point-indice",
+      "domain": "depense-publique",
+      "title": "Point d'indice des fonctionnaires augmenté de 10 %",
+      "description": "Revalorisation générale des traitements de la fonction publique et titularisation des précaires.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": 17,
+        "revenue_bn_eur_per_year": null,
+        "note": "Contre-budget pour 2027, première année.",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf"
+      },
+      "independent_costings": [
+        {
+          "institution": "Bourse en direct (Fabien Raquidel, auteur individuel)",
+          "net_cost_bn_eur_per_year": null,
+          "low": 15,
+          "high": 24,
+          "note": "Entre 15 Md€ net et 24 Md€ brut selon le ministère.",
+          "url": "https://bourseendirect.com/mag/contre-budget-lfi-2027-106-milliards-recettes-verification",
+          "date": "2026-12-20"
+        }
+      ],
+      "timing": "100 premiers jours",
+      "legal_vehicle": "decret",
+      "obstacles": [
+        "marchés"
+      ],
+      "expected_effects_claimed": "",
+      "expected_effects_independent": "Aucune estimation indépendante trouvée.",
+      "sources": [
+        "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf",
+        "https://bourseendirect.com/mag/contre-budget-lfi-2027-106-milliards-recettes-verification"
+      ]
+    },
+    {
+      "id": "budgets-ministeres",
+      "domain": "depense-publique",
+      "title": "Annuler les coupes budgétaires et indexer les budgets des ministères",
+      "description": "Les crédits des ministères suivent l'inflation.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": 7,
+        "revenue_bn_eur_per_year": null,
+        "note": "Contre-budget pour 2027, première année.",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf"
+      },
+      "independent_costings": [
+        {
+          "institution": "France Budget (simulateur en ligne)",
+          "net_cost_bn_eur_per_year": 7,
+          "low": null,
+          "high": null,
+          "note": "Reprise du montant annoncé.",
+          "url": "https://francebudget.fr/scenarios/lfi-2027",
+          "date": "2026-12-24"
+        }
+      ],
+      "timing": "100 premiers jours",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "majorité parlementaire",
+        "Sénat"
+      ],
+      "expected_effects_claimed": "",
+      "expected_effects_independent": "Aucune estimation indépendante trouvée.",
+      "sources": [
+        "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf",
+        "https://francebudget.fr/scenarios/lfi-2027"
+      ]
+    },
+    {
+      "id": "dette-bce",
+      "domain": "europe",
+      "title": "Geler ou annuler la dette détenue par la BCE et rétablir le circuit du Trésor",
+      "description": "Conversion en dette perpétuelle à taux nul ou annulation de la part détenue par la BCE, reprise des rachats, fin des obligations indexées sur l'inflation.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Part de dette détenue citée par le contre-budget : 18 %, puis 13 % en 2027.",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf"
+      },
+      "independent_costings": [],
+      "timing": "non précisé",
+      "legal_vehicle": "negociation europeenne",
+      "obstacles": [
+        "droit de l'UE",
+        "marchés",
+        "autre"
+      ],
+      "expected_effects_claimed": "Alléger la charge de la dette, attendue à 2,9 % du PIB en 2027.",
+      "expected_effects_independent": "Mathieu Plane (OFCE) rappelle qu'il faudrait convaincre les partenaires européens (Atelier insoumis). L'article 123 du traité interdit le financement monétaire direct.",
+      "sources": [
+        "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre3/",
+        "https://atelier-insoumis.fr/blog/chiffrage-programme-lfi-2027/",
+        "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf"
+      ]
+    },
+    {
+      "id": "pole-bancaire",
+      "domain": "industrie",
+      "title": "Pôle public bancaire avec 100 milliards d'euros d'investissement de plus par an",
+      "description": "La centralisation de l'épargne réglementée passe de 60 à 80 % et le plafond du livret A à 30 000 euros. L'injection annuelle passe de 100 à 200 Md€, hors budget de l'État.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Hors budget : 100 Md€ de financements supplémentaires par an, dont 140 Md€ de ressources drainées une fois par la centralisation. Ce montant n'est pas une dépense publique au sens strict.",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/10/DP-POLE-PUBLIC-BANCAIRE_ST.pdf"
+      },
+      "independent_costings": [],
+      "timing": "1re année",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "droit de l'UE",
+        "majorité parlementaire",
+        "autre"
+      ],
+      "expected_effects_claimed": "Financer logement, industrie et climat sans creuser la dette publique.",
+      "expected_effects_independent": "Aucun chiffrage indépendant trouvé. Effet d'éviction sur le crédit des banques commerciales à modéliser.",
+      "sources": [
+        "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre3/",
+        "https://melenchon2027.fr/wp-content/uploads/2026/10/DP-POLE-PUBLIC-BANCAIRE_ST.pdf"
+      ]
+    },
+    {
+      "id": "nationalisations",
+      "domain": "industrie",
+      "title": "Nationaliser SNCF, autoroutes, aéroports, Engie, ArcelorMittal France et d'autres groupes",
+      "description": "Retour au public des autoroutes, aéroports stratégiques, Engie, ArcelorMittal France et Française des jeux. Certaines banques de détail rejoignent le pôle public.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun montant publié par le candidat.",
+        "url": ""
+      },
+      "independent_costings": [
+        {
+          "institution": "Institut Montaigne",
+          "net_cost_bn_eur_per_year": null,
+          "low": null,
+          "high": null,
+          "note": "Chiffrage du programme de 2022, sans actualisation. Renationalisation d'EDF et d'Engie jugée neutre sur le solde, sans montant pour les autres.",
+          "url": "https://www.institutmontaigne.org/presidentielle-2022/candidats/jean-luc-melenchon/",
+          "date": "2022"
+        }
+      ],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "Conseil constitutionnel",
+        "droit de l'UE",
+        "majorité parlementaire",
+        "marchés"
+      ],
+      "expected_effects_claimed": "",
+      "expected_effects_independent": "L'indemnisation des actionnaires augmente la dette brute en contrepartie d'actifs. Aucun total trouvé.",
+      "sources": [
+        "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3/",
+        "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre2/",
+        "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre3/",
+        "https://www.institutmontaigne.org/presidentielle-2022/candidats/jean-luc-melenchon/"
+      ]
+    },
+    {
+      "id": "industrie-filieres",
+      "domain": "industrie",
+      "title": "Plans de filière : automobile, acier, médicament, robotique",
+      "description": "Plan automobile de 500 000 véhicules électriques de plus par an. Objectif de 400 robots pour 10 000 salariés.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": 1.4,
+        "revenue_bn_eur_per_year": null,
+        "note": "Part annuelle de l'État dans le plan automobile seul. Le pôle public bancaire et d'autres acteurs ajoutent 3,1 Md€ (somme du tableau).",
+        "url": "https://melenchon2027.fr/programme/plans-investissement/automobile/"
+      },
+      "independent_costings": [],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "droit de l'UE",
+        "majorité parlementaire"
+      ],
+      "expected_effects_claimed": "Plus de 40 000 emplois dans l'automobile.",
+      "expected_effects_independent": "Aucune estimation indépendante trouvée.",
+      "sources": [
+        "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre2/",
+        "https://melenchon2027.fr/programme/plans-investissement/automobile/"
+      ]
+    },
+    {
+      "id": "plan-climat",
+      "domain": "climat",
+      "title": "Planification écologique, 10 milliards d'euros dès la première année",
+      "description": "Lancement d'une planification écologique avec des plans d'investissement par filière.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": 10,
+        "revenue_bn_eur_per_year": null,
+        "note": "Contre-budget pour 2027, première année. Les plans détaillés prévoient ensuite 12 Md€ par an de l'État pour le bâtiment.",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf"
+      },
+      "independent_costings": [
+        {
+          "institution": "Institut Montaigne",
+          "net_cost_bn_eur_per_year": 29,
+          "low": null,
+          "high": null,
+          "note": "Chiffrage du programme de 2022, sans actualisation. Plan de 200 Md€ d'investissements de 2022.",
+          "url": "https://www.institutmontaigne.org/presidentielle-2022/candidats/jean-luc-melenchon/",
+          "date": "2022"
+        },
+        {
+          "institution": "France Budget (simulateur en ligne)",
+          "net_cost_bn_eur_per_year": 15.2,
+          "low": null,
+          "high": null,
+          "note": "Somme des parts annuelles de l'État dans les plans publiés.",
+          "url": "https://francebudget.fr/scenarios/lfi-2027",
+          "date": "2026-12-24"
+        }
+      ],
+      "timing": "100 premiers jours",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "majorité parlementaire",
+        "Sénat"
+      ],
+      "expected_effects_claimed": "",
+      "expected_effects_independent": "Aucune estimation indépendante trouvée.",
+      "sources": [
+        "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf",
+        "https://melenchon2027.fr/programme/plans-investissement/btp-logement/",
+        "https://www.institutmontaigne.org/presidentielle-2022/candidats/jean-luc-melenchon/",
+        "https://francebudget.fr/scenarios/lfi-2027"
+      ]
+    },
+    {
+      "id": "ges-65",
+      "domain": "climat",
+      "title": "Réduire de 65 % les émissions de gaz à effet de serre d'ici 2033",
+      "description": "Objectif avancé par le livre pour 2033. Il était fixé à 2030 en 2022.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun montant publié par le candidat.",
+        "url": ""
+      },
+      "independent_costings": [],
+      "timing": "fin de mandat",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "majorité parlementaire",
+        "Sénat"
+      ],
+      "expected_effects_claimed": "",
+      "expected_effects_independent": "Aucune évaluation indépendante de la trajectoire trouvée.",
+      "sources": [
+        "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre1/",
+        "https://www.institutmontaigne.org/presidentielle-2022/candidats/jean-luc-melenchon/"
+      ]
+    },
+    {
+      "id": "nucleaire",
+      "domain": "energie",
+      "title": "Arrêt des EPR2 et fermeture progressive des réacteurs à 60 ans au plus",
+      "description": "Abandon du nouveau nucléaire et pas de prolongation des centrales au-delà de 60 ans. L'accord avec Les Écologistes confirme la sortie programmée.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun montant publié par le candidat.",
+        "url": ""
+      },
+      "independent_costings": [
+        {
+          "institution": "Institut Montaigne",
+          "net_cost_bn_eur_per_year": 3,
+          "low": null,
+          "high": null,
+          "note": "Chiffrage du programme de 2022, sans actualisation. Sortie du nucléaire telle que formulée en 2022, horizon 2027.",
+          "url": "https://www.institutmontaigne.org/presidentielle-2022/candidats/jean-luc-melenchon/",
+          "date": "2022"
+        }
+      ],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "majorité parlementaire",
+        "Sénat",
+        "autre"
+      ],
+      "expected_effects_claimed": "",
+      "expected_effects_independent": "Le parc ayant surtout été mis en service entre 1978 et 1999, une limite de 60 ans place les fermetures entre la fin des années 2030 et les années 2050. Déduction de l'auteur de cette fiche : peu d'effet physique avant 2037.",
+      "sources": [
+        "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3/",
+        "https://melenchon2027.fr/programme/les-accords-de-coalition/",
+        "https://vert.eco/politique/guerre-en-ukraine-climat-ce-que-contient-laccord-entre-les-ecologistes-et-la-france-insoumise-pour-la-presidentielle/",
+        "https://www.institutmontaigne.org/presidentielle-2022/candidats/jean-luc-melenchon/"
+      ]
+    },
+    {
+      "id": "enr-100",
+      "domain": "energie",
+      "title": "100 % d'énergies renouvelables au plus tard en 2060",
+      "description": "Sortie des énergies fossiles avant 2050. Au moins 45 GW d'éolien en mer en 2050.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun montant publié par le candidat.",
+        "url": ""
+      },
+      "independent_costings": [],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "majorité parlementaire",
+        "autre"
+      ],
+      "expected_effects_claimed": "",
+      "expected_effects_independent": "Aucune estimation indépendante trouvée.",
+      "sources": [
+        "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3/",
+        "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre5/"
+      ]
+    },
+    {
+      "id": "pole-energie",
+      "domain": "energie",
+      "title": "Pôle public de l'énergie et sortie du marché de l'électricité",
+      "description": "Annulation de la libéralisation, renationalisation d'Engie, tarifs réglementés pour tous.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun montant publié par le candidat.",
+        "url": ""
+      },
+      "independent_costings": [
+        {
+          "institution": "Institut Montaigne",
+          "net_cost_bn_eur_per_year": null,
+          "low": null,
+          "high": null,
+          "note": "Chiffrage du programme de 2022, sans actualisation. Jugé neutre sur le quinquennat.",
+          "url": "https://www.institutmontaigne.org/presidentielle-2022/candidats/jean-luc-melenchon/",
+          "date": "2022"
+        }
+      ],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "droit de l'UE",
+        "majorité parlementaire"
+      ],
+      "expected_effects_claimed": "Prix calés sur les coûts de production.",
+      "expected_effects_independent": "Aucune estimation indépendante trouvée.",
+      "sources": [
+        "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3/",
+        "https://www.institutmontaigne.org/presidentielle-2022/candidats/jean-luc-melenchon/"
+      ]
+    },
+    {
+      "id": "renovation",
+      "domain": "logement",
+      "title": "Isoler au moins 700 000 logements par an",
+      "description": "Aides ciblées, avec prise en charge complète pour les ménages les plus modestes, et guichet public unique.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": 5.3,
+        "revenue_bn_eur_per_year": null,
+        "note": "Part annuelle de l'État. Le pôle public bancaire et d'autres acteurs ajoutent 5,3 Md€.",
+        "url": "https://melenchon2027.fr/programme/plans-investissement/btp-logement/"
+      },
+      "independent_costings": [],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "autre",
+        "majorité parlementaire"
+      ],
+      "expected_effects_claimed": "",
+      "expected_effects_independent": "Aucune évaluation trouvée. La capacité du secteur du bâtiment est une limite à modéliser.",
+      "sources": [
+        "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3/",
+        "https://melenchon2027.fr/programme/plans-investissement/btp-logement/"
+      ]
+    },
+    {
+      "id": "logements-publics",
+      "domain": "logement",
+      "title": "200 000 logements publics par an et 30 000 logements jeunes",
+      "description": "Production pendant cinq ans, neuve ou par acquisition. Le plan bâtiment vise 400 000 nouveaux logements par an au total.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": 3,
+        "revenue_bn_eur_per_year": null,
+        "note": "Part annuelle de l'État pour les nouveaux logements publics. Le pôle public bancaire et d'autres acteurs ajoutent 14 Md€.",
+        "url": "https://melenchon2027.fr/programme/plans-investissement/btp-logement/"
+      },
+      "independent_costings": [],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "autre",
+        "majorité parlementaire"
+      ],
+      "expected_effects_claimed": "Réduire l'attente de près de 3 millions de ménages.",
+      "expected_effects_independent": "Aucune estimation indépendante trouvée.",
+      "sources": [
+        "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre3/",
+        "https://melenchon2027.fr/programme/plans-investissement/btp-logement/"
+      ]
+    },
+    {
+      "id": "loyers",
+      "domain": "logement",
+      "title": "Geler puis encadrer les loyers dans tout le pays",
+      "description": "Gel des loyers, puis encadrement national, à la baisse dans les grandes villes. Garantie universelle des loyers et seuil SRU à 30 %.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun montant publié par le candidat.",
+        "url": ""
+      },
+      "independent_costings": [],
+      "timing": "100 premiers jours",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "Conseil constitutionnel",
+        "majorité parlementaire",
+        "Sénat"
+      ],
+      "expected_effects_claimed": "",
+      "expected_effects_independent": "Aucune évaluation du programme 2027 trouvée.",
+      "sources": [
+        "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre3/"
+      ]
+    },
+    {
+      "id": "sans-abri",
+      "domain": "logement",
+      "title": "Objectif zéro sans-abri",
+      "description": "Création de logements d'urgence et réquisition de logements vacants.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": 3,
+        "revenue_bn_eur_per_year": null,
+        "note": "Contre-budget pour 2027, première année.",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf"
+      },
+      "independent_costings": [],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "majorité parlementaire"
+      ],
+      "expected_effects_claimed": "",
+      "expected_effects_independent": "Aucune estimation indépendante trouvée.",
+      "sources": [
+        "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf"
+      ]
+    },
+    {
+      "id": "secu-100",
+      "domain": "sante",
+      "title": "100 % Sécu : remboursement intégral des soins prescrits",
+      "description": "La Sécurité sociale absorbe les complémentaires. Franchises et dépassements d'honoraires disparaissent.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun montant publié par le candidat.",
+        "url": ""
+      },
+      "independent_costings": [
+        {
+          "institution": "Institut Montaigne",
+          "net_cost_bn_eur_per_year": -17.1,
+          "low": null,
+          "high": null,
+          "note": "Chiffrage du programme de 2022, sans actualisation. Économie pour les finances publiques après intégration des cotisations des mutuelles.",
+          "url": "https://www.institutmontaigne.org/presidentielle-2022/candidats/jean-luc-melenchon/",
+          "date": "2022"
+        }
+      ],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "majorité parlementaire",
+        "Sénat",
+        "Conseil constitutionnel",
+        "autre"
+      ],
+      "expected_effects_claimed": "Baisse des frais de gestion.",
+      "expected_effects_independent": "France Budget classe la mesure parmi celles annoncées sans montant en 2027.",
+      "sources": [
+        "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1/",
+        "https://francebudget.fr/scenarios/lfi-2027",
+        "https://www.institutmontaigne.org/presidentielle-2022/candidats/jean-luc-melenchon/"
+      ]
+    },
+    {
+      "id": "hopital",
+      "domain": "sante",
+      "title": "Plan hôpital et 100 000 soignants",
+      "description": "Hausse du budget hospitalier et 10 000 postes la première année, puis 100 000 soignants et médecins. Le plan santé ajoute 300 000 postes dans le médicosocial.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": 3,
+        "revenue_bn_eur_per_year": null,
+        "note": "Contre-budget pour 2027, première année. Les postes suivants ne sont pas chiffrés.",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf"
+      },
+      "independent_costings": [
+        {
+          "institution": "Institut Montaigne",
+          "net_cost_bn_eur_per_year": 3,
+          "low": null,
+          "high": null,
+          "note": "Chiffrage du programme de 2022, sans actualisation. 15 Md€ sur le quinquennat pour 100 000 soignants, soit 3 Md€ par an en moyenne.",
+          "url": "https://www.institutmontaigne.org/presidentielle-2022/candidats/jean-luc-melenchon/",
+          "date": "2022"
+        }
+      ],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "autre",
+        "majorité parlementaire"
+      ],
+      "expected_effects_claimed": "",
+      "expected_effects_independent": "Le nombre de candidats formés limite le rythme de recrutement.",
+      "sources": [
+        "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf",
+        "https://melenchon2027.fr/programme/plans-thematiques/sante/",
+        "https://www.institutmontaigne.org/presidentielle-2022/candidats/jean-luc-melenchon/"
+      ]
+    },
+    {
+      "id": "ecole-gratuite",
+      "domain": "education",
+      "title": "Gratuité de l'école publique, à commencer par la cantine",
+      "description": "Cantine, transport, fournitures et périscolaire gratuits. La cantine gratuite démarre la première année.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": 3.6,
+        "revenue_bn_eur_per_year": null,
+        "note": "Contre-budget pour 2027, première année. Montant de la cantine seule.",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf"
+      },
+      "independent_costings": [
+        {
+          "institution": "HCFEA",
+          "net_cost_bn_eur_per_year": 8,
+          "low": 7,
+          "high": 9,
+          "note": "Gratuité de la cantine, milieu de fourchette calculé ici.",
+          "url": "https://bourseendirect.com/mag/contre-budget-lfi-2027-106-milliards-recettes-verification",
+          "date": "non datée dans la source"
+        },
+        {
+          "institution": "Institut Montaigne",
+          "net_cost_bn_eur_per_year": 7.2,
+          "low": null,
+          "high": null,
+          "note": "Chiffrage du programme de 2022, sans actualisation. Gratuité complète de l'éducation publique et du matériel.",
+          "url": "https://www.institutmontaigne.org/presidentielle-2022/candidats/jean-luc-melenchon/",
+          "date": "2022"
+        }
+      ],
+      "timing": "1re année",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "majorité parlementaire",
+        "autre"
+      ],
+      "expected_effects_claimed": "",
+      "expected_effects_independent": "Aucune estimation indépendante trouvée.",
+      "sources": [
+        "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf",
+        "https://bourseendirect.com/mag/contre-budget-lfi-2027-106-milliards-recettes-verification",
+        "https://www.institutmontaigne.org/presidentielle-2022/candidats/jean-luc-melenchon/"
+      ]
+    },
+    {
+      "id": "classes-19",
+      "domain": "education",
+      "title": "Moins de 19 élèves par classe et école obligatoire jusqu'à 18 ans",
+      "description": "10 000 postes d'enseignants dès la première année. L'Hémicycle cite 160 000 recrutements pour l'objectif de fin de mandat.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": 0.5,
+        "revenue_bn_eur_per_year": null,
+        "note": "Contre-budget pour 2027, première année. 10 000 postes seulement.",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf"
+      },
+      "independent_costings": [
+        {
+          "institution": "Institut Montaigne",
+          "net_cost_bn_eur_per_year": 6.8,
+          "low": null,
+          "high": null,
+          "note": "Chiffrage du programme de 2022, sans actualisation. Objectif de 19 élèves, coût en 2027.",
+          "url": "https://www.institutmontaigne.org/presidentielle-2022/candidats/jean-luc-melenchon/",
+          "date": "2022"
+        }
+      ],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "autre",
+        "majorité parlementaire"
+      ],
+      "expected_effects_claimed": "",
+      "expected_effects_independent": "La crise de recrutement des enseignants limite le rythme.",
+      "sources": [
+        "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2/",
+        "https://lhemicycle.com/candidat/jean-luc-melenchon/",
+        "https://www.institutmontaigne.org/presidentielle-2022/candidats/jean-luc-melenchon/",
+        "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf"
+      ]
+    },
+    {
+      "id": "universite",
+      "domain": "education",
+      "title": "Université gratuite et fin de Parcoursup",
+      "description": "Accès sans sélection, 250 000 places nouvelles et 40 000 personnels en cinq ans.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": 3.5,
+        "revenue_bn_eur_per_year": null,
+        "note": "Contre-budget pour 2027, première année. 250 000 places.",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf"
+      },
+      "independent_costings": [
+        {
+          "institution": "Institut Montaigne",
+          "net_cost_bn_eur_per_year": 0.4,
+          "low": null,
+          "high": null,
+          "note": "Chiffrage du programme de 2022, sans actualisation. Suppression des seuls frais d'inscription.",
+          "url": "https://www.institutmontaigne.org/presidentielle-2022/candidats/jean-luc-melenchon/",
+          "date": "2022"
+        }
+      ],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "majorité parlementaire",
+        "autre"
+      ],
+      "expected_effects_claimed": "",
+      "expected_effects_independent": "Aucune estimation indépendante trouvée.",
+      "sources": [
+        "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2/",
+        "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "https://www.institutmontaigne.org/presidentielle-2022/candidats/jean-luc-melenchon/",
+        "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf"
+      ]
+    },
+    {
+      "id": "recherche",
+      "domain": "education",
+      "title": "Recherche à 3 % du PIB, dont 1,5 % pour le public en 2032",
+      "description": "Doublement de l'effort public de recherche en cinq ans.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Objectif sans montant.",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/"
+      },
+      "independent_costings": [
+        {
+          "institution": "France Budget (simulateur en ligne)",
+          "net_cost_bn_eur_per_year": 26.2,
+          "low": null,
+          "high": null,
+          "note": "Écart avec le niveau actuel de 0,75 % du PIB, en 2032.",
+          "url": "https://francebudget.fr/scenarios/lfi-2027",
+          "date": "2026-12-24"
+        }
+      ],
+      "timing": "fin de mandat",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "marchés",
+        "majorité parlementaire"
+      ],
+      "expected_effects_claimed": "",
+      "expected_effects_independent": "Aucune estimation indépendante trouvée.",
+      "sources": [
+        "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "https://francebudget.fr/scenarios/lfi-2027"
+      ]
+    },
+    {
+      "id": "petite-enfance",
+      "domain": "famille",
+      "title": "500 000 places d'accueil de la petite enfance et crèches publiques gratuites",
+      "description": "Service public de la petite enfance, avec un congé d'accueil de 20 semaines par parent.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun montant publié par le candidat.",
+        "url": ""
+      },
+      "independent_costings": [
+        {
+          "institution": "Institut Montaigne",
+          "net_cost_bn_eur_per_year": 5.7,
+          "low": null,
+          "high": null,
+          "note": "Chiffrage du programme de 2022, sans actualisation. 28,5 Md€ sur le quinquennat, soit 5,7 Md€ par an en moyenne.",
+          "url": "https://www.institutmontaigne.org/presidentielle-2022/candidats/jean-luc-melenchon/",
+          "date": "2022"
+        }
+      ],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "autre",
+        "majorité parlementaire"
+      ],
+      "expected_effects_claimed": "Hausse de l'emploi des femmes.",
+      "expected_effects_independent": "Aucune estimation indépendante trouvée.",
+      "sources": [
+        "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre3/",
+        "https://melenchon2027.fr/plans-thematiques/enfance/",
+        "https://www.institutmontaigne.org/presidentielle-2022/candidats/jean-luc-melenchon/"
+      ]
+    },
+    {
+      "id": "violences-femmes",
+      "domain": "famille",
+      "title": "Plan contre les violences sexistes et sexuelles et protection de l'enfance",
+      "description": "Loi globale avec budget dédié. L'objectif du plan féminisme est de 3 Md€.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": 4.6,
+        "revenue_bn_eur_per_year": null,
+        "note": "Contre-budget pour 2027, première année. 2,6 Md€ contre les violences et 2 Md€ pour l'enfance.",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf"
+      },
+      "independent_costings": [],
+      "timing": "1re année",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "majorité parlementaire",
+        "Sénat"
+      ],
+      "expected_effects_claimed": "",
+      "expected_effects_independent": "Aucune estimation indépendante trouvée.",
+      "sources": [
+        "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf",
+        "https://melenchon2027.fr/programme/plans-thematiques/feminisme/"
+      ]
+    },
+    {
+      "id": "aah",
+      "domain": "famille",
+      "title": "Allocation aux adultes handicapés au niveau du SMIC",
+      "description": "L'allocation suit le SMIC revalorisé.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun montant publié par le candidat.",
+        "url": ""
+      },
+      "independent_costings": [
+        {
+          "institution": "France Budget (simulateur en ligne)",
+          "net_cost_bn_eur_per_year": 11.7,
+          "low": null,
+          "high": null,
+          "note": "Hausse annuelle retenue par le simulateur.",
+          "url": "https://francebudget.fr/scenarios/lfi-2027",
+          "date": "2026-12-24"
+        }
+      ],
+      "timing": "non précisé",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "majorité parlementaire",
+        "Sénat"
+      ],
+      "expected_effects_claimed": "",
+      "expected_effects_independent": "Aucune estimation indépendante trouvée.",
+      "sources": [
+        "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2/",
+        "https://melenchon2027.fr/programme/plans-thematiques/handicap/",
+        "https://francebudget.fr/scenarios/lfi-2027"
+      ]
+    },
+    {
+      "id": "prix-planchers",
+      "domain": "agriculture",
+      "title": "Prix planchers agricoles et 500 000 emplois agricoles",
+      "description": "Prix rémunérateurs garantis, reprise des dettes des fermes converties au bio et création de 500 000 emplois.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun montant publié par le candidat.",
+        "url": ""
+      },
+      "independent_costings": [],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "droit de l'UE",
+        "majorité parlementaire"
+      ],
+      "expected_effects_claimed": "500 000 emplois agricoles.",
+      "expected_effects_independent": "Aucune évaluation trouvée. L'objectif était de 300 000 emplois en 2022.",
+      "sources": [
+        "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3/",
+        "https://www.institutmontaigne.org/presidentielle-2022/candidats/jean-luc-melenchon/"
+      ]
+    },
+    {
+      "id": "constituante",
+      "domain": "institutions",
+      "title": "Convoquer une Assemblée constituante pour la VIe République",
+      "description": "Un référendum convoque la Constituante, puis un second soumet le texte aux électeurs. La Constitution actuelle reste en vigueur pendant les travaux.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun coût ni calendrier publié en 2026. En 2017 l'équipe évoquait deux ans au maximum.",
+        "url": "https://www.publicsenat.fr/actualites/politique/l-assemblee-constituante-voulue-par-jean-luc-melenchon-est-elle-possible-58777"
+      },
+      "independent_costings": [],
+      "timing": "100 premiers jours",
+      "legal_vehicle": "referendum art. 11",
+      "obstacles": [
+        "Conseil constitutionnel",
+        "Sénat",
+        "autre"
+      ],
+      "expected_effects_claimed": "",
+      "expected_effects_independent": "Des constitutionnalistes (Dominique Rousseau, Jean-Philippe Derosier) jugent l'article 11 inadapté. Marie-Anne Cohendet y voyait une violation admissible en 2017.",
+      "sources": [
+        "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1/",
+        "https://lesprogrammes.org/mesures/jean-luc-melenchon/sixieme-republique/",
+        "https://www.publicsenat.fr/actualites/politique/l-assemblee-constituante-voulue-par-jean-luc-melenchon-est-elle-possible-58777"
+      ]
+    },
+    {
+      "id": "ric",
+      "domain": "institutions",
+      "title": "Référendum d'initiative citoyenne, dont le référendum révocatoire",
+      "description": "Référendum à l'initiative des citoyens pour proposer ou abroger une loi, réviser la Constitution et révoquer des élus.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun montant publié par le candidat.",
+        "url": ""
+      },
+      "independent_costings": [],
+      "timing": "non précisé",
+      "legal_vehicle": "revision constitutionnelle",
+      "obstacles": [
+        "Conseil constitutionnel",
+        "Sénat"
+      ],
+      "expected_effects_claimed": "",
+      "expected_effects_independent": "Aucune estimation indépendante trouvée.",
+      "sources": [
+        "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1/"
+      ]
+    },
+    {
+      "id": "proportionnelle",
+      "domain": "institutions",
+      "title": "Proportionnelle, fin du 49.3, vote à 16 ans et vote obligatoire",
+      "description": "La proportionnelle passe par la loi. La fin du 49.3 relève de la nouvelle Constitution.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun montant publié par le candidat.",
+        "url": ""
+      },
+      "independent_costings": [
+        {
+          "institution": "Institut Montaigne",
+          "net_cost_bn_eur_per_year": null,
+          "low": null,
+          "high": null,
+          "note": "Chiffrage du programme de 2022, sans actualisation. Vote obligatoire à 150 M€ et vote à 16 ans à 250 M€ au départ.",
+          "url": "https://www.institutmontaigne.org/presidentielle-2022/candidats/jean-luc-melenchon/",
+          "date": "2022"
+        }
+      ],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "Conseil constitutionnel",
+        "Sénat",
+        "majorité parlementaire"
+      ],
+      "expected_effects_claimed": "",
+      "expected_effects_independent": "Une assemblée élue à la proportionnelle rend une majorité absolue de gauche peu probable aux élections suivantes.",
+      "sources": [
+        "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1/",
+        "https://www.institutmontaigne.org/presidentielle-2022/candidats/jean-luc-melenchon/"
+      ]
+    },
+    {
+      "id": "police",
+      "domain": "securite",
+      "title": "Refonder la police : proximité, fin des BAC et de la BRAV-M",
+      "description": "Suppression de ces unités, récépissé de contrôle, interdiction du LBD et des tasers, formation de deux ans.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun montant publié par le candidat.",
+        "url": ""
+      },
+      "independent_costings": [],
+      "timing": "1re année",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "majorité parlementaire",
+        "autre"
+      ],
+      "expected_effects_claimed": "",
+      "expected_effects_independent": "Aucune évaluation chiffrée trouvée.",
+      "sources": [
+        "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre4/",
+        "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2/"
+      ]
+    },
+    {
+      "id": "cannabis",
+      "domain": "justice",
+      "title": "Légaliser le cannabis sous monopole d'État",
+      "description": "Production et vente encadrées par l'État.",
+      "certainty": "ferme",
+      "priority": 3,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun montant publié par le candidat.",
+        "url": ""
+      },
+      "independent_costings": [],
+      "timing": "non précisé",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "majorité parlementaire",
+        "Sénat",
+        "autre"
+      ],
+      "expected_effects_claimed": "",
+      "expected_effects_independent": "Aucune évaluation du programme 2027 trouvée.",
+      "sources": [
+        "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4/"
+      ]
+    },
+    {
+      "id": "regularisation",
+      "domain": "immigration",
+      "title": "Régulariser les travailleurs, étudiants et parents d'enfants scolarisés sans papiers",
+      "description": "Carte de séjour de dix ans comme titre de référence, abrogation des dernières lois et droit du sol intégral.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun montant publié par le candidat.",
+        "url": ""
+      },
+      "independent_costings": [],
+      "timing": "1re année",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "Conseil constitutionnel",
+        "majorité parlementaire",
+        "Sénat"
+      ],
+      "expected_effects_claimed": "Davantage de cotisants.",
+      "expected_effects_independent": "Aucun nombre de bénéficiaires ni chiffrage indépendant trouvé pour 2027.",
+      "sources": [
+        "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3/",
+        "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre4/",
+        "https://lhemicycle.com/candidat/jean-luc-melenchon/"
+      ]
+    },
+    {
+      "id": "pacte-migration",
+      "domain": "immigration",
+      "title": "Refuser le pacte européen sur la migration et l'asile",
+      "description": "Le livre refuse l'application du pacte et ferme les centres de rétention.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun montant publié par le candidat.",
+        "url": ""
+      },
+      "independent_costings": [],
+      "timing": "1re année",
+      "legal_vehicle": "negociation europeenne",
+      "obstacles": [
+        "droit de l'UE",
+        "majorité parlementaire"
+      ],
+      "expected_effects_claimed": "",
+      "expected_effects_independent": "Aucune estimation indépendante trouvée.",
+      "sources": [
+        "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3/",
+        "https://repere2027.fr/programmes/europe-defense/",
+        "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-en-confrontation-de-jean-luc-melenchon/"
+      ]
+    },
+    {
+      "id": "objection-ue",
+      "domain": "europe",
+      "title": "Droit d'objection souveraine face aux règles européennes",
+      "description": "Ni sortie de l'UE ni de l'euro. Le Parlement suspend les règles jugées bloquantes pendant la négociation d'un nouveau traité soumis à référendum.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun montant publié par le candidat.",
+        "url": ""
+      },
+      "independent_costings": [],
+      "timing": "100 premiers jours",
+      "legal_vehicle": "negociation europeenne",
+      "obstacles": [
+        "droit de l'UE",
+        "Conseil constitutionnel",
+        "marchés"
+      ],
+      "expected_effects_claimed": "",
+      "expected_effects_independent": "Risque de procédures d'infraction et de sanctions financières. L'accord avec Les Écologistes parle de dérogations temporaires dans le respect de l'État de droit.",
+      "sources": [
+        "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre1/",
+        "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-en-confrontation-de-jean-luc-melenchon/",
+        "https://melenchon2027.fr/programme/les-accords-de-coalition/",
+        "https://repere2027.fr/programmes/europe-defense/"
+      ]
+    },
+    {
+      "id": "protectionnisme",
+      "domain": "commerce",
+      "title": "Protectionnisme écologique et refus du libre-échange",
+      "description": "Droits de douane fondés sur des critères écologiques, clause de sauvegarde, taxe kilométrique et veto sur les nouveaux accords.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun montant publié par le candidat.",
+        "url": ""
+      },
+      "independent_costings": [],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "negociation europeenne",
+      "obstacles": [
+        "droit de l'UE",
+        "autre"
+      ],
+      "expected_effects_claimed": "",
+      "expected_effects_independent": "La politique commerciale est une compétence exclusive de l'Union : l'application nationale expose à un contentieux.",
+      "sources": [
+        "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre2/",
+        "https://lhemicycle.com/candidat/jean-luc-melenchon/"
+      ]
+    },
+    {
+      "id": "capitaux",
+      "domain": "commerce",
+      "title": "Contrôle des capitaux et séparation bancaire",
+      "description": "Encadrement des mouvements de capitaux et séparation des banques de dépôt et d'affaires.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun montant publié par le candidat.",
+        "url": ""
+      },
+      "independent_costings": [],
+      "timing": "non précisé",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "droit de l'UE",
+        "marchés"
+      ],
+      "expected_effects_claimed": "",
+      "expected_effects_independent": "Les articles 63 et suivants du traité protègent la libre circulation des capitaux.",
+      "sources": [
+        "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre3/"
+      ]
+    },
+    {
+      "id": "otan",
+      "domain": "defense",
+      "title": "Quitter le commandement intégré de l'OTAN puis l'organisation",
+      "description": "Le livre prévoit une sortie immédiate du commandement, puis par étapes de l'organisation. L'accord avec Les Écologistes parle d'une sortie graduelle avec vote de l'Assemblée.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun montant publié par le candidat.",
+        "url": ""
+      },
+      "independent_costings": [],
+      "timing": "1re année",
+      "legal_vehicle": "traite",
+      "obstacles": [
+        "autre"
+      ],
+      "expected_effects_claimed": "",
+      "expected_effects_independent": "Aucune estimation indépendante trouvée.",
+      "sources": [
+        "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2/",
+        "https://melenchon2027.fr/programme/les-accords-de-coalition/",
+        "https://vert.eco/politique/guerre-en-ukraine-climat-ce-que-contient-laccord-entre-les-ecologistes-et-la-france-insoumise-pour-la-presidentielle/"
+      ]
+    },
+    {
+      "id": "armement",
+      "domain": "defense",
+      "title": "Pôle public de l'armement et refus des 5 % du PIB",
+      "description": "Priorité au matériel français et au rejet de l'objectif de dépense soutenu par les États-Unis. Aucun niveau de budget n'est fixé.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Ni budget ni effectifs chiffrés.",
+        "url": "https://repere2027.fr/programmes/europe-defense/"
+      },
+      "independent_costings": [],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "majorité parlementaire"
+      ],
+      "expected_effects_claimed": "",
+      "expected_effects_independent": "Point de départ : loi actualisée à 436 Md€ pour 2024-2030, contre laquelle les 62 députés LFI votants se sont prononcés en juillet 2026.",
+      "sources": [
+        "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2/",
+        "https://lessentieldeleco.fr/10045-defense-ce-que-les-candidats-proposent-pour-les-armees",
+        "https://repere2027.fr/programmes/europe-defense/"
+      ]
+    },
+    {
+      "id": "conscription",
+      "domain": "defense",
+      "title": "Conscription citoyenne de neuf mois",
+      "description": "Service pour les jeunes, payé au SMIC, orienté vers le climat et la sécurité civile.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun montant publié par le candidat.",
+        "url": ""
+      },
+      "independent_costings": [],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "majorité parlementaire",
+        "Sénat",
+        "autre"
+      ],
+      "expected_effects_claimed": "",
+      "expected_effects_independent": "Aucun chiffrage trouvé. Le coût dépend de l'effectif annuel, non précisé.",
+      "sources": [
+        "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2/",
+        "https://lessentieldeleco.fr/10045-defense-ce-que-les-candidats-proposent-pour-les-armees"
+      ]
+    },
+    {
+      "id": "ukraine",
+      "domain": "diplomatie",
+      "title": "Cessez-le-feu et garanties de sécurité en Ukraine",
+      "description": "Le livre demande le retrait des troupes russes et des négociations. L'accord de coalition maintient l'aide financière et les livraisons d'armes.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun montant publié par le candidat.",
+        "url": ""
+      },
+      "independent_costings": [],
+      "timing": "100 premiers jours",
+      "legal_vehicle": "autre",
+      "obstacles": [
+        "autre"
+      ],
+      "expected_effects_claimed": "",
+      "expected_effects_independent": "Aucune estimation indépendante trouvée.",
+      "sources": [
+        "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2/",
+        "https://melenchon2027.fr/programme/les-accords-de-coalition/",
+        "https://vert.eco/politique/guerre-en-ukraine-climat-ce-que-contient-laccord-entre-les-ecologistes-et-la-france-insoumise-pour-la-presidentielle/"
+      ]
+    },
+    {
+      "id": "palestine",
+      "domain": "diplomatie",
+      "title": "Sanctions contre le gouvernement israélien et soutien à l'État de Palestine",
+      "description": "Embargo sur les armes et suspension de l'accord d'association entre l'UE et Israël.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun montant publié par le candidat.",
+        "url": ""
+      },
+      "independent_costings": [],
+      "timing": "100 premiers jours",
+      "legal_vehicle": "autre",
+      "obstacles": [
+        "droit de l'UE",
+        "autre"
+      ],
+      "expected_effects_claimed": "",
+      "expected_effects_independent": "Aucune estimation indépendante trouvée.",
+      "sources": [
+        "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2/",
+        "https://lhemicycle.com/candidat/jean-luc-melenchon/"
+      ]
+    },
+    {
+      "id": "apd",
+      "domain": "diplomatie",
+      "title": "Aide au développement à 0,7 % du revenu national",
+      "description": "Annulation des dettes jugées odieuses et fin du franc CFA avec les pays concernés.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun montant publié par le candidat.",
+        "url": ""
+      },
+      "independent_costings": [
+        {
+          "institution": "France Budget (simulateur en ligne)",
+          "net_cost_bn_eur_per_year": 10.1,
+          "low": null,
+          "high": null,
+          "note": "Écart avec 0,42 % du RNB en 2025, à l'horizon 2032.",
+          "url": "https://francebudget.fr/scenarios/lfi-2027",
+          "date": "2026-12-24"
+        }
+      ],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "marchés",
+        "majorité parlementaire"
+      ],
+      "expected_effects_claimed": "",
+      "expected_effects_independent": "Aucune estimation indépendante trouvée.",
+      "sources": [
+        "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3/",
+        "https://francebudget.fr/scenarios/lfi-2027"
+      ]
+    },
+    {
+      "id": "cloud",
+      "domain": "numerique",
+      "title": "Cloud public et moratoire sur les centres de données non souverains",
+      "description": "Centres de données publics, sortie des dépendances numériques et contrôle public de l'IA.",
+      "certainty": "ferme",
+      "priority": 3,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun montant publié par le candidat.",
+        "url": ""
+      },
+      "independent_costings": [],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "droit de l'UE",
+        "majorité parlementaire"
+      ],
+      "expected_effects_claimed": "",
+      "expected_effects_independent": "Aucune estimation indépendante trouvée.",
+      "sources": [
+        "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre7/"
+      ]
+    },
+    {
+      "id": "culture-1pct",
+      "domain": "culture",
+      "title": "1 % du PIB pour la culture",
+      "description": "Hausse de la dépense publique culturelle.",
+      "certainty": "ferme",
+      "priority": 3,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun montant publié par le candidat.",
+        "url": ""
+      },
+      "independent_costings": [
+        {
+          "institution": "France Budget (simulateur en ligne)",
+          "net_cost_bn_eur_per_year": 12.6,
+          "low": null,
+          "high": null,
+          "note": "Écart avec 0,65 % du PIB en 2024, à l'horizon 2032.",
+          "url": "https://francebudget.fr/scenarios/lfi-2027",
+          "date": "2026-12-24"
+        }
+      ],
+      "timing": "non précisé",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "marchés",
+        "majorité parlementaire"
+      ],
+      "expected_effects_claimed": "",
+      "expected_effects_independent": "Aucune estimation indépendante trouvée.",
+      "sources": [
+        "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre3/",
+        "https://lhemicycle.com/candidat/jean-luc-melenchon/",
+        "https://francebudget.fr/scenarios/lfi-2027"
+      ]
+    },
+    {
+      "id": "outre-mer-prix",
+      "domain": "outre-mer",
+      "title": "Encadrer les prix et les marges dans les Outre-mer",
+      "description": "Encadrement des produits de première nécessité, bouclier douanier et plan pour l'eau.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun montant publié par le candidat.",
+        "url": ""
+      },
+      "independent_costings": [],
+      "timing": "100 premiers jours",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "droit de l'UE",
+        "majorité parlementaire"
+      ],
+      "expected_effects_claimed": "",
+      "expected_effects_independent": "Aucune estimation indépendante trouvée.",
+      "sources": [
+        "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre3/",
+        "https://melenchon2027.fr/programme/plans-thematiques/outre-mer/"
+      ]
+    },
+    {
+      "id": "kanaky",
+      "domain": "outre-mer",
+      "title": "Indépendance de la Kanaky-Nouvelle-Calédonie au 1er janvier 2028",
+      "description": "Référendum national puis consultation locale.",
+      "certainty": "ferme",
+      "priority": 3,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun montant publié par le candidat.",
+        "url": ""
+      },
+      "independent_costings": [],
+      "timing": "1re année",
+      "legal_vehicle": "referendum art. 11",
+      "obstacles": [
+        "Conseil constitutionnel",
+        "Sénat",
+        "autre"
+      ],
+      "expected_effects_claimed": "",
+      "expected_effects_independent": "Aucune estimation indépendante trouvée.",
+      "sources": [
+        "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1/"
+      ]
+    }
+  ],
+  "international_stance": {
+    "eu": {
+      "summary": "Ni sortie de l'Union ni sortie de l'euro. Désobéissance aux règles jugées bloquantes pendant la négociation d'un nouveau traité, soumis à référendum. L'accord avec Les Écologistes retient des dérogations temporaires et un budget européen de 2 % du PIB en 2035.",
+      "sources": [
+        "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre1/",
+        "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-en-confrontation-de-jean-luc-melenchon/",
+        "https://melenchon2027.fr/programme/les-accords-de-coalition/"
+      ]
+    },
+    "nato": {
+      "summary": "Livre : retrait immédiat du commandement intégré, puis de l'organisation par étapes. Accord de coalition : sortie graduelle, liée à la construction de capacités européennes et à un vote de l'Assemblée.",
+      "sources": [
+        "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2/",
+        "https://melenchon2027.fr/programme/les-accords-de-coalition/",
+        "https://vert.eco/politique/guerre-en-ukraine-climat-ce-que-contient-laccord-entre-les-ecologistes-et-la-france-insoumise-pour-la-presidentielle/"
+      ]
+    },
+    "ukraine_russia": {
+      "summary": "Cessez-le-feu, retrait des troupes russes et garanties de sécurité collective. L'accord de coalition affirme l'intangibilité des frontières et poursuit l'aide financière, les livraisons d'armes et les sanctions. Selon Vert, le programme refuse les missiles à longue portée.",
+      "sources": [
+        "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2/",
+        "https://melenchon2027.fr/programme/les-accords-de-coalition/",
+        "https://vert.eco/politique/guerre-en-ukraine-climat-ce-que-contient-laccord-entre-les-ecologistes-et-la-france-insoumise-pour-la-presidentielle/"
+      ]
+    },
+    "usa": {
+      "summary": "Non-alignement. Refus de l'objectif de 5 % du PIB pour la défense et opposition aux pressions commerciales. Taxe sur les services numériques portée à 15 %.",
+      "sources": [
+        "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2/",
+        "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf",
+        "https://lessentieldeleco.fr/10045-defense-ce-que-les-candidats-proposent-pour-les-armees"
+      ]
+    },
+    "china": {
+      "summary": "Refus de toute alliance militaire permanente en Asie-Pacifique. L'accord de coalition défend la liberté de circulation et un règlement pacifique à Taïwan. Le livre propose une monnaie commune mondiale face au dollar.",
+      "sources": [
+        "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2/",
+        "https://melenchon2027.fr/programme/les-accords-de-coalition/"
+      ]
+    },
+    "africa_maghreb": {
+      "summary": "Fin du franc CFA avec les pays concernés, révision des accords de défense, annulation de dettes jugées odieuses. Refus de la confrontation avec l'Algérie.",
+      "sources": [
+        "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3/"
+      ]
+    },
+    "middle_east": {
+      "summary": "Reconnaissance effective de l'État de Palestine, sanctions contre le gouvernement israélien, embargo sur les armes et suspension de l'accord d'association. Refus de la guerre contre l'Iran.",
+      "sources": [
+        "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2/",
+        "https://lhemicycle.com/candidat/jean-luc-melenchon/"
+      ]
+    },
+    "trade": {
+      "summary": "Protectionnisme écologique, droits de douane selon des critères écologiques et veto sur les nouveaux accords, dont celui du Mercosur.",
+      "sources": [
+        "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre2/",
+        "https://lhemicycle.com/candidat/jean-luc-melenchon/"
+      ]
+    },
+    "defense_budget": {
+      "summary": "Aucun montant publié. LFI a voté contre la loi de programmation actualisée de juillet 2026 (436 Md€ pour 2024-2030). Le livre ne dit pas s'il maintient ou abandonne la dissuasion : il demande un désarmement multilatéral et un statut d'observateur au traité d'interdiction des armes nucléaires. L'Hémicycle lui attribue le maintien du caractère national de la dissuasion.",
+      "sources": [
+        "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2/",
+        "https://lessentieldeleco.fr/10045-defense-ce-que-les-candidats-proposent-pour-les-armees",
+        "https://repere2027.fr/programmes/europe-defense/",
+        "https://lhemicycle.com/candidat/jean-luc-melenchon/"
+      ]
+    },
+    "development_aid": {
+      "summary": "Aide publique portée à 0,7 % du revenu national brut, sans échéance. L'écart représenterait environ 10 Md€ par an en 2032 selon France Budget.",
+      "sources": [
+        "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3/",
+        "https://francebudget.fr/scenarios/lfi-2027"
+      ]
+    },
+    "climate_diplomacy": {
+      "summary": "Reconnaissance du crime d'écocide, tribunal climatique international et traité de non-prolifération des énergies fossiles.",
+      "sources": [
+        "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2/"
+      ]
+    }
+  },
+  "macro_framework": {
+    "claimed_deficit_path": "5 % du PIB en 2027 après 24,7 Md€ de réduction, puis stabilisation de la dette rapportée au PIB en un quinquennat. Éric Coquerel cite un ajustement nécessaire de 125 Md€ d'ici 2032.",
+    "claimed_total_new_spending_bn": 81.7,
+    "claimed_total_savings_or_revenue_bn": 106.4,
+    "independent_net_balance_bn": null,
+    "notes": "Les totaux couvrent la seule année 2027 et le document précise qu'il ne chiffre pas tout le programme. Un chiffrage sur cinq ans est annoncé pour le premier trimestre 2027. Convention de ce fichier : un net_cost négatif est une recette. Aucun organisme établi n'a chiffré le programme 2027. Le simulateur France Budget, de statut non établi, projette pour 2032 un déficit de 8,9 % du PIB, une dette de 141 % (139 à 143), un chômage de 7,2 % et une croissance moyenne de 1,2 % ; il ne compte pas les mesures sans montant. Références plus anciennes : solde de -218,9 Md€ par an selon l'Institut Montaigne en 2022, contre +17 selon le candidat ; environ -160 Md€ par an selon l'iFRAP pour le Nouveau Front populaire en 2024. Selon Bourse en direct, une baisse de 23 % des recettes attendues suffit à annuler la réduction du déficit.",
+    "sources": [
+      "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf",
+      "https://lcp.fr/actualites/contre-budget-lfi-propose-1064-milliards-d-euros-de-recettes-supplementaires-et-817",
+      "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-jean-luc-melenchon-table-sur-106-milliards-de-recettes-supplementaires-et-82-milliards-de-depenses-nouvelles-pour-2027",
+      "https://francebudget.fr/scenarios/lfi-2027",
+      "https://www.institutmontaigne.org/presidentielle-2022/candidats/jean-luc-melenchon/",
+      "https://www.ifrap.org/budget-et-fiscalite/le-vrai-cout-du-programme-du-nouveau-front-populaire",
+      "https://bourseendirect.com/mag/contre-budget-lfi-2027-106-milliards-recettes-verification",
+      "https://atelier-insoumis.fr/blog/chiffrage-programme-lfi-2027/"
+    ]
+  },
+  "legislative_prospects": {
+    "summary": "Si Mélenchon est élu, Le Millénaire (20 000 simulations, 29 décembre 2026) donne en valeur centrale 290 sièges à la gauche, 128 au centre et à la droite, 134 au RN et à ses alliés. La gauche a 51 % de chances d'atteindre 289 sièges, aucune majorité dans 41 % des cas, majorité RN dans 7 %. Ce total compte toute la gauche, PS compris, alors que le PS refuse l'alliance à la présidentielle. Le Sénat reste à droite. LFI compte 70 députés en octobre 2026.",
+    "sources": [
+      "https://forecast.lemillenaire.org/france/legislatives/2027/",
+      "https://votons-2027.fr/partis/lfi"
+    ]
+  },
+  "second_round": {
+    "summary": "Face à Marine Le Pen, Mélenchon obtient 32 à 36 % dans les vagues de décembre 2026 (Harris et Ifop 34, YouGov 33, Elabe 32,5, OpinionWay 32, Odoxa 36), et 30 à 39 % depuis mai. Face à Édouard Philippe, YouGov le donne à 38 % le 15 décembre. Face à Jordan Bardella, le site Votons affiche 32 %. Aucun duel contre David Lisnard ou Raphaël Glucksmann n'a été trouvé. Le Millénaire estime à 13 % ses chances d'être élu.",
+    "sources": [
+      "https://sondax.fr/second-tour/le-pen-melenchon.html",
+      "https://votons-2027.fr/sondages/second-tour",
+      "https://forecast.lemillenaire.org/france/legislatives/2027/"
+    ]
+  },
+  "uncertainties": [
+    "Pas de coût publié pour la retraite à 60 ans, le 100 % Sécu, l'impôt à 14 tranches, la garantie d'autonomie étendue à tous et les nationalisations.",
+    "Pas de budget de défense, et position ambiguë sur la dissuasion.",
+    "Le livre et l'accord avec Les Écologistes diffèrent sur l'OTAN, l'Ukraine et l'Europe. L'accord est postérieur, mais rien ne dit lequel s'appliquerait.",
+    "Rendement des taxes sur le patrimoine : de 2 à 19 Md€ selon les auteurs pour la seule taxe Zucman.",
+    "Réaction de la BCE et des marchés à la demande de gel de la dette.",
+    "Voie de l'article 11 pour la Constituante contestée, sans calendrier publié.",
+    "Second mandat : une Constituante pourrait changer la durée ou la nature du mandat présidentiel.",
+    "Parrainages d'élus non acquis à la date du fichier."
+  ]
+}

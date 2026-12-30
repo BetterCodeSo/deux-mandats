@@ -1,0 +1,2389 @@
+{
+  "meta": {
+    "objet": "vérification à la source des valeurs de research/contexte/elasticites.json et confrontation des paramètres de engine/params.js (version 2026-12-30) à la littérature",
+    "date": "2026-12-30",
+    "modes_acces": {
+      "lu dans le document": "document ouvert, ou résumé lu sur la page de l'éditeur lorsque page_ou_tableau le précise",
+      "source secondaire lue": "article de presse, fiche ou résumé reproduit par IDEAS/RePEc",
+      "extrait de moteur de recherche, document non ouvert": "résultat de recherche seulement"
+    },
+    "verdicts_valeurs": [
+      "confirmée",
+      "à corriger",
+      "introuvable"
+    ],
+    "instructions_dans_les_pages": "aucune page ouverte ne contenait de texte adressé à un agent",
+    "fichiers_modifies": "aucun autre que les deux fichiers de research/audit",
+    "comptage": {
+      "valeurs": 40,
+      "par_verdict": {
+        "confirmée": 26,
+        "à corriger": 8,
+        "introuvable": 6
+      },
+      "par_mode_acces": {
+        "lu dans le document": 19,
+        "source secondaire lue": 15,
+        "extrait de moteur de recherche, document non ouvert": 6
+      },
+      "canaux": 19
+    }
+  },
+  "valeurs": [
+    {
+      "id": "c02_retour_62",
+      "libelle": "Retour à 62 ans, coût pour le système de retraite en 2035",
+      "poids_dans_le_modele": "fort",
+      "parametres_concernes": [
+        "ret_age"
+      ],
+      "valeur_fichier": {
+        "centre": 10.4,
+        "bas": null,
+        "haut": null,
+        "unite": "Md€ par an"
+      },
+      "source_fichier": "Cour des comptes 2025, citée par Public Sénat",
+      "url_fichier": "https://www.publicsenat.fr/actualites/emploi/retraites-si-vous-abrogez-la-reforme-de-2023-cest-10-milliards-deuros-de-plus-quil-faut-trouver-souligne-pierre-moscovici",
+      "valeur_lue": "10,4 Md€ de déficit supplémentaire du système de retraite en 2035 pour un retour à 62 ans",
+      "source_lue": "Public Sénat, audition de Pierre Moscovici par la commission des affaires sociales du Sénat",
+      "url_lue": "https://www.publicsenat.fr/actualites/emploi/retraites-si-vous-abrogez-la-reforme-de-2023-cest-10-milliards-deuros-de-plus-quil-faut-trouver-souligne-pierre-moscovici",
+      "date_source": "2025-03-05",
+      "page_ou_tableau": "corps de l'article",
+      "mode_acces": "source secondaire lue",
+      "verdict": "confirmée",
+      "note": "Les deux autres chiffres de la note du fichier (5,8 Md€ pour 63 ans, 13 Md€ pour l'ensemble des finances publiques) ne figurent pas sur cette page. La copie locale research/raw/elasticites/ccomptes_retraites.txt est un autre rapport de la Cour et ne contient pas ces montants."
+    },
+    {
+      "id": "c03_cice_emplois",
+      "libelle": "CICE, emplois créés ou sauvegardés",
+      "poids_dans_le_modele": "fort",
+      "parametres_concernes": [
+        "nairu_cot",
+        "sup_cot",
+        "mult_cot"
+      ],
+      "valeur_fichier": {
+        "centre": 100000,
+        "bas": 100000,
+        "haut": 240000,
+        "unite": "emplois"
+      },
+      "source_fichier": "France Stratégie 2020, via vie-publique.fr",
+      "url_fichier": "https://www.vie-publique.fr/en-bref/276413-credit-dimpot-le-cice-t-il-atteint-ses-objectifs",
+      "valeur_lue": "environ 100 000 emplois (évaluation microéconométrique, équipe TEPP) ; de l'ordre de 160 000 (évaluation macro-sectorielle, OFCE) ; près de 240 000 emplois marchands pour CICE et Pacte de responsabilité, fin 2015 à fin 2019 (Banque de France)",
+      "source_lue": "France Stratégie, communiqué du 1er septembre 2020 ; Banque de France, Bulletin 231/6",
+      "url_lue": [
+        "https://www.strategie-plan.gouv.fr/files/files/Presse/CP%202020/2020-09-01_Evaluation%20du%20CICE%20%3B%20France%20Strat%C3%A9gie%20publie%20une%20synth%C3%A8se%20des%20travaux%20d%27approfondissement.pdf",
+        "https://www.banque-france.fr/fr/publications-et-statistiques/publications/les-politiques-economiques-ont-contribue-aux-fortes-creations-demplois-en-france-de-2016-2019"
+      ],
+      "date_source": "2020-09-01 ; 2020-10-21",
+      "page_ou_tableau": "communiqué de 3 pages, p. 1 et 2 ; page de présentation du bulletin",
+      "mode_acces": "lu dans le document",
+      "verdict": "confirmée",
+      "note": "La page vie-publique citée par le fichier est revenue vide. Les périodes 2013-2016 (micro) et 2013-2017 (macro) viennent d'un extrait de moteur de recherche. Le chiffre de la Banque de France suppose des mesures financées."
+    },
+    {
+      "id": "c03_espagne",
+      "libelle": "Espagne 2019, SMIC +22 % : emploi des salariés touchés",
+      "poids_dans_le_modele": "fort",
+      "parametres_concernes": [
+        "smic"
+      ],
+      "valeur_fichier": {
+        "centre": -0.6,
+        "bas": -1.0,
+        "haut": null,
+        "unite": "%"
+      },
+      "source_fichier": "OCDE, Minimum wages in a dual labour market",
+      "url_fichier": "https://www.oecd.org/social-issues-migration-health/minimum-wages-in-a-dual-labour-market_7ff44848-en",
+      "valeur_lue": "SMIC +22 % en 2019, 7 % des salariés concernés ; gains mensuels en équivalent temps plein +5,8 % ; emploi -0,6 % parmi les salariés touchés, effet plus marqué en CDD",
+      "source_lue": "Hijzen, Montenegro, Pessoa, OECD Social, Employment and Migration Working Paper 298 (2023), résumé reproduit par IDEAS/RePEc",
+      "url_lue": "https://ideas.repec.org/p/oec/elsaab/298-en.html",
+      "date_source": "2023",
+      "page_ou_tableau": "résumé",
+      "mode_acces": "source secondaire lue",
+      "verdict": "confirmée",
+      "note": "La page de l'OCDE renvoie une erreur 403. La borne de -1 % attribuée à la Banco de España (document occasionnel 2113) n'a pas pu être relue : erreur 400 sur le dépôt."
+    },
+    {
+      "id": "c03_allemagne",
+      "libelle": "Allemagne 2022, SMIC +22 % : élasticité du volume d'heures",
+      "poids_dans_le_modele": "fort",
+      "parametres_concernes": [
+        "smic"
+      ],
+      "valeur_fichier": {
+        "centre": -0.2,
+        "bas": null,
+        "haut": null,
+        "unite": "élasticité"
+      },
+      "source_fichier": "IZA, DP 17575",
+      "url_fichier": "https://docs.iza.org/dp17575.pdf",
+      "valeur_lue": "élasticité de la demande de travail en volume d'heures de -0,2 (-0,196, écart type 0,089), portée par les heures des minijobs ; pas d'effet sur le maintien en emploi ni sur l'emploi régional",
+      "source_lue": "Bossler, Chittka, Schank, IZA Discussion Paper 17575",
+      "url_lue": "https://docs.iza.org/dp17575.pdf",
+      "date_source": "2024-12",
+      "page_ou_tableau": "résumé p. 3 du PDF, résultats p. 18-19 et p. 32",
+      "mode_acces": "lu dans le document",
+      "verdict": "confirmée",
+      "note": ""
+    },
+    {
+      "id": "c04_cdhr",
+      "libelle": "CDHR, encaissé en 2025",
+      "poids_dans_le_modele": "moyen",
+      "parametres_concernes": [
+        "rendements des lignes tax_top des programmes"
+      ],
+      "valeur_fichier": {
+        "centre": 0.4,
+        "bas": null,
+        "haut": null,
+        "unite": "Md€"
+      },
+      "source_fichier": "Légifiscal, exécution de la CDHR",
+      "url_fichier": "https://www.legifiscal.fr/actualites-fiscales/4455-contribution-differentielle-hauts-revenus-04-md-recettes-lieu-19-prevu.html",
+      "valeur_lue": "0,4 Md€ encaissés en 2025 contre 1,9 Md€ prévus ; 650 M€ attendus en loi de finances 2026",
+      "source_lue": "Légifiscal",
+      "url_lue": "https://www.legifiscal.fr/actualites-fiscales/4455-contribution-differentielle-hauts-revenus-04-md-recettes-lieu-19-prevu.html",
+      "date_source": "2026-03-24",
+      "page_ou_tableau": "corps de l'article",
+      "mode_acces": "source secondaire lue",
+      "verdict": "confirmée",
+      "note": "L'article ne nomme pas la source primaire du chiffre d'exécution."
+    },
+    {
+      "id": "c04_dividendes_invest",
+      "libelle": "Élasticité de l'investissement au taux d'impôt sur les dividendes",
+      "poids_dans_le_modele": "moyen",
+      "parametres_concernes": [
+        "sup_tax_top (borne basse négative)",
+        "unc_tax_top"
+      ],
+      "valeur_fichier": {
+        "centre": 0.2,
+        "bas": 0,
+        "haut": 0.2,
+        "unite": "élasticité"
+      },
+      "source_fichier": "Boissel et Matray, Dividend Taxes and the Allocation of Capital, NBER 30099",
+      "url_fichier": "https://www.nber.org/system/files/working_papers/w30099/w30099.pdf",
+      "valeur_lue": "article rétracté : avis de rétractation AER 113(7), p. 2053-2054 (juillet 2023). Le commentaire de Bach, Bozio, Guillouzouic et Malgouyres, AER 113(7), p. 2048-2052, relève une altération du code de l'étude d'événement, des tendances préalables une fois celle-ci retirée et l'absence d'effet positif net de la fiscalité des dividendes sur l'investissement",
+      "source_lue": "American Economic Review : article Boissel et Matray (2022), avis de rétractation, commentaire",
+      "url_lue": [
+        "https://www.aeaweb.org/doi/10.1257/aer.113.7.2053",
+        "https://www.aeaweb.org/doi/10.1257/aer.20221432",
+        "https://www.aeaweb.org/articles?id=10.1257/aer.20210369"
+      ],
+      "date_source": "2022 ; 2023-07",
+      "page_ou_tableau": "pages de l'éditeur (résumés et avis)",
+      "mode_acces": "lu dans le document",
+      "verdict": "à corriger",
+      "note": "La valeur +0,2 est à retirer et la centrale à ramener à 0. La version NBER 30099 citée par le fichier renvoie une erreur 403."
+    },
+    {
+      "id": "c05_carburant",
+      "libelle": "Baisse de taxe sur les carburants, part répercutée",
+      "poids_dans_le_modele": "moyen",
+      "parametres_concernes": [
+        "price_vat"
+      ],
+      "valeur_fichier": {
+        "centre": 89,
+        "bas": 85,
+        "haut": 100,
+        "unite": "%"
+      },
+      "source_fichier": "Kahl, Energy Economics, présentation Leuphana",
+      "url_fichier": "https://www.leuphana.de/en/institutes/ivwl/news/ansicht/2024/08/27/mats-kahl-published-in-energy-economics.html",
+      "valeur_lue": "gazole : un peu moins de 15 centimes répercutés sur 17 ; essence : 31 sur 35, soit 88 à 89 % (calcul à partir des deux chiffres) ; répercussion plus faible en zone rurale et dans le sud",
+      "source_lue": "Université Leuphana, présentation de l'article de Kahl paru dans Energy Economics",
+      "url_lue": "https://www.leuphana.de/en/institutes/ivwl/news/ansicht/2024/08/27/mats-kahl-published-in-energy-economics.html",
+      "date_source": "2024-08-27",
+      "page_ou_tableau": "page de présentation",
+      "mode_acces": "source secondaire lue",
+      "verdict": "confirmée",
+      "note": ""
+    },
+    {
+      "id": "c05_tva_baisse",
+      "libelle": "Baisse de TVA en Europe, part répercutée",
+      "poids_dans_le_modele": "moyen",
+      "parametres_concernes": [
+        "price_vat"
+      ],
+      "valeur_fichier": {
+        "centre": 13,
+        "bas": 10,
+        "haut": 70,
+        "unite": "%"
+      },
+      "source_fichier": "Benzarti, Carloni, Harju, Kosonen, résumé CEPR",
+      "url_fichier": "https://cepr.org/article/assessing-incidence-value-added-taxes",
+      "valeur_lue": "le résumé de l'article dit seulement que les prix réagissent deux fois plus aux hausses de TVA qu'aux baisses ; aucun pourcentage. Un extrait de recherche rapporte que les coiffeurs finlandais ont baissé leurs prix de la moitié de ce qu'aurait donné une répercussion complète",
+      "source_lue": "Benzarti, Carloni, Harju, Kosonen, Journal of Political Economy 128(12), 2020, résumé reproduit par IDEAS/RePEc",
+      "url_lue": "https://ideas.repec.org/a/ucp/jpolec/doi10.1086-710558.html",
+      "date_source": "2020",
+      "page_ou_tableau": "résumé",
+      "mode_acces": "source secondaire lue",
+      "verdict": "introuvable",
+      "note": "Les 13 % du fichier n'ont été retrouvés nulle part. La page du CEPR citée renvoie une erreur 403."
+    },
+    {
+      "id": "c05_tva_hausse",
+      "libelle": "Hausse de TVA en Europe, part répercutée",
+      "poids_dans_le_modele": "moyen",
+      "parametres_concernes": [
+        "price_vat"
+      ],
+      "valeur_fichier": {
+        "centre": 55,
+        "bas": 38,
+        "haut": 80,
+        "unite": "%"
+      },
+      "source_fichier": "Benzarti, Carloni, Harju, Kosonen, résumé CEPR",
+      "url_fichier": "https://cepr.org/article/assessing-incidence-value-added-taxes",
+      "valeur_lue": "même source : réaction deux fois plus forte aux hausses qu'aux baisses ; aucun pourcentage dans le résumé",
+      "source_lue": "Benzarti, Carloni, Harju, Kosonen, JPE 2020, résumé reproduit par IDEAS/RePEc",
+      "url_lue": "https://ideas.repec.org/a/ucp/jpolec/doi10.1086-710558.html",
+      "date_source": "2020",
+      "page_ou_tableau": "résumé",
+      "mode_acces": "source secondaire lue",
+      "verdict": "introuvable",
+      "note": "Les 55 % du fichier n'ont pas été retrouvés."
+    },
+    {
+      "id": "c05_tva_alim_es",
+      "libelle": "Baisse de TVA alimentaire en Espagne 2023, part répercutée",
+      "poids_dans_le_modele": "moyen",
+      "parametres_concernes": [
+        "price_vat"
+      ],
+      "valeur_fichier": {
+        "centre": 70,
+        "bas": 70,
+        "haut": 100,
+        "unite": "%"
+      },
+      "source_fichier": "JRC, Commission européenne ; Banco de España 2417 trouve une répercussion presque complète",
+      "url_fichier": "https://publications.jrc.ec.europa.eu/repository/handle/JRC132542",
+      "valeur_lue": "Banco de España, document de travail 2417 (Forteza, Prades, Roca, mai 2024) : répercussion presque complète chez un distributeur en ligne ; blog de la Banco de España : 80 à 100 % ; CNMC (août 2023) : pas d'indice de non-répercussion",
+      "source_lue": "résultats de recherche sur le document de travail 2417 de la Banco de España",
+      "url_lue": "https://www.bde.es/wbe/es/publicaciones/analisis-economico-investigacion/documentos-trabajo/analysing-the-vat-cut-pass-through-in-spain-using-web-scraped-supermarket-data-and-machine-learning.html",
+      "date_source": "2024-05",
+      "page_ou_tableau": null,
+      "mode_acces": "extrait de moteur de recherche, document non ouvert",
+      "verdict": "introuvable",
+      "note": "Les 70 % attribués au JRC n'ont pas pu être relus : le dépôt du JRC était indisponible. Les sources retrouvées situent la répercussion entre 80 et 100 %, ce qui place la centrale du fichier en bas de fourchette."
+    },
+    {
+      "id": "c07_choc_truss",
+      "libelle": "Royaume-Uni 2022, hausse du taux à trente ans en trois jours",
+      "poids_dans_le_modele": "fort",
+      "parametres_concernes": [
+        "spread_bal_stress",
+        "spread_unc"
+      ],
+      "valeur_fichier": {
+        "centre": 120,
+        "bas": null,
+        "haut": null,
+        "unite": "point de base"
+      },
+      "source_fichier": "AJ Bell, trois ans après le mini-budget",
+      "url_fichier": "https://www.ajbell.co.uk/group/news/three-years-after-mini-budget-why-isnt-market-panicking-about-higher-gilt-yields",
+      "valeur_lue": "rendement à 30 ans +1,2 point en trois séances, du 22 au 27 septembre 2022, clôture à 5 % ; 2 ans de 3,5 % à 4,7 %",
+      "source_lue": "AJ Bell",
+      "url_lue": "https://www.ajbell.co.uk/group/news/three-years-after-mini-budget-why-isnt-market-panicking-about-higher-gilt-yields",
+      "date_source": "2025-09",
+      "page_ou_tableau": "corps de l'article",
+      "mode_acces": "source secondaire lue",
+      "verdict": "confirmée",
+      "note": ""
+    },
+    {
+      "id": "c07_choc_italie",
+      "libelle": "Italie 2018, niveau du spread au pic du 20 novembre",
+      "poids_dans_le_modele": "fort",
+      "parametres_concernes": [
+        "spread_bal_stress",
+        "spread_unc"
+      ],
+      "valeur_fichier": {
+        "centre": 336,
+        "bas": null,
+        "haut": null,
+        "unite": "point de base"
+      },
+      "source_fichier": "ANSA",
+      "url_fichier": "https://www.ansa.it/english/news/politics/2018/11/20/bond-spread-will-come-down-says-govt_a18f4dd9-b190-4440-b134-72858d23fbf0.html",
+      "valeur_lue": "336 points de base en début de séance le 20 novembre 2018, puis sous 330 ; 322 à la clôture de la veille",
+      "source_lue": "ANSA",
+      "url_lue": "https://www.ansa.it/english/news/politics/2018/11/20/bond-spread-will-come-down-says-govt_a18f4dd9-b190-4440-b134-72858d23fbf0.html",
+      "date_source": "2018-11-20",
+      "page_ou_tableau": "dépêche",
+      "mode_acces": "lu dans le document",
+      "verdict": "confirmée",
+      "note": "La dépêche donne un niveau du jour, elle ne le qualifie pas de pic."
+    },
+    {
+      "id": "c07_degradation",
+      "libelle": "Dégradation de la note, effet sur le spread",
+      "poids_dans_le_modele": "fort",
+      "parametres_concernes": [
+        "spread_debt_calm",
+        "spread_debt_stress"
+      ],
+      "valeur_fichier": {
+        "centre": 8,
+        "bas": 0,
+        "haut": 13,
+        "unite": "point de base"
+      },
+      "source_fichier": "Afonso, Furceri, Gomes, BCE WP 1347",
+      "url_fichier": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecbwp1347.pdf",
+      "valeur_lue": "un événement négatif (dégradation ou perspective négative, toutes agences) relève l'écart de rendement de 0,08 point et le CDS de 0,13 point entre la veille et le lendemain ; zone euro : 0,09 et 0,11",
+      "source_lue": "Afonso, Furceri, Gomes, BCE, Working Paper 1347",
+      "url_lue": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecbwp1347.pdf",
+      "date_source": "2011-06",
+      "page_ou_tableau": "tableau 3 et texte p. 12-13 ; tableau 2 p. 25 pour les écarts moyens par note",
+      "mode_acces": "lu dans le document",
+      "verdict": "confirmée",
+      "note": "C'est un effet d'annonce sur deux jours par événement, pas un effet durable par cran de notation. Le tableau 2 donne des écarts moyens par note (S&P) : AAA 0,18 point, AA+ 0,34, AA 0,58."
+    },
+    {
+      "id": "c08_brexit_pib",
+      "libelle": "Sortie de l'UE, PIB par habitant après neuf ans",
+      "poids_dans_le_modele": "fort",
+      "parametres_concernes": [
+        "unc_eu",
+        "eu_disobey"
+      ],
+      "valeur_fichier": {
+        "centre": -6,
+        "bas": -8,
+        "haut": -4,
+        "unite": "%"
+      },
+      "source_fichier": "Bloom et al., NBER 34459",
+      "url_fichier": "https://www.nber.org/papers/w34459",
+      "valeur_lue": "PIB britannique réduit de 6 à 8 % fin 2025 ; emploi -3 à -4 % ; productivité -3 à -4 %",
+      "source_lue": "Bloom, Bunn, Mizen, Smietanka, Thwaites, NBER Working Paper 34459, résumé reproduit par IDEAS/RePEc",
+      "url_lue": "https://ideas.repec.org/p/nbr/nberwo/34459.html",
+      "date_source": "2025-11",
+      "page_ou_tableau": "résumé",
+      "mode_acces": "source secondaire lue",
+      "verdict": "confirmée",
+      "note": "Le résumé parle du PIB. La formulation « par habitant » du fichier vient du Digest du NBER (extrait de recherche). La borne de -4 attribuée à l'OBR n'a pas été relue."
+    },
+    {
+      "id": "c08_brexit_invest",
+      "libelle": "Sortie de l'UE, investissement",
+      "poids_dans_le_modele": "fort",
+      "parametres_concernes": [
+        "unc_eu",
+        "eu_disobey"
+      ],
+      "valeur_fichier": {
+        "centre": -15,
+        "bas": -18,
+        "haut": -12,
+        "unite": "%"
+      },
+      "source_fichier": "Bloom et al., NBER 34459",
+      "url_fichier": "https://www.nber.org/papers/w34459",
+      "valeur_lue": "investissement réduit de 12 à 13 % selon le résumé ; le Digest du NBER et le communiqué du King's College parlent de 12 à 18 %",
+      "source_lue": "même document, résumé reproduit par IDEAS/RePEc ; Digest et communiqué vus en extrait de recherche",
+      "url_lue": "https://ideas.repec.org/p/nbr/nberwo/34459.html",
+      "date_source": "2025-11",
+      "page_ou_tableau": "résumé",
+      "mode_acces": "source secondaire lue",
+      "verdict": "à corriger",
+      "note": "La centrale de -15 est le milieu d'une fourchette de presse. Le résumé de l'article donne -12 à -13. À défaut d'ouvrir le document complet (erreur 403 sur nber.org), retenir -12,5 avec -18 en borne et le signaler."
+    },
+    {
+      "id": "c08_populisme",
+      "libelle": "Dirigeants populistes de droite et de gauche, PIB par habitant après quinze ans",
+      "poids_dans_le_modele": "fort",
+      "parametres_concernes": [
+        "point de comparaison externe, aucun paramètre"
+      ],
+      "valeur_fichier": {
+        "centre": -10,
+        "bas": null,
+        "haut": null,
+        "unite": "%"
+      },
+      "source_fichier": "Funke, Schularick, Trebesch, American Economic Review",
+      "url_fichier": "https://www.aeaweb.org/doi/10.1257/aer.20202045",
+      "valeur_lue": "51 présidents et premiers ministres populistes, 1900-2020 ; PIB par habitant inférieur d'environ 10 % après quinze ans par rapport à un contrefactuel non populiste",
+      "source_lue": "Funke, Schularick, Trebesch, American Economic Review 113(12), 2023",
+      "url_lue": "https://www.aeaweb.org/articles?id=10.1257/aer.20202045",
+      "date_source": "2023-12",
+      "page_ou_tableau": "résumé, page de l'éditeur",
+      "mode_acces": "lu dans le document",
+      "verdict": "confirmée",
+      "note": "La mention « de droite et de gauche » du libellé ne figure pas dans le résumé. Le document de travail de Kiel renvoie une erreur 404 et la décomposition par orientation n'a pas été relue."
+    },
+    {
+      "id": "c09_emploi_manuf",
+      "libelle": "États-Unis 2018-2019, emploi manufacturier des branches exposées",
+      "poids_dans_le_modele": "moyen",
+      "parametres_concernes": [
+        "protection"
+      ],
+      "valeur_fichier": {
+        "centre": -1.8,
+        "bas": null,
+        "haut": null,
+        "unite": "%"
+      },
+      "source_fichier": "Flaaen et Pierce, Réserve fédérale, FEDS 2019-086",
+      "url_fichier": "https://federalreserve.gov/econres/feds/disentangling-the-effects-of-the-2018-2019-tariffs-on-a-globally-connected-us-manufacturing-sector.htm",
+      "valeur_lue": "passage du 25e au 75e centile d'exposition : emploi manufacturier -1,4 % ; protection à l'importation +0,3 ; coût des intrants -1,1 ; représailles -0,7 ; prix à la production +4,1 %",
+      "source_lue": "Flaaen et Pierce, Réserve fédérale, FEDS 2019-086",
+      "url_lue": "https://www.federalreserve.gov/econres/feds/files/2019086pap.pdf",
+      "date_source": "2019-12-23",
+      "page_ou_tableau": "p. 4 et p. 20 du PDF",
+      "mode_acces": "lu dans le document",
+      "verdict": "à corriger",
+      "note": "Le fichier donne -1,8 et +0,4. La version publiée de l'article n'a pas été comparée."
+    },
+    {
+      "id": "c09_revenu",
+      "libelle": "États-Unis 2018, perte nette de revenu réel",
+      "poids_dans_le_modele": "moyen",
+      "parametres_concernes": [
+        "protection"
+      ],
+      "valeur_fichier": {
+        "centre": -0.04,
+        "bas": null,
+        "haut": null,
+        "unite": "% du PIB"
+      },
+      "source_fichier": "Fajgelbaum et al., NBER 25638",
+      "url_fichier": "https://www.nber.org/papers/w25638",
+      "valeur_lue": "répercussion complète des droits ; pertes pour les consommateurs et les entreprises importatrices de 51 Md$ (0,27 % du PIB) ; perte nette de revenu réel de 7,2 Md$ (0,04 % du PIB)",
+      "source_lue": "Fajgelbaum, Goldberg, Kennedy, Khandelwal, Quarterly Journal of Economics 135(1), 2020, résumé reproduit par IDEAS/RePEc",
+      "url_lue": "https://ideas.repec.org/a/oup/qjecon/v135y2020i1p1-55..html",
+      "date_source": "2020",
+      "page_ou_tableau": "résumé",
+      "mode_acces": "source secondaire lue",
+      "verdict": "confirmée",
+      "note": ""
+    },
+    {
+      "id": "c09_passthrough",
+      "libelle": "Part d'un droit de douane passée dans les prix de détail à six mois",
+      "poids_dans_le_modele": "moyen",
+      "parametres_concernes": [
+        "protection"
+      ],
+      "valeur_fichier": {
+        "centre": 20,
+        "bas": 20,
+        "haut": 30,
+        "unite": "%"
+      },
+      "source_fichier": "Cavallo, Llamas, Vazquez, NBER 34496",
+      "url_fichier": "https://www.nber.org/papers/w34496",
+      "valeur_lue": "répercussion des droits dans les prix de détail de 20 %",
+      "source_lue": "Cavallo, Llamas, Vazquez, NBER Working Paper 34496, résumé reproduit par IDEAS/RePEc",
+      "url_lue": "https://ideas.repec.org/p/nbr/nberwo/34496.html",
+      "date_source": "2025-11",
+      "page_ou_tableau": "résumé",
+      "mode_acces": "source secondaire lue",
+      "verdict": "confirmée",
+      "note": "L'horizon de six mois, les 24 % d'une version suivante et les 30 % de la Fed ne figurent pas dans le résumé."
+    },
+    {
+      "id": "c09_us_ipc",
+      "libelle": "États-Unis, effet des droits de 2025 sur les prix",
+      "poids_dans_le_modele": "moyen",
+      "parametres_concernes": [
+        "protection"
+      ],
+      "valeur_fichier": {
+        "centre": 0.7,
+        "bas": 0.7,
+        "haut": 0.76,
+        "unite": "point d'IPC"
+      },
+      "source_fichier": "Cavallo, Llamas, Vazquez, NBER 34496",
+      "url_fichier": "https://www.nber.org/papers/w34496",
+      "valeur_lue": "contribution d'environ 0,7 point à l'indice des prix, en cumul à septembre 2025",
+      "source_lue": "même document",
+      "url_lue": "https://ideas.repec.org/p/nbr/nberwo/34496.html",
+      "date_source": "2025-11",
+      "page_ou_tableau": "résumé",
+      "mode_acces": "source secondaire lue",
+      "verdict": "confirmée",
+      "note": ""
+    },
+    {
+      "id": "c09_fr_droits_us",
+      "libelle": "France, effet des droits américains",
+      "poids_dans_le_modele": "moyen",
+      "parametres_concernes": [
+        "protection"
+      ],
+      "valeur_fichier": {
+        "centre": -0.1,
+        "bas": null,
+        "haut": null,
+        "unite": "point de PIB"
+      },
+      "source_fichier": "Insee, note de conjoncture",
+      "url_fichier": "https://www.insee.fr/fr/statistiques/fichier/8594934/ndc-juin-2025-ecl6-Choc_US.pdf",
+      "valeur_lue": "France -0,1 point de PIB ; Allemagne et Chine -0,2 et -0,3 ; Oxford Economics : environ -0,1 pour la France en 2025",
+      "source_lue": "Insee, note de conjoncture de juin 2025, éclairage sur le choc américain",
+      "url_lue": "https://www.insee.fr/fr/statistiques/fichier/8594934/ndc-juin-2025-ecl6-Choc_US.pdf",
+      "date_source": "2025-06",
+      "page_ou_tableau": "p. 1 du PDF (15 pages), rappel p. 10",
+      "mode_acces": "lu dans le document",
+      "verdict": "confirmée",
+      "note": ""
+    },
+    {
+      "id": "c10_solde_budgetaire",
+      "libelle": "Contribution budgétaire nette de l'immigration en France",
+      "poids_dans_le_modele": "fort",
+      "parametres_concernes": [
+        "immig_restrict",
+        "regularize"
+      ],
+      "valeur_fichier": {
+        "centre": 0,
+        "bas": -0.5,
+        "haut": 0.5,
+        "unite": "% du PIB"
+      },
+      "source_fichier": "CEPII, Lettre 394 ; CAE Focus 72",
+      "url_fichier": "https://imap.cepii.fr/PDF_PUB/lettre/2018/let394.pdf",
+      "valeur_lue": "contribution nette comprise entre -0,5 % et +0,05 % du PIB sur 1979-2011",
+      "source_lue": "CEPII, La Lettre n° 394 (Chojnicki, Ragot, Sokhna)",
+      "url_lue": "https://imap.cepii.fr/PDF_PUB/lettre/2018/let394.pdf",
+      "date_source": "2018-12",
+      "page_ou_tableau": "p. 1, tableau 1 p. 3, p. 4",
+      "mode_acces": "lu dans le document",
+      "verdict": "à corriger",
+      "note": "La borne haute publiée est +0,05 et non +0,5. Le CAE Focus 72 cité en second n'a pas été ouvert. Une borne positive plus large demanderait une autre source, par exemple le chapitre de l'OCDE de 2021, non accessible (erreur 403)."
+    },
+    {
+      "id": "c10_salaires",
+      "libelle": "Hausse de la part d'immigrés dans l'emploi, salaires des natifs",
+      "poids_dans_le_modele": "fort",
+      "parametres_concernes": [
+        "immig_restrict"
+      ],
+      "valeur_fichier": {
+        "centre": -0.6,
+        "bas": -0.9,
+        "haut": 0,
+        "unite": "%"
+      },
+      "source_fichier": "CEPII WP 2025-07, méta-analyse",
+      "url_fichier": "https://2fwww.cepii.fr/PDF_PUB/wp/2025/wp2025-07.pdf",
+      "valeur_lue": "88 études, 1985-2023 : effet moyen sur les salaires centré autour de zéro ; semi-élasticité convertie moyenne de -0,265 (de -3,6 à 3,125) ; +1 % de main-d'œuvre immigrée, -0,033 % sur les salaires des natifs. Le -0,6 % par point vient de Longhi et al. (2005), cité en introduction",
+      "source_lue": "Nedoncelle, Marchal, Aubry, Héricourt, CEPII Working Paper 2025-07",
+      "url_lue": "https://www.cepii.fr/PDF_PUB/wp/2025/wp2025-07.pdf",
+      "date_source": "2025-05",
+      "page_ou_tableau": "p. 1-2, p. 3-4 et p. 11",
+      "mode_acces": "lu dans le document",
+      "verdict": "à corriger",
+      "note": "Attribution et valeur à corriger : -0,27 par point selon le document, ou zéro selon la lecture des auteurs ; -0,6 seulement comme rappel d'une méta-analyse de 2005."
+    },
+    {
+      "id": "c10_danemark",
+      "libelle": "Baisse de 40 à 50 % des aides au Danemark, flux net",
+      "poids_dans_le_modele": "fort",
+      "parametres_concernes": [
+        "immig_restrict"
+      ],
+      "valeur_fichier": {
+        "centre": -5000,
+        "bas": null,
+        "haut": null,
+        "unite": "personnes par an"
+      },
+      "source_fichier": "AEJ Economic Policy, Danemark",
+      "url_fichier": "https://www.aeaweb.org/doi/10.1257/pol.20220062",
+      "valeur_lue": "prestations réduites d'environ 50 % pour les immigrés hors UE en 2002 ; flux net réduit d'environ 5 000 personnes par an ; élasticité de 1,3 ; l'abrogation a renversé l'effet presque à l'identique",
+      "source_lue": "Agersnap, Jensen, Kleven, American Economic Review: Insights 2(4), 2020, p. 527-542",
+      "url_lue": "https://www.aeaweb.org/articles?id=10.1257/aeri.20190510",
+      "date_source": "2020-12",
+      "page_ou_tableau": "résumé, page de l'éditeur",
+      "mode_acces": "lu dans le document",
+      "verdict": "à corriger",
+      "note": "La valeur est confirmée mais l'adresse du fichier (pol.20220062) mène à un autre article : Dustmann, Landersø, Andersen, « Refugee Benefit Cuts », AEJ: Economic Policy 16(2), 2024."
+    },
+    {
+      "id": "c10_regularisation",
+      "libelle": "Régularisation espagnole de 2005, cotisations par régularisé",
+      "poids_dans_le_modele": "fort",
+      "parametres_concernes": [
+        "regularize"
+      ],
+      "valeur_fichier": {
+        "centre": 4000,
+        "bas": null,
+        "haut": 4398,
+        "unite": "€ par an"
+      },
+      "source_fichier": "Monras et al., IZA 10687",
+      "url_fichier": "https://docs.iza.org/dp10687.pdf",
+      "valeur_lue": "+4 398 € de cotisations sociales par immigré régularisé",
+      "source_lue": "Monras, Vázquez-Grenno, Elias, IZA Discussion Paper 10687",
+      "url_lue": "https://docs.iza.org/dp10687.pdf",
+      "date_source": "2017",
+      "page_ou_tableau": "résumé p. 3 du PDF (copie locale research/raw/elasticites/monras.pdf)",
+      "mode_acces": "lu dans le document",
+      "verdict": "à corriger",
+      "note": "Le document donne 4 398 €. La centrale de 4 000 € n'y figure pas."
+    },
+    {
+      "id": "c11_police",
+      "libelle": "Élasticité de la criminalité aux effectifs de police",
+      "poids_dans_le_modele": "moyen",
+      "parametres_concernes": [
+        "police"
+      ],
+      "valeur_fichier": {
+        "centre": -0.5,
+        "bas": -1.3,
+        "haut": -0.2,
+        "unite": "élasticité"
+      },
+      "source_fichier": "Chalfin et McCrary, NBER 18815",
+      "url_fichier": "https://www.nber.org/system/files/working_papers/w18815/w18815.pdf",
+      "valeur_lue": "élasticités estimées : meurtre -0,67 (plus ou moins 0,48), vol avec violence -0,56, vol de véhicule -0,34, cambriolage -0,23 ; agrégats : violences -0,34, atteintes aux biens -0,17, indice pondéré par le coût social -0,47",
+      "source_lue": "Chalfin et McCrary, version d'octobre 2015 (publiée dans Review of Economics and Statistics 100(1), 2018)",
+      "url_lue": "https://eml.berkeley.edu/~jmccrary/chalfin_mccrary2015.pdf",
+      "date_source": "2015-10",
+      "page_ou_tableau": "p. 4 et p. 20 du PDF",
+      "mode_acces": "lu dans le document",
+      "verdict": "confirmée",
+      "note": "La centrale de -0,5 correspond à l'indice pondéré par le coût. Pour un indice en nombre de faits, la fourchette lue va de -0,17 à -0,34. Le résumé de Mello (2019) donne +3,2 % de policiers et -3,5 % de criminalité pondérée, soit un rapport voisin de -1,1 ; le -1,3 du fichier n'a pas été retrouvé. La version NBER 18815 citée renvoie une erreur 403."
+    },
+    {
+      "id": "c12_emissions",
+      "libelle": "Baisse annuelle des émissions, tendance récente",
+      "poids_dans_le_modele": "fort",
+      "parametres_concernes": [
+        "ghg_trend"
+      ],
+      "valeur_fichier": {
+        "centre": -1.7,
+        "bas": -6.8,
+        "haut": -1.5,
+        "unite": "% par an"
+      },
+      "source_fichier": "Citepa, baromètre 2025",
+      "url_fichier": "https://www.citepa.org/le-citepa-devoile-la-mise-a-jour-de-son-estimation-du-barometre-pour-lannee-2025/",
+      "valeur_lue": "2025 : -0,8 % (-2,9 Mt), estimation prévisionnelle ; 2024 : -1,8 % ; 2023 : -6,8 % ; 2022 : -3,9 % ; rythme requis d'environ -5 % par an. Baromètre du 13 octobre 2026 : 359,4 Mt en 2025, 349,4 Mt prévus en 2026 (-2,8 %)",
+      "source_lue": "Citepa, page du 10 octobre 2025 ; Citepa, baromètre du 1er semestre 2026",
+      "url_lue": [
+        "https://www.citepa.org/le-citepa-devoile-la-mise-a-jour-de-son-estimation-du-barometre-pour-lannee-2025/",
+        "https://www.citepa.org/wp-content/uploads/2026/10/Note-barometre-T2-2026vf-d.pdf"
+      ],
+      "date_source": "2025-10-10 ; 2026-10-13",
+      "page_ou_tableau": "page web ; baromètre p. 1 (copie locale research/raw/macro/citepa-t2-2026.txt)",
+      "mode_acces": "lu dans le document",
+      "verdict": "à corriger",
+      "note": "La page citée donne -0,8 % pour 2025, pas -1,5 %. La moyenne 2024-2026 ressort à -1,8 % par an, celle de 2022-2026 à -3,2 %."
+    },
+    {
+      "id": "c12_enr_prix",
+      "libelle": "+1 point de part renouvelable, prix de gros",
+      "poids_dans_le_modele": "faible",
+      "parametres_concernes": [
+        "renewables"
+      ],
+      "valeur_fichier": {
+        "centre": -0.6,
+        "bas": null,
+        "haut": null,
+        "unite": "%"
+      },
+      "source_fichier": "FMI, WP 2022/220",
+      "url_fichier": "https://imf.org/-/media/Files/Publications/WP/2022/English/wpiea2022220-print-pdf.ashx",
+      "valeur_lue": "+1 point de part renouvelable, -0,6 % sur le prix de gros de l'électricité",
+      "source_lue": "Cevik et Ninomiya, FMI, Working Paper 2022/220, résumé reproduit par IDEAS/RePEc",
+      "url_lue": "https://ideas.repec.org/p/imf/imfwpa/2022-220.html",
+      "date_source": "2022",
+      "page_ou_tableau": "résumé",
+      "mode_acces": "source secondaire lue",
+      "verdict": "confirmée",
+      "note": "Le site du FMI renvoie une erreur 403."
+    },
+    {
+      "id": "c12_iberique",
+      "libelle": "Exception ibérique, prix spot",
+      "poids_dans_le_modele": "faible",
+      "parametres_concernes": [
+        "price_freeze"
+      ],
+      "valeur_fichier": {
+        "centre": -35.3,
+        "bas": null,
+        "haut": null,
+        "unite": "%"
+      },
+      "source_fichier": "EPRG Cambridge, WP 2513",
+      "url_fichier": "https://www.jbs.cam.ac.uk/wp-content/uploads/2025/06/eprg-wp2513.pdf",
+      "valeur_lue": "prix de gros ibérique à un jour réduit de 35,3 % ; gaz brûlé dans la péninsule +19,2 % ; les flux sortants ont relevé le prix intérieur de 24,8 %",
+      "source_lue": "Lou, Pollitt, Robinson, Vargas Arcos, EPRG Working Paper 2513",
+      "url_lue": "https://www.jbs.cam.ac.uk/wp-content/uploads/2025/06/eprg-wp2513.pdf",
+      "date_source": "2025-06",
+      "page_ou_tableau": "résumé p. 2, p. 28-29",
+      "mode_acces": "lu dans le document",
+      "verdict": "confirmée",
+      "note": "La note du fichier parle de +25 % de gaz : le document donne +19,2 % de gaz brûlé, les 24,8 % portant sur le prix."
+    },
+    {
+      "id": "c13_depense_eleve",
+      "libelle": "+1 000 dollars par élève pendant quatre ans, résultats",
+      "poids_dans_le_modele": "moyen",
+      "parametres_concernes": [
+        "edu_invest"
+      ],
+      "valeur_fichier": {
+        "centre": 0.032,
+        "bas": null,
+        "haut": null,
+        "unite": "écart type"
+      },
+      "source_fichier": "Jackson et Mackevicius, AEJ Applied",
+      "url_fichier": "https://www.aeaweb.org/doi/10.1257/app.20220279",
+      "valeur_lue": "1 000 $ par élève pendant quatre ans : +0,0316 écart type aux tests, +2,8 points d'accès au supérieur ; dépenses d'équipement et autres dépenses produisent des effets voisins ; effets plus faibles pour les publics favorisés",
+      "source_lue": "Jackson et Mackevicius, American Economic Journal: Applied Economics 16(1), 2024",
+      "url_lue": "https://www.aeaweb.org/articles?id=10.1257/app.20220279",
+      "date_source": "2024-01",
+      "page_ou_tableau": "résumé, page de l'éditeur",
+      "mode_acces": "lu dans le document",
+      "verdict": "confirmée",
+      "note": ""
+    },
+    {
+      "id": "c13_medecins",
+      "libelle": "Nombre de médecins, évolution jusqu'en 2030",
+      "poids_dans_le_modele": "moyen",
+      "parametres_concernes": [
+        "indicateur de santé"
+      ],
+      "valeur_fichier": {
+        "centre": 0,
+        "bas": null,
+        "haut": 1.5,
+        "unite": "% par an"
+      },
+      "source_fichier": "DREES, projections de médecins",
+      "url_fichier": "https://medias.amf.asso.fr/upload/files/Drees_Demo.pdf",
+      "valeur_lue": "effectifs stables jusqu'en 2030, puis +1,5 % par an de 2030 à 2050 ; la densité standardisée ne retrouve son niveau qu'au milieu des années 2030",
+      "source_lue": "DREES, Les dossiers de la DREES n° 76",
+      "url_lue": "https://medias.amf.asso.fr/upload/files/Drees_Demo.pdf",
+      "date_source": "2021-03",
+      "page_ou_tableau": "p. 6 du PDF",
+      "mode_acces": "lu dans le document",
+      "verdict": "confirmée",
+      "note": ""
+    },
+    {
+      "id": "c13_dedoublement",
+      "libelle": "Dédoublement des CP, gain en fin de première année",
+      "poids_dans_le_modele": "moyen",
+      "parametres_concernes": [
+        "edu_invest",
+        "edu_reform"
+      ],
+      "valeur_fichier": {
+        "centre": 0.1,
+        "bas": 0.08,
+        "haut": 0.13,
+        "unite": "écart type"
+      },
+      "source_fichier": "Gouvernement, première évaluation du dédoublement",
+      "url_fichier": "https://www.info.gouv.fr/actualite/dedoublement-des-cp-une-premiere-evaluation-positive",
+      "valeur_lue": "8 % d'écart type en français, 13 % en mathématiques, 15 000 élèves, 408 écoles (DEPP, 2019) ; une note de la DEPP du 3 février 2026 ne retrouve plus l'écart à l'entrée en sixième",
+      "source_lue": "résultats de recherche renvoyant à la note de la DEPP (education.gouv.fr) et à vie-publique.fr",
+      "url_lue": "https://education.gouv.fr/media/21722/download",
+      "date_source": "2019 ; 2026-02-03",
+      "page_ou_tableau": null,
+      "mode_acces": "extrait de moteur de recherche, document non ouvert",
+      "verdict": "confirmée",
+      "note": "La page info.gouv.fr citée renvoie une erreur 403. Confirmation par extrait seulement."
+    },
+    {
+      "id": "c14_encadrement_loyers",
+      "libelle": "Encadrement à Paris, loyers",
+      "poids_dans_le_modele": "moyen",
+      "parametres_concernes": [
+        "rent_control"
+      ],
+      "valeur_fichier": {
+        "centre": -5.2,
+        "bas": -8.2,
+        "haut": -4.2,
+        "unite": "%"
+      },
+      "source_fichier": "APUR, encadrement des loyers à Paris",
+      "url_fichier": "https://www.apur.org/sites/default/files/2025-06/rapport-impact_encadrement_loyers_paris.pdf",
+      "valeur_lue": "effet à Paris de -5 à -5,2 % sur juillet 2019-juin 2024 ; tableau 9, par année : -2,5, -3,5, -5,3, -5,9, -8,2 (juillet 2023-juin 2024, avec réserve liée aux Jeux olympiques) ; six villes encadrées -5,2 %, cinq hors Paris -4,4 % ; étude précédente 3,7 à 4,2 % ; pas d'effet durable détecté sur l'offre locative",
+      "source_lue": "APUR, rapport de juin 2025 (78 pages)",
+      "url_lue": "https://www.apur.org/sites/default/files/2025-06/rapport-impact_encadrement_loyers_paris.pdf",
+      "date_source": "2025-06",
+      "page_ou_tableau": "tableau 9 p. 27 du PDF, conclusion p. 43 (copie locale research/raw/elasticites/apur.pdf)",
+      "mode_acces": "lu dans le document",
+      "verdict": "confirmée",
+      "note": "La note du fichier dit que le -8,2 % n'a pas été retrouvé : il est dans le tableau 9."
+    },
+    {
+      "id": "c14_pinel",
+      "libelle": "Pinel, coût public par logement",
+      "poids_dans_le_modele": "moyen",
+      "parametres_concernes": [
+        "housing_support"
+      ],
+      "valeur_fichier": {
+        "centre": 26500,
+        "bas": 23000,
+        "haut": 30000,
+        "unite": "€"
+      },
+      "source_fichier": "Politique du logement, citant la Cour des comptes",
+      "url_fichier": "https://politiquedulogement.com/2022/10/dispositif-pinel-stop-ou-encore/",
+      "valeur_lue": "23 000 € par logement selon la Cour des comptes (référé S2017-4080, génération 2017) ; environ 30 000 € pour neuf ans de location et 35 000 € pour douze ans selon l'auteur ; 69 000 logements Pinel en 2017",
+      "source_lue": "politiquedulogement.com, article de Pierre Madec",
+      "url_lue": "https://politiquedulogement.com/2022/10/dispositif-pinel-stop-ou-encore/",
+      "date_source": "2022-10",
+      "page_ou_tableau": "corps de l'article",
+      "mode_acces": "source secondaire lue",
+      "verdict": "confirmée",
+      "note": "La centrale de 26 500 € est un milieu calculé par le fichier."
+    },
+    {
+      "id": "c16_greve_pib",
+      "libelle": "Mouvement social national, PIB du trimestre",
+      "poids_dans_le_modele": "faible",
+      "parametres_concernes": [
+        "aléa social"
+      ],
+      "valeur_fichier": {
+        "centre": -0.1,
+        "bas": -0.2,
+        "haut": -0.05,
+        "unite": "point de PIB"
+      },
+      "source_fichier": "DG Trésor, Flash conjoncture",
+      "url_fichier": "https://www.tresor.economie.gouv.fr/Articles/2025/09/19/flash-conjoncture-france-effet-des-mouvements-sociaux-sur-l-activite-en-france",
+      "valeur_lue": "-0,1 point de PIB en moyenne le trimestre du mouvement, suivi d'un rattrapage partiel ; étude portant sur les mouvements depuis 1981",
+      "source_lue": "vie-publique.fr résumant le Flash conjoncture de la DG Trésor du 19 septembre 2025",
+      "url_lue": "https://www.vie-publique.fr/en-bref/300260-mouvements-sociaux-en-france-quelles-consequences-sur-leconomie",
+      "date_source": "2025-09-19",
+      "page_ou_tableau": null,
+      "mode_acces": "extrait de moteur de recherche, document non ouvert",
+      "verdict": "confirmée",
+      "note": "Les deux adresses du Trésor renvoient une erreur 403. Les bornes -0,2 et -0,05 n'ont pas été relues."
+    },
+    {
+      "id": "c12_flamanville",
+      "libelle": "Flamanville 3, coût total",
+      "poids_dans_le_modele": "faible",
+      "parametres_concernes": [
+        "nucléaire"
+      ],
+      "valeur_fichier": {
+        "centre": 23.7,
+        "bas": 22.6,
+        "haut": 23.7,
+        "unite": "Md€ 2023"
+      },
+      "source_fichier": "Cour des comptes, filière EPR, via AFP",
+      "url_fichier": "https://www.connaissancedesenergies.org/afp/programme-depr-la-cour-des-comptes-publie-un-rapport-critique-et-recalcule-le-cout-de-flamanville-3-250114",
+      "valeur_lue": "23,7 Md€ de 2023 selon la Cour des comptes (20,4 Md€ de 2015) ; 22,6 Md€ de 2023 selon EDF ; devis initial de 3,3 Md€ ; douze ans de retard",
+      "source_lue": "dépêche AFP reprise par Connaissance des énergies",
+      "url_lue": "https://www.connaissancedesenergies.org/afp/programme-depr-la-cour-des-comptes-publie-un-rapport-critique-et-recalcule-le-cout-de-flamanville-3-250114",
+      "date_source": "2025-01-14",
+      "page_ou_tableau": "corps de la dépêche",
+      "mode_acces": "source secondaire lue",
+      "verdict": "confirmée",
+      "note": ""
+    },
+    {
+      "id": "c06_canada",
+      "libelle": "Canada, baisse du déficit fédéral 1993-94 à 1996-97",
+      "poids_dans_le_modele": "faible",
+      "parametres_concernes": [
+        "précédents de consolidation"
+      ],
+      "valeur_fichier": {
+        "centre": 4.9,
+        "bas": null,
+        "haut": null,
+        "unite": "points de PIB"
+      },
+      "source_fichier": "Chambre des communes du Canada, comité des finances",
+      "url_fichier": "https://www.ourcommons.ca/documentviewer/en/36-1/FINA/report-2/page-21",
+      "valeur_lue": "déficit fédéral de près de 6 % du PIB en 1993-1994 à 1,1 % en 1996-1997 ; 6,90 $ de baisse de dépense pour 1 $ de recette nouvelle, soit environ 87 % par la dépense (calcul)",
+      "source_lue": "Chambre des communes du Canada, comité des finances, deuxième rapport",
+      "url_lue": "https://www.ourcommons.ca/documentviewer/en/36-1/FINA/report-2/page-21",
+      "date_source": "1997",
+      "page_ou_tableau": "page 21 du rapport en ligne",
+      "mode_acces": "lu dans le document",
+      "verdict": "confirmée",
+      "note": "La note du fichier dit 90 % par la dépense ; le rapport donne un rapport de 6,90 pour 1."
+    },
+    {
+      "id": "c09_us_pib",
+      "libelle": "États-Unis, effet des droits sur la croissance 2026",
+      "poids_dans_le_modele": "moyen",
+      "parametres_concernes": [
+        "protection"
+      ],
+      "valeur_fichier": {
+        "centre": -0.4,
+        "bas": null,
+        "haut": null,
+        "unite": "point de PIB"
+      },
+      "source_fichier": "Yale Budget Lab",
+      "url_fichier": "https://budgetlab.yale.edu/research/state-us-tariffs-january-19-2026",
+      "valeur_lue": null,
+      "source_lue": "Yale Budget Lab",
+      "url_lue": "https://budgetlab.yale.edu/research/state-us-tariffs-january-19-2026",
+      "date_source": "2026-01-19",
+      "page_ou_tableau": null,
+      "mode_acces": "extrait de moteur de recherche, document non ouvert",
+      "verdict": "introuvable",
+      "note": "La page est revenue tronquée et la copie locale research/raw/elasticites/yale_apr2026.txt est illisible. Valeur non vérifiée."
+    },
+    {
+      "id": "c10_pib_potentiel",
+      "libelle": "Solde migratoire fortement réduit, PIB potentiel",
+      "poids_dans_le_modele": "fort",
+      "parametres_concernes": [
+        "immig_restrict"
+      ],
+      "valeur_fichier": {
+        "centre": -0.1,
+        "bas": -0.15,
+        "haut": 0,
+        "unite": "point de croissance par an"
+      },
+      "source_fichier": "Reflets et perspectives de la vie économique 2019/1",
+      "url_fichier": "https://shs.cairn.info/revue-reflets-et-perspectives-de-la-vie-economique-2019-1-page-121?lang=fr",
+      "valeur_lue": null,
+      "source_lue": "Reflets et perspectives de la vie économique 2019/1",
+      "url_lue": "https://shs.cairn.info/revue-reflets-et-perspectives-de-la-vie-economique-2019-1-page-121?lang=fr",
+      "date_source": "2019",
+      "page_ou_tableau": null,
+      "mode_acces": "extrait de moteur de recherche, document non ouvert",
+      "verdict": "introuvable",
+      "note": "Erreur 403 sur cairn.info. La note du fichier dit elle-même que le pays étudié est probablement la Belgique. À remplacer par une source française ou par un calcul comptable explicite."
+    },
+    {
+      "id": "c16_greve_jours",
+      "libelle": "Jours de grève pour 1 000 salariés, année ordinaire",
+      "poids_dans_le_modele": "faible",
+      "parametres_concernes": [
+        "aléa social"
+      ],
+      "valeur_fichier": {
+        "centre": 85,
+        "bas": 58,
+        "haut": 107,
+        "unite": "jours"
+      },
+      "source_fichier": "Dares, via vie-publique.fr et Éditions Tissot",
+      "url_fichier": "https://www.vie-publique.fr/en-bref/297208-greves-2023-la-reforme-des-retraites-premier-motif-de-contestation",
+      "valeur_lue": null,
+      "source_lue": "Dares, via vie-publique.fr",
+      "url_lue": "https://www.vie-publique.fr/en-bref/297208-greves-2023-la-reforme-des-retraites-premier-motif-de-contestation",
+      "date_source": "2025",
+      "page_ou_tableau": null,
+      "mode_acces": "extrait de moteur de recherche, document non ouvert",
+      "verdict": "introuvable",
+      "note": "La page est revenue vide."
+    }
+  ],
+  "canaux": [
+    {
+      "canal": "Multiplicateurs de dépense publique",
+      "parametres_params_js": {
+        "mult_g_cons": [
+          0.4,
+          0.78,
+          1.1
+        ],
+        "mult_g_inv": [
+          0.7,
+          1.0,
+          1.4
+        ],
+        "mult_tr_low": [
+          0.5,
+          0.8,
+          1.1
+        ],
+        "mult_tr_mid": [
+          0.3,
+          0.6,
+          0.9
+        ],
+        "gap_rho": [
+          0.7,
+          0.82,
+          0.9
+        ]
+      },
+      "fourchette_litterature": "dépense publique : 0,6 à 1 en temps normal, proche de 1 en moyenne, 0,7 à 0,9 de plus en bas de cycle ; investissement public : environ 0,5 de plus que la dépense courante, 1,4 à deux ans dans Mésange ; transferts : 0,3 à 0,4 de moins que la dépense",
+      "sources": [
+        {
+          "reference": "Gechert (2015), Oxford Economic Papers 67(3), résumé reproduit par IDEAS/RePEc",
+          "url": "https://ideas.repec.org/a/oup/oxecpp/v67y2015i3p553-580..html",
+          "date": "2015",
+          "page_ou_tableau": "résumé",
+          "mode_acces": "source secondaire lue",
+          "valeur_lue": "104 études ; multiplicateur de dépense proche de 1 ; dépense 0,3 à 0,4 au-dessus des impôts et transferts ; investissement public environ 0,5 au-dessus"
+        },
+        {
+          "reference": "Gechert et Rannenberg (2018), Journal of Economic Surveys 32(4), résumé reproduit par IDEAS/RePEc",
+          "url": "https://ideas.repec.org/a/bla/jecsur/v32y2018i4p1160-1182.html",
+          "date": "2018",
+          "page_ou_tableau": "résumé",
+          "mode_acces": "source secondaire lue",
+          "valeur_lue": "98 études, plus de 1 800 observations ; multiplicateurs de dépense plus élevés de 0,7 à 0,9 en bas de cycle ; multiplicateurs d'impôt insensibles au régime"
+        },
+        {
+          "reference": "Ramey (2019), Journal of Economic Perspectives 33(2)",
+          "url": "https://www.aeaweb.org/articles?id=10.1257/jep.33.2.89",
+          "date": "2019",
+          "page_ou_tableau": "résumé, page de l'éditeur",
+          "mode_acces": "lu dans le document",
+          "valeur_lue": "dépense : 0,6 à 1 ; impôts : -2 à -3"
+        },
+        {
+          "reference": "FIPECO, d'après Mésange 2017 (DG Trésor, Insee)",
+          "url": "https://fipeco.fr/fiche/Leffet-multiplicateur-dune-variation-du-d%C3%A9ficit-public",
+          "date": null,
+          "page_ou_tableau": "fiche (copie locale research/raw/elasticites/fipeco_mult.txt)",
+          "mode_acces": "source secondaire lue",
+          "valeur_lue": "ensemble des dépenses : 1,1 à deux ans, 0,9 à cinq ans ; investissement public : 1,4 puis 0,9 ; OCDE 2013 à deux ans : 1,0 investissement, 0,6 prestations ; FMI 2014 : 1,4 à quatre ans pour l'investissement"
+        },
+        {
+          "reference": "Institut Avant-garde (2025), tableau 7",
+          "url": "https://www.institutavantgarde.fr/wp-content/uploads/2025/10/Institut_avant-garde-Redresser-les-finances-publiques.pdf",
+          "date": "2025-10",
+          "page_ou_tableau": "tableau 7, p. 16 du PDF (copie locale)",
+          "mode_acces": "lu dans le document",
+          "valeur_lue": "dépense : 0,78 ; 1,06 ; 1,03 ; 0,95 ; 0,86 ; 0,78 de la première à la sixième année"
+        }
+      ],
+      "verdict": "dans la fourchette pour les centrales ; trop étroit vers le haut ; décroissance plus rapide que la source Mésange",
+      "proposition": {
+        "mult_g_cons": [
+          0.4,
+          0.78,
+          1.5
+        ],
+        "mult_g_inv": [
+          0.7,
+          1.1,
+          1.8
+        ]
+      },
+      "note": "La borne haute de 1,1, lue comme un 95e centile, tombe sur la moyenne des méta-analyses et exclut les multiplicateurs de bas de cycle. Avec gap_rho 0,82 et un report de 0,45, le multiplicateur de dépense du modèle vaut 0,99 la deuxième année puis 0,55 la cinquième, contre 0,86 dans le tableau source."
+    },
+    {
+      "canal": "Multiplicateurs d'impôt",
+      "parametres_params_js": {
+        "mult_tax_hh": [
+          0.2,
+          0.41,
+          0.6
+        ],
+        "mult_cot_sal": [
+          0.2,
+          0.41,
+          0.6
+        ],
+        "mult_vat": [
+          0.2,
+          0.32,
+          0.5
+        ],
+        "mult_tax_top": [
+          0,
+          0.2,
+          0.5
+        ],
+        "mult_tax_biz": [
+          0.1,
+          0.2,
+          0.4
+        ],
+        "mult_cot": [
+          0.1,
+          0.2,
+          0.5
+        ]
+      },
+      "fourchette_litterature": "impôts des ménages : 0,6 à 0,7 selon les méta-analyses (dépense moins 0,3 à 0,4), 0,41 puis 0,83 la deuxième année dans Mésange, 2 à 3 selon les estimations narratives ; hauts revenus : effet faible ; TVA : 0,3 la première année, 0,66 la deuxième dans Mésange",
+      "sources": [
+        {
+          "reference": "Gechert (2015)",
+          "url": "https://ideas.repec.org/a/oup/oxecpp/v67y2015i3p553-580..html",
+          "date": "2015",
+          "page_ou_tableau": "résumé",
+          "mode_acces": "source secondaire lue",
+          "valeur_lue": "impôts et transferts 0,3 à 0,4 sous la dépense"
+        },
+        {
+          "reference": "Ramey (2019)",
+          "url": "https://www.aeaweb.org/articles?id=10.1257/jep.33.2.89",
+          "date": "2019",
+          "page_ou_tableau": "résumé, page de l'éditeur",
+          "mode_acces": "lu dans le document",
+          "valeur_lue": "impôts : -2 à -3"
+        },
+        {
+          "reference": "Mertens et Ravn (2013), American Economic Review 103(4), résumé reproduit par IDEAS/RePEc",
+          "url": "https://ideas.repec.org/a/aea/aecrev/v103y2013i4p1212-47.html",
+          "date": "2013",
+          "page_ou_tableau": "résumé",
+          "mode_acces": "source secondaire lue",
+          "valeur_lue": "effets de court terme qualifiés d'importants, sans chiffre dans le résumé"
+        },
+        {
+          "reference": "Zidar (2019), Journal of Political Economy 127(3), résumé reproduit par IDEAS/RePEc",
+          "url": "https://ideas.repec.org/a/ucp/jpolec/doi10.1086-701424.html",
+          "date": "2019",
+          "page_ou_tableau": "résumé",
+          "mode_acces": "source secondaire lue",
+          "valeur_lue": "l'effet des baisses d'impôt sur l'emploi vient des ménages modestes ; effet faible pour les 10 % les plus aisés"
+        },
+        {
+          "reference": "Institut Avant-garde (2025), tableau 7",
+          "url": "https://www.institutavantgarde.fr/wp-content/uploads/2025/10/Institut_avant-garde-Redresser-les-finances-publiques.pdf",
+          "date": "2025-10",
+          "page_ou_tableau": "tableau 7, p. 16 du PDF",
+          "mode_acces": "lu dans le document",
+          "valeur_lue": "IR et CSG : 0,41 ; 0,83 ; 0,88 ; 0,80 ; 0,81 ; 0,80. TVA : 0,32 ; 0,66 ; 0,72 ; 0,77 ; 0,81 ; 0,85. Cotisations employeurs : 0,2 ; 0,55 ; 0,76 ; 0,87 ; 0,97 ; 1,1. IS : 0,2 ; 0,3 ; 0,4 ensuite (OFCE)"
+        },
+        {
+          "reference": "FIPECO, d'après Mésange 2017 et OCDE 2013",
+          "url": "https://fipeco.fr/fiche/Leffet-multiplicateur-dune-variation-du-d%C3%A9ficit-public",
+          "date": null,
+          "page_ou_tableau": "fiche (copie locale)",
+          "mode_acces": "source secondaire lue",
+          "valeur_lue": "baisse de CSG : 0,8 à deux et cinq ans ; OCDE à deux ans : 0,6 impôt sur le revenu, 0,3 impôts indirects"
+        }
+      ],
+      "verdict": "trop bas à partir de la deuxième année et trop étroit vers le haut pour les impôts des ménages et la TVA ; dans la fourchette pour les hauts revenus et les entreprises",
+      "proposition": {
+        "mult_tax_hh": [
+          0.2,
+          0.5,
+          1.0
+        ],
+        "mult_cot_sal": [
+          0.2,
+          0.5,
+          1.0
+        ],
+        "mult_vat": [
+          0.15,
+          0.4,
+          0.8
+        ]
+      },
+      "note": "Effet total du modèle (demande plus offre) la deuxième année : 0,62 pour l'IR et la CSG contre 0,83 dans la source, 0,51 pour la TVA contre 0,66. La borne haute de 0,6 exclut toute la littérature narrative."
+    },
+    {
+      "canal": "Salaire minimum et emploi",
+      "parametres_params_js": {
+        "smic.nairu (point de chômage structurel par % de hausse réelle)": [
+          0.008,
+          0.05,
+          0.1
+        ]
+      },
+      "fourchette_litterature": "de 0,002 (Espagne 2019) à 0,065 (Kramarz et Philippon repris par le groupe d'experts en 2012) ; 0,015 avec l'élasticité médiane de Dube, 0,035 avec celle de l'OBR (conversions faites ici)",
+      "sources": [
+        {
+          "reference": "Cengiz, Dube, Lindner, Zipperer (2019), Quarterly Journal of Economics 134(3), résumé reproduit par IDEAS/RePEc",
+          "url": "https://ideas.repec.org/a/oup/qjecon/v134y2019i3p1405-1454..html",
+          "date": "2019",
+          "page_ou_tableau": "résumé",
+          "mode_acces": "source secondaire lue",
+          "valeur_lue": "138 hausses d'État, 1979-2016 ; nombre d'emplois à bas salaire inchangé sur cinq ans ; quelques pertes dans les secteurs exposés"
+        },
+        {
+          "reference": "Dube (2019), revue pour le Trésor britannique",
+          "url": "https://assets.publishing.service.gov.uk/media/5dc0312940f0b637a03ffa96/impacts_of_minimum_wages_review_of_the_international_evidence_Arindrajit_Dube_web.pdf",
+          "date": "2019-11",
+          "page_ou_tableau": "p. 31, p. 39 et p. 51 (72 pages)",
+          "mode_acces": "lu dans le document",
+          "valeur_lue": "élasticité de l'emploi au salaire propre : médiane -0,17 ; -0,19 sur 26 estimations américaines ; fourchette -0,04 à -0,17 ; l'OBR retenait -0,4 ; résultats observés jusqu'à 59 % du salaire médian, 81 % dans certains comtés"
+        },
+        {
+          "reference": "Kramarz et Philippon (2001), Journal of Public Economics 82(1), résumé reproduit par IDEAS/RePEc",
+          "url": "https://ideas.repec.org/a/eee/pubeco/v82y2001i1p115-146.html",
+          "date": "2001",
+          "page_ou_tableau": "résumé",
+          "mode_acces": "source secondaire lue",
+          "valeur_lue": "+1 % de coût, +1,5 % de probabilité de perte d'emploi pour les salariés touchés, France 1990-1998 ; effet faible et non significatif des baisses de charges sur l'entrée en emploi"
+        },
+        {
+          "reference": "Groupe d'experts sur le SMIC, rapport de novembre 2012",
+          "url": null,
+          "date": "2012-11",
+          "page_ou_tableau": "note 5 (copie locale research/raw/elasticites/smic_experts_2012-11.txt, l. 285-287)",
+          "mode_acces": "lu dans le document",
+          "valeur_lue": "+1 % de SMIC : perte de 1,5 % des emplois à ce niveau, environ 20 000"
+        },
+        {
+          "reference": "Salerya, compte rendu du rapport 2026 du groupe d'experts",
+          "url": "https://salerya.fr/bulletin/groupe-experts-smic-rapport-2026-coup-de-pouce/",
+          "date": "2026-12",
+          "page_ou_tableau": "copie locale research/raw/elasticites/salerya_smic2026.txt",
+          "mode_acces": "source secondaire lue",
+          "valeur_lue": "SMIC à 62,5 % du salaire médian en 2025, plus de 14 % des salariés concernés ; gel de la référence des allègements : -110 000 équivalents temps plein (83 400 à 123 800) ; -125 000 à terme avec la hausse du SMIC"
+        },
+        {
+          "reference": "Bossler, Chittka, Schank (2024), IZA DP 17575",
+          "url": "https://docs.iza.org/dp17575.pdf",
+          "date": "2024-12",
+          "page_ou_tableau": "p. 3, p. 18-19",
+          "mode_acces": "lu dans le document",
+          "valeur_lue": "Allemagne 2022 : élasticité de -0,2 en volume d'heures"
+        },
+        {
+          "reference": "Hijzen, Montenegro, Pessoa (2023), OCDE",
+          "url": "https://ideas.repec.org/p/oec/elsaab/298-en.html",
+          "date": "2023",
+          "page_ou_tableau": "résumé",
+          "mode_acces": "source secondaire lue",
+          "valeur_lue": "Espagne 2019 : -0,6 % d'emploi parmi les 7 % de salariés touchés par une hausse de 22 %"
+        }
+      ],
+      "verdict": "trop haut pour la centrale ; fourchette correcte",
+      "proposition": {
+        "smic.nairu": [
+          0.005,
+          0.035,
+          0.1
+        ]
+      },
+      "note": "La centrale de 0,05 équivaut à environ 15 000 chômeurs de plus par point de SMIC pour une population active d'environ 31 millions, proche de l'estimation française de 2001 (20 000). Les évaluations publiées depuis 2019 donnent trois à quatre fois moins. Le SMIC français est déjà au-dessus des niveaux relatifs où ces évaluations ont été faites, ce qui justifie de ne pas descendre plus bas."
+    },
+    {
+      "canal": "Allègements de cotisations employeurs",
+      "parametres_params_js": {
+        "sup_cot": [
+          0.1,
+          0.6,
+          1.0
+        ],
+        "nairu_cot": [
+          0.1,
+          0.35,
+          0.8
+        ],
+        "mult_cot": [
+          0.1,
+          0.2,
+          0.5
+        ]
+      },
+      "fourchette_litterature": "évaluations ex post : 100 000 à 160 000 emplois pour le CICE, effet positif sous 1,6 SMIC, peu d'effet sur les exportations au-dessus ; Mésange : +0,6 point de PIB à deux ans et +1,0 à cinq ans pour un point de PIB de baisse, 210 000 puis 320 000 emplois",
+      "sources": [
+        {
+          "reference": "France Stratégie, communiqué du 1er septembre 2020",
+          "url": "https://www.strategie-plan.gouv.fr/files/files/Presse/CP%202020/2020-09-01_Evaluation%20du%20CICE%20%3B%20France%20Strat%C3%A9gie%20publie%20une%20synth%C3%A8se%20des%20travaux%20d%27approfondissement.pdf",
+          "date": "2020-09-01",
+          "page_ou_tableau": "p. 1-2",
+          "mode_acces": "lu dans le document",
+          "valeur_lue": "100 000 emplois (micro), 160 000 (macro)"
+        },
+        {
+          "reference": "Banque de France, Bulletin 231/6",
+          "url": "https://www.banque-france.fr/fr/publications-et-statistiques/publications/les-politiques-economiques-ont-contribue-aux-fortes-creations-demplois-en-france-de-2016-2019",
+          "date": "2020-10-21",
+          "page_ou_tableau": "page de présentation",
+          "mode_acces": "lu dans le document",
+          "valeur_lue": "près de 240 000 emplois marchands pour CICE et Pacte de responsabilité"
+        },
+        {
+          "reference": "CAE, note n° 49 (L'Horty, Martin, Mayer)",
+          "url": "https://www.cae-eco.fr/Baisses-de-charges-stop-ou-encore",
+          "date": "2019-01",
+          "page_ou_tableau": "page de présentation de la note",
+          "mode_acces": "lu dans le document",
+          "valeur_lue": "effet positif sur l'emploi pour les baisses ciblées sous 1,6 SMIC ; peu d'effet sur les exportations pour les salaires plus élevés"
+        },
+        {
+          "reference": "Cahuc, Carcillo, Le Barbanchon (2019), Review of Economic Studies 86(2), résumé reproduit par IDEAS/RePEc",
+          "url": "https://ideas.repec.org/a/oup/restud/v86y2019i2p593-626..html",
+          "date": "2019",
+          "page_ou_tableau": "résumé",
+          "mode_acces": "source secondaire lue",
+          "valeur_lue": "effet emploi significatif d'une aide à l'embauche non anticipée, temporaire et ciblée sur des salaires rigides ; coût par emploi bien plus élevé pour une aide permanente"
+        },
+        {
+          "reference": "FIPECO, d'après Mésange 2017",
+          "url": "https://fipeco.fr/fiche/Leffet-multiplicateur-dune-variation-du-d%C3%A9ficit-public",
+          "date": null,
+          "page_ou_tableau": "fiche (copie locale)",
+          "mode_acces": "source secondaire lue",
+          "valeur_lue": "baisse de cotisations employeurs d'un point de PIB : +0,6 à deux ans, +1,0 à cinq ans ; 210 000 puis 320 000 emplois"
+        }
+      ],
+      "verdict": "dans la fourchette",
+      "proposition": null,
+      "note": "Effet de long terme du modèle pour un point de PIB : environ 0,8 % de PIB, entre les évaluations ex post et Mésange. Le paramètre ne distingue pas le ciblage : une baisse concentrée au-dessus de 1,6 SMIC devrait recevoir un effet proche de zéro."
+    },
+    {
+      "canal": "Âge de la retraite",
+      "parametres_params_js": {
+        "ret_age.sup (% de PIB potentiel par année d'âge)": [
+          0.49,
+          0.6,
+          0.71
+        ],
+        "ret_age.nairu (point par année d'âge)": [
+          -0.15,
+          0,
+          0.2
+        ]
+      },
+      "fourchette_litterature": "PIB à dix ans : 0,49 (OFCE), 0,6 (DG Trésor), 0,71 (I-MIP) ; à long terme 0,7 à 0,93 ; à cinq ans 0,36 à 0,5. Chômage à cinq ans : de -0,30 point (I-MIP) à +0,31 (OFCE), +0,56 à deux ans pour l'OFCE",
+      "sources": [
+        {
+          "reference": "COR, simulations macroéconomiques des leviers d'équilibre, tableau 4",
+          "url": "https://www.cor-retraites.fr/sites/default/files/2026-03/Doc_02_Simul%20macro%C3%A9co%20leviers%20d%27%C3%A9quilibre.pdf",
+          "date": "2026-03",
+          "page_ou_tableau": "tableau 4, p. 7 du document, p. 9 du PDF (copie locale research/raw/elasticites/cor_simul_leviers.pdf)",
+          "mode_acces": "lu dans le document",
+          "valeur_lue": "report d'un an de l'âge d'ouverture des droits, PIB à 1, 2, 5, 10 et 20 ans : DG Trésor 0,1 ; 0,5 ; 0,5 ; 0,6 ; 0,7. I-MIP 0,21 ; 0,28 ; 0,44 ; 0,71 ; 0,82. OFCE 0,01 ; 0,11 ; 0,36 ; 0,49 ; 0,65. Long terme : 210 000 à 240 000 emplois"
+        },
+        {
+          "reference": "Public Sénat, audition du premier président de la Cour des comptes",
+          "url": "https://www.publicsenat.fr/actualites/emploi/retraites-si-vous-abrogez-la-reforme-de-2023-cest-10-milliards-deuros-de-plus-quil-faut-trouver-souligne-pierre-moscovici",
+          "date": "2025-03-05",
+          "page_ou_tableau": "corps de l'article",
+          "mode_acces": "source secondaire lue",
+          "valeur_lue": "retour à 62 ans : 10,4 Md€ de déficit supplémentaire du système en 2035"
+        }
+      ],
+      "verdict": "trop étroit",
+      "proposition": {
+        "ret_age.sup": [
+          0.3,
+          0.6,
+          0.95
+        ],
+        "ret_age.nairu": [
+          -0.35,
+          0,
+          0.4
+        ]
+      },
+      "note": "Les bornes actuelles sont les trois estimations ponctuelles à dix ans, lues comme des 5e et 95e centiles : l'incertitude de chaque modèle et la dispersion selon l'horizon sont absentes. Les simulations portent sur un relèvement à partir de 64 ans ; les programmes qui abaissent l'âge de deux à quatre ans sortent du domaine simulé, ce qui plaide aussi pour des bornes plus larges."
+    },
+    {
+      "canal": "Fiscalité du capital et des hauts patrimoines",
+      "parametres_params_js": {
+        "sup_tax_top": [
+          -0.05,
+          0.1,
+          0.4
+        ],
+        "mult_tax_top": [
+          0,
+          0.2,
+          0.5
+        ],
+        "attract_tax_top": [
+          0.5,
+          3,
+          7
+        ],
+        "unc_tax_top": [
+          0,
+          0.5,
+          1.5
+        ]
+      },
+      "fourchette_litterature": "un point de taux marginal d'impôt sur la fortune : stock de contribuables fortunés -2 %, valeur ajoutée -0,10 %, investissement -0,07 %, emploi -0,02 % ; élasticité de long terme du patrimoine taxable élevée au sommet ; aucun effet positif établi de la taxation des dividendes sur l'investissement",
+      "sources": [
+        {
+          "reference": "Jakobsen, Kleven, Kolsrud, Landais, Muñoz (2024), NBER Working Paper 32153, résumé reproduit par IDEAS/RePEc",
+          "url": "https://ideas.repec.org/p/nbr/nberwo/32153.html",
+          "date": "2024",
+          "page_ou_tableau": "résumé",
+          "mode_acces": "source secondaire lue",
+          "valeur_lue": "un point de taux en plus : -2 % de contribuables fortunés ; emploi -0,02 %, investissement -0,07 %, valeur ajoutée -0,10 %"
+        },
+        {
+          "reference": "Jakobsen, Jakobsen, Kleven, Zucman (2020), Quarterly Journal of Economics 135(1), résumé reproduit par IDEAS/RePEc",
+          "url": "https://ideas.repec.org/a/oup/qjecon/v135y2020i1p329-388..html",
+          "date": "2020",
+          "page_ou_tableau": "résumé",
+          "mode_acces": "source secondaire lue",
+          "valeur_lue": "effets nets à court et moyen terme, plus forts pour les très hauts patrimoines ; pas de chiffre dans le résumé"
+        },
+        {
+          "reference": "American Economic Review, rétractation de Boissel et Matray (2022) et commentaire de Bach, Bozio, Guillouzouic, Malgouyres",
+          "url": "https://www.aeaweb.org/doi/10.1257/aer.113.7.2053",
+          "date": "2023-07",
+          "page_ou_tableau": "avis et résumé, pages de l'éditeur",
+          "mode_acces": "lu dans le document",
+          "valeur_lue": "article rétracté ; pas d'effet positif net de la taxation des dividendes sur l'investissement"
+        },
+        {
+          "reference": "Légifiscal, exécution de la contribution différentielle sur les hauts revenus",
+          "url": "https://www.legifiscal.fr/actualites-fiscales/4455-contribution-differentielle-hauts-revenus-04-md-recettes-lieu-19-prevu.html",
+          "date": "2026-03-24",
+          "page_ou_tableau": "corps de l'article",
+          "mode_acces": "source secondaire lue",
+          "valeur_lue": "0,4 Md€ encaissés contre 1,9 Md€ prévus en 2025"
+        },
+        {
+          "reference": "France Stratégie, comité d'évaluation des réformes de la fiscalité du capital, rapport final",
+          "url": "https://www.strategie-plan.gouv.fr/en/publications/committee-evaluation-capital-tax-reforms-final-report-committees-opinion",
+          "date": "2023-10-16",
+          "page_ou_tableau": "page de présentation (copie locale research/raw/elasticites/capital_final_en.txt)",
+          "mode_acces": "lu dans le document",
+          "valeur_lue": "la page liste les thèmes du rapport (départs et retours, bilan budgétaire, effets sur l'économie réelle) sans chiffre ; le PDF de l'avis renvoie une erreur 404"
+        }
+      ],
+      "verdict": "dans la fourchette ; signe discutable pour la borne basse",
+      "proposition": {
+        "sup_tax_top": [
+          0,
+          0.1,
+          0.4
+        ]
+      },
+      "note": "La borne basse négative reposait sur l'article rétracté. Les conclusions chiffrées du comité de France Stratégie n'ont pas pu être relues. L'écart d'exécution de la CDHR concerne les fourchettes de rendement des programmes plus que params.js."
+    },
+    {
+      "canal": "Impôt sur les sociétés et impôts de production",
+      "parametres_params_js": {
+        "sup_tax_biz": [
+          0,
+          0.25,
+          0.6
+        ],
+        "nairu_tax_biz": [
+          0,
+          0.05,
+          0.15
+        ],
+        "mult_tax_biz": [
+          0.1,
+          0.2,
+          0.4
+        ],
+        "attract_tax_biz": [
+          1,
+          4,
+          8
+        ]
+      },
+      "fourchette_litterature": "de zéro (méta-analyse corrigée du biais de publication, évaluations ex post françaises) à 0,4 à long terme dans les modèles macroéconomiques ; la C3S réduirait les exportations d'environ 1 %",
+      "sources": [
+        {
+          "reference": "Gechert et Heimberger (2022), European Economic Review 147, résumé reproduit par IDEAS/RePEc",
+          "url": "https://ideas.repec.org/a/eee/eecrev/v147y2022ics0014292122000885.html",
+          "date": "2022",
+          "page_ou_tableau": "résumé",
+          "mode_acces": "source secondaire lue",
+          "valeur_lue": "441 estimations, 42 études ; biais de publication en faveur d'effets favorables à la croissance ; après correction, un effet nul n'est pas rejeté"
+        },
+        {
+          "reference": "IPP, rapport n° 60, La baisse des impôts de production",
+          "url": "https://www.ipp.eu/wp-content/uploads/2025/10/FS_ImpotsProductions-9.pdf",
+          "date": "2025-10",
+          "page_ou_tableau": "synthèse des résultats, p. 12-13 (copie locale research/raw/elasticites/ipp_impots_prod.txt)",
+          "mode_acces": "lu dans le document",
+          "valeur_lue": "réforme de la CFE : pas d'effet détecté sur les exportations ni l'investissement ; seuils de CVAE : aucun effet significatif sur le comportement des entreprises"
+        },
+        {
+          "reference": "CAE, note n° 53 (Martin et Trannoy)",
+          "url": "https://www.cae-eco.fr/staticfiles/pdf/cae-note053.pdf",
+          "date": "2019-06",
+          "page_ou_tableau": "p. 1 (12 pages)",
+          "mode_acces": "lu dans le document",
+          "valeur_lue": "la C3S réduit les exportations d'environ 1 % et pèse sur la survie des entreprises ; suppression recommandée de la C3S puis de la CVAE"
+        },
+        {
+          "reference": "Institut Avant-garde (2025), tableau 7",
+          "url": "https://www.institutavantgarde.fr/wp-content/uploads/2025/10/Institut_avant-garde-Redresser-les-finances-publiques.pdf",
+          "date": "2025-10",
+          "page_ou_tableau": "tableau 7, p. 16 du PDF",
+          "mode_acces": "lu dans le document",
+          "valeur_lue": "IS : 0,2 ; 0,3 ; puis 0,4 (OFCE)"
+        }
+      ],
+      "verdict": "dans la fourchette",
+      "proposition": null,
+      "note": "La centrale de 0,25 se situe entre les évaluations ex post, proches de zéro, et les modèles. La borne basse à zéro est justifiée."
+    },
+    {
+      "canal": "Immigration, croissance et finances publiques",
+      "parametres_params_js": {
+        "immig_restrict.sup (% de PIB potentiel pour un indice de 1)": [
+          -1.1,
+          -0.5,
+          -0.05
+        ],
+        "immig_restrict.immig (%)": [
+          -55,
+          -45,
+          -30
+        ],
+        "regularize.sup (par millier)": [
+          0,
+          0.0003,
+          0.0008
+        ]
+      },
+      "fourchette_litterature": "PIB total : à peu près proportionnel à la population (OBR : +200 000 de solde par an pendant cinq ans, PIB +1,5 %) ; PIB par habitant : de zéro à -0,4 % dans le scénario bas de l'OBR ; solde budgétaire : -0,5 à +0,05 % du PIB en France ; salaires des natifs : effet moyen nul",
+      "sources": [
+        {
+          "reference": "OBR, encadrés sur la migration",
+          "url": "https://obr.uk/box/net-migration-and-gdp-per-person/",
+          "date": "2024 (date de l'encadré sur le PIB par personne non confirmée)",
+          "page_ou_tableau": null,
+          "mode_acces": "extrait de moteur de recherche, document non ouvert",
+          "valeur_lue": "solde migratoire relevé de 200 000 par an : PIB +1,5 % en 2028-2029, PIB par personne presque inchangé ; scénario bas : PIB par personne -0,4 % ; emprunt réduit de 19,9 Md£. Les pages de l'OBR renvoient une erreur 403"
+        },
+        {
+          "reference": "CEPII, La Lettre n° 394",
+          "url": "https://imap.cepii.fr/PDF_PUB/lettre/2018/let394.pdf",
+          "date": "2018-12",
+          "page_ou_tableau": "p. 1, tableau 1 p. 3",
+          "mode_acces": "lu dans le document",
+          "valeur_lue": "contribution nette de -0,5 à +0,05 % du PIB, 1979-2011"
+        },
+        {
+          "reference": "CEPII, Working Paper 2025-07",
+          "url": "https://www.cepii.fr/PDF_PUB/wp/2025/wp2025-07.pdf",
+          "date": "2025-05",
+          "page_ou_tableau": "p. 1-2, p. 11",
+          "mode_acces": "lu dans le document",
+          "valeur_lue": "effet moyen sur les salaires centré autour de zéro"
+        },
+        {
+          "reference": "Boubtane, Dumont, Rault (2016), Oxford Economic Papers 68(2), résumé reproduit par IDEAS/RePEc",
+          "url": "https://ideas.repec.org/a/oup/oxecpp/v68y2016i2p340-360..html",
+          "date": "2016",
+          "page_ou_tableau": "résumé",
+          "mode_acces": "source secondaire lue",
+          "valeur_lue": "une hausse durable des flux a un effet positif sur le PIB par travailleur ; pas de chiffre dans le résumé"
+        },
+        {
+          "reference": "d'Albis, Boubtane, Coulibaly (2018 et 2019)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6010334/",
+          "date": "2018",
+          "page_ou_tableau": null,
+          "mode_acces": "extrait de moteur de recherche, document non ouvert",
+          "valeur_lue": "les flux migratoires n'ont pas dégradé le PIB par habitant ni le solde public en Europe de l'Ouest (1985-2015) ; dans l'article de 2019 sur 19 pays de l'OCDE, solde public amélioré de 0,12 point de PIB au pic. Pages protégées contre les robots, non ouvertes"
+        },
+        {
+          "reference": "Insee, projections de population",
+          "url": null,
+          "date": null,
+          "page_ou_tableau": "copie locale research/raw/macro/insee-demographie-debats2027.txt, l. 73",
+          "mode_acces": "lu dans le document",
+          "valeur_lue": "hypothèse centrale : solde migratoire constant de +150 000 par an"
+        },
+        {
+          "reference": "Monras, Vázquez-Grenno, Elias (2017), IZA DP 10687",
+          "url": "https://docs.iza.org/dp10687.pdf",
+          "date": "2017",
+          "page_ou_tableau": "p. 3",
+          "mode_acces": "lu dans le document",
+          "valeur_lue": "+4 398 € de cotisations par immigré régularisé"
+        }
+      ],
+      "verdict": "trop bas en valeur absolue pour le PIB total ; dans la fourchette pour le PIB par habitant",
+      "proposition": {
+        "immig_restrict.sup": [
+          -2.0,
+          -1.1,
+          -0.3
+        ],
+        "moteur": "faire dépendre macro.popG du niveau de immig"
+      },
+      "note": "Un indice de 1 retire environ 170 000 entrées par an (45 % des 377 milliers de départ), soit de l'ordre d'un million d'habitants en dix ans si six entrants sur dix restent, hypothèse posée ici. Par proportionnalité, le PIB total baisse de l'ordre de 1 % à dix ans, contre 0,43 % dans le modèle. Comme macro.popG est fixe, le modèle lit sa perte comme une perte par habitant et sous-estime l'effet sur le dénominateur de la dette. La proposition chiffrée est un calcul comptable fait ici, à confirmer par une source française."
+    },
+    {
+      "canal": "Contrôle des prix et des loyers",
+      "parametres_params_js": {
+        "price_freeze.price": [
+          -2.5,
+          -1.2,
+          -0.3
+        ],
+        "price_freeze.sup": [
+          -0.5,
+          -0.15,
+          0
+        ],
+        "rent_control.housing (milliers de mises en chantier)": [
+          -40,
+          -15,
+          0
+        ]
+      },
+      "fourchette_litterature": "prix : effet temporaire sur l'inflation, contournement par de nouvelles références plus chères ; loyers : baisse des loyers encadrés dans 14 études sur 18, effet négatif sur la construction dans plus de la moitié des études, offre locative des bailleurs concernés -15 % à San Francisco, pas d'effet durable détecté à Paris",
+      "sources": [
+        {
+          "reference": "Aparicio et Cavallo, NBER Working Paper 24275 (publié dans Review of Economics and Statistics 103(3), 2021), résumé reproduit par IDEAS/RePEc",
+          "url": "https://ideas.repec.org/p/nbr/nberwo/24275.html",
+          "date": "2018",
+          "page_ou_tableau": "résumé",
+          "mode_acces": "source secondaire lue",
+          "valeur_lue": "Argentine 2007-2015 : effet seulement temporaire sur l'inflation, produits contrôlés restés disponibles, nouvelles variétés lancées à des prix plus élevés"
+        },
+        {
+          "reference": "Diamond, McQuade, Qian (2019), American Economic Review 109(9)",
+          "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20181289",
+          "date": "2019",
+          "page_ou_tableau": "résumé, page de l'éditeur",
+          "mode_acces": "lu dans le document",
+          "valeur_lue": "offre locative des bailleurs concernés -15 % ; mobilité des locataires -20 % ; hausse probable des loyers de marché à long terme"
+        },
+        {
+          "reference": "Kholodilin, DIW Roundup 139",
+          "url": "https://www.diw.de/documents/publikationen/73/diw_01.c.833177.de/diw_roundup_139_en.pdf",
+          "date": "2022",
+          "page_ou_tableau": "p. 4-5 (copie locale research/raw/elasticites/kholodilin.txt)",
+          "mode_acces": "lu dans le document",
+          "valeur_lue": "60 études ; loyers encadrés en baisse dans 14 études sur 18 ; mobilité en baisse dans toutes ; construction : effet négatif dans plus de la moitié, nul dans plusieurs"
+        },
+        {
+          "reference": "APUR, rapport de juin 2025",
+          "url": "https://www.apur.org/sites/default/files/2025-06/rapport-impact_encadrement_loyers_paris.pdf",
+          "date": "2025-06",
+          "page_ou_tableau": "tableau 9 p. 27, conclusion p. 43",
+          "mode_acces": "lu dans le document",
+          "valeur_lue": "loyers -5 à -5,2 % à Paris ; pas d'effet durable détecté sur l'offre"
+        }
+      ],
+      "verdict": "dans la fourchette pour les loyers ; signe discutable à long terme pour l'effet du blocage sur le niveau des prix",
+      "proposition": {
+        "price_freeze.price": [
+          -2.5,
+          -0.6,
+          0
+        ],
+        "moteur": "faire revenir l'effet prix vers zéro en trois à cinq ans, sauf si une ligne budgétaire le finance"
+      },
+      "note": "L'effet du blocage sur le niveau des prix est aujourd'hui permanent dans le moteur. La seule évaluation ouverte le décrit comme temporaire."
+    },
+    {
+      "canal": "Protectionnisme",
+      "parametres_params_js": {
+        "protection.price": [
+          0.1,
+          0.6,
+          1.3
+        ],
+        "protection.sup": [
+          -1.5,
+          -0.6,
+          0
+        ]
+      },
+      "fourchette_litterature": "répercussion complète des droits sur les prix à l'importation, 20 % dans les prix de détail ; perte nette de revenu réel de 0,04 % du PIB américain en 2018 ; emploi manufacturier -1,4 % pour les secteurs exposés ; baisse durable de la production après une hausse de droits",
+      "sources": [
+        {
+          "reference": "Furceri, Hannan, Ostry, Rose (2020), Journal of Policy Modeling 42(4) et FMI WP 19/9, résumés reproduits par IDEAS/RePEc",
+          "url": "https://ideas.repec.org/a/eee/jpolmo/v42y2020i4p850-859.html",
+          "date": "2020",
+          "page_ou_tableau": "résumés",
+          "mode_acces": "source secondaire lue",
+          "valeur_lue": "151 pays, 1963-2014 : baisse significative et durable de la production et de la productivité, hausse du chômage et des inégalités, effet faible sur le solde commercial ; pas de grandeur dans les résumés"
+        },
+        {
+          "reference": "Amiti, Redding, Weinstein (2019), Journal of Economic Perspectives 33(4)",
+          "url": "https://www.aeaweb.org/articles?id=10.1257/jep.33.4.187",
+          "date": "2019",
+          "page_ou_tableau": "résumé, page de l'éditeur",
+          "mode_acces": "lu dans le document",
+          "valeur_lue": "répercussion complète ; perte de revenu réel de 1,4 Md$ par mois fin 2018"
+        },
+        {
+          "reference": "Fajgelbaum et al. (2020)",
+          "url": "https://ideas.repec.org/a/oup/qjecon/v135y2020i1p1-55..html",
+          "date": "2020",
+          "page_ou_tableau": "résumé",
+          "mode_acces": "source secondaire lue",
+          "valeur_lue": "perte nette de 0,04 % du PIB"
+        },
+        {
+          "reference": "Flaaen et Pierce (2019), FEDS 2019-086",
+          "url": "https://www.federalreserve.gov/econres/feds/files/2019086pap.pdf",
+          "date": "2019-12",
+          "page_ou_tableau": "p. 4 et p. 20",
+          "mode_acces": "lu dans le document",
+          "valeur_lue": "emploi manufacturier -1,4 %"
+        },
+        {
+          "reference": "Cavallo, Llamas, Vazquez (2025)",
+          "url": "https://ideas.repec.org/p/nbr/nberwo/34496.html",
+          "date": "2025-11",
+          "page_ou_tableau": "résumé",
+          "mode_acces": "source secondaire lue",
+          "valeur_lue": "répercussion de 20 % dans les prix de détail, 0,7 point d'indice des prix"
+        },
+        {
+          "reference": "Insee, note de conjoncture de juin 2025",
+          "url": "https://www.insee.fr/fr/statistiques/fichier/8594934/ndc-juin-2025-ecl6-Choc_US.pdf",
+          "date": "2025-06",
+          "page_ou_tableau": "p. 1",
+          "mode_acces": "lu dans le document",
+          "valeur_lue": "droits américains : -0,1 point de PIB pour la France"
+        }
+      ],
+      "verdict": "dans la fourchette",
+      "proposition": null,
+      "note": "Le signe et l'ordre de grandeur sont cohérents avec les études ouvertes. La grandeur de l'effet estimé par Furceri et ses coauteurs n'a pas été lue (texte complet inaccessible), ce qui empêche de resserrer la fourchette."
+    },
+    {
+      "canal": "Durée du travail",
+      "parametres_params_js": {
+        "work_time.sup (% de PIB potentiel par % d'heures)": [
+          0.15,
+          0.4,
+          0.7
+        ]
+      },
+      "fourchette_litterature": "de zéro (créations d'emplois compensant la baisse des heures, selon la Dares) à près de 1 (pertes d'emploi de 2 à 4 % pour les salariés passés de 40 à 39 heures) ; pas de différence d'emploi mesurable en Alsace-Moselle",
+      "sources": [
+        {
+          "reference": "Chemin et Wasmer (2009), Journal of Labor Economics 27(4), résumé reproduit par IDEAS/RePEc",
+          "url": "https://ideas.repec.org/a/ucp/jlabec/v27y2009i4p487-524.html",
+          "date": "2009",
+          "page_ou_tableau": "résumé",
+          "mode_acces": "source secondaire lue",
+          "valeur_lue": "pas de différence significative d'emploi entre l'Alsace-Moselle et le reste de la France"
+        },
+        {
+          "reference": "Crépon et Kramarz (2002), Journal of Political Economy 110(6), résumé reproduit par IDEAS/RePEc",
+          "url": "https://ideas.repec.org/a/ucp/jpolec/v110y2002i6p1355-1389.html",
+          "date": "2002",
+          "page_ou_tableau": "résumé",
+          "mode_acces": "source secondaire lue",
+          "valeur_lue": "passage à 39 heures en 1982 : pertes d'emploi de 2 à 4 % pour les salariés touchés"
+        },
+        {
+          "reference": "Gubian, Jugnot, Lerais, Passeron, Économie et Statistique n° 376-377",
+          "url": "https://www.insee.fr/fr/statistiques/fichier/1376464/es376377b.pdf",
+          "date": "2005-06",
+          "page_ou_tableau": "p. 1 (30 pages)",
+          "mode_acces": "lu dans le document",
+          "valeur_lue": "près de 350 000 postes créés sur 1998-2002, sous conditions de modération salariale, de gains de productivité et d'aides de l'État"
+        }
+      ],
+      "verdict": "dans la fourchette ; borne basse un peu haute",
+      "proposition": {
+        "work_time.sup": [
+          0.0,
+          0.4,
+          0.8
+        ]
+      },
+      "note": "La lecture de la Dares correspond à un effet nul sur la production, absent de la fourchette actuelle."
+    },
+    {
+      "canal": "Police et délinquance",
+      "parametres_params_js": {
+        "police.crime (% par millier d'agents)": [
+          -0.5,
+          -0.19,
+          -0.08
+        ],
+        "prison.crime": [
+          -0.3,
+          -0.12,
+          0
+        ]
+      },
+      "fourchette_litterature": "élasticité de -0,17 (atteintes aux biens) à -0,34 (violences) en nombre de faits, -0,47 pour l'indice pondéré par le coût social, voisine de -1,1 chez Mello ; avec 256 365 policiers et gendarmes, un millier d'agents représente 0,39 % des effectifs",
+      "sources": [
+        {
+          "reference": "Chalfin et McCrary (2015)",
+          "url": "https://eml.berkeley.edu/~jmccrary/chalfin_mccrary2015.pdf",
+          "date": "2015-10",
+          "page_ou_tableau": "p. 4 et p. 20",
+          "mode_acces": "lu dans le document",
+          "valeur_lue": "violences -0,34 ; biens -0,17 ; indice pondéré par le coût -0,47"
+        },
+        {
+          "reference": "Mello (2019), Journal of Public Economics 172, résumé reproduit par IDEAS/RePEc",
+          "url": "https://ideas.repec.org/a/eee/pubeco/v172y2019icp174-200.html",
+          "date": "2019",
+          "page_ou_tableau": "résumé",
+          "mode_acces": "source secondaire lue",
+          "valeur_lue": "+3,2 % de policiers, -3,5 % de criminalité pondérée par le coût"
+        },
+        {
+          "reference": "Levitt (1997), American Economic Review 87(3), résumé reproduit par IDEAS/RePEc",
+          "url": "https://ideas.repec.org/a/aea/aecrev/v87y1997i3p270-90.html",
+          "date": "1997",
+          "page_ou_tableau": "résumé",
+          "mode_acces": "source secondaire lue",
+          "valeur_lue": "la police réduit nettement les crimes violents, moins les atteintes aux biens ; pas de chiffre dans le résumé"
+        },
+        {
+          "reference": "Projet annuel de performances Sécurités, PLF 2027",
+          "url": null,
+          "date": "2026",
+          "page_ou_tableau": "p. 20 (copie locale research/raw/macro/pap-securites-2027.txt, l. 729-730)",
+          "mode_acces": "lu dans le document",
+          "valeur_lue": "LFI 2026 : 153 286 équivalents temps plein pour la police nationale, 103 079 pour la gendarmerie"
+        }
+      ],
+      "verdict": "dans la fourchette si l'indicateur est pondéré par la gravité ; trop haut si c'est un nombre de faits",
+      "proposition": {
+        "police.crime": [
+          -0.45,
+          -0.12,
+          -0.03
+        ]
+      },
+      "note": "La centrale actuelle reproduit exactement l'élasticité pondérée par le coût (-0,47 fois 0,39 %). Les estimations sont américaines et aucune estimation causale française n'a été trouvée."
+    },
+    {
+      "canal": "Dépenses d'éducation",
+      "parametres_params_js": {
+        "edu_invest.edu (points par Md€ par an)": [
+          0.05,
+          0.25,
+          0.6
+        ]
+      },
+      "fourchette_litterature": "+0,0316 écart type pour 1 000 $ par élève pendant quatre ans, soit environ 0,28 point par milliard d'euros annuel pour une échelle d'écart type 100 et douze millions d'élèves (ordre de grandeur calculé ici) ; à l'autre bout, peu de gain des hausses de moyens sans changement des incitations, et effet du dédoublement disparu en sixième",
+      "sources": [
+        {
+          "reference": "Jackson et Mackevicius (2024), AEJ: Applied Economics 16(1)",
+          "url": "https://www.aeaweb.org/articles?id=10.1257/app.20220279",
+          "date": "2024-01",
+          "page_ou_tableau": "résumé, page de l'éditeur",
+          "mode_acces": "lu dans le document",
+          "valeur_lue": "+0,0316 écart type ; +2,8 points d'accès au supérieur"
+        },
+        {
+          "reference": "Hanushek (2003), Economic Journal 113(485), résumé reproduit par IDEAS/RePEc",
+          "url": "https://ideas.repec.org/a/ecj/econjl/v113y2003i485pf64-f98.html",
+          "date": "2003",
+          "page_ou_tableau": "résumé",
+          "mode_acces": "source secondaire lue",
+          "valeur_lue": "les hausses de moyens ont produit peu de gains de résultats"
+        },
+        {
+          "reference": "DEPP, notes de 2019 et du 3 février 2026",
+          "url": "https://education.gouv.fr/media/21722/download",
+          "date": "2019 ; 2026-02",
+          "page_ou_tableau": null,
+          "mode_acces": "extrait de moteur de recherche, document non ouvert",
+          "valeur_lue": "dédoublement : +0,08 et +0,13 écart type en fin de CP ; plus d'écart significatif à l'entrée en sixième"
+        }
+      ],
+      "verdict": "dans la fourchette ; borne basse à ramener à zéro",
+      "proposition": {
+        "edu_invest.edu": [
+          0.0,
+          0.25,
+          0.6
+        ]
+      },
+      "note": "Le nombre d'élèves utilisé pour la conversion n'a pas été vérifié dans cette passe."
+    },
+    {
+      "canal": "Climat : tendance des émissions, rénovation, prix du carbone",
+      "parametres_params_js": {
+        "ghg_trend (% par an)": [
+          -3.4,
+          -2.6,
+          -1.6
+        ],
+        "renov.ghg (Mt par Md€ par an)": [
+          -4,
+          -1.5,
+          -0.4
+        ],
+        "carbon_price.ghg (Mt par € par tonne)": [
+          -0.1,
+          -0.05,
+          -0.02
+        ]
+      },
+      "fourchette_litterature": "tendance : -0,8 % (2025) à -6,8 % (2023), -1,8 % en moyenne 2024-2026, -3,2 % sur 2022-2026 ; rénovation : économies réalisées environ trois fois inférieures aux économies projetées ; prix du carbone : émissions des transports -11 % en Suède, -4 à -6 % d'émissions cumulées pour 40 $ par tonne sur 30 % des émissions",
+      "sources": [
+        {
+          "reference": "Citepa, page du 10 octobre 2025 et baromètre du 13 octobre 2026",
+          "url": "https://www.citepa.org/wp-content/uploads/2026/10/Note-barometre-T2-2026vf-d.pdf",
+          "date": "2025-10 ; 2026-10",
+          "page_ou_tableau": "page web ; p. 1 du baromètre (copie locale)",
+          "mode_acces": "lu dans le document",
+          "valeur_lue": "2022 : -3,9 % ; 2023 : -6,8 % ; 2024 : -1,8 % ; 2025 : -0,8 % ; 2026 prévu : -2,8 % (349,4 Mt)"
+        },
+        {
+          "reference": "research/contexte/etat-france-2026.md",
+          "url": null,
+          "date": "2026",
+          "page_ou_tableau": "l. 48 et 96",
+          "mode_acces": "lu dans le document",
+          "valeur_lue": "la ligne GES prolonge -2,6 % par an, présentée comme une hypothèse de travail ; l'objectif 2030 demande -5,5 à -5,9 % par an"
+        },
+        {
+          "reference": "Andersson (2019), AEJ: Economic Policy 11(4)",
+          "url": "https://www.aeaweb.org/articles?id=10.1257/pol.20170144",
+          "date": "2019",
+          "page_ou_tableau": "résumé, page de l'éditeur",
+          "mode_acces": "lu dans le document",
+          "valeur_lue": "émissions des transports -11 % ; élasticité à la taxe carbone trois fois supérieure à l'élasticité au prix"
+        },
+        {
+          "reference": "Metcalf et Stock (2023), AEJ: Macroeconomics 15(3)",
+          "url": "https://www.aeaweb.org/articles?id=10.1257/mac.20210052",
+          "date": "2023",
+          "page_ou_tableau": "résumé, page de l'éditeur",
+          "mode_acces": "lu dans le document",
+          "valeur_lue": "pas d'effet négatif sur le PIB ni l'emploi ; -4 à -6 % d'émissions cumulées pour 40 $ par tonne couvrant 30 % des émissions"
+        },
+        {
+          "reference": "Fowlie, Greenstone, Wolfram (2018), Quarterly Journal of Economics 133(3), résumé reproduit par IDEAS/RePEc",
+          "url": "https://ideas.repec.org/a/oup/qjecon/v133y2018i3p1597-1644..html",
+          "date": "2018",
+          "page_ou_tableau": "résumé",
+          "mode_acces": "source secondaire lue",
+          "valeur_lue": "économies projetées plus de trois fois supérieures aux économies réalisées ; coût double des économies d'énergie ; rendement annuel de -7,8 %"
+        },
+        {
+          "reference": "HCC, rapport annuel 2026, chapitre 4",
+          "url": null,
+          "date": "2026",
+          "page_ou_tableau": "copie locale research/raw/macro/hcc-2026-chap4.txt, l. 97 et 3920",
+          "mode_acces": "lu dans le document",
+          "valeur_lue": "transports : -2,4 Mt en 2025 (-1,9 %) ; 120 306 rénovations d'ampleur"
+        }
+      ],
+      "verdict": "tendance : dans la fourchette, trop étroite du côté lent ; rénovation : dans la fourchette ; prix du carbone : trop bas",
+      "proposition": {
+        "ghg_trend": [
+          -3.4,
+          -2.6,
+          -1.0
+        ],
+        "carbon_price.ghg": [
+          -0.3,
+          -0.1,
+          -0.03
+        ]
+      },
+      "note": "Calcul fait ici pour le prix du carbone : un euro par tonne renchérit les carburants d'environ 0,2 % ; avec une élasticité de 0,3 à 0,6 sur 169 Mt de transports et de bâtiments, l'effet est de 0,07 à 0,15 Mt, et la lecture de Metcalf et Stock donne davantage. Aucun programme n'utilise carbon_price aujourd'hui : la correction ne change pas les résultats actuels."
+    },
+    {
+      "canal": "Incertitude politique et investissement",
+      "parametres_params_js": {
+        "gap_unc": [
+          0.08,
+          0.2,
+          0.35
+        ],
+        "unc_eu": [
+          0.3,
+          0.8,
+          1.6
+        ],
+        "eu_disobey.unc": [
+          0.8,
+          2.2,
+          4.5
+        ],
+        "spread_unc": [
+          4,
+          10,
+          20
+        ]
+      },
+      "fourchette_litterature": "choc d'incertitude de 2024 en France : -0,1 point de croissance en 2024, -0,3 à -0,4 en 2025, -0,3 en 2026 ; sortie de l'Union européenne : PIB -6 à -8 % en neuf ans, investissement -12 à -13 %",
+      "sources": [
+        {
+          "reference": "OFCE, prévisions d'octobre 2025, fiche sur l'incertitude politique",
+          "url": "https://ofce.sciences-po.fr/prev/prev2509/france/incertitude.html",
+          "date": "2025-10",
+          "page_ou_tableau": "copie locale research/raw/elasticites/ofce_incertitude.txt, l. 142",
+          "mode_acces": "lu dans le document",
+          "valeur_lue": "-0,1 point en 2024, -0,4 en 2025, -0,3 en 2026"
+        },
+        {
+          "reference": "OFCE, billet de blog sur l'incertitude",
+          "url": null,
+          "date": "fin 2024 (date exacte non relevée)",
+          "page_ou_tableau": "copie locale research/raw/elasticites/ofce_blog_incert.txt, l. 54",
+          "mode_acces": "lu dans le document",
+          "valeur_lue": "-0,1 point en 2024 et -0,3 en 2025 ; hausse du taux d'intérêt visible huit trimestres après le choc"
+        },
+        {
+          "reference": "Baker, Bloom, Davis (2016), Quarterly Journal of Economics 131(4), résumé reproduit par IDEAS/RePEc",
+          "url": "https://ideas.repec.org/a/oup/qjecon/v131y2016i4p1593-1636..html",
+          "date": "2016",
+          "page_ou_tableau": "résumé",
+          "mode_acces": "source secondaire lue",
+          "valeur_lue": "baisse de l'investissement et de l'emploi dans les secteurs sensibles ; dans un VAR sur 12 pays, les chocs d'incertitude précèdent des baisses d'investissement, de production et d'emploi ; pas de grandeur dans le résumé"
+        },
+        {
+          "reference": "Bloom et al. (2025), NBER WP 34459",
+          "url": "https://ideas.repec.org/p/nbr/nberwo/34459.html",
+          "date": "2025-11",
+          "page_ou_tableau": "résumé",
+          "mode_acces": "source secondaire lue",
+          "valeur_lue": "PIB -6 à -8 %, investissement -12 à -13 %"
+        }
+      ],
+      "verdict": "dans la fourchette",
+      "proposition": null,
+      "note": "L'article de Baker, Bloom et Davis ne donne pas d'élasticité transposable dans son résumé. Le calibrage repose de fait sur l'OFCE, dont les trois années cumulent 0,8 point de PIB."
+    },
+    {
+      "canal": "Dirigeants populistes (comparaison externe)",
+      "parametres_params_js": {},
+      "fourchette_litterature": "PIB par habitant inférieur d'environ 10 % après quinze ans, moyenne sur 51 dirigeants de 1900 à 2020",
+      "sources": [
+        {
+          "reference": "Funke, Schularick, Trebesch (2023), American Economic Review 113(12)",
+          "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20202045",
+          "date": "2023-12",
+          "page_ou_tableau": "résumé, page de l'éditeur",
+          "mode_acces": "lu dans le document",
+          "valeur_lue": "environ -10 % après quinze ans ; désintégration économique, moindre stabilité macroéconomique, érosion des institutions"
+        }
+      ],
+      "verdict": "sans objet : aucun paramètre ne doit en dériver",
+      "proposition": null,
+      "note": "Usage possible : vérifier après coup qu'aucune trajectoire simulée ne dépasse de beaucoup cet ordre de grandeur sans qu'une mesure précise l'explique. La décomposition entre populismes de gauche et de droite n'a pas été relue."
+    },
+    {
+      "canal": "Emplois publics et emplois aidés (hors liste minimale)",
+      "parametres_params_js": {
+        "public_jobs.jobs (point de chômage par millier de postes)": [
+          -0.003,
+          -0.002,
+          -0.001
+        ],
+        "job_guarantee.jobs": [
+          -0.003,
+          -0.0022,
+          -0.0012
+        ]
+      },
+      "fourchette_litterature": "de -0,003 (aucune éviction, tous les postes pourvus par des chômeurs) à +0,001 (Algan, Cahuc, Zylberberg : 100 emplois publics détruisent environ 150 emplois privés et ajoutent 33 chômeurs) ; au niveau local, pas d'effet net sur l'emploi privé",
+      "sources": [
+        {
+          "reference": "Algan, Cahuc, Zylberberg (2002), Economic Policy 17(34)",
+          "url": "https://econpapers.repec.org/RePEc:oup:ecpoli:v:17:y:2002:i:34:p:7-66.",
+          "date": "2002",
+          "page_ou_tableau": null,
+          "mode_acces": "extrait de moteur de recherche, document non ouvert",
+          "valeur_lue": "17 pays de l'OCDE, 1960-2000 : 100 emplois publics créés, environ 150 emplois privés détruits et 33 chômeurs de plus. La page IDEAS renvoie une erreur 404"
+        },
+        {
+          "reference": "Faggio et Overman (2014), Journal of Urban Economics 79, résumé reproduit par IDEAS/RePEc",
+          "url": "https://ideas.repec.org/a/eee/juecon/v79y2014icp91-107.html",
+          "date": "2014",
+          "page_ou_tableau": "résumé",
+          "mode_acces": "source secondaire lue",
+          "valeur_lue": "pas d'effet identifiable sur l'emploi privé total ; +0,5 emploi dans les services et la construction et -0,4 dans l'industrie par emploi public"
+        }
+      ],
+      "verdict": "trop étroit, centré du côté de la demande",
+      "proposition": {
+        "public_jobs.jobs": [
+          -0.003,
+          -0.0015,
+          0.0005
+        ],
+        "job_guarantee.jobs": [
+          -0.003,
+          -0.0018,
+          0.0
+        ]
+      },
+      "note": "La fourchette actuelle exclut toute éviction supérieure à 70 %. C'est le canal qui pèse le plus sur le chômage simulé : 600 000 postes et 600 000 emplois garantis valent -2,5 points de chômage à la centrale. La source la plus défavorable n'a été vue qu'en extrait."
+    },
+    {
+      "canal": "TVA et prix (hors liste minimale)",
+      "parametres_params_js": {
+        "price_vat": [
+          0.25,
+          0.8,
+          1.5
+        ]
+      },
+      "fourchette_litterature": "répercussion de 88 à 100 % pour les carburants et l'alimentation en Espagne ; réaction deux fois plus forte aux hausses qu'aux baisses",
+      "sources": [
+        {
+          "reference": "Benzarti, Carloni, Harju, Kosonen (2020)",
+          "url": "https://ideas.repec.org/a/ucp/jpolec/doi10.1086-710558.html",
+          "date": "2020",
+          "page_ou_tableau": "résumé",
+          "mode_acces": "source secondaire lue",
+          "valeur_lue": "les prix réagissent deux fois plus aux hausses qu'aux baisses"
+        },
+        {
+          "reference": "Kahl (2024), via l'université Leuphana",
+          "url": "https://www.leuphana.de/en/institutes/ivwl/news/ansicht/2024/08/27/mats-kahl-published-in-energy-economics.html",
+          "date": "2024-08-27",
+          "page_ou_tableau": "page de présentation",
+          "mode_acces": "source secondaire lue",
+          "valeur_lue": "remise carburant allemande répercutée à 88-89 %"
+        }
+      ],
+      "verdict": "dans la fourchette",
+      "proposition": null,
+      "note": "Le paramètre est symétrique alors que la littérature ne l'est pas : une baisse de TVA devrait recevoir une répercussion plus faible qu'une hausse."
+    },
+    {
+      "canal": "Simplification et concurrence (hors liste minimale)",
+      "parametres_params_js": {
+        "dereg.sup": [
+          0.1,
+          0.9,
+          2.0
+        ]
+      },
+      "fourchette_litterature": null,
+      "sources": [],
+      "verdict": "non confronté",
+      "proposition": null,
+      "note": "Aucune source ouverte : les estimations de l'OCDE sur les réformes des marchés de biens renvoient une erreur 403 et elasticites.json ne contient pas d'entrée pour ce paramètre. À sourcer avant toute conclusion."
+    }
+  ],
+  "biais_de_famille": {
+    "verdict": "pas de penchant uniforme ; un léger penchant du côté de l'offre à moyen terme dans le bloc budgétaire, et quatre paramètres décentrés qui ne se compensent pas d'un programme à l'autre",
+    "bloc_budgetaire": {
+      "constat": "à six ans, le modèle conserve 85 % de l'effet du tableau source pour l'IS et environ 70 % pour les cotisations employeurs, mais 59 % pour la dépense publique, 54 % pour l'impôt sur le revenu et la CSG, 45 % pour la TVA",
+      "calcul": "effet total = composante de demande (multiplicateur, gap_rho 0,82, report 0,45) plus composante d'offre lissée sur six ans, plus effet du chômage structurel pour les cotisations et l'IS ; hors bouclage par les taux et l'incertitude",
+      "effet_total_modele_annees_1_a_6": {
+        "depense": [
+          0.78,
+          1.0,
+          0.82,
+          0.68,
+          0.56,
+          0.46
+        ],
+        "ir_csg": [
+          0.47,
+          0.62,
+          0.56,
+          0.51,
+          0.47,
+          0.43
+        ],
+        "tva": [
+          0.38,
+          0.51,
+          0.47,
+          0.44,
+          0.41,
+          0.38
+        ],
+        "cotisations_employeurs_hors_nairu": [
+          0.34,
+          0.5,
+          0.54,
+          0.56,
+          0.58,
+          0.59
+        ],
+        "is_hors_nairu": [
+          0.26,
+          0.36,
+          0.35,
+          0.33,
+          0.32,
+          0.31
+        ]
+      },
+      "tableau_source_annees_1_a_6": {
+        "depense": [
+          0.78,
+          1.06,
+          1.03,
+          0.95,
+          0.86,
+          0.78
+        ],
+        "ir_csg": [
+          0.41,
+          0.83,
+          0.88,
+          0.8,
+          0.81,
+          0.8
+        ],
+        "tva": [
+          0.32,
+          0.66,
+          0.72,
+          0.77,
+          0.81,
+          0.85
+        ],
+        "cotisations_employeurs": [
+          0.2,
+          0.55,
+          0.76,
+          0.87,
+          0.97,
+          1.1
+        ],
+        "is": [
+          0.2,
+          0.3,
+          0.4,
+          0.4,
+          0.4,
+          0.4
+        ]
+      }
+    },
+    "parametres_decentres": [
+      {
+        "parametre": "smic.nairu",
+        "sens": "côté offre",
+        "programmes_touches": "ceux qui relèvent le SMIC"
+      },
+      {
+        "parametre": "bornes hautes des multiplicateurs de dépense et d'impôt des ménages",
+        "sens": "côté offre (queue keynésienne tronquée)",
+        "programmes_touches": "relances et baisses d'impôt des ménages d'un côté, consolidations de l'autre"
+      },
+      {
+        "parametre": "public_jobs.jobs et job_guarantee.jobs",
+        "sens": "côté demande",
+        "programmes_touches": "créations et suppressions de postes publics"
+      },
+      {
+        "parametre": "price_freeze.price (effet permanent)",
+        "sens": "côté demande",
+        "programmes_touches": "blocages de prix"
+      },
+      {
+        "parametre": "immig_restrict.sup",
+        "sens": "ni l'un ni l'autre : coût en PIB total sous-estimé",
+        "programmes_touches": "restrictions de l'immigration légale"
+      }
+    ],
+    "limite": "l'effet net par candidat n'a pas été simulé : il demande de relancer le moteur avec les fourchettes proposées"
+  },
+  "corrections_recommandees": [
+    {
+      "rang": 1,
+      "parametre": "public_jobs.jobs ; job_guarantee.jobs",
+      "actuel": "[-0.003, -0.002, -0.001] ; [-0.003, -0.0022, -0.0012]",
+      "propose": "[-0.003, -0.0015, 0.0005] ; [-0.003, -0.0018, 0]",
+      "source": "Algan, Cahuc, Zylberberg (2002, extrait) ; Faggio et Overman (2014, résumé lu)",
+      "effet_attendu": "jusqu'à 0,5 point de chômage en moins d'effet pour 600 000 postes et 600 000 emplois garantis ; 0,2 point pour 450 000 suppressions"
+    },
+    {
+      "rang": 2,
+      "parametre": "mult_tax_hh ; mult_cot_sal ; mult_vat",
+      "actuel": "[0.2, 0.41, 0.6] ; idem ; [0.2, 0.32, 0.5]",
+      "propose": "[0.2, 0.5, 1.0] ; idem ; [0.15, 0.4, 0.8]",
+      "source": "Gechert (2015) ; Ramey (2019) ; tableau 7 de l'Institut Avant-garde",
+      "effet_attendu": "environ +0,3 point de PIB la première année pour une baisse de cotisations salariales de trois points de PIB ; intervalles élargis pour tous"
+    },
+    {
+      "rang": 3,
+      "parametre": "smic.nairu",
+      "actuel": "[0.008, 0.05, 0.1]",
+      "propose": "[0.005, 0.035, 0.1]",
+      "source": "Dube (2019), p. 31 et 51 ; Cengiz et al. (2019) ; Bossler et al. (2024) ; Hijzen et al. (2023) ; groupe d'experts 2012",
+      "effet_attendu": "0,2 point de chômage structurel en moins et 0,12 % de PIB potentiel en plus pour une hausse réelle de 13 % ; moitié moins pour 7,5 %"
+    },
+    {
+      "rang": 4,
+      "parametre": "immig_restrict.sup, avec macro.popG lié à immig",
+      "actuel": "[-1.1, -0.5, -0.05]",
+      "propose": "[-2.0, -1.1, -0.3] pour le PIB total",
+      "source": "OBR (extrait) ; Insee, projections ; calcul comptable",
+      "effet_attendu": "environ -0,5 point de PIB total à dix ans pour un indice de 1 ; PIB par habitant presque inchangé ; ratio de dette relevé"
+    },
+    {
+      "rang": 5,
+      "parametre": "ret_age.sup ; ret_age.nairu",
+      "actuel": "[0.49, 0.6, 0.71] ; [-0.15, 0, 0.2]",
+      "propose": "[0.3, 0.6, 0.95] ; [-0.35, 0, 0.4]",
+      "source": "COR, mars 2026, tableau 4",
+      "effet_attendu": "centrale inchangée ; intervalle environ trois fois plus large sur le PIB des programmes qui déplacent l'âge de deux à quatre ans"
+    },
+    {
+      "rang": 6,
+      "parametre": "mult_g_cons ; mult_g_inv",
+      "actuel": "[0.4, 0.78, 1.1] ; [0.7, 1.0, 1.4]",
+      "propose": "[0.4, 0.78, 1.5] ; [0.7, 1.1, 1.8]",
+      "source": "Gechert (2015) ; Gechert et Rannenberg (2018) ; Mésange via FIPECO",
+      "effet_attendu": "centrales presque inchangées ; queue haute ouverte pour les mondes de demande"
+    },
+    {
+      "rang": 7,
+      "parametre": "police.crime",
+      "actuel": "[-0.5, -0.19, -0.08]",
+      "propose": "[-0.45, -0.12, -0.03] si l'indicateur est un nombre de faits",
+      "source": "Chalfin et McCrary (2015), p. 20 ; PAP Sécurités 2027, p. 20",
+      "effet_attendu": "environ un tiers d'effet en moins : -1,8 % au lieu de -2,85 % pour 15 000 agents"
+    },
+    {
+      "rang": 8,
+      "parametre": "ghg_trend",
+      "actuel": "[-3.4, -2.6, -1.6]",
+      "propose": "[-3.4, -2.6, -1.0]",
+      "source": "Citepa, octobre 2025 et octobre 2026",
+      "effet_attendu": "centrale inchangée ; intervalle élargi du côté lent, de la même façon pour tous les candidats"
+    },
+    {
+      "rang": 9,
+      "parametre": "sup_tax_top ; work_time.sup ; edu_invest.edu ; price_freeze.price",
+      "actuel": "[-0.05, 0.1, 0.4] ; [0.15, 0.4, 0.7] ; [0.05, 0.25, 0.6] ; [-2.5, -1.2, -0.3]",
+      "propose": "[0, 0.1, 0.4] ; [0, 0.4, 0.8] ; [0, 0.25, 0.6] ; [-2.5, -0.6, 0] avec retour vers zéro",
+      "source": "rétractation AER 2023 ; Gubian et al. (2005) ; Hanushek (2003) et DEPP (2026, extrait) ; Aparicio et Cavallo",
+      "effet_attendu": "faible"
+    },
+    {
+      "rang": 10,
+      "parametre": "carbon_price.ghg",
+      "actuel": "[-0.1, -0.05, -0.02]",
+      "propose": "[-0.3, -0.1, -0.03]",
+      "source": "Andersson (2019) ; Metcalf et Stock (2023)",
+      "effet_attendu": "nul aujourd'hui : aucun programme n'utilise ce paramètre"
+    }
+  ],
+  "non_verifie": [
+    "c09_us_pib (Yale Budget Lab) : page tronquée, copie locale illisible",
+    "c10_pib_potentiel : erreur 403 sur cairn.info ; pays étudié probablement la Belgique",
+    "c16_greve_jours : page vie-publique revenue vide",
+    "c05_tva_baisse et c05_tva_hausse : 13 % et 55 % introuvables",
+    "c05_tva_alim_es : 70 % du JRC non relus",
+    "bornes secondaires : 5,8 et 13 Md€ (c02_retour_62), -1 % Banco de España (c03_espagne), -4 OBR (c08_brexit_pib), -1,3 Mello (c11_police), -0,2 et -0,05 (c16_greve_pib)",
+    "non ouverts faute de temps : c02_transition_chili, c06_suede, c06_grece, c06_portugal, c06_argentine_pauvrete, c06_argentine_opinion, c08_hongrie, c08_grece2015, c09_preference, c10_renvois, c12_mix, c15_import_ue, c16_pop_plancher",
+    "textes complets inaccessibles (erreur 403 ou 404) : nber.org, imf.org, oecd.org, cepr.org, obr.uk, tresor.economie.gouv.fr, cairn.info, avis du comité de France Stratégie sur la fiscalité du capital, document de travail de Kiel de Funke et al.",
+    "grandeurs absentes des résumés lus : Furceri et al. (2020), Jakobsen et al. (2020), Baker, Bloom et Davis (2016), Mertens et Ravn (2013), Levitt (1997), Boubtane et al. (2016)",
+    "paramètre dereg : aucune source ouverte",
+    "effet net des corrections par candidat : non simulé"
+  ]
+}

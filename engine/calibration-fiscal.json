@@ -1,0 +1,83 @@
+{
+ "source": "FMI, Moniteur des finances publiques (GGCBP_G01_PGDP_PT) et Perspectives de l'économie mondiale (GGXCNL_NGDP, NGDP_RPCH)",
+ "samples": {
+  "France 1996-2025, solde corrigé du cycle": {
+   "phi": 0.27513079006932883,
+   "se": 0.07513023053569792,
+   "anchor": 3.5630424828881555,
+   "r2": 0.3491383848918509,
+   "n": 27,
+   "resid_sd": 0.6269494904083801,
+   "boot_phi": [
+    0.14,
+    0.28,
+    0.42
+   ],
+   "boot_anchor": [
+    2.77,
+    3.56,
+    4.32
+   ]
+  },
+  "France 1991-2025, solde corrigé du cycle": {
+   "phi": 0.2871808863338936,
+   "se": 0.07139997957587002,
+   "anchor": 3.767359479661605,
+   "r2": 0.3503347778602913,
+   "n": 32,
+   "resid_sd": 0.6431895870381973,
+   "boot_phi": [
+    0.16,
+    0.29,
+    0.41
+   ],
+   "boot_anchor": [
+    3.05,
+    3.75,
+    4.43
+   ]
+  },
+  "France 1982-2025, solde primaire brut et croissance": {
+   "phi": 0.30365521043696286,
+   "se": 0.06824679825139358,
+   "anchor": 4.100021806276257,
+   "r2": 0.4155773845159978,
+   "n": 40,
+   "resid_sd": 0.6746259370365891,
+   "boot_phi": [
+    0.17,
+    0.3,
+    0.42
+   ],
+   "boot_anchor": [
+    3.21,
+    4.08,
+    4.94
+   ]
+  }
+ },
+ "asymmetry": {
+  "above": 0.2787496168214701,
+  "above_se": 0.12372274776129363,
+  "below": 0.30043112149474993,
+  "below_se": 0.17336816330079938
+ },
+ "majority": {
+  "interaction": -0.0767183206923769,
+  "interaction_se": 0.14786951339090196,
+  "post_election": 0.2193982005980217,
+  "post_election_se": 0.3142310810684153,
+  "pre_election": 0.467258653730405,
+  "pre_election_se": 0.3303289595084994
+ },
+ "euro_area": {
+  "phi": 0.22337898935558895,
+  "se": 0.02434242627033823,
+  "n": 295,
+  "with_debt": {
+   "phi": 0.2086360095693277,
+   "debt": 0.011660815519137705,
+   "debt_se": 0.004086504597933559
+  }
+ }
+}

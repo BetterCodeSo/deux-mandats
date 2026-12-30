@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Faille de sécurité
+    url: https://github.com/BetterCodeSo/deux-mandats/security/advisories/new
+    about: Signalement privé, sans ticket public.

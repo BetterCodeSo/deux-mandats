@@ -1,0 +1,2532 @@
+{
+  "candidate": "Raphaël Glucksmann",
+  "slug": "glucksmann",
+  "party": "Place publique, candidat commun avec le Parti socialiste et la Gauche républicaine et socialiste",
+  "as_of": "2026-12-29",
+  "status": {
+    "declared": true,
+    "declaration_date": "2026-08-23",
+    "legal_or_political_caveats": "Désigné le 11 octobre 2026 au premier tour de la primaire avec 66,17 % des voix. François Hollande doit annoncer sa décision fin janvier ou début février 2027. Les Écologistes ont approuvé le 13 décembre un accord avec LFI et soutiennent Jean-Luc Mélenchon ; Yannick Jadot soutient Raphaël Glucksmann. La campagne revendique plus de 1 000 promesses de parrainage. Le programme complet est annoncé pour janvier 2027.",
+    "programme_documents": [
+      {
+        "title": "Révolution écologique, les premiers 100 jours",
+        "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf",
+        "date": "2026-11-09",
+        "type": "programme"
+      },
+      {
+        "title": "Plan de sortie de crise, dix propositions",
+        "url": "https://www.wikiglucksmann.fr/docs/glucks2027-plan-sortie-de-crise-2026-10-22.pdf",
+        "date": "2026-10-22",
+        "type": "programme"
+      },
+      {
+        "title": "Simulateur de salaire et méthodologie",
+        "url": "https://monsalaire.glucks2027.fr/methodologie",
+        "date": "2026",
+        "type": "site"
+      },
+      {
+        "title": "Discours de La Villette (compte rendu LCP)",
+        "url": "https://lcp.fr/actualites/presidentielle-2027-raphael-glucksmann-promet-la-proportionnelle-avant-de-dissoudre-l",
+        "date": "2026-12-06",
+        "type": "discours"
+      },
+      {
+        "title": "Nous avons encore envie",
+        "url": "https://allary-editions.fr/products/raphael-glucksmann-nous-avons-encore-envie",
+        "date": "2026-05-28",
+        "type": "livre"
+      },
+      {
+        "title": "Notre vision pour la France, Acte I (Place publique)",
+        "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf",
+        "date": "2025-06-23",
+        "type": "programme"
+      },
+      {
+        "title": "Entretien au Grand Continent",
+        "url": "https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/",
+        "date": "2026-12-18",
+        "type": "discours"
+      }
+    ]
+  },
+  "team": {
+    "probable_prime_minister": "",
+    "key_figures": [
+      "Alexandre Ouizille (directeur de campagne)",
+      "Simon Bernard (coordination)",
+      "Aurélien Rousseau (conseiller spécial)",
+      "Boris Vallaud (conseiller spécial)",
+      "Nicolas Mayer-Rossignol (projet)",
+      "Yannick Jadot (écologie)",
+      "Aurore Lalucq (porte-parole)",
+      "Jérôme Guedj (porte-parole)",
+      "Emmanuel Maurel (porte-parole)",
+      "Lamia El Aaraje (porte-parole)",
+      "Pierre Jouvet (porte-parole)",
+      "Laurence Rossignol (financement)",
+      "Sacha Houlié (société civile)"
+    ],
+    "allies": [
+      "Parti socialiste",
+      "Place publique",
+      "Gauche républicaine et socialiste",
+      "Bernard Cazeneuve (soutien officialisé le 18 décembre 2026)",
+      "Olivier Faure (comité politique)",
+      "Carole Delga",
+      "Michaël Delafosse"
+    ]
+  },
+  "measures": [
+    {
+      "id": "smic-1700",
+      "domain": "travail",
+      "title": "SMIC à 1 700 € net par mois",
+      "description": "Le SMIC net passerait d'environ 1 478 € à 1 700 €. Le simulateur de campagne combine une hausse du brut de 9,3 % (de 1 867 € à environ 2 040 €) et une baisse de CSG. Le plan du 22 octobre y ajoute une conférence salariale.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun chiffrage du candidat trouvé.",
+        "url": ""
+      },
+      "independent_costings": [
+        {
+          "institution": "monpresident2027.fr (simulateur en ligne)",
+          "net_cost_bn_eur_per_year": 23,
+          "low": null,
+          "high": null,
+          "note": "Estimation d'un site indépendant de simulation, méthode propre.",
+          "url": "https://monpresident2027.fr/programme-raphael-glucksmann-2027.html",
+          "date": "non datée dans la source"
+        },
+        {
+          "institution": "Perlimpinpin (synthèse d'études sur un SMIC à 1 700 €)",
+          "net_cost_bn_eur_per_year": null,
+          "low": 4,
+          "high": 19,
+          "note": "Fourchette de coût public brut pour la version de Jean-Luc Mélenchon, entièrement portée par le brut.",
+          "url": "https://perlimpinpin.ai/declarations/le-smic-a-1700-euros-net",
+          "date": "non datée dans la source"
+        }
+      ],
+      "timing": "non précisé",
+      "legal_vehicle": "decret",
+      "obstacles": [
+        "majorité parlementaire",
+        "autre"
+      ],
+      "expected_effects_claimed": "Environ 220 € net de plus par mois au SMIC à temps plein.",
+      "expected_effects_independent": "Les études portent sur des hausses entièrement salariales de 12 à 15 %, donc plus fortes que la part brute retenue ici. OFCE : effet net d'environ 29 000 à 34 500 emplois en moins. Gouvernement : plus de 230 000 emplois perdus. Institut Montaigne : au moins 300 000 (hausse de 14,4 %). Contrepoints : environ 150 000 au maximum, moins si la hausse passe par la CSG.",
+      "sources": [
+        "https://www.wikiglucksmann.fr/docs/glucks2027-plan-sortie-de-crise-2026-10-22.pdf",
+        "https://monsalaire.glucks2027.fr/methodologie",
+        "https://perlimpinpin.ai/declarations/le-smic-a-1700-euros-net",
+        "https://contrepoints.org/smic-a-1-700-euros-la-promesse-du-ps-peut-couter-jusqua-150-000-emplois/",
+        "https://fr.qz.com/smic-1700-euros-230000-emplois-gouvernement-ofce-111126"
+      ]
+    },
+    {
+      "id": "csg-progressive",
+      "domain": "pouvoir-achat",
+      "title": "CSG progressive sur les salaires jusqu'à 4 000 € net",
+      "description": "La CSG sur les revenus du travail baisserait pour les salaires inférieurs à 4 000 € net. La prime d'activité serait recalibrée à coût global constant. La date annoncée est le 1er septembre 2027.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": 15,
+        "revenue_bn_eur_per_year": null,
+        "note": "Coût égal au produit attendu de la taxe sur les grandes successions.",
+        "url": "https://www.franceinfo.fr/replay-radio/le-vrai-du-faux/augmenter-les-salaires-en-taxant-les-plus-gros-heritages-la-proposition-de-raphael-glucksmann-est-elle-realiste_8076284.html"
+      },
+      "independent_costings": [
+        {
+          "institution": "Trajectoires France",
+          "net_cost_bn_eur_per_year": 15,
+          "low": null,
+          "high": null,
+          "note": "Reprend le montant du candidat.",
+          "url": "https://trajectoiresfrance.com/programmes/place-publique/",
+          "date": "2026-12-07"
+        },
+        {
+          "institution": "monpresident2027.fr (simulateur en ligne)",
+          "net_cost_bn_eur_per_year": 15,
+          "low": null,
+          "high": null,
+          "note": "Estimation d'un site indépendant de simulation, méthode propre.",
+          "url": "https://monpresident2027.fr/programme-raphael-glucksmann-2027.html",
+          "date": "non datée dans la source"
+        }
+      ],
+      "timing": "1re année",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "majorité parlementaire",
+        "Conseil constitutionnel"
+      ],
+      "expected_effects_claimed": "De 85 à 150 € net de plus par mois sous 4 000 € net, environ 100 € à 2 000 € net.",
+      "expected_effects_independent": "Recalcul à partir du code du simulateur, pour une personne seule et avant impôt sur le revenu : +94 € à 1 800 € net, +104 € à 2 000 €, +99 € à 2 500 €, +85 € à 3 000 €, +58 € à 3 900 €.",
+      "sources": [
+        "https://monsalaire.glucks2027.fr/methodologie",
+        "https://fr.euronews.com/2026/12/06/presidentielle-2027-raphael-glucksmann-joue-gros-pour-son-premier-grand-meeting",
+        "https://www.franceinfo.fr/replay-radio/le-vrai-du-faux/augmenter-les-salaires-en-taxant-les-plus-gros-heritages-la-proposition-de-raphael-glucksmann-est-elle-realiste_8076284.html"
+      ]
+    },
+    {
+      "id": "mega-heritages",
+      "domain": "fiscalite",
+      "title": "Taxe sur les plus grosses successions",
+      "description": "Taux marginal en ligne directe porté de 45 à 50 % au-delà de 1,8 M€, pacte Dutreil restreint et taxation des plus-values latentes à la transmission. La mesure est présentée comme touchant 1 % des successions, au-dessus de 2 M€.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": 15,
+        "note": "Ventilation donnée par le coordinateur de la campagne, 25 août 2026.",
+        "url": "https://www.franceinfo.fr/replay-radio/le-vrai-du-faux/augmenter-les-salaires-en-taxant-les-plus-gros-heritages-la-proposition-de-raphael-glucksmann-est-elle-realiste_8076284.html"
+      },
+      "independent_costings": [
+        {
+          "institution": "Trajectoires France",
+          "net_cost_bn_eur_per_year": -15,
+          "low": -18.8,
+          "high": -11.3,
+          "note": "Montant du candidat, marge de 25 %.",
+          "url": "https://trajectoiresfrance.com/programmes/place-publique/",
+          "date": "2026-12-07"
+        },
+        {
+          "institution": "monpresident2027.fr (simulateur en ligne)",
+          "net_cost_bn_eur_per_year": -6,
+          "low": null,
+          "high": null,
+          "note": "Estimation d'un site indépendant de simulation, méthode propre.",
+          "url": "https://monpresident2027.fr/programme-raphael-glucksmann-2027.html",
+          "date": "non datée dans la source"
+        },
+        {
+          "institution": "Conseil d'analyse économique",
+          "net_cost_bn_eur_per_year": null,
+          "low": -19,
+          "high": -9,
+          "note": "Réformes proches par leur objet, sans être identiques : assiette élargie à barème effectif constant.",
+          "url": "https://cae-eco.fr/static/pdf/cae-note069.pdf",
+          "date": "2021-12"
+        }
+      ],
+      "timing": "1re année",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "majorité parlementaire",
+        "Sénat",
+        "Conseil constitutionnel"
+      ],
+      "expected_effects_claimed": "15 Md€ par an : 2 Md€ pour le taux, 3 Md€ pour le pacte Dutreil, 10 Md€ pour les plus-values latentes.",
+      "expected_effects_independent": "Guillaume Allègre (OFCE) juge le rendement très optimiste et estime qu'il faudrait toucher 5 à 10 % des plus aisés. Le CAE chiffrait en 2021 une réforme d'assiette entre 9 et 19 Md€ par an selon son ampleur.",
+      "sources": [
+        "https://www.franceinfo.fr/replay-radio/le-vrai-du-faux/augmenter-les-salaires-en-taxant-les-plus-gros-heritages-la-proposition-de-raphael-glucksmann-est-elle-realiste_8076284.html",
+        "https://cae-eco.fr/static/pdf/cae-note069.pdf",
+        "https://trajectoiresfrance.com/programmes/place-publique/",
+        "https://monpresident2027.fr/programme-raphael-glucksmann-2027.html"
+      ]
+    },
+    {
+      "id": "cepic",
+      "domain": "fiscalite",
+      "title": "Contribution exceptionnelle sur les patrimoines de plus de 100 M€",
+      "description": "Prélèvement de 5 % des patrimoines supérieurs à 100 M€, une seule année. Le produit alimenterait un fonds dédié à l'investissement climatique.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "50 Md€ au total, une seule fois. Montant à ne pas inscrire en recette annuelle.",
+        "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf"
+      },
+      "independent_costings": [
+        {
+          "institution": "monpresident2027.fr (simulateur en ligne)",
+          "net_cost_bn_eur_per_year": -2.5,
+          "low": null,
+          "high": null,
+          "note": "Équivalent annuel moyen sur cinq ans, soit environ 12,5 Md€ au total.",
+          "url": "https://monpresident2027.fr/programme-raphael-glucksmann-2027.html",
+          "date": "non datée dans la source"
+        },
+        {
+          "institution": "France Budget (simulateur en ligne)",
+          "net_cost_bn_eur_per_year": null,
+          "low": null,
+          "high": null,
+          "note": "50 Md€ en 2028 seulement, montant du candidat.",
+          "url": "https://francebudget.fr/scenarios/ps-2027",
+          "date": "2026-11-12"
+        }
+      ],
+      "timing": "100 premiers jours",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "Conseil constitutionnel",
+        "majorité parlementaire",
+        "Sénat",
+        "autre"
+      ],
+      "expected_effects_claimed": "50 Md€ perçus une seule fois.",
+      "expected_effects_independent": "monpresident2027.fr retient l'équivalent de 2,5 Md€ par an sur le quinquennat. France Budget inscrit 50 Md€ en 2028 seulement. En 2012, le Conseil constitutionnel a admis une contribution exceptionnelle sur la fortune en raison de son caractère non renouvelable.",
+      "sources": [
+        "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf",
+        "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-raphael-glucksmann-met-200-milliards-sur-la-table-et-invite-le-senat-a-voter-en-faveur-dune-future-republique-ecologique",
+        "https://francebudget.fr/scenarios/ps-2027",
+        "https://monpresident2027.fr/programme-raphael-glucksmann-2027.html",
+        "https://www.conseil-constitutionnel.fr/les-decisions/decision-n-2012-654-dc-du-9-aout-2012-saisine-par-60-deputes"
+      ]
+    },
+    {
+      "id": "taxe-zucman",
+      "domain": "fiscalite",
+      "title": "Impôt plancher de 2 % sur les patrimoines de plus de 100 M€",
+      "description": "Position défendue en 2025 et reprise par la fiche de l'iFRAP. Les documents du candidat publiés depuis octobre 2026 citent la contribution exceptionnelle et ne la mentionnent pas.",
+      "certainty": "ancien",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun chiffrage du candidat trouvé.",
+        "url": ""
+      },
+      "independent_costings": [
+        {
+          "institution": "Trajectoires France",
+          "net_cost_bn_eur_per_year": -5,
+          "low": -7.5,
+          "high": -2.5,
+          "note": "",
+          "url": "https://trajectoiresfrance.com/programmes/place-publique/",
+          "date": "2026-12-07"
+        },
+        {
+          "institution": "monpresident2027.fr (simulateur en ligne)",
+          "net_cost_bn_eur_per_year": -5,
+          "low": null,
+          "high": null,
+          "note": "Estimation d'un site indépendant de simulation, méthode propre.",
+          "url": "https://monpresident2027.fr/programme-raphael-glucksmann-2027.html",
+          "date": "non datée dans la source"
+        },
+        {
+          "institution": "Institut de l'entreprise",
+          "net_cost_bn_eur_per_year": null,
+          "low": -24,
+          "high": -5.5,
+          "note": "24 Md€ bruts, 5,5 Md€ après déduction de l'impôt sur les sociétés déjà payé.",
+          "url": "https://www.institut-entreprise.fr/wp-content/uploads/2026/06/TCT_Taxe-Zucman-2026.pdf",
+          "date": "2026-06"
+        }
+      ],
+      "timing": "non précisé",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "Conseil constitutionnel",
+        "majorité parlementaire",
+        "Sénat",
+        "autre"
+      ],
+      "expected_effects_claimed": "Aucun rendement publié par le candidat en 2026.",
+      "expected_effects_independent": "Les rendements publiés vont d'environ 5 à plus de 20 Md€ par an selon les hypothèses d'optimisation et d'exil.",
+      "sources": [
+        "https://www.ifrap.org/comparateurs/presidentielle-2027",
+        "https://trajectoiresfrance.com/programmes/place-publique/",
+        "https://monpresident2027.fr/programme-raphael-glucksmann-2027.html",
+        "https://www.institut-entreprise.fr/wp-content/uploads/2026/06/TCT_Taxe-Zucman-2026.pdf"
+      ]
+    },
+    {
+      "id": "superprofits-energie",
+      "domain": "fiscalite",
+      "title": "Taxe européenne sur les superprofits pétroliers et gaziers",
+      "description": "Prélèvement européen sur les bénéfices exceptionnels des groupes fossiles. Il financerait les chèques énergie et une partie de la transition.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun chiffrage du candidat trouvé.",
+        "url": ""
+      },
+      "independent_costings": [
+        {
+          "institution": "Trajectoires France",
+          "net_cost_bn_eur_per_year": -2,
+          "low": -2.5,
+          "high": -1.5,
+          "note": "",
+          "url": "https://trajectoiresfrance.com/programmes/place-publique/",
+          "date": "2026-12-07"
+        },
+        {
+          "institution": "monpresident2027.fr (simulateur en ligne)",
+          "net_cost_bn_eur_per_year": -0.5,
+          "low": null,
+          "high": null,
+          "note": "Estimation d'un site indépendant de simulation, méthode propre.",
+          "url": "https://monpresident2027.fr/programme-raphael-glucksmann-2027.html",
+          "date": "non datée dans la source"
+        }
+      ],
+      "timing": "100 premiers jours",
+      "legal_vehicle": "negociation europeenne",
+      "obstacles": [
+        "droit de l'UE",
+        "autre"
+      ],
+      "expected_effects_claimed": "Financement des chèques énergie, sans montant publié.",
+      "expected_effects_independent": "Rendement estimé entre 0,5 et 2,5 Md€ par an, inférieur au coût des chèques énergie.",
+      "sources": [
+        "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf",
+        "https://www.wikiglucksmann.fr/docs/glucks2027-plan-sortie-de-crise-2026-10-22.pdf",
+        "https://trajectoiresfrance.com/programmes/place-publique/",
+        "https://monpresident2027.fr/programme-raphael-glucksmann-2027.html"
+      ]
+    },
+    {
+      "id": "fiscalite-aerienne",
+      "domain": "fiscalite",
+      "title": "Taxation du transport aérien, des jets et des yachts",
+      "description": "Fin de l'exonération du kérosène sur les vols intérieurs, hausse de la taxe sur les billets, fiscalité accrue des jets privés et des yachts.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun chiffrage du candidat trouvé.",
+        "url": ""
+      },
+      "independent_costings": [
+        {
+          "institution": "monpresident2027.fr (simulateur en ligne)",
+          "net_cost_bn_eur_per_year": -1.5,
+          "low": null,
+          "high": null,
+          "note": "Estimation d'un site indépendant de simulation, méthode propre.",
+          "url": "https://monpresident2027.fr/programme-raphael-glucksmann-2027.html",
+          "date": "non datée dans la source"
+        }
+      ],
+      "timing": "100 premiers jours",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "majorité parlementaire",
+        "Sénat"
+      ],
+      "expected_effects_claimed": "Contribution au financement du plan climat, sans montant.",
+      "expected_effects_independent": "Un simulateur en ligne estime le rendement à 1,5 Md€ par an.",
+      "sources": [
+        "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf",
+        "https://monpresident2027.fr/programme-raphael-glucksmann-2027.html"
+      ]
+    },
+    {
+      "id": "niches-entreprises",
+      "domain": "fiscalite",
+      "title": "Révision des niches et des aides aux entreprises",
+      "description": "Audit des dépenses, fin des niches défavorables au climat et plafonnement du crédit d'impôt recherche pour les grands groupes. Le candidat n'annonce pas de baisse des impôts de production et exclut une hausse d'impôt pour les classes moyennes et les PME.",
+      "certainty": "ancien",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun chiffrage du candidat trouvé.",
+        "url": ""
+      },
+      "independent_costings": [],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "majorité parlementaire",
+        "Sénat"
+      ],
+      "expected_effects_claimed": "Aucun effet chiffré annoncé.",
+      "expected_effects_independent": "L'iFRAP mentionne la réorientation de 211 Md€ d'aides et 2,3 à 3 Md€ d'économies de fonctionnement. Trajectoires France n'a pas retrouvé de source primaire.",
+      "sources": [
+        "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf",
+        "https://www.ifrap.org/comparateurs/presidentielle-2027",
+        "https://trajectoiresfrance.com/programmes/place-publique/"
+      ]
+    },
+    {
+      "id": "cheque-energie",
+      "domain": "pouvoir-achat",
+      "title": "Chèques énergie exceptionnels de 500 € et 200 €",
+      "description": "500 € pour six millions de familles et 200 € pour dix millions de ménages, financés par une taxation des superprofits.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Coût non publié dans le plan. 6 M × 500 € + 10 M × 200 € = 5 Md€ pour un versement (calcul).",
+        "url": "https://www.wikiglucksmann.fr/docs/glucks2027-plan-sortie-de-crise-2026-10-22.pdf"
+      },
+      "independent_costings": [
+        {
+          "institution": "monpresident2027.fr (simulateur en ligne)",
+          "net_cost_bn_eur_per_year": 4.5,
+          "low": null,
+          "high": null,
+          "note": "Estimation d'un site indépendant de simulation, méthode propre.",
+          "url": "https://monpresident2027.fr/programme-raphael-glucksmann-2027.html",
+          "date": "non datée dans la source"
+        }
+      ],
+      "timing": "100 premiers jours",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "majorité parlementaire"
+      ],
+      "expected_effects_claimed": "Aide directe à 16 millions de foyers.",
+      "expected_effects_independent": "Le produit des montants et des effectifs donne 5 Md€. La récurrence n'est pas précisée.",
+      "sources": [
+        "https://www.wikiglucksmann.fr/docs/glucks2027-plan-sortie-de-crise-2026-10-22.pdf",
+        "https://monpresident2027.fr/programme-raphael-glucksmann-2027.html"
+      ]
+    },
+    {
+      "id": "marges-carburant",
+      "domain": "pouvoir-achat",
+      "title": "Baisse de 20 centimes par litre à la pompe",
+      "description": "Encadrement des marges de raffinage et de distribution pour réduire immédiatement les prix des carburants de 20 centimes.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun chiffrage du candidat trouvé.",
+        "url": ""
+      },
+      "independent_costings": [],
+      "timing": "100 premiers jours",
+      "legal_vehicle": "decret",
+      "obstacles": [
+        "droit de l'UE",
+        "autre"
+      ],
+      "expected_effects_claimed": "20 centimes de moins par litre.",
+      "expected_effects_independent": "Aucune estimation indépendante trouvée.",
+      "sources": [
+        "https://www.wikiglucksmann.fr/docs/glucks2027-plan-sortie-de-crise-2026-10-22.pdf"
+      ]
+    },
+    {
+      "id": "stages-1000",
+      "domain": "travail",
+      "title": "Stages rémunérés 1 000 € par mois",
+      "description": "Gratification minimale de 1 000 € par mois pour les stages d'étude, au-delà de deux mois selon la presse.",
+      "certainty": "ferme",
+      "priority": 3,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun chiffrage du candidat trouvé.",
+        "url": ""
+      },
+      "independent_costings": [
+        {
+          "institution": "monpresident2027.fr (simulateur en ligne)",
+          "net_cost_bn_eur_per_year": 0.2,
+          "low": null,
+          "high": null,
+          "note": "Estimation d'un site indépendant de simulation, méthode propre.",
+          "url": "https://monpresident2027.fr/programme-raphael-glucksmann-2027.html",
+          "date": "non datée dans la source"
+        }
+      ],
+      "timing": "1re année",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "majorité parlementaire"
+      ],
+      "expected_effects_claimed": "Environ 320 € de plus par mois par rapport au minimum actuel de 683 €.",
+      "expected_effects_independent": "Coût public estimé à 0,2 Md€ par an.",
+      "sources": [
+        "https://www.wikiglucksmann.fr/docs/glucks2027-plan-sortie-de-crise-2026-10-22.pdf",
+        "https://monpresident2027.fr/programme-raphael-glucksmann-2027.html"
+      ]
+    },
+    {
+      "id": "droits-salaries",
+      "domain": "travail",
+      "title": "Participation des salariés et dialogue social",
+      "description": "Administrateurs salariés dès 100 salariés, chèque syndical et priorité aux accords de branche. Une loi-cadre sur la dignité des travailleurs a été annoncée le 6 décembre 2026, sans contenu détaillé.",
+      "certainty": "evoque",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun chiffrage du candidat trouvé.",
+        "url": ""
+      },
+      "independent_costings": [],
+      "timing": "1re année",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "majorité parlementaire",
+        "Sénat"
+      ],
+      "expected_effects_claimed": "Aucun effet chiffré annoncé.",
+      "expected_effects_independent": "Aucune estimation indépendante trouvée.",
+      "sources": [
+        "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf",
+        "https://fr.euronews.com/2026/12/06/presidentielle-2027-raphael-glucksmann-joue-gros-pour-son-premier-grand-meeting"
+      ]
+    },
+    {
+      "id": "chomage-tzcld",
+      "domain": "travail",
+      "title": "Assurance chômage et territoires zéro chômeur",
+      "description": "Abrogation de la dernière réforme de l'assurance chômage, généralisation des territoires zéro chômeur de longue durée et CDI d'insertion.",
+      "certainty": "ancien",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun chiffrage du candidat trouvé.",
+        "url": ""
+      },
+      "independent_costings": [],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "majorité parlementaire",
+        "Sénat"
+      ],
+      "expected_effects_claimed": "Aucun effet chiffré annoncé.",
+      "expected_effects_independent": "Aucune estimation indépendante trouvée.",
+      "sources": [
+        "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf"
+      ]
+    },
+    {
+      "id": "point-indice",
+      "domain": "depense-publique",
+      "title": "Indexation du point d'indice sur l'inflation",
+      "description": "L'Acte I prévoit de faire évoluer la rémunération des agents publics avec les prix. La mesure n'a pas été retrouvée dans les documents du candidat en 2026.",
+      "certainty": "ancien",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun chiffrage du candidat trouvé.",
+        "url": ""
+      },
+      "independent_costings": [],
+      "timing": "non précisé",
+      "legal_vehicle": "decret",
+      "obstacles": [
+        "majorité parlementaire",
+        "marchés"
+      ],
+      "expected_effects_claimed": "Maintien du pouvoir d'achat des agents.",
+      "expected_effects_independent": "Aucune estimation indépendante trouvée.",
+      "sources": [
+        "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf",
+        "https://trajectoiresfrance.com/programmes/place-publique/"
+      ]
+    },
+    {
+      "id": "livret-souverainete",
+      "domain": "fiscalite",
+      "title": "Livret de souveraineté écologique et sociale",
+      "description": "Fusion du Livret A et du LDDS, plafond doublé et taux de 2,5 %. L'épargne financerait la transition, le logement social et des prêts aux collectivités.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun chiffrage du candidat trouvé.",
+        "url": ""
+      },
+      "independent_costings": [
+        {
+          "institution": "monpresident2027.fr (simulateur en ligne)",
+          "net_cost_bn_eur_per_year": 0.3,
+          "low": null,
+          "high": null,
+          "note": "Estimation d'un site indépendant de simulation, méthode propre.",
+          "url": "https://monpresident2027.fr/programme-raphael-glucksmann-2027.html",
+          "date": "non datée dans la source"
+        }
+      ],
+      "timing": "100 premiers jours",
+      "legal_vehicle": "decret",
+      "obstacles": [
+        "autre"
+      ],
+      "expected_effects_claimed": "Mobilisation de l'épargne au profit de la transition, sans montant.",
+      "expected_effects_independent": "Coût budgétaire estimé à 0,3 Md€ par an.",
+      "sources": [
+        "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf",
+        "https://monpresident2027.fr/programme-raphael-glucksmann-2027.html"
+      ]
+    },
+    {
+      "id": "retraites-62",
+      "domain": "retraites",
+      "title": "Abroger la réforme de 2023 et fixer l'âge légal à 62 ans",
+      "description": "Âge légal de 62 ans, avec décote en cas de carrière incomplète. Le candidat écarte un retour général à 60 ans et la capitalisation. La durée de cotisation n'est pas précisée ; le projet du PS prévoit 43 ans.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun coût annoncé par le candidat.",
+        "url": "https://carriva.fr/blog/programme-retraite-raphael-glucksmann-2027"
+      },
+      "independent_costings": [
+        {
+          "institution": "Trajectoires France",
+          "net_cost_bn_eur_per_year": 14.1,
+          "low": 7.1,
+          "high": 21.2,
+          "note": "Année pleine.",
+          "url": "https://trajectoiresfrance.com/programmes/place-publique/",
+          "date": "2026-12-07"
+        },
+        {
+          "institution": "Cour des comptes",
+          "net_cost_bn_eur_per_year": 13,
+          "low": null,
+          "high": null,
+          "note": "Horizon 2035. Mesure un arrêt à 63 ans, et non le retour à 62 ans : 5,8 Md€ pour le régime et 7,2 Md€ de recettes publiques perdues.",
+          "url": "https://www.publicsenat.fr/actualites/politique/retraites-combien-couterait-une-suspension-de-la-reforme-de-2023",
+          "date": "2025-02"
+        },
+        {
+          "institution": "CNAV",
+          "net_cost_bn_eur_per_year": 16,
+          "low": null,
+          "high": null,
+          "note": "Abrogation, horizon 2032, 3,4 Md€ en 2025. Repris dans un amendement parlementaire.",
+          "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/0613/AN/683.pdf",
+          "date": "2024-11"
+        },
+        {
+          "institution": "monpresident2027.fr (simulateur en ligne)",
+          "net_cost_bn_eur_per_year": 3,
+          "low": null,
+          "high": null,
+          "note": "Le site ne chiffre que la modulation selon la pénibilité et juge le retour à 62 ans non confirmé.",
+          "url": "https://monpresident2027.fr/programme-raphael-glucksmann-2027.html",
+          "date": "non datée dans la source"
+        }
+      ],
+      "timing": "non précisé",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "majorité parlementaire",
+        "Sénat",
+        "marchés"
+      ],
+      "expected_effects_claimed": "Départ plus précoce pour les générations concernées, sans coût publié.",
+      "expected_effects_independent": "Coût estimé entre 7 et 21 Md€ par an en année pleine selon Trajectoires France. La CNAV chiffre l'abrogation à 16 Md€ en 2032. La Cour des comptes évalue un arrêt à 63 ans à 13 Md€ en 2035 pour l'ensemble des finances publiques.",
+      "sources": [
+        "https://carriva.fr/blog/programme-retraite-raphael-glucksmann-2027",
+        "https://www.calcul-retraite.fr/presidentielle-2027-retraites-glucksmann/",
+        "https://trajectoiresfrance.com/programmes/place-publique/",
+        "https://www.publicsenat.fr/actualites/politique/retraites-combien-couterait-une-suspension-de-la-reforme-de-2023",
+        "https://www.assemblee-nationale.fr/dyn/17/amendements/0613/AN/683.pdf"
+      ]
+    },
+    {
+      "id": "retraites-penibilite",
+      "domain": "retraites",
+      "title": "Départ modulé selon la pénibilité",
+      "description": "Départs plus précoces pour les métiers pénibles et les carrières hachées, plus tardifs pour certains cadres supérieurs. Le critère invoqué est l'espérance de vie en bonne santé.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun chiffrage du candidat trouvé.",
+        "url": ""
+      },
+      "independent_costings": [
+        {
+          "institution": "monpresident2027.fr (simulateur en ligne)",
+          "net_cost_bn_eur_per_year": 3,
+          "low": null,
+          "high": null,
+          "note": "Estimation d'un site indépendant de simulation, méthode propre.",
+          "url": "https://monpresident2027.fr/programme-raphael-glucksmann-2027.html",
+          "date": "non datée dans la source"
+        }
+      ],
+      "timing": "non précisé",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "majorité parlementaire",
+        "Conseil constitutionnel"
+      ],
+      "expected_effects_claimed": "Réduction des écarts entre métiers, sans chiffre.",
+      "expected_effects_independent": "Coût estimé à 3 Md€ par an par un simulateur en ligne.",
+      "sources": [
+        "https://carriva.fr/blog/programme-retraite-raphael-glucksmann-2027",
+        "https://monpresident2027.fr/programme-raphael-glucksmann-2027.html"
+      ]
+    },
+    {
+      "id": "retraites-gouvernance",
+      "domain": "retraites",
+      "title": "Haut Conseil du pilotage des retraites",
+      "description": "Pilotage du système confié à une instance où les partenaires sociaux seraient majoritaires, avec un plan pour augmenter le nombre de cotisants.",
+      "certainty": "ancien",
+      "priority": 3,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun chiffrage du candidat trouvé.",
+        "url": ""
+      },
+      "independent_costings": [],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi organique",
+      "obstacles": [
+        "majorité parlementaire"
+      ],
+      "expected_effects_claimed": "Aucun effet chiffré annoncé.",
+      "expected_effects_independent": "Aucune estimation indépendante trouvée.",
+      "sources": [
+        "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf",
+        "https://carriva.fr/blog/programme-retraite-raphael-glucksmann-2027"
+      ]
+    },
+    {
+      "id": "plan-200mds",
+      "domain": "climat",
+      "title": "200 Md€ d'argent public pour sortir des énergies fossiles",
+      "description": "Investissement de l'État, des collectivités et de la Sécurité sociale sur cinq ans, inscrit dans une loi de programmation écologique. L'objectif est la neutralité carbone en 2050, avec une dette stabilisée d'ici 2032.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": 40,
+        "revenue_bn_eur_per_year": null,
+        "note": "200 Md€ sur cinq ans, soit 40 Md€ par an en moyenne (calcul). La part de crédits déjà prévus n'est pas indiquée.",
+        "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf"
+      },
+      "independent_costings": [
+        {
+          "institution": "Trajectoires France",
+          "net_cost_bn_eur_per_year": 66.7,
+          "low": 50,
+          "high": 83.3,
+          "note": "Niveau atteint en 2032, montée en charge linéaire.",
+          "url": "https://trajectoiresfrance.com/programmes/place-publique/",
+          "date": "2026-12-07"
+        },
+        {
+          "institution": "monpresident2027.fr (simulateur en ligne)",
+          "net_cost_bn_eur_per_year": 33,
+          "low": null,
+          "high": null,
+          "note": "Estimation d'un site indépendant de simulation, méthode propre.",
+          "url": "https://monpresident2027.fr/programme-raphael-glucksmann-2027.html",
+          "date": "non datée dans la source"
+        },
+        {
+          "institution": "France Budget (simulateur en ligne)",
+          "net_cost_bn_eur_per_year": 40,
+          "low": null,
+          "high": null,
+          "note": "Répartition égale, moitié investissement et moitié aides aux ménages.",
+          "url": "https://francebudget.fr/scenarios/ps-2027",
+          "date": "2026-11-12"
+        }
+      ],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "majorité parlementaire",
+        "Sénat",
+        "marchés",
+        "droit de l'UE"
+      ],
+      "expected_effects_claimed": "Baisse des importations fossiles, évaluées à plus de 60 Md€ par an, et dépenses évitées pour les ménages pouvant atteindre l'équivalent d'un treizième mois.",
+      "expected_effects_independent": "Trajectoires France retient 66,7 Md€ par an en 2032 par montée en charge linéaire. Une répartition égale donne 40 Md€. I4CE évalue le besoin de dépenses publiques climat supplémentaires à 52 Md€ par an en 2030.",
+      "sources": [
+        "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf",
+        "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-raphael-glucksmann-met-200-milliards-sur-la-table-et-invite-le-senat-a-voter-en-faveur-dune-future-republique-ecologique",
+        "https://www.france24.com/fr/france/20261109-pr%C3%A9sidentielle-glucksmann-promet-200-milliards-euros-sortie-%C3%A9nergies-fossiles",
+        "https://trajectoiresfrance.com/programmes/place-publique/",
+        "https://francebudget.fr/scenarios/ps-2027",
+        "https://www.i4ce.org/wp-content/uploads/2025/07/Panorama-des-financements-climat-ed-2025_Synthese-et-resultats.pdf"
+      ]
+    },
+    {
+      "id": "republique-ecologique",
+      "domain": "institutions",
+      "title": "Inscrire la République écologique dans la Constitution",
+      "description": "Ajout du mot « écologique » à l'article 1er par une révision votée par les deux chambres. Un état d'urgence écologique et une loi de programmation compléteraient le dispositif.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun chiffrage du candidat trouvé.",
+        "url": ""
+      },
+      "independent_costings": [],
+      "timing": "100 premiers jours",
+      "legal_vehicle": "revision constitutionnelle",
+      "obstacles": [
+        "Sénat",
+        "majorité parlementaire"
+      ],
+      "expected_effects_claimed": "Primauté de la trajectoire écologique dans les choix budgétaires.",
+      "expected_effects_independent": "La révision par l'article 89 exige un vote conforme du Sénat.",
+      "sources": [
+        "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf",
+        "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-raphael-glucksmann-met-200-milliards-sur-la-table-et-invite-le-senat-a-voter-en-faveur-dune-future-republique-ecologique"
+      ]
+    },
+    {
+      "id": "renouvelables-x2",
+      "domain": "energie",
+      "title": "Au moins doubler les capacités renouvelables d'ici 2035",
+      "description": "Déploiement massif du solaire, de l'éolien, de la biomasse et de la géothermie. L'objectif porte sur les capacités installées.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun chiffrage du candidat trouvé.",
+        "url": ""
+      },
+      "independent_costings": [],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "majorité parlementaire",
+        "autre"
+      ],
+      "expected_effects_claimed": "Doublement au minimum de la puissance installée d'ici 2035.",
+      "expected_effects_independent": "Aucune estimation indépendante trouvée.",
+      "sources": [
+        "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf",
+        "https://www.les-energies-renouvelables.eu/article/actualites/energies/glucksmann-veut-plus-que-doubler-les-renouvelables-dici-2035-sans-lacher-le-nucleaire-2522/"
+      ]
+    },
+    {
+      "id": "nucleaire",
+      "domain": "energie",
+      "title": "Prolonger le parc nucléaire et décider ensuite des nouveaux réacteurs",
+      "description": "Prolongation des réacteurs existants et principe d'un programme de nouveaux réacteurs. Son ampleur serait fixée après une expertise de la Cour des comptes. Les partenariats avec Rosatom prendraient fin.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun chiffrage du candidat trouvé.",
+        "url": ""
+      },
+      "independent_costings": [],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "autre",
+        "majorité parlementaire"
+      ],
+      "expected_effects_claimed": "Électricité pilotable et décarbonée, sans volume chiffré.",
+      "expected_effects_independent": "Aucune estimation indépendante trouvée.",
+      "sources": [
+        "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf",
+        "https://www.les-energies-renouvelables.eu/article/actualites/energies/glucksmann-veut-plus-que-doubler-les-renouvelables-dici-2035-sans-lacher-le-nucleaire-2522/",
+        "https://monvote2027.fr/candidat/glucksmann"
+      ]
+    },
+    {
+      "id": "prix-electricite",
+      "domain": "energie",
+      "title": "Moratoire sur les taxes et prix de l'électricité limités à l'inflation",
+      "description": "Aucune hausse des taxes sur l'électricité pendant le mandat, progression des prix au plus égale à l'inflation et heures creuses en journée.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun chiffrage du candidat trouvé.",
+        "url": ""
+      },
+      "independent_costings": [
+        {
+          "institution": "monpresident2027.fr (simulateur en ligne)",
+          "net_cost_bn_eur_per_year": 0.5,
+          "low": null,
+          "high": null,
+          "note": "Moratoire sur les taxes seulement.",
+          "url": "https://monpresident2027.fr/programme-raphael-glucksmann-2027.html",
+          "date": "non datée dans la source"
+        }
+      ],
+      "timing": "100 premiers jours",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "droit de l'UE",
+        "majorité parlementaire"
+      ],
+      "expected_effects_claimed": "Stabilité du prix réel de l'électricité.",
+      "expected_effects_independent": "Coût estimé à 0,5 Md€ par an pour le moratoire.",
+      "sources": [
+        "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf",
+        "https://monpresident2027.fr/programme-raphael-glucksmann-2027.html"
+      ]
+    },
+    {
+      "id": "leasing-ve",
+      "domain": "climat",
+      "title": "Un million de voitures électriques à 100 € par mois",
+      "description": "Leasing social étalé sur cinq ans, avec 100 000 véhicules réservés rapidement aux soignants et aides à domicile en zone rurale.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "6 Md€ selon l'AFP, sans précision sur la période. Inclus ou non dans les 200 Md€ : non précisé.",
+        "url": "https://www.france24.com/fr/info-en-continu/20261002-en-seine-maritime-glucksmann-d%C3%A9fend-les-voitures-%C3%A9lectriques-et-la-transition-%C3%A9cologique"
+      },
+      "independent_costings": [
+        {
+          "institution": "monpresident2027.fr (simulateur en ligne)",
+          "net_cost_bn_eur_per_year": 1.4,
+          "low": null,
+          "high": null,
+          "note": "Estimation d'un site indépendant de simulation, méthode propre.",
+          "url": "https://monpresident2027.fr/programme-raphael-glucksmann-2027.html",
+          "date": "non datée dans la source"
+        }
+      ],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "decret",
+      "obstacles": [
+        "autre",
+        "droit de l'UE"
+      ],
+      "expected_effects_claimed": "Un million de véhicules sur le mandat. Avec la baisse de CSG, 250 € de gain mensuel pour une auxiliaire de vie.",
+      "expected_effects_independent": "Trajectoires France n'a pas retenu les 6 Md€ cités par l'AFP, faute de savoir si le montant est annuel ou total.",
+      "sources": [
+        "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf",
+        "https://www.france24.com/fr/info-en-continu/20261002-en-seine-maritime-glucksmann-d%C3%A9fend-les-voitures-%C3%A9lectriques-et-la-transition-%C3%A9cologique",
+        "https://trajectoiresfrance.com/programmes/place-publique/",
+        "https://monpresident2027.fr/programme-raphael-glucksmann-2027.html"
+      ]
+    },
+    {
+      "id": "pompes-chaleur",
+      "domain": "climat",
+      "title": "Un million de pompes à chaleur à 1 € par jour",
+      "description": "Location sociale de pompes à chaleur pour les ménages modestes, sur le modèle du leasing automobile.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun chiffrage du candidat trouvé.",
+        "url": ""
+      },
+      "independent_costings": [
+        {
+          "institution": "monpresident2027.fr (simulateur en ligne)",
+          "net_cost_bn_eur_per_year": 1,
+          "low": null,
+          "high": null,
+          "note": "Estimation d'un site indépendant de simulation, méthode propre.",
+          "url": "https://monpresident2027.fr/programme-raphael-glucksmann-2027.html",
+          "date": "non datée dans la source"
+        }
+      ],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "decret",
+      "obstacles": [
+        "autre"
+      ],
+      "expected_effects_claimed": "Un million de logements équipés.",
+      "expected_effects_independent": "Coût estimé à 1 Md€ par an.",
+      "sources": [
+        "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf",
+        "https://monpresident2027.fr/programme-raphael-glucksmann-2027.html"
+      ]
+    },
+    {
+      "id": "pass-jeunes",
+      "domain": "climat",
+      "title": "Pass mobilité à 1 € par jour pour les moins de 25 ans",
+      "description": "Accès aux transports collectifs pour 1 € par jour. Le livret prévoit aussi 5 000 lignes de covoiturage d'ici 2035.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun chiffrage du candidat trouvé.",
+        "url": ""
+      },
+      "independent_costings": [
+        {
+          "institution": "monpresident2027.fr (simulateur en ligne)",
+          "net_cost_bn_eur_per_year": 1.5,
+          "low": null,
+          "high": null,
+          "note": "Estimation d'un site indépendant de simulation, méthode propre.",
+          "url": "https://monpresident2027.fr/programme-raphael-glucksmann-2027.html",
+          "date": "non datée dans la source"
+        }
+      ],
+      "timing": "1re année",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "autre"
+      ],
+      "expected_effects_claimed": "Baisse du coût de transport des jeunes.",
+      "expected_effects_independent": "Coût estimé à 1,5 Md€ par an.",
+      "sources": [
+        "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf",
+        "https://monpresident2027.fr/programme-raphael-glucksmann-2027.html"
+      ]
+    },
+    {
+      "id": "renovation-ferroviaire",
+      "domain": "climat",
+      "title": "Relance de MaPrimeRénov' et du rail",
+      "description": "Financement pluriannuel de la rénovation des logements, aide à SNCF Réseau et trains de nuit.",
+      "certainty": "ancien",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun chiffrage du candidat trouvé.",
+        "url": ""
+      },
+      "independent_costings": [],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "majorité parlementaire",
+        "marchés"
+      ],
+      "expected_effects_claimed": "Aucun effet chiffré annoncé.",
+      "expected_effects_independent": "Aucune estimation indépendante trouvée.",
+      "sources": [
+        "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf"
+      ]
+    },
+    {
+      "id": "adaptation",
+      "domain": "climat",
+      "title": "Adaptation, sécurité civile et droit à la fraîcheur",
+      "description": "1 Md€ pour la sécurité civile dès juin 2027, fonds pour les sinistrés et lieux de fraîcheur accessibles.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "1 Md€ annoncé dès juin 2027, récurrence non précisée.",
+        "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf"
+      },
+      "independent_costings": [],
+      "timing": "100 premiers jours",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "majorité parlementaire"
+      ],
+      "expected_effects_claimed": "Renforcement des moyens contre les incendies et les inondations.",
+      "expected_effects_independent": "Aucune estimation indépendante trouvée.",
+      "sources": [
+        "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf"
+      ]
+    },
+    {
+      "id": "industrie-12",
+      "domain": "industrie",
+      "title": "Porter l'industrie de 10 à 12 % du PIB",
+      "description": "État d'urgence industrielle, fonds régionaux en capital et soutien aux filières des batteries et des pompes à chaleur.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun chiffrage du candidat trouvé.",
+        "url": ""
+      },
+      "independent_costings": [],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "droit de l'UE",
+        "marchés",
+        "autre"
+      ],
+      "expected_effects_claimed": "Deux points de PIB industriel supplémentaires.",
+      "expected_effects_independent": "Aucune estimation indépendante trouvée.",
+      "sources": [
+        "https://www.wikiglucksmann.fr/programme.html",
+        "https://tout-metz.com/raphael-glucksmann-florange-arcelormittal-cfdt-loi-florange-2-2026-451152",
+        "https://fr.euronews.com/2026/12/06/presidentielle-2027-raphael-glucksmann-joue-gros-pour-son-premier-grand-meeting"
+      ]
+    },
+    {
+      "id": "florange-2",
+      "domain": "industrie",
+      "title": "Loi Florange 2",
+      "description": "Remboursement des aides publiques par les groupes qui délocalisent ou ne tiennent pas leurs engagements. Le candidat privilégie la conditionnalité des aides à la nationalisation.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun chiffrage du candidat trouvé.",
+        "url": ""
+      },
+      "independent_costings": [],
+      "timing": "1re année",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "Conseil constitutionnel",
+        "majorité parlementaire"
+      ],
+      "expected_effects_claimed": "Maintien de l'emploi industriel.",
+      "expected_effects_independent": "Aucune estimation indépendante trouvée.",
+      "sources": [
+        "https://tout-metz.com/raphael-glucksmann-florange-arcelormittal-cfdt-loi-florange-2-2026-451152",
+        "https://monvote2027.fr/candidat/glucksmann"
+      ]
+    },
+    {
+      "id": "buy-european",
+      "domain": "commerce",
+      "title": "Buy European Act",
+      "description": "Réserver la commande publique et les aides aux productions européennes dans les secteurs stratégiques. Le texte serait porté dès les premiers jours.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun chiffrage du candidat trouvé.",
+        "url": ""
+      },
+      "independent_costings": [],
+      "timing": "100 premiers jours",
+      "legal_vehicle": "negociation europeenne",
+      "obstacles": [
+        "droit de l'UE",
+        "autre"
+      ],
+      "expected_effects_claimed": "Relocalisation de la production en Europe.",
+      "expected_effects_independent": "Aucune estimation indépendante trouvée.",
+      "sources": [
+        "https://www.wikiglucksmann.fr/programme.html",
+        "https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/"
+      ]
+    },
+    {
+      "id": "protection-commerciale",
+      "domain": "commerce",
+      "title": "Protection face à la Chine et refus de l'accord Mercosur",
+      "description": "Mesures antidumping, taxe carbone aux frontières renforcée, clauses miroirs et devoir de vigilance. Le candidat refuse l'accord avec le Mercosur.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun chiffrage du candidat trouvé.",
+        "url": ""
+      },
+      "independent_costings": [],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "negociation europeenne",
+      "obstacles": [
+        "droit de l'UE",
+        "autre"
+      ],
+      "expected_effects_claimed": "Limitation des surcapacités importées.",
+      "expected_effects_independent": "Aucune estimation indépendante trouvée.",
+      "sources": [
+        "https://fr.euronews.com/2026/12/06/presidentielle-2027-raphael-glucksmann-joue-gros-pour-son-premier-grand-meeting",
+        "https://www.wikiglucksmann.fr/themes/glucksmann-geopolitique.html",
+        "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf"
+      ]
+    },
+    {
+      "id": "epargne-europeenne",
+      "domain": "europe",
+      "title": "Union de l'épargne et de l'investissement",
+      "description": "Orienter vers l'économie européenne une partie des 300 Md€ d'épargne qui quittent chaque année l'Union.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun chiffrage du candidat trouvé.",
+        "url": ""
+      },
+      "independent_costings": [],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "negociation europeenne",
+      "obstacles": [
+        "droit de l'UE",
+        "autre"
+      ],
+      "expected_effects_claimed": "Financement privé de l'électrification et de l'industrie.",
+      "expected_effects_independent": "Aucune estimation indépendante trouvée.",
+      "sources": [
+        "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf",
+        "https://www.wikiglucksmann.fr/themes/glucksmann-geopolitique.html"
+      ]
+    },
+    {
+      "id": "pac",
+      "domain": "agriculture",
+      "title": "Réforme de la PAC et prix planchers",
+      "description": "Aides calculées selon l'emploi et plafonnées, prix planchers et rémunération des services écologiques.",
+      "certainty": "evoque",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun chiffrage du candidat trouvé.",
+        "url": ""
+      },
+      "independent_costings": [],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "negociation europeenne",
+      "obstacles": [
+        "droit de l'UE",
+        "autre"
+      ],
+      "expected_effects_claimed": "Revenu agricole plus stable.",
+      "expected_effects_independent": "Aucune estimation indépendante trouvée.",
+      "sources": [
+        "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf",
+        "https://www.wikiglucksmann.fr/programme.html"
+      ]
+    },
+    {
+      "id": "pesticides-eau",
+      "domain": "agriculture",
+      "title": "Pesticides, PFAS et partage de l'eau",
+      "description": "Sortie du glyphosate, des néonicotinoïdes et des PFAS, refus des mégabassines et parlements de l'eau. Un livret agricole est annoncé pour les prochaines semaines.",
+      "certainty": "ancien",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun chiffrage du candidat trouvé.",
+        "url": ""
+      },
+      "independent_costings": [],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "droit de l'UE",
+        "majorité parlementaire",
+        "Sénat"
+      ],
+      "expected_effects_claimed": "Aucun effet chiffré annoncé.",
+      "expected_effects_independent": "Aucune estimation indépendante trouvée.",
+      "sources": [
+        "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf"
+      ]
+    },
+    {
+      "id": "enseignants",
+      "domain": "education",
+      "title": "Hausse des salaires des enseignants de 10 à 25 %",
+      "description": "10 % au minimum pour tous et jusqu'à 25 % en milieu de carrière.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": 6,
+        "revenue_bn_eur_per_year": null,
+        "note": "Coût cité par le candidat sur franceinfo le 12 novembre 2026.",
+        "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-2027-je-ne-veux-pas-d-une-societe-ou-les-grands-medias-sont-controles-par-quelques-oligarques-assure-raphael-glucksmann_8279636.html"
+      },
+      "independent_costings": [
+        {
+          "institution": "monpresident2027.fr (simulateur en ligne)",
+          "net_cost_bn_eur_per_year": 5,
+          "low": null,
+          "high": null,
+          "note": "Ensemble du plan école sur cinq ans.",
+          "url": "https://monpresident2027.fr/programme-raphael-glucksmann-2027.html",
+          "date": "non datée dans la source"
+        }
+      ],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "majorité parlementaire",
+        "marchés"
+      ],
+      "expected_effects_claimed": "Rattrapage salarial et recrutement facilité.",
+      "expected_effects_independent": "Un simulateur chiffre l'ensemble du plan école à 5 Md€ par an.",
+      "sources": [
+        "https://www.franceinfo.fr/elections/presidentielle/presidentielle-2027-je-ne-veux-pas-d-une-societe-ou-les-grands-medias-sont-controles-par-quelques-oligarques-assure-raphael-glucksmann_8279636.html",
+        "https://monpresident2027.fr/programme-raphael-glucksmann-2027.html"
+      ]
+    },
+    {
+      "id": "postes-ecole",
+      "domain": "education",
+      "title": "Annuler les suppressions de postes et programmer cinq ans de moyens",
+      "description": "Annulation des suppressions prévues pour 2027, créations de postes, surtout dans le supérieur, et loi de programmation quinquennale.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun chiffrage du candidat trouvé.",
+        "url": ""
+      },
+      "independent_costings": [],
+      "timing": "1re année",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "majorité parlementaire"
+      ],
+      "expected_effects_claimed": "Davantage d'adultes devant les élèves.",
+      "expected_effects_independent": "Aucune estimation indépendante trouvée.",
+      "sources": [
+        "https://www.wikiglucksmann.fr/docs/glucks2027-plan-sortie-de-crise-2026-10-22.pdf",
+        "https://www.wikiglucksmann.fr/programme.html"
+      ]
+    },
+    {
+      "id": "bati-scolaire",
+      "domain": "education",
+      "title": "Rénover 4 000 écoles par an et 2 800 collèges et lycées",
+      "description": "Programme de rénovation thermique du bâti scolaire, rattaché au plan climat.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun chiffrage du candidat trouvé.",
+        "url": ""
+      },
+      "independent_costings": [],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "autre"
+      ],
+      "expected_effects_claimed": "4 000 écoles primaires par an et 2 800 collèges et lycées.",
+      "expected_effects_independent": "Aucune estimation indépendante trouvée.",
+      "sources": [
+        "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf"
+      ]
+    },
+    {
+      "id": "parcoursup",
+      "domain": "education",
+      "title": "Abroger Parcoursup et revenir sur la réforme du lycée",
+      "description": "États généraux de l'orientation pour construire une autre procédure. La réforme Blanquer serait revue.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun chiffrage du candidat trouvé.",
+        "url": ""
+      },
+      "independent_costings": [],
+      "timing": "1re année",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "majorité parlementaire"
+      ],
+      "expected_effects_claimed": "Accès effectif au supérieur garanti par le bac.",
+      "expected_effects_independent": "Aucune estimation indépendante trouvée.",
+      "sources": [
+        "https://www.wikiglucksmann.fr/docs/glucks2027-plan-sortie-de-crise-2026-10-22.pdf"
+      ]
+    },
+    {
+      "id": "ecole-privee",
+      "domain": "education",
+      "title": "Conditionner l'aide à l'école privée à la mixité sociale",
+      "description": "Les quelque 10 Md€ versés à l'enseignement sous contrat dépendraient d'objectifs de mixité.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun chiffrage du candidat trouvé.",
+        "url": ""
+      },
+      "independent_costings": [
+        {
+          "institution": "monpresident2027.fr (simulateur en ligne)",
+          "net_cost_bn_eur_per_year": 0,
+          "low": null,
+          "high": null,
+          "note": "Estimation d'un site indépendant de simulation, méthode propre.",
+          "url": "https://monpresident2027.fr/programme-raphael-glucksmann-2027.html",
+          "date": "non datée dans la source"
+        }
+      ],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "Conseil constitutionnel",
+        "majorité parlementaire",
+        "Sénat"
+      ],
+      "expected_effects_claimed": "Mixité accrue, sans objectif chiffré.",
+      "expected_effects_independent": "Effet budgétaire jugé non notable.",
+      "sources": [
+        "https://www.franceinfo.fr/elections/presidentielle/presidentielle-2027-je-ne-veux-pas-d-une-societe-ou-les-grands-medias-sont-controles-par-quelques-oligarques-assure-raphael-glucksmann_8279636.html",
+        "https://monpresident2027.fr/programme-raphael-glucksmann-2027.html"
+      ]
+    },
+    {
+      "id": "service-civique",
+      "domain": "education",
+      "title": "Service civique obligatoire de dix mois",
+      "description": "Missions en Ehpad, à l'école, dans les services publics ou les associations. Le volet militaire resterait volontaire.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun chiffrage du candidat trouvé.",
+        "url": ""
+      },
+      "independent_costings": [
+        {
+          "institution": "monpresident2027.fr (simulateur en ligne)",
+          "net_cost_bn_eur_per_year": 6,
+          "low": null,
+          "high": null,
+          "note": "Estimation d'un site indépendant de simulation, méthode propre.",
+          "url": "https://monpresident2027.fr/programme-raphael-glucksmann-2027.html",
+          "date": "non datée dans la source"
+        }
+      ],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "majorité parlementaire",
+        "Conseil constitutionnel",
+        "autre"
+      ],
+      "expected_effects_claimed": "Engagement de toute une classe d'âge.",
+      "expected_effects_independent": "Coût estimé à 6 Md€ par an.",
+      "sources": [
+        "https://lcp.fr/actualites/presidentielle-raphael-glucksmann-devoile-les-premieres-lignes-de-son-possible-programme",
+        "https://monpresident2027.fr/programme-raphael-glucksmann-2027.html"
+      ]
+    },
+    {
+      "id": "recherche",
+      "domain": "education",
+      "title": "Rattraper le retard d'investissement dans la recherche",
+      "description": "Rattrapage en cinq ans et doublement du programme Horizon Europe.",
+      "certainty": "ancien",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun chiffrage du candidat trouvé.",
+        "url": ""
+      },
+      "independent_costings": [],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "majorité parlementaire",
+        "marchés"
+      ],
+      "expected_effects_claimed": "Aucun effet chiffré annoncé.",
+      "expected_effects_independent": "Aucune estimation indépendante trouvée.",
+      "sources": [
+        "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf"
+      ]
+    },
+    {
+      "id": "sante-t2a",
+      "domain": "sante",
+      "title": "Projets territoriaux de santé et fin de la tarification à l'activité",
+      "description": "Financement pluriannuel global des hôpitaux et organisation de l'accès aux soins par territoire. La prévention sortirait de l'objectif annuel de dépenses.",
+      "certainty": "ancien",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun chiffrage du candidat trouvé.",
+        "url": ""
+      },
+      "independent_costings": [],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "majorité parlementaire"
+      ],
+      "expected_effects_claimed": "Aucun effet chiffré annoncé.",
+      "expected_effects_independent": "Aucune estimation indépendante trouvée.",
+      "sources": [
+        "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf"
+      ]
+    },
+    {
+      "id": "prevention-jeunes",
+      "domain": "sante",
+      "title": "Consultations gratuites à 16 et 20 ans et santé mentale",
+      "description": "Dépistages gratuits à deux âges et priorité à la santé mentale des jeunes.",
+      "certainty": "ferme",
+      "priority": 3,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun chiffrage du candidat trouvé.",
+        "url": ""
+      },
+      "independent_costings": [],
+      "timing": "1re année",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "majorité parlementaire"
+      ],
+      "expected_effects_claimed": "Aucun effet chiffré annoncé.",
+      "expected_effects_independent": "Aucune estimation indépendante trouvée.",
+      "sources": [
+        "https://www.wikiglucksmann.fr/docs/glucks2027-plan-sortie-de-crise-2026-10-22.pdf"
+      ]
+    },
+    {
+      "id": "minimum-social",
+      "domain": "famille",
+      "title": "Minimum social unique dès 18 ans",
+      "description": "Fusion des minima sociaux et ouverture aux jeunes adultes.",
+      "certainty": "ancien",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun chiffrage du candidat trouvé.",
+        "url": ""
+      },
+      "independent_costings": [],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "majorité parlementaire",
+        "marchés"
+      ],
+      "expected_effects_claimed": "Aucun effet chiffré annoncé.",
+      "expected_effects_independent": "Aucune estimation indépendante trouvée.",
+      "sources": [
+        "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf"
+      ]
+    },
+    {
+      "id": "familles-monoparentales",
+      "domain": "famille",
+      "title": "Statut des familles monoparentales",
+      "description": "Création d'un statut et prélèvement à la source des pensions alimentaires.",
+      "certainty": "evoque",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun chiffrage du candidat trouvé.",
+        "url": ""
+      },
+      "independent_costings": [],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "majorité parlementaire"
+      ],
+      "expected_effects_claimed": "Aucun effet chiffré annoncé.",
+      "expected_effects_independent": "Aucune estimation indépendante trouvée.",
+      "sources": [
+        "https://www.wikiglucksmann.fr/programme.html"
+      ]
+    },
+    {
+      "id": "vss",
+      "domain": "famille",
+      "title": "1 Md€ contre les violences sexistes et sexuelles",
+      "description": "Plan d'un milliard d'euros inspiré de l'Espagne et définition du viol fondée sur le consentement.",
+      "certainty": "ancien",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "1 Md€ annoncé dans l'Acte I. Caractère annuel non précisé.",
+        "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf"
+      },
+      "independent_costings": [],
+      "timing": "1re année",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "majorité parlementaire"
+      ],
+      "expected_effects_claimed": "Aucun effet chiffré annoncé.",
+      "expected_effects_independent": "Aucune estimation indépendante trouvée.",
+      "sources": [
+        "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf"
+      ]
+    },
+    {
+      "id": "logements-420000",
+      "domain": "logement",
+      "title": "Objectif de 420 000 logements",
+      "description": "Loi de programmation quinquennale du logement et objectif confirmé devant la fédération du bâtiment le 19 novembre 2026.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun chiffrage du candidat trouvé.",
+        "url": ""
+      },
+      "independent_costings": [],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "majorité parlementaire",
+        "marchés",
+        "autre"
+      ],
+      "expected_effects_claimed": "420 000 logements. La période n'est pas précisée dans l'extrait consulté.",
+      "expected_effects_independent": "Aucune estimation indépendante trouvée.",
+      "sources": [
+        "https://www.wikiglucksmann.fr/programme.html"
+      ]
+    },
+    {
+      "id": "loyers-apl",
+      "domain": "logement",
+      "title": "Encadrement des loyers et maintien des aides",
+      "description": "Maintien des aides au logement, encadrement des loyers et généralisation du Logement d'abord. L'Acte I prévoit aussi l'abrogation de la loi Kasbarian.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun chiffrage du candidat trouvé.",
+        "url": ""
+      },
+      "independent_costings": [],
+      "timing": "1re année",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "majorité parlementaire",
+        "Sénat"
+      ],
+      "expected_effects_claimed": "Aucun effet chiffré annoncé.",
+      "expected_effects_independent": "Aucune estimation indépendante trouvée.",
+      "sources": [
+        "https://www.wikiglucksmann.fr/docs/glucks2027-plan-sortie-de-crise-2026-10-22.pdf",
+        "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf"
+      ]
+    },
+    {
+      "id": "outre-mer",
+      "domain": "outre-mer",
+      "title": "Vie chère, eau et avenir institutionnel des outre-mer",
+      "description": "Plafonnement de prix, lutte contre les positions dominantes et plan pour l'eau. En Nouvelle-Calédonie, le parti veut renouer avec l'esprit des accords de Nouméa.",
+      "certainty": "evoque",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun chiffrage du candidat trouvé.",
+        "url": ""
+      },
+      "independent_costings": [],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "majorité parlementaire",
+        "autre"
+      ],
+      "expected_effects_claimed": "Aucun effet chiffré annoncé.",
+      "expected_effects_independent": "Aucune estimation indépendante trouvée.",
+      "sources": [
+        "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf",
+        "https://www.wikiglucksmann.fr/programme.html"
+      ]
+    },
+    {
+      "id": "regularisation",
+      "domain": "immigration",
+      "title": "Régularisation d'environ 300 000 travailleurs sans papiers",
+      "description": "Régularisation par le travail, selon des critères, dans les secteurs qui emploient déjà ces personnes.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun chiffrage du candidat trouvé.",
+        "url": ""
+      },
+      "independent_costings": [
+        {
+          "institution": "France Terre d'asile",
+          "net_cost_bn_eur_per_year": null,
+          "low": -3.3,
+          "high": null,
+          "note": "Maximum annoncé pour 250 000 personnes, périmètre différent.",
+          "url": "https://observalgerie.com/2025/11/09/immigration/france-regulariser-250-000-travailleurs-sans-papiers-rapporterait-33-milliards-deuros-par-an-etude/",
+          "date": "2025-11-07"
+        },
+        {
+          "institution": "monpresident2027.fr (simulateur en ligne)",
+          "net_cost_bn_eur_per_year": 0,
+          "low": null,
+          "high": null,
+          "note": "Effet budgétaire jugé non notable.",
+          "url": "https://monpresident2027.fr/programme-raphael-glucksmann-2027.html",
+          "date": "non datée dans la source"
+        }
+      ],
+      "timing": "non précisé",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "majorité parlementaire",
+        "Sénat"
+      ],
+      "expected_effects_claimed": "Fin du travail dissimulé dans les métiers en tension.",
+      "expected_effects_independent": "France Terre d'asile évalue jusqu'à 3,3 Md€ par an le gain public pour 250 000 personnes. Il s'agit d'une association engagée sur le sujet.",
+      "sources": [
+        "https://monvote2027.fr/candidat/glucksmann",
+        "https://www.wikiglucksmann.fr/programme.html",
+        "https://observalgerie.com/2025/11/09/immigration/france-regulariser-250-000-travailleurs-sans-papiers-rapporterait-33-milliards-deuros-par-an-etude/"
+      ]
+    },
+    {
+      "id": "loi-immigration",
+      "domain": "immigration",
+      "title": "Abroger la loi immigration de 2024",
+      "description": "Abrogation, titres de séjour pluriannuels, droit au travail dès la demande d'asile et exécution des obligations de quitter le territoire prononcées. Une convention citoyenne préparerait les textes suivants.",
+      "certainty": "evoque",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun chiffrage du candidat trouvé.",
+        "url": ""
+      },
+      "independent_costings": [
+        {
+          "institution": "monpresident2027.fr (simulateur en ligne)",
+          "net_cost_bn_eur_per_year": 0,
+          "low": null,
+          "high": null,
+          "note": "Estimation d'un site indépendant de simulation, méthode propre.",
+          "url": "https://monpresident2027.fr/programme-raphael-glucksmann-2027.html",
+          "date": "non datée dans la source"
+        }
+      ],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "majorité parlementaire",
+        "Sénat"
+      ],
+      "expected_effects_claimed": "Aucun effet chiffré annoncé.",
+      "expected_effects_independent": "Effet budgétaire jugé non notable.",
+      "sources": [
+        "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf",
+        "https://lcp.fr/actualites/presidentielle-raphael-glucksmann-devoile-les-premieres-lignes-de-son-possible-programme",
+        "https://monpresident2027.fr/programme-raphael-glucksmann-2027.html"
+      ]
+    },
+    {
+      "id": "asile-ue",
+      "domain": "immigration",
+      "title": "Remplacer le système de Dublin",
+      "description": "Répartition européenne des demandeurs d'asile, refus de l'externalisation et force européenne de sauvetage en mer. Les visas seraient négociés avec les réadmissions.",
+      "certainty": "ancien",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun chiffrage du candidat trouvé.",
+        "url": ""
+      },
+      "independent_costings": [],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "negociation europeenne",
+      "obstacles": [
+        "droit de l'UE",
+        "autre"
+      ],
+      "expected_effects_claimed": "Aucun effet chiffré annoncé.",
+      "expected_effects_independent": "Aucune estimation indépendante trouvée.",
+      "sources": [
+        "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf"
+      ]
+    },
+    {
+      "id": "police-proximite",
+      "domain": "securite",
+      "title": "Police de proximité et doctrine de maintien de l'ordre",
+      "description": "Retour de la police de proximité et fin des armes mutilantes dans les manifestations. Le maintien de l'ordre serait adapté aux petits groupes violents.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun chiffrage du candidat trouvé.",
+        "url": ""
+      },
+      "independent_costings": [
+        {
+          "institution": "monpresident2027.fr (simulateur en ligne)",
+          "net_cost_bn_eur_per_year": 0.1,
+          "low": null,
+          "high": null,
+          "note": "Estimation d'un site indépendant de simulation, méthode propre.",
+          "url": "https://monpresident2027.fr/programme-raphael-glucksmann-2027.html",
+          "date": "non datée dans la source"
+        }
+      ],
+      "timing": "1re année",
+      "legal_vehicle": "decret",
+      "obstacles": [
+        "autre"
+      ],
+      "expected_effects_claimed": "Aucun effet chiffré annoncé.",
+      "expected_effects_independent": "Coût estimé à 0,1 Md€ par an.",
+      "sources": [
+        "https://www.wikiglucksmann.fr/docs/glucks2027-plan-sortie-de-crise-2026-10-22.pdf",
+        "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf",
+        "https://monpresident2027.fr/programme-raphael-glucksmann-2027.html"
+      ]
+    },
+    {
+      "id": "narcotrafic",
+      "domain": "securite",
+      "title": "Lutte contre le narcotrafic",
+      "description": "Renforcement du renseignement criminel et des moyens d'enquête. Une convention citoyenne examinerait la politique des drogues, y compris le statut du cannabis.",
+      "certainty": "evoque",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun chiffrage du candidat trouvé.",
+        "url": ""
+      },
+      "independent_costings": [],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "majorité parlementaire"
+      ],
+      "expected_effects_claimed": "Aucun effet chiffré annoncé.",
+      "expected_effects_independent": "Aucune estimation indépendante trouvée.",
+      "sources": [
+        "https://www.publicsenat.fr/actualites/politique/narcotrafic-raphael-glucksmann-defend-une-politique-sans-naivete-aucune-sur-la-securite",
+        "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf",
+        "https://monpresident2027.fr/programme-raphael-glucksmann-2027.html"
+      ]
+    },
+    {
+      "id": "justice-proximite",
+      "domain": "justice",
+      "title": "Doubler les maisons de justice et du droit",
+      "description": "Justice de proximité, travaux d'intérêt général et mesures contre la surpopulation carcérale.",
+      "certainty": "ancien",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun chiffrage du candidat trouvé.",
+        "url": ""
+      },
+      "independent_costings": [
+        {
+          "institution": "monpresident2027.fr (simulateur en ligne)",
+          "net_cost_bn_eur_per_year": 0.1,
+          "low": null,
+          "high": null,
+          "note": "Estimation d'un site indépendant de simulation, méthode propre.",
+          "url": "https://monpresident2027.fr/programme-raphael-glucksmann-2027.html",
+          "date": "non datée dans la source"
+        }
+      ],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "majorité parlementaire"
+      ],
+      "expected_effects_claimed": "Aucun effet chiffré annoncé.",
+      "expected_effects_independent": "Coût estimé à 0,1 Md€ par an.",
+      "sources": [
+        "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf",
+        "https://monpresident2027.fr/programme-raphael-glucksmann-2027.html"
+      ]
+    },
+    {
+      "id": "proportionnelle",
+      "domain": "institutions",
+      "title": "Proportionnelle avant la dissolution",
+      "description": "Scrutin proportionnel régional voté dès l'élection, puis dissolution et législatives. À défaut de vote, le candidat évoque un référendum. L'échéance mentionnée est la fin de l'été 2027.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun chiffrage du candidat trouvé.",
+        "url": ""
+      },
+      "independent_costings": [],
+      "timing": "100 premiers jours",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "majorité parlementaire",
+        "Conseil constitutionnel",
+        "autre"
+      ],
+      "expected_effects_claimed": "Une Assemblée qui reflète les voix et des coalitions formées après le vote.",
+      "expected_effects_independent": "LCP relève que les partis divergent sur la forme de la proportionnelle et que les tentatives récentes n'ont pas abouti.",
+      "sources": [
+        "https://lcp.fr/actualites/presidentielle-2027-raphael-glucksmann-promet-la-proportionnelle-avant-de-dissoudre-l",
+        "https://www.wikiglucksmann.fr/programme.html"
+      ]
+    },
+    {
+      "id": "confiance-censure",
+      "domain": "institutions",
+      "title": "Vote de confiance obligatoire et censure constructive",
+      "description": "Le gouvernement devrait obtenir la confiance de l'Assemblée. Une censure exigerait une majorité de remplacement, puis le 49.3 disparaîtrait.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun chiffrage du candidat trouvé.",
+        "url": ""
+      },
+      "independent_costings": [],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "revision constitutionnelle",
+      "obstacles": [
+        "Sénat",
+        "majorité parlementaire"
+      ],
+      "expected_effects_claimed": "Stabilité des gouvernements sans 49.3.",
+      "expected_effects_independent": "Aucune estimation indépendante trouvée.",
+      "sources": [
+        "https://lcp.fr/actualites/presidentielle-2027-raphael-glucksmann-promet-la-proportionnelle-avant-de-dissoudre-l"
+      ]
+    },
+    {
+      "id": "ric-deliberatif",
+      "domain": "institutions",
+      "title": "Référendum d'initiative citoyenne et délibératif",
+      "description": "Généralisation d'un référendum précédé d'une délibération citoyenne. L'Acte I ajoute le vote à 16 ans et le vote local des étrangers non européens.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun chiffrage du candidat trouvé.",
+        "url": ""
+      },
+      "independent_costings": [],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "revision constitutionnelle",
+      "obstacles": [
+        "Sénat",
+        "majorité parlementaire"
+      ],
+      "expected_effects_claimed": "Aucun effet chiffré annoncé.",
+      "expected_effects_independent": "Aucune estimation indépendante trouvée.",
+      "sources": [
+        "https://lcp.fr/actualites/presidentielle-2027-raphael-glucksmann-promet-la-proportionnelle-avant-de-dissoudre-l",
+        "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf"
+      ]
+    },
+    {
+      "id": "decentralisation",
+      "domain": "institutions",
+      "title": "Conseil des territoires et autonomie locale",
+      "description": "Finances locales pluriannuelles, autonomie fiscale et instance de dialogue entre l'État et les collectivités.",
+      "certainty": "evoque",
+      "priority": 3,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun chiffrage du candidat trouvé.",
+        "url": ""
+      },
+      "independent_costings": [],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi organique",
+      "obstacles": [
+        "majorité parlementaire"
+      ],
+      "expected_effects_claimed": "Aucun effet chiffré annoncé.",
+      "expected_effects_independent": "Aucune estimation indépendante trouvée.",
+      "sources": [
+        "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf",
+        "https://www.wikiglucksmann.fr/programme.html"
+      ]
+    },
+    {
+      "id": "plateformes",
+      "domain": "numerique",
+      "title": "Sanctions contre les plateformes et accès interdit avant 15 ans",
+      "description": "Sanctions jusqu'à 6 % du chiffre d'affaires ou suspension encadrée. L'interdiction des réseaux sociaux aux moins de 15 ans figure dans son livre.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun chiffrage du candidat trouvé.",
+        "url": ""
+      },
+      "independent_costings": [
+        {
+          "institution": "monpresident2027.fr (simulateur en ligne)",
+          "net_cost_bn_eur_per_year": 0,
+          "low": null,
+          "high": null,
+          "note": "Estimation d'un site indépendant de simulation, méthode propre.",
+          "url": "https://monpresident2027.fr/programme-raphael-glucksmann-2027.html",
+          "date": "non datée dans la source"
+        }
+      ],
+      "timing": "1re année",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "droit de l'UE",
+        "Conseil constitutionnel"
+      ],
+      "expected_effects_claimed": "Aucun effet chiffré annoncé.",
+      "expected_effects_independent": "Effet budgétaire jugé non notable.",
+      "sources": [
+        "https://www.wikiglucksmann.fr/docs/glucks2027-plan-sortie-de-crise-2026-10-22.pdf",
+        "https://lcp.fr/actualites/presidentielle-raphael-glucksmann-devoile-les-premieres-lignes-de-son-possible-programme",
+        "https://monpresident2027.fr/programme-raphael-glucksmann-2027.html"
+      ]
+    },
+    {
+      "id": "souverainete-numerique",
+      "domain": "numerique",
+      "title": "Réduire la dépendance numérique aux États-Unis",
+      "description": "Programme européen pour la tech et l'intelligence artificielle, euro numérique et sortie de la dépendance aux grands groupes américains en cinq ans.",
+      "certainty": "evoque",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun chiffrage du candidat trouvé.",
+        "url": ""
+      },
+      "independent_costings": [],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "negociation europeenne",
+      "obstacles": [
+        "droit de l'UE",
+        "autre"
+      ],
+      "expected_effects_claimed": "Aucun effet chiffré annoncé.",
+      "expected_effects_independent": "Aucune estimation indépendante trouvée.",
+      "sources": [
+        "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf",
+        "https://www.wikiglucksmann.fr/themes/glucksmann-geopolitique.html",
+        "https://lcp.fr/actualites/intelligence-artificielle-fonction-publique-modele-social-europe-ce-qu-il-faut-retenir"
+      ]
+    },
+    {
+      "id": "audiovisuel-culture",
+      "domain": "culture",
+      "title": "Budget sur cinq ans pour l'audiovisuel public",
+      "description": "Financement pluriannuel de l'audiovisuel public et règles contre la concentration des médias.",
+      "certainty": "evoque",
+      "priority": 3,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun chiffrage du candidat trouvé.",
+        "url": ""
+      },
+      "independent_costings": [],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi organique",
+      "obstacles": [
+        "majorité parlementaire"
+      ],
+      "expected_effects_claimed": "Aucun effet chiffré annoncé.",
+      "expected_effects_independent": "Aucune estimation indépendante trouvée.",
+      "sources": [
+        "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf",
+        "https://www.franceinfo.fr/elections/presidentielle/presidentielle-2027-je-ne-veux-pas-d-une-societe-ou-les-grands-medias-sont-controles-par-quelques-oligarques-assure-raphael-glucksmann_8279636.html"
+      ]
+    },
+    {
+      "id": "fin-veto",
+      "domain": "europe",
+      "title": "Fin du droit de veto et traité refondateur d'ici 2030",
+      "description": "Majorité qualifiée étendue par les clauses passerelles et les coopérations renforcées, puis nouveau traité. Chaque État garderait la décision d'engager ses troupes.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun chiffrage du candidat trouvé.",
+        "url": ""
+      },
+      "independent_costings": [],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "traite",
+      "obstacles": [
+        "autre",
+        "Sénat",
+        "Conseil constitutionnel"
+      ],
+      "expected_effects_claimed": "Décisions européennes plus rapides.",
+      "expected_effects_independent": "Une révision des traités exige l'unanimité des États membres.",
+      "sources": [
+        "https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/",
+        "https://www.sauvonsleurope.eu/raphael-glucksmann-je-ne-ferai-pas-campagne-en-mexcusant-detre-europeen/",
+        "https://www.wikiglucksmann.fr/themes/glucksmann-europe.html"
+      ]
+    },
+    {
+      "id": "budget-ue",
+      "domain": "europe",
+      "title": "Budget européen renforcé pour 2028-2034",
+      "description": "Ressources propres nouvelles, emprunts communs et maintien de la politique de cohésion.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun chiffrage du candidat trouvé.",
+        "url": ""
+      },
+      "independent_costings": [],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "negociation europeenne",
+      "obstacles": [
+        "autre",
+        "droit de l'UE"
+      ],
+      "expected_effects_claimed": "Aucun effet chiffré annoncé.",
+      "expected_effects_independent": "Aucune estimation indépendante trouvée.",
+      "sources": [
+        "https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/",
+        "https://www.sauvonsleurope.eu/raphael-glucksmann-je-ne-ferai-pas-campagne-en-mexcusant-detre-europeen/"
+      ]
+    },
+    {
+      "id": "fonds-defense-500",
+      "domain": "defense",
+      "title": "Fonds européen de défense de 500 Md€",
+      "description": "Emprunt commun réservé aux productions européennes. Le candidat défend cette proposition depuis février 2025 et veut cesser les achats d'armes américaines.",
+      "certainty": "evoque",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "500 Md€ au niveau européen, sans calendrier ni part française.",
+        "url": "https://raphaelglucksmann.kessel.media/posts/pst_1f87f6fad32e4dd1af42939961e58704/leurope-seule-face-a-son-destin"
+      },
+      "independent_costings": [
+        {
+          "institution": "monpresident2027.fr (simulateur en ligne)",
+          "net_cost_bn_eur_per_year": 0,
+          "low": null,
+          "high": null,
+          "note": "Estimation d'un site indépendant de simulation, méthode propre.",
+          "url": "https://monpresident2027.fr/programme-raphael-glucksmann-2027.html",
+          "date": "non datée dans la source"
+        }
+      ],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "negociation europeenne",
+      "obstacles": [
+        "droit de l'UE",
+        "autre"
+      ],
+      "expected_effects_claimed": "500 Md€ pour l'autonomie militaire européenne.",
+      "expected_effects_independent": "Les simulateurs n'inscrivent pas de coût dans les comptes français. La quote-part de remboursement n'est pas chiffrée.",
+      "sources": [
+        "https://raphaelglucksmann.kessel.media/posts/pst_1f87f6fad32e4dd1af42939961e58704/leurope-seule-face-a-son-destin",
+        "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf",
+        "https://www.wikiglucksmann.fr/themes/glucksmann-defense.html",
+        "https://monpresident2027.fr/programme-raphael-glucksmann-2027.html"
+      ]
+    },
+    {
+      "id": "dissuasion-avancee",
+      "domain": "defense",
+      "title": "Rendre opérationnelle la dissuasion avancée",
+      "description": "Dimension européenne de la dissuasion, avec décision, planification et mise en œuvre exclusivement françaises.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun chiffrage du candidat trouvé.",
+        "url": ""
+      },
+      "independent_costings": [],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "autre",
+      "obstacles": [
+        "autre"
+      ],
+      "expected_effects_claimed": "Protection renforcée des alliés européens.",
+      "expected_effects_independent": "Aucune estimation indépendante trouvée.",
+      "sources": [
+        "https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/",
+        "https://www.wikiglucksmann.fr/themes/glucksmann-defense.html"
+      ]
+    },
+    {
+      "id": "reserve-militaire",
+      "domain": "defense",
+      "title": "Réserve opérationnelle et capacités nouvelles",
+      "description": "Extension massive de la réserve et priorité aux drones, à l'espace et au cyber.",
+      "certainty": "ancien",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun chiffrage du candidat trouvé.",
+        "url": ""
+      },
+      "independent_costings": [],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "majorité parlementaire",
+        "marchés"
+      ],
+      "expected_effects_claimed": "Aucun effet chiffré annoncé.",
+      "expected_effects_independent": "Aucune estimation indépendante trouvée.",
+      "sources": [
+        "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf",
+        "https://www.wikiglucksmann.fr/themes/glucksmann-defense.html"
+      ]
+    },
+    {
+      "id": "avoirs-russes",
+      "domain": "diplomatie",
+      "title": "Affecter les 210 Md€ d'avoirs russes gelés à l'Ukraine",
+      "description": "Saisie des avoirs, aide militaire accrue, bouclier aérien et garanties de sécurité.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun chiffrage du candidat trouvé.",
+        "url": ""
+      },
+      "independent_costings": [],
+      "timing": "100 premiers jours",
+      "legal_vehicle": "negociation europeenne",
+      "obstacles": [
+        "droit de l'UE",
+        "autre"
+      ],
+      "expected_effects_claimed": "210 Md€ mobilisés pour l'Ukraine.",
+      "expected_effects_independent": "Aucune estimation indépendante trouvée.",
+      "sources": [
+        "https://fr.euronews.com/2026/11/26/presidentielle-de-2027-pour-glucksmann-le-choix-des-francais-determinera-le-destin-de-leur",
+        "https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/"
+      ]
+    },
+    {
+      "id": "proche-orient",
+      "domain": "diplomatie",
+      "title": "Sanctions et suspension de l'accord d'association avec Israël",
+      "description": "Sanctions contre les colons, suspension de l'accord entre l'Union et Israël et soutien à un État palestinien.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun chiffrage du candidat trouvé.",
+        "url": ""
+      },
+      "independent_costings": [],
+      "timing": "1re année",
+      "legal_vehicle": "negociation europeenne",
+      "obstacles": [
+        "droit de l'UE",
+        "autre"
+      ],
+      "expected_effects_claimed": "Aucun effet chiffré annoncé.",
+      "expected_effects_independent": "Aucune estimation indépendante trouvée.",
+      "sources": [
+        "https://www.wikiglucksmann.fr/themes/glucksmann-geopolitique.html"
+      ]
+    },
+    {
+      "id": "aide-developpement",
+      "domain": "diplomatie",
+      "title": "Aide au développement à 0,7 % du RNB",
+      "description": "Retour progressif vers l'objectif international. Le livret de novembre 2026 confirme les engagements de solidarité climatique sans reprendre ce pourcentage.",
+      "certainty": "ancien",
+      "priority": 3,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Aucun chiffrage du candidat trouvé.",
+        "url": ""
+      },
+      "independent_costings": [],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "majorité parlementaire",
+        "marchés"
+      ],
+      "expected_effects_claimed": "0,7 % du revenu national brut.",
+      "expected_effects_independent": "Aucune estimation indépendante trouvée.",
+      "sources": [
+        "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf",
+        "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf"
+      ]
+    }
+  ],
+  "international_stance": {
+    "eu": {
+      "summary": "Le candidat défend un saut fédéral : fin du veto, clauses passerelles, coopérations renforcées et traité refondateur d'ici 2030. Il veut un budget européen plus élevé, des ressources propres et des emprunts communs. Il a voté au Parlement européen pour la stratégie d'élargissement en mars 2026.",
+      "sources": [
+        "https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/",
+        "https://www.sauvonsleurope.eu/raphael-glucksmann-je-ne-ferai-pas-campagne-en-mexcusant-detre-europeen/",
+        "https://www.wikiglucksmann.fr/themes/glucksmann-europe.html"
+      ]
+    },
+    "nato": {
+      "summary": "Il veut une défense européenne autonome qui complète l'OTAN. En février 2025, il jugeait l'alliance politiquement morte ; aucune proposition de sortie du commandement intégré n'a été trouvée. La dissuasion avancée compléterait le dispositif nucléaire de l'OTAN.",
+      "sources": [
+        "https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/",
+        "https://www.wikiglucksmann.fr/themes/glucksmann-defense.html",
+        "https://raphaelglucksmann.kessel.media/posts/pst_1f87f6fad32e4dd1af42939961e58704/leurope-seule-face-a-son-destin"
+      ]
+    },
+    "ukraine_russia": {
+      "summary": "Il soutient l'Ukraine par l'aide militaire, la saisie de 210 Md€ d'avoirs russes, un bouclier aérien et des garanties de sécurité. Il veut interdire le gaz russe et mettre fin aux partenariats avec Rosatom. Il dit avoir été la cible d'une opération attribuée au renseignement militaire russe en août 2026.",
+      "sources": [
+        "https://fr.euronews.com/2026/11/26/presidentielle-de-2027-pour-glucksmann-le-choix-des-francais-determinera-le-destin-de-leur",
+        "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf",
+        "https://www.wikiglucksmann.fr/themes/glucksmann-geopolitique.html"
+      ]
+    },
+    "usa": {
+      "summary": "Il accepte un rapport de force commercial, soutient l'usage de l'instrument anticoercition lors de la crise du Groenland et veut cesser les achats d'armes américaines. Il refuse de faire dépendre la sécurité européenne de Washington.",
+      "sources": [
+        "https://www.wikiglucksmann.fr/themes/glucksmann-geopolitique.html",
+        "https://raphaelglucksmann.kessel.media/posts/pst_1f87f6fad32e4dd1af42939961e58704/leurope-seule-face-a-son-destin",
+        "https://www.wikiglucksmann.fr/themes/glucksmann-defense.html"
+      ]
+    },
+    "china": {
+      "summary": "Il demande une protection commerciale contre les surcapacités, des règles strictes pour TikTok et la mode ultra-éphémère et l'interdiction des produits du travail forcé ouïghour. Aucune position récente et précise sur Taïwan n'a été trouvée.",
+      "sources": [
+        "https://www.wikiglucksmann.fr/themes/glucksmann-geopolitique.html",
+        "https://fr.euronews.com/2026/12/06/presidentielle-2027-raphael-glucksmann-joue-gros-pour-son-premier-grand-meeting",
+        "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf"
+      ]
+    },
+    "africa_maghreb": {
+      "summary": "L'Acte I prévoit un partenariat entre égaux et un rôle accru des diasporas. Les visas seraient négociés avec les réadmissions. Aucune position précise sur l'accord franco-algérien de 1968, le Sahara occidental ou le Maroc n'a été trouvée.",
+      "sources": [
+        "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf",
+        "https://www.iris-france.org/glucksmann-ambiguites-geopolitiques/"
+      ]
+    },
+    "middle_east": {
+      "summary": "Il veut un État palestinien, des sanctions contre les colons, la suspension de l'accord entre l'Union et Israël et le respect de la souveraineté libanaise. Place publique a critiqué en mai 2026 la guerre menée par les États-Unis et Israël contre l'Iran.",
+      "sources": [
+        "https://www.wikiglucksmann.fr/themes/glucksmann-geopolitique.html"
+      ]
+    },
+    "trade": {
+      "summary": "Il défend un Buy European Act, une taxe carbone aux frontières renforcée et des clauses miroirs. Il refuse l'accord avec le Mercosur et veut un bras de fer commercial avec la Chine.",
+      "sources": [
+        "https://fr.euronews.com/2026/12/06/presidentielle-2027-raphael-glucksmann-joue-gros-pour-son-premier-grand-meeting",
+        "https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/",
+        "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf"
+      ]
+    },
+    "defense_budget": {
+      "summary": "Aucun objectif national en part de PIB n'a été trouvé chez le candidat. Sa proposition chiffrée est un fonds européen de 500 Md€ financé par emprunt commun. Repère : la programmation militaire actualisée vise 76,3 Md€ en 2030, soit 2,5 % du PIB, avec une cible de 3,5 % en 2035.",
+      "sources": [
+        "https://raphaelglucksmann.kessel.media/posts/pst_1f87f6fad32e4dd1af42939961e58704/leurope-seule-face-a-son-destin",
+        "https://www.wikiglucksmann.fr/themes/glucksmann-defense.html",
+        "https://www.senat.fr/rap/a25-654/a25-654_mono.html"
+      ]
+    },
+    "development_aid": {
+      "summary": "L'Acte I vise 0,7 % du RNB de façon progressive. Le livret de 2026 mentionne les engagements de solidarité sans pourcentage.",
+      "sources": [
+        "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf",
+        "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf"
+      ]
+    },
+    "climate_diplomacy": {
+      "summary": "Il soutient la neutralité en 2050, un emprunt vert européen et la taxation européenne des superprofits fossiles. L'Acte I défend une baisse de 90 % des émissions européennes en 2040.",
+      "sources": [
+        "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf",
+        "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf"
+      ]
+    }
+  },
+  "macro_framework": {
+    "claimed_deficit_path": "Aucune trajectoire de déficit publiée. Le livret de novembre 2026 annonce une dette stabilisée d'ici 2032, et le candidat promet un programme entièrement financé.",
+    "claimed_total_new_spending_bn": null,
+    "claimed_total_savings_or_revenue_bn": null,
+    "independent_net_balance_bn": -73.8,
+    "notes": "Le solde indépendant est celui de Trajectoires France, en Md€ par an en 2032, avant effets sur la croissance et les intérêts : fourchette de -108,0 à -39,6. Il compte 80,8 de dépenses, 15,0 de baisses de prélèvements et 22,0 de recettes, dont 5,0 pour la taxe Zucman et 15,0 pour les successions au montant du candidat. Six mesures sur 25 sont chiffrées ; ni le SMIC, ni l'école, ni le service civique ne le sont. Déficit projeté en 2032 : 8,6 % du PIB contre 7,6 % en référence, dette de 140,5 % contre 139,8 %. Avec 40 Md€ par an pour le plan climat au lieu de 66,7, le solde serait d'environ -47,1 (calcul). France Budget projette 8,0 % de déficit et 140 % de dette en 2032 pour un scénario PS ; monpresident2027.fr environ 10 % et 149 %, contre 8,1 % de déficit sans mesure. Ces trois outils sont des simulateurs en ligne. Aucun chiffrage complet de l'OFCE, de Rexecode ou de l'Institut Montaigne n'a été trouvé. Montants du candidat identifiés : 200 Md€ de dépenses sur cinq ans, 6 Md€ par an pour les enseignants, 15 Md€ par an de baisse de CSG, 15 Md€ par an de taxe sur les successions et 50 Md€ perçus une fois.",
+    "sources": [
+      "https://trajectoiresfrance.com/programmes/place-publique/",
+      "https://francebudget.fr/scenarios/ps-2027",
+      "https://monpresident2027.fr/programme-raphael-glucksmann-2027.html",
+      "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf",
+      "https://fr.euronews.com/2026/12/06/presidentielle-2027-raphael-glucksmann-joue-gros-pour-son-premier-grand-meeting"
+    ]
+  },
+  "legislative_prospects": {
+    "summary": "Aucune projection en sièges publiée pour une victoire de Raphaël Glucksmann n'a été trouvée. Le Millénaire (29 décembre 2026) teste seulement des victoires de Marine Le Pen, David Lisnard et Jean-Luc Mélenchon. Le candidat veut faire voter la proportionnelle avant de dissoudre : il gouvernerait donc d'abord avec l'Assemblée élue en 2024. Il refuse un accord avec LFI et ouvre la porte à des personnalités centristes. Les Écologistes sont liés à LFI, avec 95 circonscriptions réservées. Une coalition entre socialistes et centre est une hypothèse de travail pour le modèle, sans accord annoncé.",
+    "sources": [
+      "https://forecast.lemillenaire.org/france/legislatives/2027/",
+      "https://lcp.fr/actualites/presidentielle-2027-raphael-glucksmann-promet-la-proportionnelle-avant-de-dissoudre-l",
+      "https://lcp.fr/actualites/presidentielle-2027-bernard-cazeneuve-officialise-son-soutien-a-la-candidature-de",
+      "https://www.ouest-france.fr/elections/presidentielle/on-ne-va-pas-vous-dire-que-ce-nest-pas-un-coup-dur-le-rendez-vous-manque-de-raphael-glucksmann-avec-les-ecologistes-4e25e6f6-efb2-11f1-92a4-d1a3d49e8576"
+    ]
+  },
+  "second_round": {
+    "summary": "Marine Le Pen devance Raphaël Glucksmann dans tous les duels relevés. Dates de publication et scores de Raphaël Glucksmann : YouGov 17 décembre 44 % ; Ifop 16 décembre 45 % ; OpinionWay 15 décembre 45 % ; Elabe 12 décembre 44 % ; Ifop 10 décembre 44 % ; Odoxa 8 décembre 46 % ; Ifop 1er décembre 41 % ; OpinionWay 26 novembre 42 % ; YouGov 19 novembre 42 % ; Elabe 14 novembre 45 % ; Ifop 20 octobre 43 %. Au premier tour, il est crédité de 10 à 12 % début décembre, derrière Jean-Luc Mélenchon (17 à 22 %).",
+    "sources": [
+      "https://repere2027.fr/sondages/second-tour-2027/",
+      "https://intentionsdevote.fr/sondages-second-tour/",
+      "https://fr.euronews.com/2026/12/06/presidentielle-2027-raphael-glucksmann-joue-gros-pour-son-premier-grand-meeting"
+    ]
+  },
+  "uncertainties": [
+    "Programme complet attendu en janvier 2027 ; un second livret (biodiversité, eau, agriculture, santé) est annoncé.",
+    "Le coût de 10,4 Md€ en 2035 attribué à la Cour des comptes pour un retour à 62 ans n'a pas été retrouvé dans une source primaire ; il n'est pas repris ici.",
+    "Les chiffres d'emploi du gouvernement et de l'OFCE (34 500) sur le SMIC viennent d'un résumé de recherche : la page de Quartz France refuse la consultation automatique.",
+    "Durée de cotisation, calendrier et coût de la réforme des retraites non publiés.",
+    "Calendrier du SMIC à 1 700 € et compensation éventuelle pour les petites entreprises non publiés.",
+    "Part de crédits déjà engagés dans les 200 Md€ non indiquée ; profil annuel inconnu.",
+    "Statut de la taxe Zucman depuis l'annonce de la contribution exceptionnelle non clarifié.",
+    "Les 6 Md€ du leasing social peuvent être annuels ou totaux.",
+    "Aucun objectif national de défense en part de PIB trouvé.",
+    "Positions précises sur l'Algérie, le Maroc, le Sahara occidental et Taïwan non trouvées.",
+    "Position détaillée sur le pacte européen asile et migration non trouvée.",
+    "Aucun Premier ministre pressenti trouvé.",
+    "Les mesures classées « ancien » viennent surtout de l'Acte I de 2025 et peuvent être modifiées.",
+    "Plusieurs positions ne sont connues que par WikiGlucksmann, compilation non officielle."
+  ]
+}

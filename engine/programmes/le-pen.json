@@ -1,0 +1,1758 @@
+{
+ "id": "le-pen",
+ "name": "Marine Le Pen",
+ "party": "Rassemblement national",
+ "initials": "MLP",
+ "summary": "Marine Le Pen est candidate depuis le 7 juillet 2026. Son projet associe un référendum sur l'immigration et la priorité nationale, le départ à la retraite entre 60 et 62 ans, des baisses de TVA et d'impôts de production et 244 Md€ d'économies et de recettes affichées pour 2031. Fin décembre 2026, le programme complet n'est pas publié : la base chiffrée est la trajectoire budgétaire présentée le 6 octobre 2026.",
+ "intl": "Elle défend une Europe des nations sans sortie de l'Union ni de l'euro, une contribution nette plafonnée à 5 Md€, la sortie du commandement intégré de l'OTAN après la guerre en Ukraine et l'arrêt de l'aide financière bilatérale à Kiev.",
+ "fiscal": {
+  "announced": [
+   3.7,
+   2.8,
+   2.5,
+   2.3,
+   2.3,
+   2.2,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "note": "Trajectoire du dossier du 6 octobre 2026 : déficit public de 3,7 % du PIB en 2027, 2,8 % en 2028, 2,5 % en 2029, 2,3 % en 2030 et en 2031, 2,2 % en 2032. Rien n'est annoncé au-delà. Le parti affiche une amélioration nette du solde de 141,7 Md€ en 2031."
+ },
+ "measures": [
+  {
+   "id": "referendum-immigration",
+   "title": "Référendum sur l'immigration et la priorité nationale",
+   "desc": "Un référendum de l'article 11 inscrit dans la Constitution la priorité nationale, la maîtrise de l'immigration et la primauté du droit français. Les prestations de solidarité exigent cinq ans de travail, les allocations familiales un parent français.",
+   "domain": "immigration",
+   "prio": 1,
+   "cert": 1,
+   "flag": true,
+   "veh": "ref11",
+   "cline": 15,
+   "fam": 2,
+   "pLegal": 0.4,
+   "legal": "cc",
+   "pop": 0,
+   "start": 2027,
+   "ramp": 3,
+   "lines": [
+    [
+     "tr_low",
+     [
+      -12.2,
+      -2.35,
+      -0.6
+     ]
+    ],
+    [
+     "tr_mid",
+     [
+      -5.9,
+      -3.8,
+      -2.2
+     ]
+    ],
+    [
+     "cot",
+     [
+      -1,
+      -1,
+      -1
+     ],
+     [
+      0.5,
+      1
+     ]
+    ]
+   ],
+   "lev": {
+    "natpref": 1,
+    "art11_bypass": 1,
+    "law_primacy": 1,
+    "immig_restrict": 0.7
+   },
+   "src": [
+    "referendum-immigration",
+    "prestations-5-ans",
+    "allocations-parent-francais",
+    "priorite-nationale-emploi",
+    "logement-priorite-nationale",
+    "droit-sol-regroupement"
+   ]
+  },
+  {
+   "id": "retraite-60-62",
+   "title": "Départ à la retraite entre 60 et 62 ans",
+   "desc": "La réforme de 2023 est abrogée en 2028. Le départ se fait à 60 ans avec 40 annuités pour un premier emploi stable avant 20 ans, puis par paliers jusqu'à 62 ans et 42 annuités. Un plancher de 160 trimestres et une décote resserrent les droits.",
+   "domain": "retraites",
+   "prio": 1,
+   "cert": 1,
+   "flag": true,
+   "veh": "loi",
+   "fam": 3,
+   "start": 2028,
+   "ramp": 5,
+   "lines": [
+    [
+     "tr_mid",
+     [
+      18.6,
+      23,
+      34.7
+     ]
+    ],
+    [
+     "tr_mid",
+     [
+      -8.5,
+      -8.5,
+      -8.5
+     ],
+     [
+      0.5,
+      1
+     ]
+    ]
+   ],
+   "lev": {
+    "ret_age": -2.3
+   },
+   "src": [
+    "retraites-60-62",
+    "retraites-durcissement-droits"
+   ]
+  },
+  {
+   "id": "retraite-capitalisation",
+   "title": "Fonds de capitalisation obligatoire géré par la Caisse des dépôts",
+   "desc": "Un fonds collectif obligatoire couvre les salariés de moins de 52 ans. Il reçoit au moins 12 Md€ par an de cotisations patronales existantes (1 % logement, FNAL, moitié de la formation professionnelle) et le Fonds de réserve pour les retraites.",
+   "domain": "retraites",
+   "prio": 1,
+   "cert": 1,
+   "veh": "loi",
+   "cline": 16,
+   "fam": 2,
+   "start": 2028,
+   "ramp": 4,
+   "est": true,
+   "lines": [
+    [
+     "sub_biz",
+     [
+      0,
+      6,
+      12
+     ]
+    ]
+   ],
+   "lev": {
+    "capitalisation": 1.5
+   },
+   "src": [
+    "retraites-capitalisation"
+   ]
+  },
+  {
+   "id": "retraites-financement",
+   "title": "Financement des retraites : « réparation » du système actuel",
+   "desc": "L'annexe budgétaire inscrit 15 Md€ de gains en 2031 au titre de corrections du système actuel. En novembre, le parti cite la moitié des excédents de l'Unédic et la suspension de l'APA et de l'ASPA au-dessus de 3 000 € de pension. Les pensions restent indexées.",
+   "domain": "retraites",
+   "prio": 1,
+   "cert": 1,
+   "veh": "plf",
+   "cline": 16,
+   "fam": 1,
+   "start": 2028,
+   "ramp": 4,
+   "lines": [
+    [
+     "tr_mid",
+     [
+      -15,
+      -5.25,
+      0
+     ]
+    ]
+   ],
+   "src": [
+    "retraites-reparation",
+    "retraites-indexation-unedic"
+   ]
+  },
+  {
+   "id": "tva-energie-produits",
+   "title": "TVA à 5,5 % sur l'énergie et nulle sur cent produits essentiels",
+   "desc": "La TVA passe de 20 à 5,5 % sur l'électricité, le gaz, les carburants, le fioul et le bois. Elle est supprimée sur une centaine de produits alimentaires et d'hygiène.",
+   "domain": "fiscalite",
+   "prio": 1,
+   "cert": 1,
+   "flag": true,
+   "veh": "plf",
+   "fam": 2,
+   "pLegal": 0.3,
+   "legal": "ue",
+   "start": 2027,
+   "ramp": 1,
+   "lines": [
+    [
+     "vat",
+     [
+      8.5,
+      11.3,
+      17.4
+     ]
+    ],
+    [
+     "vat",
+     [
+      3.5,
+      5.9,
+      6.7
+     ]
+    ]
+   ],
+   "lev": {
+    "eu_disobey": 0.1
+   },
+   "src": [
+    "tva-energie-55",
+    "tva-zero-100-produits"
+   ]
+  },
+  {
+   "id": "carburants-2017",
+   "title": "Taxe sur les carburants ramenée au niveau de 2017",
+   "desc": "L'accise sur les carburants revient à son niveau de 2017. L'annexe budgétaire du parti ne chiffre la mesure que pour 2027.",
+   "domain": "fiscalite",
+   "prio": 2,
+   "cert": 0.6,
+   "veh": "plf",
+   "fam": 2,
+   "start": 2028,
+   "ramp": 1,
+   "lines": [
+    [
+     "vat",
+     [
+      2.9,
+      3.9,
+      4.9
+     ]
+    ]
+   ],
+   "src": [
+    "ticpe-2017"
+   ]
+  },
+  {
+   "id": "ir-moins-30",
+   "title": "Pas d'impôt sur le revenu pour les actifs de moins de 30 ans",
+   "desc": "Les actifs de moins de 30 ans sont exonérés d'impôt sur le revenu jusqu'à quatre SMIC.",
+   "domain": "fiscalite",
+   "prio": 1,
+   "cert": 1,
+   "veh": "plf",
+   "fam": 1,
+   "pLegal": 0.6,
+   "legal": "cc",
+   "start": 2028,
+   "ramp": 1,
+   "lines": [
+    [
+     "tax_hh",
+     [
+      2.0,
+      3.3,
+      3.7
+     ]
+    ]
+   ],
+   "src": [
+    "ir-moins-30-ans"
+   ]
+  },
+  {
+   "id": "fortune-financiere",
+   "title": "Impôt sur la fortune financière à la place de l'IFI",
+   "desc": "L'impôt sur la fortune immobilière est remplacé par un impôt sur les actifs financiers. L'immobilier et les biens professionnels en sont exclus.",
+   "domain": "fiscalite",
+   "prio": 1,
+   "cert": 1,
+   "veh": "plf",
+   "cline": 10,
+   "fam": 3,
+   "pLegal": 0.85,
+   "legal": "cc",
+   "start": 2028,
+   "ramp": 1,
+   "lines": [
+    [
+     "tax_top",
+     [
+      -5,
+      -4,
+      -3
+     ]
+    ]
+   ],
+   "src": [
+    "iff"
+   ]
+  },
+  {
+   "id": "grands-groupes",
+   "title": "Impôt sur les sociétés assis sur le chiffre d'affaires en France",
+   "desc": "Les multinationales sont imposées en partie sur le chiffre d'affaires réalisé en France. Une taxe courante sur les rachats d'actions s'y ajoute.",
+   "domain": "fiscalite",
+   "prio": 2,
+   "cert": 1,
+   "veh": "plf",
+   "cline": 16,
+   "fam": 3,
+   "pLegal": 0.6,
+   "legal": "cc",
+   "start": 2028,
+   "ramp": 4,
+   "lines": [
+    [
+     "tax_biz",
+     [
+      -9.4,
+      -5.63,
+      -1.88
+     ]
+    ],
+    [
+     "tax_biz",
+     [
+      -0.4,
+      -0.3,
+      -0.3
+     ]
+    ]
+   ],
+   "src": [
+    "is-chiffre-affaires",
+    "rachats-actions"
+   ]
+  },
+  {
+   "id": "rachats-actions-exceptionnelle",
+   "title": "Taxe exceptionnelle sur les rachats d'actions et superdividendes",
+   "desc": "Une taxe perçue une seule année frappe les rachats d'actions et les superdividendes des grands groupes. Le parti en attend 12,1 Md€.",
+   "domain": "fiscalite",
+   "prio": 2,
+   "cert": 1,
+   "veh": "plf",
+   "cline": 16,
+   "fam": 3,
+   "pLegal": 0.85,
+   "legal": "cc",
+   "start": 2028,
+   "ramp": 1,
+   "end": 2028,
+   "lines": [
+    [
+     "tax_biz",
+     [
+      -12.1,
+      -12.1,
+      -12.1
+     ],
+     [
+      0.5,
+      1
+     ]
+    ]
+   ],
+   "src": [
+    "rachats-actions"
+   ]
+  },
+  {
+   "id": "impots-production",
+   "title": "Suppression de la CFE, de la CVAE et de la C3S",
+   "desc": "Les trois impôts de production sont supprimés. Le pacte Dutreil est élargi et un suramortissement de 150 % soutient la robotisation des TPE, des PME et des exploitations agricoles.",
+   "domain": "economie",
+   "prio": 1,
+   "cert": 1,
+   "flag": true,
+   "veh": "plf",
+   "fam": 3,
+   "start": 2028,
+   "ramp": 1,
+   "lines": [
+    [
+     "tax_biz",
+     [
+      5.1,
+      13.1,
+      20
+     ]
+    ],
+    [
+     "tax_biz",
+     [
+      1.89,
+      2.1,
+      2.94
+     ]
+    ],
+    [
+     "tax_top",
+     [
+      1.75,
+      5.3,
+      5.3
+     ]
+    ]
+   ],
+   "src": [
+    "impots-production",
+    "dutreil-suramortissement"
+   ]
+  },
+  {
+   "id": "successions-donations",
+   "title": "Allègement des droits de succession et de donation",
+   "desc": "La résidence principale est exclue des droits de succession jusqu'à 850 000 € (version de décembre 2026, contre 300 000 € d'immobilier dans l'annexe d'octobre). Les donations sont exonérées jusqu'à 100 000 € par enfant tous les dix ans.",
+   "domain": "fiscalite",
+   "prio": 2,
+   "cert": 0.6,
+   "veh": "plf",
+   "fam": 3,
+   "start": 2028,
+   "ramp": 1,
+   "lines": [
+    [
+     "tax_top",
+     [
+      1.7,
+      2.0,
+      5.0
+     ]
+    ]
+   ],
+   "src": [
+    "successions-donations"
+   ]
+  },
+  {
+   "id": "famille-droits-sociaux",
+   "title": "Part fiscale au deuxième enfant, aide aux familles, AAH, aidants",
+   "desc": "Le deuxième enfant ouvre droit à une part fiscale entière et une aide vise les familles de travailleurs. L'AAH est relevée, le congé de proche aidant revalorisé, les soins dentaires mieux remboursés et le cumul emploi retraite allégé de cotisations.",
+   "domain": "social",
+   "prio": 2,
+   "cert": 1,
+   "veh": "plf",
+   "fam": 2,
+   "start": 2028,
+   "ramp": 2,
+   "lines": [
+    [
+     "tax_hh",
+     [
+      3.4,
+      3.4,
+      3.5
+     ]
+    ],
+    [
+     "tr_mid",
+     [
+      4.77,
+      5.3,
+      7.42
+     ]
+    ],
+    [
+     "tr_low",
+     [
+      0.86,
+      0.95,
+      1.33
+     ]
+    ],
+    [
+     "tr_mid",
+     [
+      0,
+      0,
+      2.0
+     ]
+    ],
+    [
+     "tr_mid",
+     [
+      1.26,
+      1.4,
+      1.96
+     ]
+    ],
+    [
+     "cot_sal",
+     [
+      0.2,
+      0.95,
+      0.95
+     ]
+    ]
+   ],
+   "lev": {
+    "family": 5.3
+   },
+   "src": [
+    "part-fiscale-2e-enfant",
+    "droits-autonomie",
+    "cumul-emploi-retraite",
+    "autres-lignes-annexe"
+   ]
+  },
+  {
+   "id": "pret-jeunes-menages",
+   "title": "Prêt aux jeunes ménages français, effacé au troisième enfant",
+   "desc": "Un prêt public à taux zéro est accordé aux jeunes ménages français et transformé en subvention à la naissance du troisième enfant.",
+   "domain": "social",
+   "prio": 2,
+   "cert": 1,
+   "veh": "plf",
+   "fam": 1,
+   "pLegal": 0.08,
+   "legal": "cc",
+   "start": 2028,
+   "ramp": 4,
+   "lines": [
+    [
+     "tr_mid",
+     [
+      3.9,
+      12.6,
+      12.6
+     ]
+    ]
+   ],
+   "lev": {
+    "family": 12.6
+   },
+   "src": [
+    "pret-jeunes-menages"
+   ]
+  },
+  {
+   "id": "agences-operateurs",
+   "title": "Suppression ou réintégration des agences de l'État",
+   "desc": "La plus grande partie des agences et des opérateurs de l'État est supprimée ou réintégrée dans les ministères.",
+   "domain": "services-publics",
+   "prio": 1,
+   "cert": 1,
+   "veh": "loi",
+   "cline": 16,
+   "fam": 3,
+   "start": 2028,
+   "ramp": 4,
+   "lines": [
+    [
+     "g_cons",
+     [
+      -12.6,
+      -5.05,
+      -0.54
+     ]
+    ]
+   ],
+   "src": [
+    "agences-operateurs"
+   ]
+  },
+  {
+   "id": "collectivites",
+   "title": "Économies sur les collectivités et fin des intercommunalités",
+   "desc": "Les intercommunalités et les métropoles sont supprimées, les 35 heures s'appliquent dans la fonction publique territoriale et des postes ne sont pas renouvelés. La TVA affectée aux collectivités est écrêtée et leur cotisation retraite augmente.",
+   "domain": "services-publics",
+   "prio": 1,
+   "cert": 1,
+   "veh": "loi",
+   "cline": 16,
+   "fam": 2,
+   "pLegal": 0.85,
+   "legal": "cc",
+   "start": 2028,
+   "ramp": 4,
+   "lines": [
+    [
+     "g_cons",
+     [
+      -15.4,
+      -2.1,
+      -1.5
+     ]
+    ]
+   ],
+   "src": [
+    "collectivites"
+   ]
+  },
+  {
+   "id": "fraude-tva-source",
+   "title": "TVA prélevée à la source et lutte contre les ententes",
+   "desc": "La TVA est retenue au moment du paiement, sur le modèle belge selon le site de campagne. Les contrôles et les sanctions contre les cartels dans les marchés publics sont renforcés.",
+   "domain": "fiscalite",
+   "prio": 1,
+   "cert": 1,
+   "veh": "plf",
+   "fam": 5,
+   "pLegal": 0.85,
+   "legal": "ue",
+   "start": 2028,
+   "ramp": 4,
+   "lines": [
+    [
+     "eco",
+     [
+      -23.8,
+      -8.35,
+      0
+     ]
+    ]
+   ],
+   "src": [
+    "tva-source-fraude"
+   ]
+  },
+  {
+   "id": "sante-economies",
+   "title": "Économies sur l'assurance maladie et l'hôpital",
+   "desc": "Les dépenses indues sont récupérées, les coûts hospitaliers et les parcours de soins réorganisés. S'y ajoutent la révision des affections de longue durée, les mutuelles, la carte Vitale biométrique et l'accès direct au kinésithérapeute.",
+   "domain": "sante",
+   "prio": 1,
+   "cert": 1,
+   "veh": "plf",
+   "cline": 16,
+   "fam": 3,
+   "start": 2028,
+   "ramp": 4,
+   "lines": [
+    [
+     "eco",
+     [
+      -12.51,
+      -6.26,
+      -3.13
+     ]
+    ],
+    [
+     "tr_mid",
+     [
+      -14.25,
+      -7.13,
+      -3.56
+     ]
+    ],
+    [
+     "eco",
+     [
+      -3.05,
+      -3.05,
+      -3.05
+     ],
+     [
+      0.25,
+      0.8
+     ]
+    ]
+   ],
+   "lev": {
+    "health_invest": -4,
+    "health_org": 0.2
+   },
+   "src": [
+    "depenses-indues-sante",
+    "sante-offre"
+   ]
+  },
+  {
+   "id": "regle-or",
+   "title": "Règle d'or budgétaire dans la Constitution",
+   "desc": "Le déficit doit rester sous le niveau qui stabilise la dette, avec un ajustement d'au moins 0,5 point de PIB par an en cas d'écart. Une dérogation d'un an exige les trois cinquièmes du Parlement, puis un référendum.",
+   "domain": "institutions",
+   "prio": 1,
+   "cert": 1,
+   "flag": true,
+   "veh": "constit",
+   "fam": 2,
+   "pSenat": 0.75,
+   "start": 2028,
+   "ramp": 1,
+   "lev": {
+    "fiscal_rule": 1
+   },
+   "src": [
+    "regle-or"
+   ]
+  },
+  {
+   "id": "ame-urgence",
+   "title": "Aide médicale d'urgence à la place de l'aide médicale d'État",
+   "desc": "L'aide médicale d'État est limitée aux soins urgents. Le visa pour soins est supprimé.",
+   "domain": "immigration",
+   "prio": 1,
+   "cert": 1,
+   "veh": "plf",
+   "cline": 15,
+   "fam": 2,
+   "pLegal": 0.85,
+   "legal": "cc",
+   "start": 2028,
+   "ramp": 1,
+   "lines": [
+    [
+     "tr_low",
+     [
+      -1.3,
+      -0.7,
+      -0.7
+     ]
+    ],
+    [
+     "tr_low",
+     [
+      -1,
+      -1,
+      -1
+     ],
+     [
+      0.25,
+      0.8
+     ]
+    ]
+   ],
+   "lev": {
+    "ame_cut": 1
+   },
+   "src": [
+    "ame-amu"
+   ]
+  },
+  {
+   "id": "loi-immigration",
+   "title": "Asile demandé dans les ambassades, expulsions, délit de séjour",
+   "desc": "Les demandes d'asile sont déposées hors du territoire. Les étrangers condamnés sont expulsés, le séjour irrégulier redevient un délit et les étrangers sans emploi doivent partir.",
+   "domain": "immigration",
+   "prio": 2,
+   "cert": 1,
+   "veh": "loi",
+   "cline": 15,
+   "fam": 2,
+   "pLegal": 0.4,
+   "legal": "cc",
+   "start": 2028,
+   "ramp": 3,
+   "pPartial": 0.6,
+   "lines": [
+    [
+     "tr_low",
+     [
+      -1.7,
+      -1.2,
+      -1.2
+     ]
+    ],
+    [
+     "tr_low",
+     [
+      -0.9,
+      -0.9,
+      -0.9
+     ],
+     [
+      0.25,
+      0.8
+     ]
+    ]
+   ],
+   "lev": {
+    "asylum_restrict": 0.8,
+    "expel": 0.5
+   },
+   "src": [
+    "asile-ambassades",
+    "expulsions-delit-sejour"
+   ]
+  },
+  {
+   "id": "prisons-30000",
+   "title": "30 000 places de prison",
+   "desc": "30 000 places de prison sont construites pendant le mandat.",
+   "domain": "justice",
+   "prio": 1,
+   "cert": 1,
+   "veh": "plf",
+   "fam": 3,
+   "start": 2028,
+   "ramp": 6,
+   "lines": [
+    [
+     "g_inv",
+     [
+      1,
+      1.5,
+      2.3
+     ]
+    ],
+    [
+     "g_cons",
+     [
+      0,
+      1.4,
+      2.2
+     ]
+    ]
+   ],
+   "lev": {
+    "prison": 30
+   },
+   "src": [
+    "prisons-30000"
+   ]
+  },
+  {
+   "id": "securite-justice",
+   "title": "Peines planchers, majorité pénale à 16 ans, effectifs de police",
+   "desc": "Positions de 2022 et de 2024 non confirmées pour 2027 : peines minimales pour les récidivistes, majorité pénale à 16 ans, 7 000 policiers et gendarmes et 3 000 postes administratifs. En 2026, la candidate promet la tolérance zéro sans détail.",
+   "domain": "securite",
+   "prio": 1,
+   "cert": 0.35,
+   "veh": "loi",
+   "fam": 2,
+   "pLegal": 0.7,
+   "legal": "cc",
+   "start": 2028,
+   "ramp": 3,
+   "pPartial": 0.6,
+   "lev": {
+    "penal_severity": 0.7,
+    "police": 7,
+    "public_jobs": 10
+   },
+   "src": [
+    "peines-planchers",
+    "effectifs-police",
+    "legitime-defense"
+   ]
+  },
+  {
+   "id": "electricite-prix-national",
+   "title": "Prix national de l'électricité et EDF réunifiée",
+   "desc": "La France fixe un prix intérieur proche des coûts de production et renégocie les règles européennes. EDF réintègre RTE et Enedis. Les certificats d'économie d'énergie passent au budget de l'État et le tarif de réseau contribue aux recettes.",
+   "domain": "energie",
+   "prio": 1,
+   "cert": 1,
+   "veh": "loi",
+   "fam": 2,
+   "pLegal": 0.3,
+   "legal": "ue",
+   "start": 2028,
+   "ramp": 2,
+   "lines": [
+    [
+     "eco",
+     [
+      -11.6,
+      -6.99,
+      -2.33
+     ]
+    ],
+    [
+     "eco",
+     [
+      -3.7,
+      -3.7,
+      -3.7
+     ],
+     [
+      0.25,
+      0.8
+     ]
+    ],
+    [
+     "vat",
+     [
+      -9.3,
+      0,
+      0
+     ]
+    ],
+    [
+     "vat",
+     [
+      -2,
+      -2,
+      -2
+     ],
+     [
+      0.25,
+      0.8
+     ]
+    ]
+   ],
+   "lev": {
+    "elec_market": 1
+   },
+   "src": [
+    "prix-national-electricite",
+    "edf-cee-turpe"
+   ]
+  },
+  {
+   "id": "moratoire-renouvelables",
+   "title": "Moratoire sur l'éolien et le solaire, fin des subventions",
+   "desc": "Un moratoire bloque les nouveaux projets éoliens et solaires et le soutien public s'arrête (annonce d'octobre 2026). Le programme de 2024 laissait les parcs existants aller à leur terme.",
+   "domain": "energie",
+   "prio": 1,
+   "cert": 1,
+   "flag": true,
+   "veh": "plf",
+   "cline": 16,
+   "fam": 2,
+   "pLegal": 0.6,
+   "legal": "ue",
+   "start": 2028,
+   "ramp": 2,
+   "lines": [
+    [
+     "sub_biz",
+     [
+      -9.7,
+      -7.8,
+      -5.0
+     ]
+    ],
+    [
+     "tax_biz",
+     [
+      -0.2,
+      -0.2,
+      -0.2
+     ],
+     [
+      0.25,
+      0.8
+     ]
+    ]
+   ],
+   "lev": {
+    "renewables": -1
+   },
+   "src": [
+    "moratoire-renouvelables"
+   ]
+  },
+  {
+   "id": "nucleaire",
+   "title": "Plan de relance du nucléaire",
+   "desc": "Le plan Marie Curie prévoit des EPR, de petits réacteurs et des réacteurs à neutrons rapides. En 2022, la candidate visait vingt EPR. Aucun nombre n'est confirmé pour 2027.",
+   "domain": "energie",
+   "prio": 1,
+   "cert": 0.35,
+   "veh": "loi",
+   "fam": 3,
+   "start": 2030,
+   "ramp": 5,
+   "lev": {
+    "nuclear": 0.7
+   },
+   "src": [
+    "nucleaire-marie-curie"
+   ]
+  },
+  {
+   "id": "renovation-clim",
+   "title": "Prêt à taux zéro pour la rénovation et plan de climatisation",
+   "desc": "Un prêt à taux zéro remplace MaPrimeRénov' et les obligations liées au diagnostic de performance énergétique sont levées. Un plan de 20 Md€ sur dix ans climatise en priorité les écoles, les hôpitaux et les EHPAD.",
+   "domain": "ecologie",
+   "prio": 2,
+   "cert": 1,
+   "veh": "plf",
+   "cline": 16,
+   "fam": 2,
+   "pLegal": 0.85,
+   "legal": "ue",
+   "start": 2027,
+   "ramp": 1,
+   "lines": [
+    [
+     "tr_mid",
+     [
+      -5.1,
+      -3.4,
+      -2.6
+     ]
+    ],
+    [
+     "g_inv",
+     [
+      0.78,
+      0.87,
+      2.0
+     ]
+    ]
+   ],
+   "lev": {
+    "renov": -3.4,
+    "green_rollback": 0.1
+   },
+   "src": [
+    "renovation-100renov",
+    "plan-clim"
+   ]
+  },
+  {
+   "id": "recherche",
+   "title": "Recherche publique : 0,3 point de PIB en plus",
+   "desc": "Les crédits de la recherche publique augmentent de 0,3 point de PIB avant 2032.",
+   "domain": "education",
+   "prio": 1,
+   "cert": 1,
+   "veh": "plf",
+   "fam": 5,
+   "start": 2028,
+   "ramp": 4,
+   "lines": [
+    [
+     "g_cons",
+     [
+      9.0,
+      9.6,
+      10.2
+     ]
+    ]
+   ],
+   "lev": {
+    "innovation": 9.6
+   },
+   "src": [
+    "recherche-03"
+   ]
+  },
+  {
+   "id": "logement-construction",
+   "title": "Fin de la loi SRU et du zéro artificialisation nette",
+   "desc": "Les quotas de logements sociaux de la loi SRU et l'objectif de zéro artificialisation nette sont supprimés. L'État met du foncier public à disposition, des bureaux vides sont convertis et l'objectif est de 100 000 logements sociaux par an.",
+   "domain": "logement",
+   "prio": 1,
+   "cert": 1,
+   "veh": "loi",
+   "cline": 13,
+   "fam": 2,
+   "pLegal": 0.85,
+   "legal": "cc",
+   "start": 2027,
+   "ramp": 3,
+   "lines": [
+    [
+     "eco",
+     [
+      -4.03,
+      -4.03,
+      -4.03
+     ],
+     [
+      0.25,
+      0.8
+     ]
+    ]
+   ],
+   "lev": {
+    "housing_dereg": 0.6,
+    "green_rollback": 0.15,
+    "zan": 1
+   },
+   "src": [
+    "logement-construction"
+   ]
+  },
+  {
+   "id": "contribution-ue",
+   "title": "Contribution nette au budget européen plafonnée à 5 Md€",
+   "desc": "La France réduit seule sa contribution au budget européen pour ramener sa contribution nette à 5 Md€. Le parti inscrit 8,9 Md€ de baisse dès 2027 et 13,1 Md€ en 2031.",
+   "domain": "europe",
+   "prio": 1,
+   "cert": 1,
+   "flag": true,
+   "veh": "plf",
+   "fam": 1,
+   "pLegal": 0.3,
+   "legal": "ue",
+   "start": 2028,
+   "ramp": 2,
+   "lines": [
+    [
+     "eu",
+     [
+      -16.4,
+      -6.55,
+      0
+     ]
+    ]
+   ],
+   "lev": {
+    "eu_budget_cut": 13.1
+   },
+   "src": [
+    "contribution-ue"
+   ]
+  },
+  {
+   "id": "negociations-ue",
+   "title": "Commande publique, droits de douane, accises : demandes à l'Union",
+   "desc": "La France demande une préférence nationale et européenne dans les marchés publics, la conservation de sa part des droits de douane, l'harmonisation des taxes sur le tabac et l'alcool et une taxe carbone aux frontières étendue aux produits finis.",
+   "domain": "europe",
+   "prio": 1,
+   "cert": 1,
+   "veh": "ue",
+   "fam": 2,
+   "pUE": 0.2,
+   "start": 2028,
+   "ramp": 3,
+   "lines": [
+    [
+     "eu",
+     [
+      -3.38,
+      -3.38,
+      -3.38
+     ],
+     [
+      0.25,
+      0.8
+     ]
+    ],
+    [
+     "vat",
+     [
+      -3,
+      -3,
+      -3
+     ],
+     [
+      0.25,
+      0.8
+     ]
+    ]
+   ],
+   "lev": {
+    "protection": 0.1,
+    "trade_open": -0.2
+   },
+   "src": [
+    "preference-commande-publique",
+    "ue-droits-douane-tabac",
+    "taxe-carbone-frontieres"
+   ]
+  },
+  {
+   "id": "europe-des-nations",
+   "title": "Europe des nations",
+   "desc": "La Commission est ramenée à un rôle d'exécution au service des États. La France refuse l'élargissement, un impôt européen et une nouvelle dette commune, et reste dans l'Union et dans l'euro.",
+   "domain": "europe",
+   "prio": 1,
+   "cert": 1,
+   "veh": "diplo",
+   "fam": 2,
+   "start": 2027,
+   "ramp": 2,
+   "lev": {
+    "eu_stance": -1
+   },
+   "src": [
+    "europe-des-nations"
+   ]
+  },
+  {
+   "id": "agriculture",
+   "title": "Agriculture sortie des accords de libre-échange",
+   "desc": "Position de 2024 : l'agriculture est exclue des traités commerciaux, les importations hors normes françaises sont contrôlées et les cantines servent 80 % de produits français.",
+   "domain": "agriculture",
+   "prio": 1,
+   "cert": 0.35,
+   "veh": "ue",
+   "fam": 2,
+   "pUE": 0.2,
+   "start": 2028,
+   "ramp": 3,
+   "lev": {
+    "trade_open": -0.4
+   },
+   "src": [
+    "agriculture"
+   ]
+  },
+  {
+   "id": "otan-commandement",
+   "title": "Sortie du commandement intégré de l'OTAN après la guerre",
+   "desc": "La France quitte le commandement intégré une fois la guerre en Ukraine terminée et reste membre de l'Alliance. La loi de programmation militaire est respectée et la dissuasion reste strictement nationale.",
+   "domain": "defense",
+   "prio": 1,
+   "cert": 1,
+   "flag": true,
+   "veh": "diplo",
+   "fam": 2,
+   "start": 2030,
+   "ramp": 1,
+   "lev": {
+    "nato": -0.5,
+    "us_align": -0.3
+   },
+   "src": [
+    "otan-commandement",
+    "defense-lpm"
+   ]
+  },
+  {
+   "id": "ukraine-aide",
+   "title": "Arrêt de l'aide financière bilatérale à l'Ukraine",
+   "desc": "L'aide financière bilatérale cesse dans les six mois. La formation, les armes défensives et l'aide humanitaire continuent, et l'engagement sur le prêt européen de 90 Md€ est tenu.",
+   "domain": "international",
+   "prio": 1,
+   "cert": 1,
+   "veh": "diplo",
+   "fam": 1,
+   "start": 2027,
+   "ramp": 1,
+   "lev": {
+    "ukraine": -0.5
+   },
+   "src": [
+    "ukraine-aide"
+   ]
+  },
+  {
+   "id": "apd-accord-1968",
+   "title": "Aide au développement réduite, accord de 1968 dénoncé",
+   "desc": "L'aide publique au développement baisse de 2,1 Md€ et dépend de la reprise des ressortissants expulsés. L'accord de 1968 sur le séjour des Algériens est supprimé.",
+   "domain": "international",
+   "prio": 2,
+   "cert": 1,
+   "veh": "plf",
+   "cline": 15,
+   "fam": 2,
+   "start": 2028,
+   "ramp": 1,
+   "lev": {
+    "oda_target": -0.075,
+    "immig_restrict": 0.1,
+    "africa_reset": -0.3
+   },
+   "src": [
+    "apd",
+    "accord-algerie-1968"
+   ]
+  },
+  {
+   "id": "autoroutes-fonds-souverain",
+   "title": "Nationalisation des autoroutes et fonds souverain",
+   "desc": "Les autoroutes reviennent à l'État à partir de 2028. Un fonds souverain géré par la Caisse des dépôts oriente l'épargne vers les entreprises françaises.",
+   "domain": "economie",
+   "prio": 1,
+   "cert": 1,
+   "veh": "loi",
+   "cline": 16,
+   "fam": 3,
+   "pLegal": 0.85,
+   "legal": "cc",
+   "start": 2028,
+   "ramp": 1,
+   "est": true,
+   "lev": {
+    "natz": 47,
+    "credit_public": 5
+   },
+   "src": [
+    "fonds-souverain-autoroutes"
+   ]
+  },
+  {
+   "id": "simplification",
+   "title": "Ordonnances de simplification, fin des surtranspositions",
+   "desc": "Un décret et des ordonnances suppriment les normes qui vont au-delà du minimum européen.",
+   "domain": "economie",
+   "prio": 1,
+   "cert": 1,
+   "veh": "loi",
+   "fam": 3,
+   "start": 2027,
+   "ramp": 3,
+   "lev": {
+    "dereg": 0.3,
+    "green_rollback": 0.15
+   },
+   "src": [
+    "simplification-ordonnances"
+   ]
+  },
+  {
+   "id": "audiovisuel-public",
+   "title": "Privatisation de l'audiovisuel public",
+   "desc": "La dotation baisse puis l'audiovisuel public est privatisé, à l'exception notamment de franceinfo et d'Arte. Les aides à la presse sont réduites.",
+   "domain": "culture",
+   "prio": 2,
+   "cert": 1,
+   "veh": "loi",
+   "cline": 15,
+   "fam": 2,
+   "pLegal": 0.85,
+   "legal": "cc",
+   "start": 2028,
+   "ramp": 2,
+   "lines": [
+    [
+     "g_cons",
+     [
+      -3.68,
+      -2.0,
+      -2.0
+     ]
+    ]
+   ],
+   "src": [
+    "audiovisuel-public"
+   ]
+  },
+  {
+   "id": "outre-mer",
+   "title": "Loi de programme pour les outre-mer",
+   "desc": "L'effort de l'État augmente de 10 %, soit près de 3 Md€. L'octroi de mer est recentré avec une compensation intégrale. Un plan d'urgence pour l'eau complète la loi.",
+   "domain": "services-publics",
+   "prio": 2,
+   "cert": 1,
+   "veh": "loi",
+   "fam": 5,
+   "start": 2028,
+   "ramp": 4,
+   "lines": [
+    [
+     "g_cons",
+     [
+      2.7,
+      3.0,
+      4.2
+     ]
+    ],
+    [
+     "vat",
+     [
+      1.62,
+      1.8,
+      2.52
+     ]
+    ]
+   ],
+   "src": [
+    "outre-mer"
+   ]
+  },
+  {
+   "id": "proportionnelle",
+   "title": "Scrutin proportionnel avec prime majoritaire",
+   "desc": "Les députés sont élus à la proportionnelle avec une prime à la liste arrivée en tête (discours d'Orléans, octobre 2026).",
+   "domain": "institutions",
+   "prio": 2,
+   "cert": 1,
+   "veh": "loi",
+   "fam": 3,
+   "start": 2028,
+   "ramp": 1,
+   "lev": {
+    "proportional": 1
+   },
+   "src": [
+    "proportionnelle"
+   ]
+  },
+  {
+   "id": "provision-sectorielle",
+   "title": "Provision pour les mesures sectorielles du programme",
+   "desc": "La trajectoire budgétaire réserve 15 Md€ par an en 2031 à des mesures sectorielles du programme présidentiel, qui ne sont pas encore décrites.",
+   "domain": "services-publics",
+   "prio": 2,
+   "cert": 1,
+   "veh": "plf",
+   "fam": 5,
+   "start": 2028,
+   "ramp": 4,
+   "lines": [
+    [
+     "g_cons",
+     [
+      13.5,
+      15,
+      21
+     ]
+    ]
+   ],
+   "src": [
+    "autres-lignes-annexe"
+   ]
+  },
+  {
+   "id": "autres-baisses-annexe",
+   "title": "Autres baisses d'impôts et dépenses de l'annexe budgétaire",
+   "desc": "Prélèvement forfaitaire à 30 %, demi-part des veufs, permis de conduire gratuit, prime d'activité des étudiants, moyens des pompiers, TVA réduite chez le vétérinaire, fin de la contribution de vie étudiante.",
+   "domain": "fiscalite",
+   "prio": 3,
+   "cert": 1,
+   "veh": "plf",
+   "fam": 2,
+   "start": 2028,
+   "ramp": 1,
+   "lines": [
+    [
+     "tax_top",
+     [
+      1.35,
+      1.5,
+      2.1
+     ]
+    ],
+    [
+     "tax_hh",
+     [
+      0.5,
+      0.5,
+      1.0
+     ]
+    ],
+    [
+     "tax_hh",
+     [
+      0.26,
+      0.29,
+      0.41
+     ]
+    ],
+    [
+     "tr_mid",
+     [
+      0.63,
+      0.7,
+      0.98
+     ]
+    ],
+    [
+     "tr_low",
+     [
+      0.54,
+      0.6,
+      0.84
+     ]
+    ],
+    [
+     "g_cons",
+     [
+      1.08,
+      1.2,
+      1.68
+     ]
+    ],
+    [
+     "g_inv",
+     [
+      0.09,
+      0.1,
+      0.14
+     ]
+    ],
+    [
+     "vat",
+     [
+      0.38,
+      0.42,
+      0.59
+     ]
+    ]
+   ],
+   "src": [
+    "autres-lignes-annexe"
+   ]
+  },
+  {
+   "id": "autres-economies-annexe",
+   "title": "Autres économies et recettes de l'annexe budgétaire",
+   "desc": "Baisse des subventions aux associations, cessions d'immobilier de l'État, APL plafonnées à 90 % du loyer, taxe de 14 % sur les transferts d'argent, frais des étudiants étrangers, aides à l'apprentissage recentrées, taxe sur les plateformes numériques.",
+   "domain": "services-publics",
+   "prio": 2,
+   "cert": 1,
+   "veh": "plf",
+   "cline": 16,
+   "fam": 2,
+   "pLegal": 0.85,
+   "legal": "ue",
+   "start": 2028,
+   "ramp": 3,
+   "lines": [
+    [
+     "g_cons",
+     [
+      -6.7,
+      -3.2,
+      -2.4
+     ]
+    ],
+    [
+     "eco",
+     [
+      -7.1,
+      -7.1,
+      -7.1
+     ],
+     [
+      0.25,
+      0.8
+     ]
+    ],
+    [
+     "tr_mid",
+     [
+      -1.05,
+      -1.05,
+      -1.05
+     ],
+     [
+      0.25,
+      0.8
+     ]
+    ],
+    [
+     "tr_low",
+     [
+      -1,
+      -1,
+      -1
+     ],
+     [
+      0.5,
+      1
+     ]
+    ],
+    [
+     "tax_biz",
+     [
+      -2,
+      -2,
+      -2
+     ],
+     [
+      0.25,
+      0.8
+     ]
+    ],
+    [
+     "g_cons",
+     [
+      -1.75,
+      -1.75,
+      -1.75
+     ],
+     [
+      0.25,
+      0.8
+     ]
+    ],
+    [
+     "sub_biz",
+     [
+      -1.6,
+      -1.6,
+      -1.6
+     ],
+     [
+      0.25,
+      0.8
+     ]
+    ],
+    [
+     "tax_hh",
+     [
+      -1.92,
+      -1.92,
+      -1.92
+     ],
+     [
+      0.5,
+      1
+     ]
+    ]
+   ],
+   "lev": {
+    "openness": -0.3,
+    "training": -0.8
+   },
+   "src": [
+    "associations-subventions",
+    "autres-lignes-annexe",
+    "numerique-ia",
+    "logement-priorite-nationale"
+   ]
+  },
+  {
+   "id": "economies-residuel",
+   "title": "Économies de l'annexe sans mesure identifiée",
+   "desc": "Une part des 244 Md€ de gains affichés pour 2031 ne correspond à aucune mesure décrite dans les documents consultés. S'y ajoutent 2 Md€ attendus de la baisse du coût de l'insécurité.",
+   "domain": "services-publics",
+   "prio": 2,
+   "cert": 1,
+   "veh": "plf",
+   "fam": 2,
+   "start": 2028,
+   "ramp": 4,
+   "lines": [
+    [
+     "tr_mid",
+     [
+      -4.7,
+      -4.7,
+      -4.7
+     ],
+     [
+      0.1,
+      0.5
+     ]
+    ],
+    [
+     "g_cons",
+     [
+      -4.7,
+      -4.7,
+      -4.7
+     ],
+     [
+      0.1,
+      0.5
+     ]
+    ]
+   ],
+   "src": [
+    "autres-lignes-annexe",
+    "referendum-immigration"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "Rassemblement national, « Pour la Renaissance de la France », trajectoire 2027-2032, 6 octobre 2026 (copie hébergée par un tiers)",
+   "url": "https://adrien-fabre.com/Documents/budget_RN2027.pdf"
+  },
+  {
+   "label": "Groupe RN, dossier du contre-budget 2027 (copie sur le site d'un député)",
+   "url": "https://nicolasdragon.com/wp-content/uploads/2026/10/grn-contre-budget-2027-dossier.pdf"
+  },
+  {
+   "label": "Site de campagne, plan de redressement budgétaire, 6 octobre 2026",
+   "url": "https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france"
+  },
+  {
+   "label": "Site de campagne, réforme des retraites, 24 novembre 2026",
+   "url": "https://marinelepen.com/actualites/marine-le-pen-presente-sa-reforme-pour-reparer-le-systeme-de-retraites"
+  },
+  {
+   "label": "Site de campagne, « Pour une Renaissance européenne », Bruxelles, 14 octobre 2026",
+   "url": "https://marinelepen.com/actualites/deplacement-a-bruxelles-pour-une-renaissance-europeenne"
+  },
+  {
+   "label": "Site de campagne, discours d'Orléans, 25 octobre 2026",
+   "url": "https://marinelepen.com/actualites/discours-de-marine-le-pen-a-orleans"
+  },
+  {
+   "label": "Site de campagne, plan pour le logement, 19 novembre 2026",
+   "url": "https://marinelepen.com/actualites/liberer-la-construction-au-grand-oral-de-la-construction-marine-le-pen-presente-son-plan-pour-le-logement"
+  },
+  {
+   "label": "Site de campagne, « La France au grand large », outre-mer, 27 novembre 2026",
+   "url": "https://marinelepen.com/actualites/la-france-au-grand-large-une-vision-pour-loutre-mer"
+  },
+  {
+   "label": "Institut de l'Entreprise, note de contexte sur le contre-budget du RN, octobre 2026",
+   "url": "https://www.institut-entreprise.fr/wp-content/uploads/2026/10/Analyse-primaire-contre-budget-RN-Note-de-contexte-IDEP.pdf"
+  },
+  {
+   "label": "Trajectoires France, programme du RN",
+   "url": "https://trajectoiresfrance.com/programmes/rn/"
+  },
+  {
+   "label": "France Budget, scénario RN 2027",
+   "url": "https://francebudget.fr/scenarios/rn-2027"
+  },
+  {
+   "label": "Institut Montaigne, chiffrage du programme législatif de 2024",
+   "url": "https://www.institutmontaigne.org/legislatives-2024/rassemblement-national/synthese"
+  },
+  {
+   "label": "Économie Matin, coût et financement de la réforme des retraites, 17 novembre 2026",
+   "url": "https://www.economiematin.fr/retraites-rn-17-novembre-2026-cout-financement"
+  },
+  {
+   "label": "Franceinfo, note du ministère du Travail sur la réforme des retraites",
+   "url": "https://www.franceinfo.fr/politique/front-national/une-note-du-ministere-du-travail-etrille-la-reforme-des-retraites-proposee-par-marine-le-pen_8307024.html"
+  },
+  {
+   "label": "Intercommunalités de France, analyse du contre-budget, 6 octobre 2026",
+   "url": "https://www.intercommunalites.fr/app/uploads/1/2026/10/2026-10-06-Contre-Budget-du-RN.pdf"
+  },
+  {
+   "label": "LCP, règle d'or budgétaire du RN, 31 août 2026",
+   "url": "https://lcp.fr/actualites/une-regle-d-or-budgetaire-pourquoi-le-rn-abandonne-l-un-de-ses-marqueurs-historiques-sur"
+  },
+  {
+   "label": "LCP, fiscalité des fortunes et des héritages, décembre 2026",
+   "url": "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les"
+  },
+  {
+   "label": "Toute l'Europe, l'Europe des nations de Marine Le Pen",
+   "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-des-nations-de-marine-le-pen/"
+  },
+  {
+   "label": "programmes-2027.fr, agrégateur (programme législatif de 2024 et positions antérieures)",
+   "url": "https://programmes-2027.fr/candidats/le-pen/"
+  }
+ ],
+ "notes": [
+  "Base chiffrée : l'annexe du dossier du 6 octobre 2026, aux montants de 2031 pris comme plein régime, sans les déflater. Les positions de 2022 et de 2024 que les documents de 2026 ne reprennent pas portent une certitude de 0,35 : peines planchers, majorité pénale, effectifs de police, nucléaire, agriculture.",
+  "Gains affichés (244,4 Md€ en 2031) : chaque ligne de l'annexe est rattachée à une mesure. Il reste 7,4 Md€ sans mesure décrite, portés par economies-residuel au rendement le plus bas du barème, avec les 2 Md€ de « coût indirect de l'insécurité » que l'annexe range parmi les gains de l'immigration. Le volet immigration (29 Md€) est un agrégat de ces lignes et n'est pas compté en plus.",
+  "Quatre lignes de l'annexe n'ont pas de ligne dans le modèle. L'économie sur le coût de la dette (3,0 Md€) et les bons du Trésor à intérêt précompté (4,2 Md€) sont écartés parce que le moteur calcule la charge d'intérêts. Les mesures du budget 2027 conservées (3,6 Md€) sont déjà en vigueur. Le retour d'impôt sur les sociétés (4,6 Md€) est compris dans le coût net des impôts de production. Sur ce périmètre, l'amélioration affichée par le parti est d'environ 131 Md€.",
+  "Le parti mesure sa trajectoire par rapport à un scénario sans les mesures du budget 2027 qu'il a rejetées, 24,5 Md€ en 2027 selon le dossier de son groupe. Ce budget a été adopté le 18 décembre 2026 et appartient au scénario de référence. Aucune source ne dit que la candidate abrogerait ces mesures et aucune ligne n'est inscrite à ce titre.",
+  "Retraites : la première ligne est le coût brut, à la médiane de l'Institut Montaigne (dont les deux chiffres comptent pour un), de la note du ministère du Travail et de Trajectoires France, soit 23 Md€. Le plancher de 160 trimestres et la décote (8,5 Md€) forment une seconde ligne, au rendement d'une mesure détaillée. La borne basse redonne le coût net du parti (10,1 Md€). Le chiffre de Trajectoires France (22,4 Md€) est lui-même la médiane du coût net du parti et du chiffrage de l'Institut Montaigne. La décote est de 2,5 % par trimestre selon le site de campagne et de 5 % selon Public Sénat. ret_age vaut -2,3 par hypothèse : -2 pour le retour à 62 ans, -0,5 pour les départs à 60 et 61 ans, +0,2 pour le durcissement des droits.",
+  "Les 15 Md€ de « réparation » sont pris comme un total qui inclut les 9,7 Md€ détaillés en novembre (Unédic, APA et ASPA), recouvrement que la note de recherche juge probable. Le centre est la médiane de l'Institut de l'Entreprise (7,5 Md€) et de Trajectoires France (3 Md€).",
+  "Capitalisation : le parti n'affiche aucun coût net, les 12 Md€ venant de cotisations qui financent aujourd'hui le logement et la formation, et aucun tiers ne chiffre la mesure. La ligne (0 à 12 Md€, centre à 6) estime la part de ces dépenses que le budget reprendrait. Elle est classée en aides aux entreprises faute de catégorie neutre. capitalisation vaut 1,5 point, à environ 8 Md€ le point. Le transfert du Fonds de réserve pour les retraites (20 à 25 Md€) et l'effet sur la construction et la formation n'ont ni ligne ni valeur.",
+  "L'Institut de l'Entreprise retient zéro pour les mesures qu'il juge juridiquement fragiles. Ce zéro n'entre ni dans la médiane ni dans les bornes quand le risque juridique est déjà porté par pLegal ou pUE : prestations réservées, taxe sur l'embauche, droits de douane et accises. Il entre dans la médiane pour la contribution européenne, qui n'a pas de pLegal.",
+  "Prestations réservées : le centre des prestations de solidarité est la médiane de l'Institut Montaigne (2,6 Md€) et d'une proposition comparable de LR (2,1 Md€). Les allocations familiales suivent l'Institut Montaigne (3,8 Md€), avec une borne au chiffre du dossier du groupe (2,2 Md€). Trajectoires France donne 8,5 Md€ pour l'ensemble. La taxe de 1 000 € par salarié extra-européen est classée en cotisations employeurs.",
+  "Référendum : pLegal vaut 0,40, la note sur les institutions donnant 0,60 de blocage pour une révision par l'article 11. Aucun sondage sur le texte ne figure dans les fichiers, pop reste à 0. La fin du droit du sol et la priorité à l'emploi et au logement n'ont pas de ligne. immig_restrict totalise 0,8 avec l'accord de 1968, faute de cible chiffrée ; la baisse de 80 à 90 % de l'immigration légale citée par un agrégateur n'est pas confirmée.",
+  "Prêt aux jeunes ménages : réservé aux ménages français et voté en loi de finances, il reçoit le pLegal de la priorité nationale par loi ordinaire (0,08). Le format ne permet pas de le lier au succès du référendum. Le centre (12,6 Md€) est le chiffrage de l'Institut Montaigne pour la version de 2024, contre 3,9 Md€ dans l'annexe.",
+  "pLegal vient de la note sur les institutions pour le référendum, la capitalisation (0,85), les autoroutes (0,75, nationalisation par la loi) et l'OTAN (0,97). Deux valeurs sont estimées par analogie : loi sur l'immigration (0,40) et majorité pénale à 16 ans (0,70). La recherche cite aussi le Conseil constitutionnel ou le droit de l'Union, sans probabilité, pour l'exonération des moins de 30 ans, l'impôt sur la fortune financière, la taxe sur les rachats d'actions, l'impôt sur le chiffre d'affaires, la TVA à la source, le moratoire sur les renouvelables et la privatisation de l'audiovisuel. pLegal n'y est pas renseigné.",
+  "Règle d'or : elle est codée comme une révision par l'article 89 suivie d'un référendum, voie décrite par Jean-Philippe Tanguy selon LCP (31 août 2026). Le fichier de recherche indique l'article 11. pSenat vaut 0,75, valeur commune aux trois candidats qui proposent une règle d'or, faute de source sur le vote du Sénat selon le président.",
+  "TVA : la borne haute de l'énergie (17,4 Md€) vient de France Budget, qui ne chiffre que l'électricité et le gaz en 2032. La TVA à 5,5 % sur les carburants sort du cadre de la directive européenne : eu_disobey vaut 0,1. Pour l'accise sur les carburants, l'annexe porte zéro après 2027 alors que les tiers comptent la mesure chaque année. Elle est durable dans le modèle, avec une certitude de 0,6.",
+  "Impôts de production : le centre (13,1 Md€) est le chiffre de Trajectoires France, proche du coût net du parti (17,1 Md€ moins 4,6 Md€ de retour d'impôt sur les sociétés). Le chiffre de l'Institut Montaigne (5,1 Md€) ne couvre que la CVAE et la C3S et n'entre pas dans la médiane. La borne haute est l'annonce du site de campagne (20 Md€). Pacte Dutreil : centre au chiffrage de l'Institut Montaigne pour la version de 2024 (5,3 Md€), contre 1,75 Md€ dans l'annexe.",
+  "Successions : la mesure suit la version de décembre 2026 (résidence principale exclue jusqu'à 850 000 €), que personne ne chiffre, d'où une certitude de 0,6. Le centre (2 Md€) est le chiffrage de l'Institut Montaigne pour la version de 2024, l'annexe d'octobre donnant 1,7 Md€. La borne haute (5 Md€) est une estimation.",
+  "Taxe exceptionnelle sur les rachats d'actions : elle n'est perçue qu'une fois (12,1 Md€ annoncés, superdividendes compris). Le total annuel affiché par le contrôle l'inclut alors qu'elle ne se répète pas.",
+  "Congé de proche aidant : l'Institut Montaigne juge le coût marginal pour la version de 2024, d'où un centre à zéro et une borne haute au chiffre du parti (2 Md€). Demi-part des veufs : 0,5 Md€ selon l'Institut Montaigne, 1 Md€ selon le parti. Cumul emploi retraite : le parti ne chiffre que le volet soignants (0,2 Md€), l'Institut Montaigne une exonération voisine (0,95 Md€).",
+  "Collectivités : les 3 Md€ de subventions aux associations versées par les collectivités sont retirés du total de 18,4 Md€ et comptés avec les associations. Le centre (2,1 Md€) est le seul chiffrage tiers. L'Institut de l'Entreprise relève que 7 Md€ sont des transferts entre administrations. Le nombre de postes non renouvelés n'est pas publié et public_jobs n'est pas renseigné pour cette mesure.",
+  "Santé : l'Institut de l'Entreprise retient la moitié des 26,8 Md€. La ligne est partagée entre fraude et gestion (dépenses indues, carte Vitale) et dépenses de soins (hôpital, affections de longue durée, mutuelles). health_invest vaut -4, part de la ligne hospitalière retenue au centre. Le coût de mise en place de la carte Vitale biométrique (0,4 Md€ selon l'Institut Montaigne) n'est pas inscrit.",
+  "Électricité : la sortie des règles européennes de prix est codée comme une décision nationale (elec_market à 1), le parti inscrivant le gain dès 2027. Certificats d'économie d'énergie et de biogaz (9,3 Md€) : centre à zéro, l'Institut de l'Entreprise n'y voyant aucun effet sur le déficit. Le fichier de recherche étend ce zéro au tarif de réseau (2 Md€), que la note de l'Institut ne range pas dans cette catégorie. Cette ligne suit ici la règle du chiffre du candidat seul.",
+  "Renouvelables : le centre (7,8 Md€) est celui de Trajectoires France, au-dessus des 5 Md€ avancés par Jean-Philippe Tanguy. Ces 5 Md€ ne forment pas une ligne de l'annexe. Ils sont supposés compris dans ses gains non détaillés et retirés du résiduel. L'indemnisation des contrats en cours n'est pas chiffrée.",
+  "Contribution européenne : la baisse est décidée seule en loi de finances, avec eu_budget_cut à 13,1 et cons à 0,4. Le centre (6,55 Md€) est la médiane de l'Institut de l'Entreprise (zéro, la somme restant due) et de Trajectoires France (13,1 Md€).",
+  "Demandes à l'Union : pUE vaut 0,2 pour cette mesure et pour l'agriculture, par estimation. La préférence nationale dans les marchés publics est contraire à l'égalité de traitement entre entreprises européennes selon Toute l'Europe : protection vaut 0,1 et trade_open -0,2.",
+  "Provision de 15 Md€ : elle est inscrite en entier. Le coût des positions anciennes (police, cantines, nucléaire) est supposé couvert par elle et ces mesures n'ont pas de ligne.",
+  "Prisons : la mesure est la même que celle d'Édouard Philippe (30 000 places) et reçoit le même chiffrage, celui de Déchiffrer 2027 pour 30 000 places en plus du plan en cours, soit 2,9 Md€ par an au centre entre construction et fonctionnement. La borne basse est le chiffre du parti (1 Md€ par an, sans fonctionnement). L'Institut Montaigne donnait 1,5 Md€ pour 12 000 places en 2024.",
+  "Plan de climatisation : centre à l'effet net inscrit dans l'annexe pour 2031 (0,87 Md€), borne haute au montant du plan (2 Md€ par an). Logement : les économies sur le logement social (3,2 Md€) et les ventes de HLM (0,83 Md€) sont inscrites, housing_support n'est pas renseigné faute de connaître leur contenu.",
+  "Autoroutes : natz vaut 47 Md€, l'ordre de grandeur de l'indemnisation des concessionnaires donné par le ministère des Transports en 2020 et repris par la commission d'enquête du Sénat, et credit_public 5 Md€ pour le fonds souverain. Le même montant vaut pour tout programme qui rachète les concessions. Le parti annonce 4,4 Md€ de recettes par an. Le fichier ne porte plus cette ligne : le moteur attribue à tout actif nationalisé un revenu annuel de 2 à 9 % du prix payé, le même pour tous les programmes, et le gain annoncé correspond au haut de cette fourchette.",
+  "Aide au développement : oda_target vaut -0,075 point, soit les 2,3 Md€ de Trajectoires France, sans ligne budgétaire. Ukraine : le parti n'isole aucun gain. ukraine vaut -0,5, la formation et les livraisons d'armes défensives étant maintenues.",
+  "Autres valeurs estimées sans source chiffrée : asylum_restrict 0,8, expel 0,5, penal_severity 0,7, nuclear 0,7, housing_dereg 0,6, dereg 0,3, green_rollback 0,4 au total, health_org 0,2, us_align -0,3, africa_reset -0,3, openness -0,3, training -0,8.",
+  "La présomption de légitime défense des forces de l'ordre figure dans une loi validée par le Conseil constitutionnel le 17 décembre 2026 et appartient au scénario de référence. La loi de programmation militaire est respectée sans objectif en part de PIB : defense_target reste à zéro.",
+  "Mesures du fichier de recherche non reprises, faute de chiffre ou d'effet modélisable : protection de l'enfance reprise par l'État (protection-enfance), hausses de salaire sans cotisations (salaires-10-sans-cotisations, position de 2024), référendum sur l'islamisme et interdiction du voile (referendum-islamisme), fin des ZFE et de l'échéance de 2035 (zfe-thermique, position ancienne), budget de l'éducation (education). La suspension des prestations des parents de mineurs délinquants (0,22 Md€ selon le parti, 2 M€ selon l'Institut Montaigne) n'a pas de ligne.",
+  "Le parti ne conditionne aucune baisse ni aucune dépense à la réalisation d'économies par une règle publiée : le champ tied n'est pas utilisé.",
+  "Les 9,4 Md€ d'économies sans mesure identifiée sont répartis par moitié entre les transferts aux ménages et le fonctionnement de l'État, comme dans les fichiers de David Lisnard et d'Édouard Philippe.",
+  "Le résumé se limite à la candidature et au projet. La situation judiciaire de la candidate figure dans le fichier de recherche, avec ses sources."
+ ]
+}

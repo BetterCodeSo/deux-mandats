@@ -1,0 +1,2543 @@
+{
+  "candidate": "Édouard Philippe",
+  "slug": "philippe",
+  "party": "Horizons",
+  "as_of": "2026-12-29",
+  "status": {
+    "declared": true,
+    "declaration_date": "2024-09-03",
+    "legal_or_political_caveats": "Témoin assisté depuis le 29 octobre 2026 dans une information judiciaire ouverte le 19 mai 2026 sur la Cité numérique du Havre. Il n'est pas mis en examen, conteste les faits et reste présumé innocent. Il est passé d'environ 20 % des intentions de vote pendant l'été à 6 ou 7 % en décembre 2026, derrière David Lisnard. Il refuse une primaire et dit maintenir sa campagne ; un retrait en février est évoqué par des analystes.",
+    "programme_documents": [
+      {
+        "title": "Croire en nous, le programme d'Édouard Philippe, volume 1 (pages thématiques)",
+        "url": "https://www.edouardphilippe.fr/programme",
+        "date": "2026-11-18",
+        "type": "programme"
+      },
+      {
+        "title": "Le Pari de la vérité, JC Lattès",
+        "url": "https://www.edouardphilippe.fr/actualites/le-pari-de-la-verite-nouveau-livre-edouard-philippe",
+        "date": "2026-12-09",
+        "type": "livre"
+      },
+      {
+        "title": "Discours du meeting de l'Adidas Arena",
+        "url": "https://www.edouardphilippe.fr/actualites/grand-meeting-edouard-philippe-adidas-arena",
+        "date": "2026-07-05",
+        "type": "discours"
+      },
+      {
+        "title": "Trois principales annonces à L'Heure de vérité",
+        "url": "https://www.edouardphilippe.fr/actualites/trois-principales-annonces-dedouard-philippe-a-lheure-de-verite",
+        "date": "2026-10-08",
+        "type": "discours"
+      },
+      {
+        "title": "Retraites : la réforme que je propose aux Français",
+        "url": "https://www.edouardphilippe.fr/actualites/retraites-la-reforme-que-je-propose-aux-francais",
+        "date": "2026-09-29",
+        "type": "discours"
+      },
+      {
+        "title": "Le prix de nos mensonges, JC Lattès (livre non consulté)",
+        "url": "https://fr.wikipedia.org/wiki/%C3%89douard_Philippe",
+        "date": "2025",
+        "type": "livre"
+      }
+    ]
+  },
+  "team": {
+    "probable_prime_minister": null,
+    "key_figures": [
+      "Christophe Béchu (directeur de campagne)",
+      "Gilles Boyer (codirecteur)",
+      "Marie Guévenoux (codirectrice)",
+      "Maël de Calan (porte-parole)",
+      "Nathalie Loiseau (porte-parole)",
+      "Charlotte Parmentier-Lecocq (porte-parole)",
+      "Jérémie Patrier-Leitus (porte-parole)"
+    ],
+    "allies": [
+      "Gérald Darmanin",
+      "Maud Bregeon",
+      "Laurent Wauquiez (selon monpresident2027.fr, à confirmer)",
+      "Éric Woerth (selon Wikipédia)"
+    ]
+  },
+  "measures": [
+    {
+      "id": "ret-65",
+      "domain": "retraites",
+      "title": "Âge légal porté à 65 ans",
+      "description": "L'âge légal monte progressivement de 64 à 65 ans en moins de dix ans, après reprise de la réforme de 2023 suspendue fin 2025. Un Français sur trois pourrait partir entre 60 et 64 ans. Les âges de 55 ans (handicap), 60 ans (incapacité) et 62 ans (invalidité) sont maintenus, comme l'annulation de la décote à 67 ans.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": 30,
+        "note": "30 Md€ par an à terme pour l'ensemble de la réforme (âge et durée) : 10 pour les régimes, 20 pour les finances publiques.",
+        "url": "https://www.edouardphilippe.fr/actualites/assises-de-l-afer-sauver-nos-retraites"
+      },
+      "independent_costings": [
+        {
+          "institution": "Déchiffrer 2027 (comparateur indépendant)",
+          "net_cost_bn_eur_per_year": -4.7,
+          "low": null,
+          "high": null,
+          "note": "Âge seul, d'après la Cour des comptes (4,7 Md€ en 2035 pour le passage de 64 à 65 ans). Calcul statique, année pleine 2032.",
+          "url": "https://dechiffrer2027.fr/mesure/philippe/age-legal",
+          "date": "2026-12"
+        },
+        {
+          "institution": "monpresident2027.fr (modèle de jeu amateur, source faible)",
+          "net_cost_bn_eur_per_year": -8,
+          "low": null,
+          "high": null,
+          "note": "Estimation en fin de mandat. Âge et durée ensemble.",
+          "url": "https://monpresident2027.fr/programme-edouard-philippe-2027.html",
+          "date": "2026"
+        },
+        {
+          "institution": "Institut Montaigne (chiffrage 2022 du projet Macron)",
+          "net_cost_bn_eur_per_year": -18.0,
+          "low": null,
+          "high": null,
+          "note": "Mesure voisine et non identique : passage de 62 à 65 ans. 7,7 Md€ en 2027 (6,1 à 10,0), 18,0 Md€ en 2032 après hausse du minimum contributif.",
+          "url": "https://www.institutmontaigne.org/presidentielle-2022/emmanuel-macron/repousser-lage-de-depart-a-la-retraite-a-65-ans/",
+          "date": "2022"
+        }
+      ],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "majorité parlementaire",
+        "Conseil constitutionnel",
+        "autre"
+      ],
+      "expected_effects_claimed": "Équilibre des régimes en fin de quinquennat et 30 Md€ d'économies par an à terme.",
+      "expected_effects_independent": "Gain calculé de 8,3 Md€ par an pour l'âge et la durée réunis (Déchiffrer 2027), contre 30 Md€ annoncés, sur des périmètres et des horizons différents.",
+      "sources": [
+        "https://www.edouardphilippe.fr/programme/retraites",
+        "https://dechiffrer2027.fr/mesure/philippe/age-legal",
+        "https://www.lagazettefrance.fr/article/age-de-depart-a-65-ans-45-annuites-de-cotisation-edouard-philippe-devoile-son-projet-de-reforme-des-retraites"
+      ]
+    },
+    {
+      "id": "ret-45",
+      "domain": "retraites",
+      "title": "Durée de cotisation portée à 45 ans",
+      "description": "La durée requise pour une pension complète passe progressivement à 45 annuités en moins de dix ans. Le droit issu de 2023 vise 43 annuités. Une fois l'équilibre atteint, la gestion du système revient aux partenaires sociaux.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Compris dans les 30 Md€ par an de la mesure ret-65, à ne pas additionner.",
+        "url": "https://www.edouardphilippe.fr/programme/retraites"
+      },
+      "independent_costings": [
+        {
+          "institution": "Déchiffrer 2027 (comparateur indépendant)",
+          "net_cost_bn_eur_per_year": -3.6,
+          "low": -4.8,
+          "high": -3.6,
+          "note": "Seuls quatre trimestres sont comptés à cet horizon. La part commune avec l'âge (0,4 Md€) est retirée. Calcul statique, année pleine 2032.",
+          "url": "https://dechiffrer2027.fr/mesure/philippe/duree-cotisation",
+          "date": "2026-12"
+        }
+      ],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "majorité parlementaire",
+        "Conseil constitutionnel",
+        "autre"
+      ],
+      "expected_effects_claimed": null,
+      "expected_effects_independent": null,
+      "sources": [
+        "https://www.edouardphilippe.fr/programme/retraites",
+        "https://dechiffrer2027.fr/mesure/philippe/duree-cotisation"
+      ]
+    },
+    {
+      "id": "ret-capi",
+      "domain": "retraites",
+      "title": "Fonds de capitalisation collective obligatoire",
+      "description": "Un étage de capitalisation collective est généralisé à tous les salariés. Il est alimenté au départ par des excédents de l'Agirc-Arrco. Le taux de cotisation n'est pas donné.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Non chiffré par le candidat.",
+        "url": "https://www.edouardphilippe.fr/programme/retraites"
+      },
+      "independent_costings": [
+        {
+          "institution": "monpresident2027.fr (modèle de jeu amateur, source faible)",
+          "net_cost_bn_eur_per_year": 0.5,
+          "low": null,
+          "high": null,
+          "note": "Estimation en fin de mandat. Avec le PER universel.",
+          "url": "https://monpresident2027.fr/programme-edouard-philippe-2027.html",
+          "date": "2026"
+        }
+      ],
+      "timing": "non précisé",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "majorité parlementaire",
+        "autre"
+      ],
+      "expected_effects_claimed": null,
+      "expected_effects_independent": "L'effet dépend du financement (cotisation nouvelle ou part détournée de la répartition), qui n'est pas précisé.",
+      "sources": [
+        "https://www.edouardphilippe.fr/programme/retraites",
+        "https://dechiffrer2027.fr/mesure/philippe/capitalisation",
+        "https://www.elyseescope.com/questions/la-strategie-d-edouard-philippe-pour-2027-dissolution-et-trois",
+        "https://www.journaldunet.com/business/action-publique/1555605-edouard-philippe-devoile-son-projet-de-reforme-des-retraites-pour-la-presidentielle-2027-prevoyant-un-depart-a-65-ans-et-45-annuites/"
+      ]
+    },
+    {
+      "id": "ret-per",
+      "domain": "retraites",
+      "title": "PER avec 500 € de l'État au premier contrat",
+      "description": "Un plan d'épargne retraite est ouvert à la signature du premier contrat de travail, avec un versement public de 500 €. Le financement viendrait des dividendes de l'État actionnaire.",
+      "certainty": "ferme",
+      "priority": 3,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": 0.4,
+        "revenue_bn_eur_per_year": null,
+        "note": "400 M€ par an.",
+        "url": "https://www.edouardphilippe.fr/programme/retraites"
+      },
+      "independent_costings": [
+        {
+          "institution": "Déchiffrer 2027 (comparateur indépendant)",
+          "net_cost_bn_eur_per_year": 0.4,
+          "low": null,
+          "high": null,
+          "note": "Environ 773 000 premiers emplois par an. Calcul statique, année pleine 2032.",
+          "url": "https://dechiffrer2027.fr/mesure/philippe/capitalisation",
+          "date": "2026-12"
+        }
+      ],
+      "timing": "non précisé",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "majorité parlementaire"
+      ],
+      "expected_effects_claimed": null,
+      "expected_effects_independent": null,
+      "sources": [
+        "https://www.edouardphilippe.fr/programme/retraites",
+        "https://dechiffrer2027.fr/mesure/philippe/capitalisation",
+        "https://www.journaldunet.com/business/action-publique/1555605-edouard-philippe-devoile-son-projet-de-reforme-des-retraites-pour-la-presidentielle-2027-prevoyant-un-depart-a-65-ans-et-45-annuites/"
+      ]
+    },
+    {
+      "id": "ret-contrib",
+      "domain": "retraites",
+      "title": "Contribution accrue des retraités",
+      "description": "Au meeting du 5 juillet 2026, le candidat a dit que les retraités devraient contribuer davantage au financement du système social. Aucun instrument n'est donné et le programme du 18 novembre ne reprend pas la formule.",
+      "certainty": "evoque",
+      "priority": 3,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Non chiffré par le candidat.",
+        "url": "https://dechiffrer2027.fr/mesure/philippe/csg-retraites"
+      },
+      "independent_costings": [],
+      "timing": "non précisé",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "majorité parlementaire",
+        "autre"
+      ],
+      "expected_effects_claimed": null,
+      "expected_effects_independent": null,
+      "sources": [
+        "https://dechiffrer2027.fr/mesure/philippe/csg-retraites",
+        "https://www.edouardphilippe.fr/actualites/grand-meeting-edouard-philippe-adidas-arena"
+      ]
+    },
+    {
+      "id": "tr-35h",
+      "domain": "travail",
+      "title": "Durée du travail fixée par accord d'entreprise",
+      "description": "Les entreprises fixent leur durée du travail par accord et peuvent sortir des 35 heures. Le nombre d'entreprises attendues n'est pas chiffré.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Non chiffré par le candidat.",
+        "url": "https://www.edouardphilippe.fr/programme/travail"
+      },
+      "independent_costings": [],
+      "timing": "non précisé",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "majorité parlementaire",
+        "autre"
+      ],
+      "expected_effects_claimed": "Hausse du temps travaillé et des salaires.",
+      "expected_effects_independent": null,
+      "sources": [
+        "https://www.edouardphilippe.fr/programme/travail",
+        "https://www.edouardphilippe.fr/actualites/trois-principales-annonces-dedouard-philippe-a-lheure-de-verite"
+      ]
+    },
+    {
+      "id": "tr-heures",
+      "domain": "travail",
+      "title": "Heures au-delà de 35 h sans impôt ni cotisations salariales",
+      "description": "En cas d'accord, les heures au-delà de 35 heures sont exonérées d'impôt sur le revenu et de cotisations salariales. Les heures supplémentaires sont déjà exonérées d'impôt dans la limite de 7 500 € par an.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Coût non donné. Gain affiché : plus de 1 000 € par an pour un salarié au SMIC faisant deux heures de plus par semaine.",
+        "url": "https://www.edouardphilippe.fr/programme/travail"
+      },
+      "independent_costings": [
+        {
+          "institution": "monpresident2027.fr (modèle de jeu amateur, source faible)",
+          "net_cost_bn_eur_per_year": 4,
+          "low": null,
+          "high": null,
+          "note": "Estimation en fin de mandat.",
+          "url": "https://monpresident2027.fr/programme-edouard-philippe-2027.html",
+          "date": "2026"
+        }
+      ],
+      "timing": "non précisé",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "majorité parlementaire",
+        "Conseil constitutionnel"
+      ],
+      "expected_effects_claimed": "Plus de 1 000 € par an pour deux heures de plus par semaine au SMIC.",
+      "expected_effects_independent": "Déchiffrer 2027 ne chiffre pas : le coût dépend du nombre d'accords et d'heures.",
+      "sources": [
+        "https://www.edouardphilippe.fr/programme/travail",
+        "https://www.edouardphilippe.fr/actualites/trois-principales-annonces-dedouard-philippe-a-lheure-de-verite",
+        "https://dechiffrer2027.fr/mesure/philippe/heures-supplementaires"
+      ]
+    },
+    {
+      "id": "tr-37h",
+      "domain": "travail",
+      "title": "Plus de cotisations patronales au-delà de la 37e heure",
+      "description": "L'employeur ne paie plus de cotisations sur les heures au-delà de 37 heures lorsque l'accord allonge le temps de travail.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Non chiffré par le candidat.",
+        "url": "https://www.edouardphilippe.fr/programme/travail"
+      },
+      "independent_costings": [
+        {
+          "institution": "monpresident2027.fr (modèle de jeu amateur, source faible)",
+          "net_cost_bn_eur_per_year": 3,
+          "low": null,
+          "high": null,
+          "note": "Estimation en fin de mandat.",
+          "url": "https://monpresident2027.fr/programme-edouard-philippe-2027.html",
+          "date": "2026"
+        }
+      ],
+      "timing": "non précisé",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "majorité parlementaire",
+        "Conseil constitutionnel"
+      ],
+      "expected_effects_claimed": null,
+      "expected_effects_independent": null,
+      "sources": [
+        "https://www.edouardphilippe.fr/programme/travail",
+        "https://www.edouardphilippe.fr/actualites/trois-principales-annonces-dedouard-philippe-a-lheure-de-verite"
+      ]
+    },
+    {
+      "id": "tr-net",
+      "domain": "pouvoir-achat",
+      "title": "Hausse du salaire net par baisse des cotisations",
+      "description": "Une partie des économies sur les retraites, le chômage et les arrêts maladie est rendue sous forme de salaire net. L'ampleur et l'instrument ne sont pas précisés.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Pas de montant. Cette part vient en déduction des économies affectées au déficit.",
+        "url": "https://www.edouardphilippe.fr/programme/travail"
+      },
+      "independent_costings": [
+        {
+          "institution": "monpresident2027.fr (modèle de jeu amateur, source faible)",
+          "net_cost_bn_eur_per_year": 0,
+          "low": null,
+          "high": null,
+          "note": "Estimation en fin de mandat.",
+          "url": "https://monpresident2027.fr/programme-edouard-philippe-2027.html",
+          "date": "2026"
+        }
+      ],
+      "timing": "non précisé",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "majorité parlementaire",
+        "marchés"
+      ],
+      "expected_effects_claimed": null,
+      "expected_effects_independent": null,
+      "sources": [
+        "https://www.edouardphilippe.fr/programme/travail",
+        "https://dechiffrer2027.fr/mesure/philippe/allegements-cotisations"
+      ]
+    },
+    {
+      "id": "tr-smic",
+      "domain": "pouvoir-achat",
+      "title": "Pas de coup de pouce au SMIC",
+      "description": "Le candidat a refusé début novembre 2026 une hausse du SMIC décidée par l'État et renvoie le sujet au net et aux partenaires sociaux. Le SMIC a été relevé de 1,6 % au 1er décembre 2026 par le gouvernement en place.",
+      "certainty": "ferme",
+      "priority": 3,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Non chiffré par le candidat.",
+        "url": "https://dechiffrer2027.fr/mesure/philippe/smic"
+      },
+      "independent_costings": [
+        {
+          "institution": "Déchiffrer 2027 (comparateur indépendant)",
+          "net_cost_bn_eur_per_year": 0,
+          "low": null,
+          "high": null,
+          "note": "Statu quo. Calcul statique, année pleine 2032.",
+          "url": "https://dechiffrer2027.fr/mesure/philippe/smic",
+          "date": "2026-12"
+        }
+      ],
+      "timing": "non précisé",
+      "legal_vehicle": "decret",
+      "obstacles": [],
+      "expected_effects_claimed": null,
+      "expected_effects_independent": null,
+      "sources": [
+        "https://dechiffrer2027.fr/mesure/philippe/smic"
+      ]
+    },
+    {
+      "id": "tr-chomage",
+      "domain": "travail",
+      "title": "Indemnisation chômage limitée à 12 mois avant 50 ans",
+      "description": "La durée maximale d'indemnisation passe de 18 à 12 mois pour les moins de 50 ans.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Économie non donnée séparément.",
+        "url": "https://www.edouardphilippe.fr/programme/travail"
+      },
+      "independent_costings": [
+        {
+          "institution": "Déchiffrer 2027 (comparateur indépendant)",
+          "net_cost_bn_eur_per_year": -4.2,
+          "low": -4.5,
+          "high": -4.2,
+          "note": "Extrapolation hors du domaine mesuré par l'Unédic, gain jugé surestimé par ses auteurs. Calcul statique, année pleine 2032.",
+          "url": "https://dechiffrer2027.fr/mesure/philippe/chomage-duree",
+          "date": "2026-12"
+        },
+        {
+          "institution": "monpresident2027.fr (modèle de jeu amateur, source faible)",
+          "net_cost_bn_eur_per_year": -4,
+          "low": null,
+          "high": null,
+          "note": "Estimation en fin de mandat.",
+          "url": "https://monpresident2027.fr/programme-edouard-philippe-2027.html",
+          "date": "2026"
+        }
+      ],
+      "timing": "non précisé",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "majorité parlementaire",
+        "autre"
+      ],
+      "expected_effects_claimed": null,
+      "expected_effects_independent": null,
+      "sources": [
+        "https://www.edouardphilippe.fr/programme/travail",
+        "https://dechiffrer2027.fr/mesure/philippe/chomage-duree",
+        "https://www.edouardphilippe.fr/programme/comptes-publics"
+      ]
+    },
+    {
+      "id": "tr-carence",
+      "domain": "travail",
+      "title": "Trois jours de carence pour tous",
+      "description": "Trois jours non indemnisés s'appliquent aux arrêts maladie dans le privé comme dans le public. Un délai de trois à six mois sépare aussi un arrêt maladie d'une rupture conventionnelle.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Non chiffré par le candidat.",
+        "url": "https://www.edouardphilippe.fr/programme/comptes-publics"
+      },
+      "independent_costings": [
+        {
+          "institution": "monpresident2027.fr (modèle de jeu amateur, source faible)",
+          "net_cost_bn_eur_per_year": -0.6,
+          "low": null,
+          "high": null,
+          "note": "Estimation en fin de mandat.",
+          "url": "https://monpresident2027.fr/programme-edouard-philippe-2027.html",
+          "date": "2026"
+        }
+      ],
+      "timing": "non précisé",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "majorité parlementaire",
+        "Conseil constitutionnel",
+        "autre"
+      ],
+      "expected_effects_claimed": null,
+      "expected_effects_independent": null,
+      "sources": [
+        "https://www.edouardphilippe.fr/programme/comptes-publics",
+        "https://www.edouardphilippe.fr/programme/travail"
+      ]
+    },
+    {
+      "id": "tr-rsa",
+      "domain": "travail",
+      "title": "Baisse de 30 % du nombre d'allocataires du RSA",
+      "description": "L'objectif passe par un suivi individuel renforcé, l'insertion dans les métiers en tension et la lutte contre les abus. Le programme ne donne pas la règle qui produirait ce résultat.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Objectif de résultat, sans montant.",
+        "url": "https://www.edouardphilippe.fr/programme/comptes-publics"
+      },
+      "independent_costings": [],
+      "timing": "fin de mandat",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "majorité parlementaire",
+        "autre"
+      ],
+      "expected_effects_claimed": null,
+      "expected_effects_independent": null,
+      "sources": [
+        "https://www.edouardphilippe.fr/programme/comptes-publics",
+        "https://dechiffrer2027.fr/mesure/philippe/rsa"
+      ]
+    },
+    {
+      "id": "fi-prod",
+      "domain": "fiscalite",
+      "title": "50 Md€ d'impôts de production en moins",
+      "description": "Les impôts de production baissent de 50 Md€, en une fois dès le premier projet de loi de finances d'après une citation reprise par monpresident2027.fr. Les impôts visés ne sont pas nommés.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": 50,
+        "revenue_bn_eur_per_year": null,
+        "note": "50 Md€, présentés comme compensés par autant d'aides supprimées. Lecture annuelle retenue par la presse ; Déchiffrer 2027 juge la période non précisée.",
+        "url": "https://www.edouardphilippe.fr/programme/entreprises"
+      },
+      "independent_costings": [
+        {
+          "institution": "monpresident2027.fr (modèle de jeu amateur, source faible)",
+          "net_cost_bn_eur_per_year": 50,
+          "low": null,
+          "high": null,
+          "note": "Estimation en fin de mandat.",
+          "url": "https://monpresident2027.fr/programme-edouard-philippe-2027.html",
+          "date": "2026"
+        }
+      ],
+      "timing": "1re année",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "majorité parlementaire",
+        "marchés",
+        "autre"
+      ],
+      "expected_effects_claimed": "« Le plus grand choc de compétitivité jamais réalisé en France » selon le programme.",
+      "expected_effects_independent": "50 Md€ représentent près de 58 % des 86,8 Md€ payés par les entreprises en 2024 (FIPECO, d'après l'Insee). L'IPP trouve pour la baisse de 2021 (environ 10 Md€) un effet positif mais limité sur l'investissement corporel, sans effet à court terme sur l'emploi, le chiffre d'affaires ou les exportations.",
+      "sources": [
+        "https://www.edouardphilippe.fr/programme/entreprises",
+        "https://lesfondsdusujet.info/blog/edouard-philippe-50-milliards-impots-production-aides-entreprises",
+        "https://www.strategie-plan.gouv.fr/files/files/Publications/2025/2025-10-17%20-%20Baisse%20des%20impots%20de%20production/CP%20Impo%CC%82ts%20de%20production_VDEF_0.pdf",
+        "https://monpresident2027.fr/programme-edouard-philippe-2027.html",
+        "https://dechiffrer2027.fr/mesure/philippe/impots-production"
+      ]
+    },
+    {
+      "id": "fi-aides",
+      "domain": "fiscalite",
+      "title": "50 Md€ d'aides aux entreprises en moins",
+      "description": "Des aides publiques jugées improductives sont supprimées pour financer la baisse des impôts de production. La liste n'est pas publiée. Le crédit d'impôt recherche est préservé.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": 50,
+        "note": "50 Md€, contrepartie de la mesure fi-prod.",
+        "url": "https://www.edouardphilippe.fr/programme/entreprises"
+      },
+      "independent_costings": [
+        {
+          "institution": "monpresident2027.fr (modèle de jeu amateur, source faible)",
+          "net_cost_bn_eur_per_year": -12.5,
+          "low": null,
+          "high": null,
+          "note": "Estimation en fin de mandat. Le modèle ne retient qu'un quart de la somme.",
+          "url": "https://monpresident2027.fr/programme-edouard-philippe-2027.html",
+          "date": "2026"
+        }
+      ],
+      "timing": "1re année",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "majorité parlementaire",
+        "autre"
+      ],
+      "expected_effects_claimed": null,
+      "expected_effects_independent": "Les aides vont de 73 à 211 Md€ selon le périmètre ; environ 80 Md€ sont des allègements de cotisations (chiffres du Sénat, de FIPECO et du ministre, repris par Déchiffrer 2027).",
+      "sources": [
+        "https://www.edouardphilippe.fr/programme/entreprises",
+        "https://dechiffrer2027.fr/mesure/philippe/aides-entreprises",
+        "https://www.edouardphilippe.fr/actualites/devant-france-industrie-edouard-philippe-veut-redonner-aux-industriels-un-cadre-stable-et-favorable"
+      ]
+    },
+    {
+      "id": "fi-zero",
+      "domain": "fiscalite",
+      "title": "Aucun nouvel impôt pendant cinq ans",
+      "description": "Le candidat s'engage à ne créer aucun impôt ni aucune norme nouvelle pendant le quinquennat. Le pacte Dutreil est maintenu.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Non chiffré par le candidat.",
+        "url": "https://www.edouardphilippe.fr/programme/comptes-publics"
+      },
+      "independent_costings": [
+        {
+          "institution": "Déchiffrer 2027 (comparateur indépendant)",
+          "net_cost_bn_eur_per_year": 0,
+          "low": null,
+          "high": null,
+          "note": "Impôt sur les sociétés inchangé. Calcul statique, année pleine 2032.",
+          "url": "https://dechiffrer2027.fr/mesure/philippe/impot-societes",
+          "date": "2026-12"
+        }
+      ],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "marchés"
+      ],
+      "expected_effects_claimed": null,
+      "expected_effects_independent": null,
+      "sources": [
+        "https://www.edouardphilippe.fr/programme/comptes-publics",
+        "https://www.edouardphilippe.fr/programme/entreprises"
+      ]
+    },
+    {
+      "id": "fi-donations",
+      "domain": "fiscalite",
+      "title": "Plafonds de donation doublés pendant trois ans",
+      "description": "Les plafonds de donation du vivant aux enfants et petits-enfants doublent pendant les trois premières années.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Non chiffré par le candidat.",
+        "url": "https://www.edouardphilippe.fr/programme/famille"
+      },
+      "independent_costings": [
+        {
+          "institution": "monpresident2027.fr (modèle de jeu amateur, source faible)",
+          "net_cost_bn_eur_per_year": 1,
+          "low": null,
+          "high": null,
+          "note": "Estimation en fin de mandat.",
+          "url": "https://monpresident2027.fr/programme-edouard-philippe-2027.html",
+          "date": "2026"
+        },
+        {
+          "institution": "Déchiffrer 2027 (comparateur indépendant)",
+          "net_cost_bn_eur_per_year": null,
+          "low": null,
+          "high": null,
+          "note": "Non chiffré car temporaire. Repère : un abattement permanent de 200 000 € coûterait 0,7 Md€ par an. Calcul statique, année pleine 2032.",
+          "url": "https://dechiffrer2027.fr/mesure/philippe/droits-succession",
+          "date": "2026-12"
+        }
+      ],
+      "timing": "1re année",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "majorité parlementaire"
+      ],
+      "expected_effects_claimed": null,
+      "expected_effects_independent": null,
+      "sources": [
+        "https://www.edouardphilippe.fr/programme/famille",
+        "https://dechiffrer2027.fr/mesure/philippe/droits-succession"
+      ]
+    },
+    {
+      "id": "fi-ir",
+      "domain": "famille",
+      "title": "Impôt sur le revenu allégé pendant les trois ans qui suivent une naissance",
+      "description": "Les foyers payant moins de 3 000 € d'impôt sur le revenu en sont exonérés pendant trois ans après une naissance. Les autres reçoivent une réduction de 3 000 € par an.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": 3,
+        "revenue_bn_eur_per_year": null,
+        "note": "3 Md€ par an.",
+        "url": "https://www.edouardphilippe.fr/actualites/trois-principales-annonces-dedouard-philippe-a-lheure-de-verite"
+      },
+      "independent_costings": [
+        {
+          "institution": "Déchiffrer 2027 (comparateur indépendant)",
+          "net_cost_bn_eur_per_year": 1.7,
+          "low": null,
+          "high": null,
+          "note": "Hypothèse de répartition uniforme des naissances entre foyers. Calcul statique, année pleine 2032.",
+          "url": "https://dechiffrer2027.fr/mesure/philippe/impot-revenu",
+          "date": "2026-12"
+        },
+        {
+          "institution": "monpresident2027.fr (modèle de jeu amateur, source faible)",
+          "net_cost_bn_eur_per_year": 4,
+          "low": null,
+          "high": null,
+          "note": "Estimation en fin de mandat.",
+          "url": "https://monpresident2027.fr/programme-edouard-philippe-2027.html",
+          "date": "2026"
+        }
+      ],
+      "timing": "non précisé",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "majorité parlementaire",
+        "Conseil constitutionnel"
+      ],
+      "expected_effects_claimed": null,
+      "expected_effects_independent": null,
+      "sources": [
+        "https://www.edouardphilippe.fr/programme/famille",
+        "https://www.edouardphilippe.fr/actualites/trois-principales-annonces-dedouard-philippe-a-lheure-de-verite",
+        "https://dechiffrer2027.fr/mesure/philippe/impot-revenu"
+      ]
+    },
+    {
+      "id": "fam-alloc",
+      "domain": "famille",
+      "title": "Allocation familiale unique dès le premier enfant",
+      "description": "Une allocation pouvant atteindre 350 € par mois et par enfant, dégressive avec le revenu, remplace une dizaine de prestations.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": 0,
+        "revenue_bn_eur_per_year": null,
+        "note": "Annoncée à coût constant.",
+        "url": "https://www.edouardphilippe.fr/actualites/trois-principales-annonces-dedouard-philippe-a-lheure-de-verite"
+      },
+      "independent_costings": [
+        {
+          "institution": "monpresident2027.fr (modèle de jeu amateur, source faible)",
+          "net_cost_bn_eur_per_year": 6,
+          "low": null,
+          "high": null,
+          "note": "Estimation en fin de mandat.",
+          "url": "https://monpresident2027.fr/programme-edouard-philippe-2027.html",
+          "date": "2026"
+        }
+      ],
+      "timing": "non précisé",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "majorité parlementaire",
+        "autre"
+      ],
+      "expected_effects_claimed": null,
+      "expected_effects_independent": "Déchiffrer 2027 ne chiffre pas, faute de barème de dégressivité.",
+      "sources": [
+        "https://www.edouardphilippe.fr/programme/famille",
+        "https://www.edouardphilippe.fr/actualites/trois-principales-annonces-dedouard-philippe-a-lheure-de-verite",
+        "https://dechiffrer2027.fr/mesure/philippe/allocations-familiales"
+      ]
+    },
+    {
+      "id": "fam-garde",
+      "domain": "famille",
+      "title": "Plan pour la garde d'enfants",
+      "description": "Le programme annonce un « plan Marshall » de la garde, sans nombre de places. Un temps partiel à 80 % payé 100 % pendant deux mois facilite la reprise du travail.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Non chiffré par le candidat.",
+        "url": "https://www.edouardphilippe.fr/programme/famille"
+      },
+      "independent_costings": [
+        {
+          "institution": "monpresident2027.fr (modèle de jeu amateur, source faible)",
+          "net_cost_bn_eur_per_year": 0.8,
+          "low": null,
+          "high": null,
+          "note": "Estimation en fin de mandat. Somme de 0,5 (garde) et 0,3 (temps partiel parental).",
+          "url": "https://monpresident2027.fr/programme-edouard-philippe-2027.html",
+          "date": "2026"
+        }
+      ],
+      "timing": "non précisé",
+      "legal_vehicle": "autre",
+      "obstacles": [
+        "autre"
+      ],
+      "expected_effects_claimed": null,
+      "expected_effects_independent": null,
+      "sources": [
+        "https://www.edouardphilippe.fr/programme/famille",
+        "https://monpresident2027.fr/programme-edouard-philippe-2027.html",
+        "https://dechiffrer2027.fr/mesure/philippe/petite-enfance"
+      ]
+    },
+    {
+      "id": "dp-deficit",
+      "domain": "depense-publique",
+      "title": "Déficit sous 2,5 % du PIB et 150 Md€ d'effort",
+      "description": "Le déficit passe sous 2,5 % du PIB en fin de quinquennat grâce à un effort de près de 150 Md€. La moitié porte sur les dépenses sociales, un quart sur l'État et les collectivités, un quart est attendu de la croissance et de l'emploi.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": 150,
+        "note": "Près de 150 Md€ en fin de mandat, dont un quart (environ 37 Md€) attendu de la croissance. Total à ne pas additionner aux mesures.",
+        "url": "https://www.edouardphilippe.fr/programme/comptes-publics"
+      },
+      "independent_costings": [],
+      "timing": "fin de mandat",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "majorité parlementaire",
+        "marchés",
+        "autre"
+      ],
+      "expected_effects_claimed": null,
+      "expected_effects_independent": "Déchiffrer 2027 identifie 20 à 30 Md€ par an d'économies chiffrables. monpresident2027.fr aboutit à un déficit de 8,8 % du PIB en 2032.",
+      "sources": [
+        "https://www.edouardphilippe.fr/programme/comptes-publics",
+        "https://dechiffrer2027.fr/chiffrage/philippe",
+        "https://echosplus.com/2026/11/18/retraites-fonction-publique-ecole-les-principales-mesures-du-programme-dedouard-philippe/",
+        "https://monpresident2027.fr/programme-edouard-philippe-2027.html"
+      ]
+    },
+    {
+      "id": "dp-regle",
+      "domain": "institutions",
+      "title": "Règle d'or budgétaire par référendum",
+      "description": "Une règle constitutionnelle impose une trajectoire de rétablissement des comptes. Elle est soumise aux Français dès le début du mandat. Son contenu juridique n'est pas publié.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Non chiffré par le candidat.",
+        "url": "https://www.edouardphilippe.fr/programme/comptes-publics"
+      },
+      "independent_costings": [],
+      "timing": "100 premiers jours",
+      "legal_vehicle": "referendum art. 11",
+      "obstacles": [
+        "Conseil constitutionnel",
+        "Sénat",
+        "autre"
+      ],
+      "expected_effects_claimed": null,
+      "expected_effects_independent": "Analyse de l'agent : une révision par l'article 11 est juridiquement contestée ; la voie de l'article 89 suppose un vote conforme des deux chambres.",
+      "sources": [
+        "https://www.edouardphilippe.fr/programme/comptes-publics",
+        "https://www.elyseescope.com/questions/la-strategie-d-edouard-philippe-pour-2027-dissolution-et-trois",
+        "https://www.planet.fr/politique-strategie-flash-dedouard-philippe-referendums-et-ordonnances-des-lete-2027.2996997.29334.html"
+      ]
+    },
+    {
+      "id": "dp-postes",
+      "domain": "depense-publique",
+      "title": "250 000 postes publics en moins",
+      "description": "Un départ à la retraite sur trois n'est pas remplacé dans les fonctions de bureau, avec l'appui de l'IA et sans licenciement.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Non chiffré par le candidat.",
+        "url": "https://www.edouardphilippe.fr/programme/comptes-publics"
+      },
+      "independent_costings": [
+        {
+          "institution": "Déchiffrer 2027 (comparateur indépendant)",
+          "net_cost_bn_eur_per_year": -11,
+          "low": -16,
+          "high": -7,
+          "note": "Extrapolation au-delà de 150 000 postes. Calcul statique, année pleine 2032.",
+          "url": "https://dechiffrer2027.fr/mesure/philippe/fonction-publique",
+          "date": "2026-12"
+        }
+      ],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "majorité parlementaire",
+        "autre"
+      ],
+      "expected_effects_claimed": null,
+      "expected_effects_independent": null,
+      "sources": [
+        "https://www.edouardphilippe.fr/programme/comptes-publics",
+        "https://dechiffrer2027.fr/mesure/philippe/fonction-publique"
+      ]
+    },
+    {
+      "id": "dp-statut",
+      "domain": "depense-publique",
+      "title": "Statut de fonctionnaire réservé aux fonctions régaliennes et à l'enseignement",
+      "description": "Les nouveaux agents de l'État hors de ces fonctions sont recrutés sous contrat de droit privé. Les collectivités peuvent choisir ce statut. La mesure a été présentée le 18 novembre 2026 mais ne figure pas dans les pages thématiques.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Non chiffré par le candidat.",
+        "url": "https://echosplus.com/2026/11/18/retraites-fonction-publique-ecole-les-principales-mesures-du-programme-dedouard-philippe/"
+      },
+      "independent_costings": [],
+      "timing": "non précisé",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "majorité parlementaire",
+        "Conseil constitutionnel",
+        "autre"
+      ],
+      "expected_effects_claimed": null,
+      "expected_effects_independent": null,
+      "sources": [
+        "https://echosplus.com/2026/11/18/retraites-fonction-publique-ecole-les-principales-mesures-du-programme-dedouard-philippe/",
+        "https://dechiffrer2027.fr/mesure/philippe/fonction-publique"
+      ]
+    },
+    {
+      "id": "dp-agences",
+      "domain": "depense-publique",
+      "title": "Trentaine d'agences fusionnées, supprimées ou privatisées",
+      "description": "Le programme cite la privatisation de France Travail et la suppression du CESE.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Non chiffré par le candidat.",
+        "url": "https://www.edouardphilippe.fr/programme/comptes-publics"
+      },
+      "independent_costings": [],
+      "timing": "non précisé",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "majorité parlementaire",
+        "Conseil constitutionnel",
+        "autre"
+      ],
+      "expected_effects_claimed": null,
+      "expected_effects_independent": "Analyse de l'agent : la suppression du CESE demande une révision constitutionnelle, ce conseil étant prévu par le titre XI de la Constitution.",
+      "sources": [
+        "https://www.edouardphilippe.fr/programme/comptes-publics",
+        "https://www.ifrap.org/comparateurs/presidentielle-2027"
+      ]
+    },
+    {
+      "id": "lo-4m",
+      "domain": "logement",
+      "title": "4 millions de logements en dix ans",
+      "description": "L'objectif équivaut à 400 000 logements par an, contre 274 000 mises en chantier en 2025. Il s'appuie sur la baisse des normes et la fiscalité.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Non chiffré par le candidat.",
+        "url": "https://www.edouardphilippe.fr/programme/logement"
+      },
+      "independent_costings": [],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "autre",
+      "obstacles": [
+        "autre"
+      ],
+      "expected_effects_claimed": null,
+      "expected_effects_independent": null,
+      "sources": [
+        "https://www.edouardphilippe.fr/programme/logement",
+        "https://www.edouardphilippe.fr/actualites/le-parisien-edouard-philippe-fait-du-pouvoir-d-achat-une-priorite"
+      ]
+    },
+    {
+      "id": "lo-notaire",
+      "domain": "logement",
+      "title": "Droits de mutation supprimés pour le premier achat avant 35 ans",
+      "description": "Les moins de 35 ans sont exonérés de droits de mutation sur leur première résidence principale, soit 7 000 € pour un bien de 100 000 €. Un prêt à taux zéro est aussi accordé à chaque naissance.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Non chiffré par le candidat.",
+        "url": "https://www.edouardphilippe.fr/programme/logement"
+      },
+      "independent_costings": [
+        {
+          "institution": "monpresident2027.fr (modèle de jeu amateur, source faible)",
+          "net_cost_bn_eur_per_year": 2.0,
+          "low": null,
+          "high": null,
+          "note": "Estimation en fin de mandat. Somme de 1,5 (droits de mutation) et 0,5 (prêt à taux zéro).",
+          "url": "https://monpresident2027.fr/programme-edouard-philippe-2027.html",
+          "date": "2026"
+        }
+      ],
+      "timing": "non précisé",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "majorité parlementaire",
+        "Conseil constitutionnel"
+      ],
+      "expected_effects_claimed": null,
+      "expected_effects_independent": null,
+      "sources": [
+        "https://www.edouardphilippe.fr/programme/logement",
+        "https://www.edouardphilippe.fr/actualites/le-parisien-edouard-philippe-fait-du-pouvoir-d-achat-une-priorite"
+      ]
+    },
+    {
+      "id": "lo-locatif",
+      "domain": "logement",
+      "title": "Fiscalité locative alignée sur celle du capital",
+      "description": "Les revenus de location longue durée relèvent du prélèvement forfaitaire unique après charges et amortissement. Les logements loués en longue durée sortent de l'IFI.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Non chiffré par le candidat.",
+        "url": "https://www.edouardphilippe.fr/programme/logement"
+      },
+      "independent_costings": [],
+      "timing": "non précisé",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "majorité parlementaire"
+      ],
+      "expected_effects_claimed": null,
+      "expected_effects_independent": "Non chiffré par Déchiffrer 2027 faute de données publiques.",
+      "sources": [
+        "https://www.edouardphilippe.fr/programme/logement",
+        "https://dechiffrer2027.fr/mesure/philippe/flat-tax",
+        "https://dechiffrer2027.fr/mesure/philippe/patrimoine"
+      ]
+    },
+    {
+      "id": "lo-normes",
+      "domain": "logement",
+      "title": "Moratoire de cinq ans sur les normes du logement",
+      "description": "Le moratoire couvre les paliers de la RE2020 et l'interdiction de louer les passoires thermiques.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Sans montant.",
+        "url": "https://www.edouardphilippe.fr/programme/logement"
+      },
+      "independent_costings": [],
+      "timing": "1re année",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "droit de l'UE",
+        "Conseil constitutionnel"
+      ],
+      "expected_effects_claimed": null,
+      "expected_effects_independent": null,
+      "sources": [
+        "https://www.edouardphilippe.fr/programme/logement",
+        "https://dechiffrer2027.fr/mesure/philippe/renovations"
+      ]
+    },
+    {
+      "id": "lo-hlm",
+      "domain": "logement",
+      "title": "Suppression de la réduction de loyer de solidarité",
+      "description": "La RLS disparaît contre des objectifs de production des bailleurs, regroupés en foncières de 100 000 logements. Les maires décident de l'encadrement des loyers et des attributions.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Non chiffré par le candidat.",
+        "url": "https://www.edouardphilippe.fr/programme/logement"
+      },
+      "independent_costings": [
+        {
+          "institution": "Déchiffrer 2027 (comparateur indépendant)",
+          "net_cost_bn_eur_per_year": 1.1,
+          "low": 0.9,
+          "high": 1.3,
+          "note": "RLS seule. Calcul statique, année pleine 2032.",
+          "url": "https://dechiffrer2027.fr/mesure/philippe/logement-social",
+          "date": "2026-12"
+        }
+      ],
+      "timing": "non précisé",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "majorité parlementaire"
+      ],
+      "expected_effects_claimed": null,
+      "expected_effects_independent": null,
+      "sources": [
+        "https://www.edouardphilippe.fr/programme/logement",
+        "https://dechiffrer2027.fr/mesure/philippe/logement-social"
+      ]
+    },
+    {
+      "id": "ed-prof",
+      "domain": "education",
+      "title": "Rémunération des enseignants +20 % en moyenne",
+      "description": "La hausse s'étale sur le quinquennat, soit près de 7 000 € par an de plus en fin de mandat selon le site de campagne.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Présentée comme entièrement financée par la baisse démographique, sans montant.",
+        "url": "https://www.edouardphilippe.fr/actualites/ecole-questions-reponses"
+      },
+      "independent_costings": [
+        {
+          "institution": "Déchiffrer 2027 (comparateur indépendant)",
+          "net_cost_bn_eur_per_year": 7.1,
+          "low": 7.1,
+          "high": 12,
+          "note": "Coût brut, avant tout effet de la baisse du nombre d'élèves. Calcul statique, année pleine 2032.",
+          "url": "https://dechiffrer2027.fr/mesure/philippe/salaire-enseignants",
+          "date": "2026-12"
+        },
+        {
+          "institution": "monpresident2027.fr (modèle de jeu amateur, source faible)",
+          "net_cost_bn_eur_per_year": 10,
+          "low": null,
+          "high": null,
+          "note": "Estimation en fin de mandat.",
+          "url": "https://monpresident2027.fr/programme-edouard-philippe-2027.html",
+          "date": "2026"
+        }
+      ],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "majorité parlementaire"
+      ],
+      "expected_effects_claimed": null,
+      "expected_effects_independent": null,
+      "sources": [
+        "https://www.edouardphilippe.fr/programme/ecole",
+        "https://dechiffrer2027.fr/mesure/philippe/salaire-enseignants",
+        "https://www.edouardphilippe.fr/actualites/ecole-questions-reponses"
+      ]
+    },
+    {
+      "id": "ed-auto",
+      "domain": "education",
+      "title": "Autonomie des établissements publics",
+      "description": "Les établissements volontaires reçoivent un statut d'autonomie, y compris sur l'organisation des classes. La carte scolaire est maintenue.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Non chiffré par le candidat.",
+        "url": "https://www.edouardphilippe.fr/programme/ecole"
+      },
+      "independent_costings": [],
+      "timing": "non précisé",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "majorité parlementaire",
+        "autre"
+      ],
+      "expected_effects_claimed": null,
+      "expected_effects_independent": null,
+      "sources": [
+        "https://www.edouardphilippe.fr/programme/ecole",
+        "https://www.politiquematin.fr/edouard-philippe-bfmtv-securite-sociale-carte-scolaire-15-decembre-2026"
+      ]
+    },
+    {
+      "id": "ed-classes",
+      "domain": "education",
+      "title": "Classes réduites et tutorat",
+      "description": "Les effectifs baissent en maternelle et en primaire et un tutorat est généralisé.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Non chiffré par le candidat.",
+        "url": "https://www.edouardphilippe.fr/programme/ecole"
+      },
+      "independent_costings": [
+        {
+          "institution": "monpresident2027.fr (modèle de jeu amateur, source faible)",
+          "net_cost_bn_eur_per_year": 0.9,
+          "low": null,
+          "high": null,
+          "note": "Estimation en fin de mandat. Somme de 0,5 (classes) et 0,4 (tutorat).",
+          "url": "https://monpresident2027.fr/programme-edouard-philippe-2027.html",
+          "date": "2026"
+        }
+      ],
+      "timing": "non précisé",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "majorité parlementaire"
+      ],
+      "expected_effects_claimed": null,
+      "expected_effects_independent": null,
+      "sources": [
+        "https://www.edouardphilippe.fr/programme/ecole",
+        "https://monpresident2027.fr/programme-edouard-philippe-2027.html"
+      ]
+    },
+    {
+      "id": "ed-ing",
+      "domain": "education",
+      "title": "100 000 ingénieurs formés par an",
+      "description": "L'objectif est de passer d'environ 40 000 à 100 000 ingénieurs par an. L'accès à l'université devient plus sélectif.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Non chiffré par le candidat.",
+        "url": "https://www.edouardphilippe.fr/programme/entreprises"
+      },
+      "independent_costings": [
+        {
+          "institution": "monpresident2027.fr (modèle de jeu amateur, source faible)",
+          "net_cost_bn_eur_per_year": 2,
+          "low": null,
+          "high": null,
+          "note": "Estimation en fin de mandat.",
+          "url": "https://monpresident2027.fr/programme-edouard-philippe-2027.html",
+          "date": "2026"
+        }
+      ],
+      "timing": "fin de mandat",
+      "legal_vehicle": "autre",
+      "obstacles": [
+        "autre"
+      ],
+      "expected_effects_claimed": null,
+      "expected_effects_independent": null,
+      "sources": [
+        "https://www.edouardphilippe.fr/programme/entreprises",
+        "https://www.edouardphilippe.fr/programme/ecole",
+        "https://monpresident2027.fr/programme-edouard-philippe-2027.html"
+      ]
+    },
+    {
+      "id": "sa-equilibre",
+      "domain": "sante",
+      "title": "Assurance maladie à l'équilibre sans nouvel impôt",
+      "description": "Des recettes des branches retraite et chômage sont réorientées vers la maladie. Les dépenses progressent ensuite au rythme du PIB. Le déficit était de 16 Md€ en 2025 selon le programme.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Non chiffré par le candidat.",
+        "url": "https://www.edouardphilippe.fr/programme/sante"
+      },
+      "independent_costings": [
+        {
+          "institution": "monpresident2027.fr (modèle de jeu amateur, source faible)",
+          "net_cost_bn_eur_per_year": -5,
+          "low": null,
+          "high": null,
+          "note": "Estimation en fin de mandat.",
+          "url": "https://monpresident2027.fr/programme-edouard-philippe-2027.html",
+          "date": "2026"
+        }
+      ],
+      "timing": "non précisé",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "majorité parlementaire",
+        "autre"
+      ],
+      "expected_effects_claimed": null,
+      "expected_effects_independent": "La réaffectation de recettes entre branches ne change pas le solde public (Déchiffrer 2027).",
+      "sources": [
+        "https://www.edouardphilippe.fr/programme/sante",
+        "https://dechiffrer2027.fr/chiffrage/philippe"
+      ]
+    },
+    {
+      "id": "sa-deserts",
+      "domain": "sante",
+      "title": "Une semaine par an en zone sous-dotée",
+      "description": "Chaque médecin, sur environ 250 000, exerce une semaine par an dans une zone sous-dotée. Une régulation de l'installation suit si un an de négociation échoue.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Non chiffré par le candidat.",
+        "url": "https://www.edouardphilippe.fr/programme/sante"
+      },
+      "independent_costings": [
+        {
+          "institution": "monpresident2027.fr (modèle de jeu amateur, source faible)",
+          "net_cost_bn_eur_per_year": 0.1,
+          "low": null,
+          "high": null,
+          "note": "Estimation en fin de mandat.",
+          "url": "https://monpresident2027.fr/programme-edouard-philippe-2027.html",
+          "date": "2026"
+        }
+      ],
+      "timing": "1re année",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "majorité parlementaire",
+        "autre"
+      ],
+      "expected_effects_claimed": null,
+      "expected_effects_independent": null,
+      "sources": [
+        "https://www.edouardphilippe.fr/programme/sante",
+        "https://dechiffrer2027.fr/mesure/philippe/installation-medecins"
+      ]
+    },
+    {
+      "id": "sa-form",
+      "domain": "sante",
+      "title": "14 000 médecins formés par an",
+      "description": "Le programme prévoit 14 000 médecins formés par an pendant le quinquennat. S'y ajoutent 20 000 assistants médicaux et 10 000 infirmiers en pratique avancée.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Non chiffré par le candidat.",
+        "url": "https://www.edouardphilippe.fr/programme/sante"
+      },
+      "independent_costings": [],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "autre"
+      ],
+      "expected_effects_claimed": null,
+      "expected_effects_independent": "Analyse de l'agent : la durée des études reporte l'effet sur le nombre de médecins au second mandat.",
+      "sources": [
+        "https://www.edouardphilippe.fr/programme/sante"
+      ]
+    },
+    {
+      "id": "sa-hop",
+      "domain": "sante",
+      "title": "Autonomie et mérite à l'hôpital",
+      "description": "Les hôpitaux publics recrutent eux-mêmes, avec une rémunération au mérite et un tiers de la rémunération lié à des indicateurs de qualité. Un plan d'investissement est annoncé sans montant.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Non chiffré par le candidat.",
+        "url": "https://www.edouardphilippe.fr/programme/sante"
+      },
+      "independent_costings": [],
+      "timing": "non précisé",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "majorité parlementaire"
+      ],
+      "expected_effects_claimed": null,
+      "expected_effects_independent": null,
+      "sources": [
+        "https://www.edouardphilippe.fr/programme/sante",
+        "https://dechiffrer2027.fr/mesure/philippe/hopital"
+      ]
+    },
+    {
+      "id": "sa-prev",
+      "domain": "sante",
+      "title": "Vaccinations obligatoires contre les papillomavirus et la grippe",
+      "description": "La vaccination contre les papillomavirus devient obligatoire pour les filles et les garçons, celle contre la grippe pour les soignants et les résidents d'Ehpad. Le candidat exclut un déremboursement général.",
+      "certainty": "ferme",
+      "priority": 3,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Non chiffré par le candidat.",
+        "url": "https://www.edouardphilippe.fr/programme/sante"
+      },
+      "independent_costings": [],
+      "timing": "non précisé",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "majorité parlementaire"
+      ],
+      "expected_effects_claimed": null,
+      "expected_effects_independent": null,
+      "sources": [
+        "https://www.edouardphilippe.fr/programme/sante",
+        "https://www.edouardphilippe.fr/actualites/edouard-philippe-sengage-a-eradiquer-le-cancer-du-col-de-luterus"
+      ]
+    },
+    {
+      "id": "se-narco",
+      "domain": "securite",
+      "title": "État d'urgence contre le narcotrafic",
+      "description": "Un régime d'exception ciblé donne des pouvoirs accrus contre les réseaux. L'excuse de minorité est écartée en matière de narcotrafic.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Non chiffré par le candidat.",
+        "url": "https://www.edouardphilippe.fr/programme/securite"
+      },
+      "independent_costings": [
+        {
+          "institution": "monpresident2027.fr (modèle de jeu amateur, source faible)",
+          "net_cost_bn_eur_per_year": 0.3,
+          "low": null,
+          "high": null,
+          "note": "Estimation en fin de mandat.",
+          "url": "https://monpresident2027.fr/programme-edouard-philippe-2027.html",
+          "date": "2026"
+        }
+      ],
+      "timing": "non précisé",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "Conseil constitutionnel",
+        "majorité parlementaire"
+      ],
+      "expected_effects_claimed": null,
+      "expected_effects_independent": null,
+      "sources": [
+        "https://www.edouardphilippe.fr/programme/securite",
+        "https://www.edouardphilippe.fr/actualites/a-ales-edouard-philippe-plaide-pour-un-etat-d-urgence-contre-le-narcotrafic"
+      ]
+    },
+    {
+      "id": "se-muni",
+      "domain": "securite",
+      "title": "Pouvoirs accrus des maires et des polices municipales",
+      "description": "Les maires peuvent sanctionner les incivilités et les policiers municipaux contrôler davantage. Les amendes impayées peuvent être retenues sur les prestations et le RSA est suspendu pour les délinquants condamnés, sauf avis contraire du maire. Aucun recrutement national n'est annoncé.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Non chiffré par le candidat.",
+        "url": "https://www.edouardphilippe.fr/programme/securite"
+      },
+      "independent_costings": [],
+      "timing": "non précisé",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "Conseil constitutionnel",
+        "majorité parlementaire"
+      ],
+      "expected_effects_claimed": null,
+      "expected_effects_independent": null,
+      "sources": [
+        "https://www.edouardphilippe.fr/programme/securite",
+        "https://www.edouardphilippe.fr/actualites/sur-france-2-edouard-philippe-veut-donner-plus-de-pouvoirs-aux-policiers",
+        "https://dechiffrer2027.fr/mesure/philippe/effectifs-police"
+      ]
+    },
+    {
+      "id": "ju-prison",
+      "domain": "justice",
+      "title": "30 000 places de prison",
+      "description": "Ces places sont destinées aux peines courtes. Le texte ne dit pas si elles s'ajoutent au plan de 15 000 places en cours.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Non chiffré par le candidat.",
+        "url": "https://www.edouardphilippe.fr/programme/justice"
+      },
+      "independent_costings": [
+        {
+          "institution": "Déchiffrer 2027 (comparateur indépendant)",
+          "net_cost_bn_eur_per_year": 3.3,
+          "low": 2.4,
+          "high": 4.5,
+          "note": "Lecture haute : 30 000 places nettes en plus du plan actuel, livrées d'ici 2032. Calcul statique, année pleine 2032.",
+          "url": "https://dechiffrer2027.fr/mesure/philippe/prisons-peines",
+          "date": "2026-12"
+        },
+        {
+          "institution": "monpresident2027.fr (modèle de jeu amateur, source faible)",
+          "net_cost_bn_eur_per_year": 2.5,
+          "low": null,
+          "high": null,
+          "note": "Estimation en fin de mandat.",
+          "url": "https://monpresident2027.fr/programme-edouard-philippe-2027.html",
+          "date": "2026"
+        }
+      ],
+      "timing": "non précisé",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "autre",
+        "majorité parlementaire"
+      ],
+      "expected_effects_claimed": null,
+      "expected_effects_independent": null,
+      "sources": [
+        "https://www.edouardphilippe.fr/programme/justice",
+        "https://dechiffrer2027.fr/mesure/philippe/prisons-peines"
+      ]
+    },
+    {
+      "id": "ju-peines",
+      "domain": "justice",
+      "title": "Peines planchers et suppression du juge de l'application des peines",
+      "description": "Des peines courtes sont prononcées dès la première infraction. Les peines planchers sont rétablies.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Non chiffré par le candidat.",
+        "url": "https://www.edouardphilippe.fr/programme/justice"
+      },
+      "independent_costings": [
+        {
+          "institution": "monpresident2027.fr (modèle de jeu amateur, source faible)",
+          "net_cost_bn_eur_per_year": 1,
+          "low": null,
+          "high": null,
+          "note": "Estimation en fin de mandat.",
+          "url": "https://monpresident2027.fr/programme-edouard-philippe-2027.html",
+          "date": "2026"
+        }
+      ],
+      "timing": "non précisé",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "Conseil constitutionnel",
+        "majorité parlementaire"
+      ],
+      "expected_effects_claimed": null,
+      "expected_effects_independent": null,
+      "sources": [
+        "https://www.edouardphilippe.fr/programme/justice",
+        "https://dechiffrer2027.fr/mesure/philippe/prisons-peines"
+      ]
+    },
+    {
+      "id": "ju-parquet",
+      "domain": "justice",
+      "title": "Instructions individuelles au parquet et fin du syndicalisme des magistrats",
+      "description": "Le garde des Sceaux peut adresser des instructions individuelles aux procureurs. Les magistrats ne peuvent plus se syndiquer. Un comité refond le code de procédure pénale en 100 jours et les juges de paix sont rétablis.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Non chiffré par le candidat.",
+        "url": "https://www.edouardphilippe.fr/programme/justice"
+      },
+      "independent_costings": [],
+      "timing": "non précisé",
+      "legal_vehicle": "loi organique",
+      "obstacles": [
+        "Conseil constitutionnel",
+        "majorité parlementaire",
+        "Sénat"
+      ],
+      "expected_effects_claimed": null,
+      "expected_effects_independent": null,
+      "sources": [
+        "https://www.edouardphilippe.fr/programme/justice"
+      ]
+    },
+    {
+      "id": "im-moitie",
+      "domain": "immigration",
+      "title": "Immigration légale divisée par deux",
+      "description": "L'objectif est de revenir au niveau d'il y a quinze ans, soit nettement moins de 200 000 titres par an, avec des quotas pour l'immigration de travail.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Non chiffré par le candidat.",
+        "url": "https://www.edouardphilippe.fr/programme/immigration"
+      },
+      "independent_costings": [],
+      "timing": "progressif sur le mandat",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "Conseil constitutionnel",
+        "droit de l'UE",
+        "majorité parlementaire"
+      ],
+      "expected_effects_claimed": null,
+      "expected_effects_independent": null,
+      "sources": [
+        "https://www.edouardphilippe.fr/programme/immigration",
+        "https://lcp.fr/actualites/edouard-philippe-veut-diviser-par-deux-l-immigration-legale-et-propose-un-moratoire-sur",
+        "https://www.edouardphilippe.fr/actualites/trois-principales-annonces-dedouard-philippe-a-lheure-de-verite"
+      ]
+    },
+    {
+      "id": "im-famille",
+      "domain": "immigration",
+      "title": "Moratoire sur le regroupement familial",
+      "description": "Le regroupement familial est suspendu pendant tout le quinquennat.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Non chiffré par le candidat.",
+        "url": "https://www.edouardphilippe.fr/programme/immigration"
+      },
+      "independent_costings": [],
+      "timing": "1re année",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "Conseil constitutionnel",
+        "droit de l'UE",
+        "autre"
+      ],
+      "expected_effects_claimed": null,
+      "expected_effects_independent": "Analyse de l'agent : se heurte au droit à la vie familiale protégé par la CEDH et à la directive européenne sur le regroupement familial.",
+      "sources": [
+        "https://www.edouardphilippe.fr/programme/immigration",
+        "https://lcp.fr/actualites/edouard-philippe-veut-diviser-par-deux-l-immigration-legale-et-propose-un-moratoire-sur"
+      ]
+    },
+    {
+      "id": "im-algerie",
+      "domain": "immigration",
+      "title": "Dénonciation de l'accord franco-algérien de 1968",
+      "description": "Les ressortissants algériens passent sous le droit commun du séjour.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Non chiffré par le candidat.",
+        "url": "https://www.edouardphilippe.fr/programme/immigration"
+      },
+      "independent_costings": [],
+      "timing": "non précisé",
+      "legal_vehicle": "traite",
+      "obstacles": [
+        "autre"
+      ],
+      "expected_effects_claimed": null,
+      "expected_effects_independent": null,
+      "sources": [
+        "https://www.edouardphilippe.fr/programme/immigration",
+        "https://www.edouardphilippe.fr/actualites/trois-principales-annonces-dedouard-philippe-a-lheure-de-verite"
+      ]
+    },
+    {
+      "id": "im-aides",
+      "domain": "immigration",
+      "title": "Aides sociales aux étrangers alignées sur la moyenne européenne",
+      "description": "Les prestations versées aux étrangers sont ramenées à la moyenne de l'UE.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Non chiffré par le candidat.",
+        "url": "https://www.edouardphilippe.fr/programme/immigration"
+      },
+      "independent_costings": [
+        {
+          "institution": "monpresident2027.fr (modèle de jeu amateur, source faible)",
+          "net_cost_bn_eur_per_year": -1,
+          "low": null,
+          "high": null,
+          "note": "Estimation en fin de mandat.",
+          "url": "https://monpresident2027.fr/programme-edouard-philippe-2027.html",
+          "date": "2026"
+        }
+      ],
+      "timing": "non précisé",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "Conseil constitutionnel",
+        "droit de l'UE",
+        "majorité parlementaire"
+      ],
+      "expected_effects_claimed": null,
+      "expected_effects_independent": null,
+      "sources": [
+        "https://www.edouardphilippe.fr/programme/immigration"
+      ]
+    },
+    {
+      "id": "im-asile",
+      "domain": "immigration",
+      "title": "Restriction de l'asile",
+      "description": "Le Parlement vote chaque année la liste des pays sûrs et l'asile à vie prend fin. L'enregistrement des demandes est suspendu à Mayotte et en Guyane.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Non chiffré par le candidat.",
+        "url": "https://www.edouardphilippe.fr/programme/immigration"
+      },
+      "independent_costings": [
+        {
+          "institution": "Déchiffrer 2027 (comparateur indépendant)",
+          "net_cost_bn_eur_per_year": -0.02,
+          "low": -0.09,
+          "high": -0.02,
+          "note": "Seule la suspension outre-mer est comptée. Calcul statique, année pleine 2032.",
+          "url": "https://dechiffrer2027.fr/mesure/philippe/asile",
+          "date": "2026-12"
+        }
+      ],
+      "timing": "non précisé",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "Conseil constitutionnel",
+        "droit de l'UE",
+        "majorité parlementaire"
+      ],
+      "expected_effects_claimed": null,
+      "expected_effects_independent": null,
+      "sources": [
+        "https://www.edouardphilippe.fr/programme/immigration",
+        "https://dechiffrer2027.fr/mesure/philippe/asile"
+      ]
+    },
+    {
+      "id": "im-retour",
+      "domain": "immigration",
+      "title": "Centres de retour hors de France et double peine",
+      "description": "Les personnes sans droit au séjour sont éloignées vers des centres à l'étranger. La double peine est rétablie pour les étrangers condamnés. Un verrou européen encadrerait les régularisations massives.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Non chiffré par le candidat.",
+        "url": "https://www.edouardphilippe.fr/programme/immigration"
+      },
+      "independent_costings": [],
+      "timing": "non précisé",
+      "legal_vehicle": "negociation europeenne",
+      "obstacles": [
+        "Conseil constitutionnel",
+        "droit de l'UE",
+        "autre"
+      ],
+      "expected_effects_claimed": null,
+      "expected_effects_independent": null,
+      "sources": [
+        "https://www.edouardphilippe.fr/programme/immigration",
+        "https://www.edouardphilippe.fr/actualites/a-mayotte-edouard-philippe-veut-maitriser-l-immigration-et-accelerer-la"
+      ]
+    },
+    {
+      "id": "en-epr",
+      "domain": "energie",
+      "title": "Huit EPR de plus que les six prévus",
+      "description": "Le total visé est de quatorze réacteurs. Le Conseil de politique nucléaire du 8 décembre 2026 a déjà acté huit EPR2 supplémentaires selon Déchiffrer 2027.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Non chiffré par le candidat.",
+        "url": "https://www.edouardphilippe.fr/programme/energie"
+      },
+      "independent_costings": [
+        {
+          "institution": "Déchiffrer 2027 (comparateur indépendant)",
+          "net_cost_bn_eur_per_year": 0,
+          "low": null,
+          "high": null,
+          "note": "Coût nul par rapport aux politiques actuelles depuis le 8 décembre 2026. Calcul statique, année pleine 2032.",
+          "url": "https://dechiffrer2027.fr/mesure/philippe/nouveaux-reacteurs",
+          "date": "2026-12"
+        },
+        {
+          "institution": "monpresident2027.fr (modèle de jeu amateur, source faible)",
+          "net_cost_bn_eur_per_year": 1,
+          "low": null,
+          "high": null,
+          "note": "Estimation en fin de mandat.",
+          "url": "https://monpresident2027.fr/programme-edouard-philippe-2027.html",
+          "date": "2026"
+        }
+      ],
+      "timing": "non précisé",
+      "legal_vehicle": "autre",
+      "obstacles": [
+        "droit de l'UE",
+        "marchés",
+        "autre"
+      ],
+      "expected_effects_claimed": null,
+      "expected_effects_independent": "Aucune production attendue de ces réacteurs avant la seconde moitié des années 2030 (analyse de l'agent, à confirmer avec le dossier énergie).",
+      "sources": [
+        "https://www.edouardphilippe.fr/programme/energie",
+        "https://dechiffrer2027.fr/mesure/philippe/nouveaux-reacteurs"
+      ]
+    },
+    {
+      "id": "en-enr",
+      "domain": "energie",
+      "title": "Renouvelables là où elles sont efficaces",
+      "description": "Le développement continue sans objectif chiffré, avec obligation de stockage pour le solaire. Géothermie et biométhane sont encouragés. Le programme annonce aussi une baisse du prix de l'électricité pour les industriels, par des contrats de long terme.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Non chiffré par le candidat.",
+        "url": "https://www.edouardphilippe.fr/programme/energie"
+      },
+      "independent_costings": [],
+      "timing": "non précisé",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "droit de l'UE"
+      ],
+      "expected_effects_claimed": null,
+      "expected_effects_independent": null,
+      "sources": [
+        "https://www.edouardphilippe.fr/programme/energie",
+        "https://www.ifrap.org/comparateurs/presidentielle-2027",
+        "https://dechiffrer2027.fr/mesure/philippe/prix-electricite",
+        "https://dechiffrer2027.fr/mesure/philippe/renouvelables"
+      ]
+    },
+    {
+      "id": "cl-fret",
+      "domain": "climat",
+      "title": "Fret ferroviaire à 20 % en fin de mandat",
+      "description": "La part actuelle est inférieure à 10 %. Aucun montant d'investissement n'est donné.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Non chiffré par le candidat.",
+        "url": "https://www.edouardphilippe.fr/programme/energie"
+      },
+      "independent_costings": [],
+      "timing": "fin de mandat",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "autre"
+      ],
+      "expected_effects_claimed": null,
+      "expected_effects_independent": null,
+      "sources": [
+        "https://www.edouardphilippe.fr/programme/energie",
+        "https://dechiffrer2027.fr/mesure/philippe/ferroviaire"
+      ]
+    },
+    {
+      "id": "cl-adapt",
+      "domain": "climat",
+      "title": "Fonds unique d'adaptation de 2 Md€ par an",
+      "description": "Il réunit le fonds Barnier et le Fonds vert. Les collectivités choisissent l'emploi des crédits.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": 2,
+        "revenue_bn_eur_per_year": null,
+        "note": "2 Md€ par an, crédits existants compris.",
+        "url": "https://www.edouardphilippe.fr/programme/adaptation-climatique"
+      },
+      "independent_costings": [
+        {
+          "institution": "Déchiffrer 2027 (comparateur indépendant)",
+          "net_cost_bn_eur_per_year": 0.8,
+          "low": null,
+          "high": null,
+          "note": "Écart avec les crédits de paiement du PLF 2027 (1,22 Md€). Calcul statique, année pleine 2032.",
+          "url": "https://dechiffrer2027.fr/mesure/philippe/adaptation-climat",
+          "date": "2026-12"
+        },
+        {
+          "institution": "monpresident2027.fr (modèle de jeu amateur, source faible)",
+          "net_cost_bn_eur_per_year": 1,
+          "low": null,
+          "high": null,
+          "note": "Estimation en fin de mandat.",
+          "url": "https://monpresident2027.fr/programme-edouard-philippe-2027.html",
+          "date": "2026"
+        }
+      ],
+      "timing": "non précisé",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "majorité parlementaire"
+      ],
+      "expected_effects_claimed": null,
+      "expected_effects_independent": null,
+      "sources": [
+        "https://www.edouardphilippe.fr/programme/adaptation-climatique",
+        "https://dechiffrer2027.fr/mesure/philippe/adaptation-climat"
+      ]
+    },
+    {
+      "id": "cl-carbone",
+      "domain": "climat",
+      "title": "Captage du carbone et prix du carbone aux frontières",
+      "description": "Le programme mise sur la capture du carbone et un renforcement du mécanisme européen aux frontières. Il aligne l'aide au véhicule électrique d'occasion sur celle du neuf.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Non chiffré par le candidat.",
+        "url": "https://www.edouardphilippe.fr/programme/energie"
+      },
+      "independent_costings": [
+        {
+          "institution": "monpresident2027.fr (modèle de jeu amateur, source faible)",
+          "net_cost_bn_eur_per_year": 0.3,
+          "low": null,
+          "high": null,
+          "note": "Estimation en fin de mandat. Aide au véhicule électrique d'occasion seule.",
+          "url": "https://monpresident2027.fr/programme-edouard-philippe-2027.html",
+          "date": "2026"
+        }
+      ],
+      "timing": "non précisé",
+      "legal_vehicle": "negociation europeenne",
+      "obstacles": [
+        "droit de l'UE"
+      ],
+      "expected_effects_claimed": null,
+      "expected_effects_independent": null,
+      "sources": [
+        "https://www.edouardphilippe.fr/programme/energie",
+        "https://dechiffrer2027.fr/mesure/philippe/prix-carbone"
+      ]
+    },
+    {
+      "id": "ag-eau",
+      "domain": "agriculture",
+      "title": "Stockage de l'eau et fin des surtranspositions",
+      "description": "Le programme prévoit 100 territoires de souveraineté alimentaire, du stockage d'eau et des contrats pluriannuels.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Non chiffré par le candidat.",
+        "url": "https://www.edouardphilippe.fr/programme/adaptation-climatique"
+      },
+      "independent_costings": [
+        {
+          "institution": "monpresident2027.fr (modèle de jeu amateur, source faible)",
+          "net_cost_bn_eur_per_year": 0.3,
+          "low": null,
+          "high": null,
+          "note": "Estimation en fin de mandat.",
+          "url": "https://monpresident2027.fr/programme-edouard-philippe-2027.html",
+          "date": "2026"
+        }
+      ],
+      "timing": "non précisé",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "droit de l'UE",
+        "Conseil constitutionnel",
+        "majorité parlementaire"
+      ],
+      "expected_effects_claimed": null,
+      "expected_effects_independent": null,
+      "sources": [
+        "https://www.edouardphilippe.fr/programme/adaptation-climatique",
+        "https://www.ifrap.org/comparateurs/presidentielle-2027",
+        "https://www.edouardphilippe.fr/actualites/au-sommet-de-l-elevage-edouard-philippe-defend-le-travail-des-agriculteurs"
+      ]
+    },
+    {
+      "id": "in-normes",
+      "domain": "industrie",
+      "title": "Loi annuelle de suppression de normes",
+      "description": "La déclaration remplace l'autorisation pour de nombreuses procédures et les délais sont divisés par deux. La CNDP est supprimée. L'industrie sort du zéro artificialisation nette.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Non chiffré par le candidat.",
+        "url": "https://www.edouardphilippe.fr/programme/entreprises"
+      },
+      "independent_costings": [],
+      "timing": "non précisé",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "droit de l'UE",
+        "Conseil constitutionnel",
+        "majorité parlementaire"
+      ],
+      "expected_effects_claimed": null,
+      "expected_effects_independent": null,
+      "sources": [
+        "https://www.edouardphilippe.fr/programme/entreprises",
+        "https://www.edouardphilippe.fr/actualites/devant-france-industrie-edouard-philippe-veut-redonner-aux-industriels-un-cadre-stable-et-favorable"
+      ]
+    },
+    {
+      "id": "nu-ia",
+      "domain": "numerique",
+      "title": "Horizon 2050 et achats technologiques européens",
+      "description": "Le plan succède à France 2030 avec un euro public pour un euro privé. S'y ajoutent un Buy European Tech Act, des zones d'accélération de l'IA et l'objectif de premier rang européen en puissance de calcul.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Non chiffré par le candidat.",
+        "url": "https://www.edouardphilippe.fr/programme/intelligence-artificielle"
+      },
+      "independent_costings": [],
+      "timing": "non précisé",
+      "legal_vehicle": "negociation europeenne",
+      "obstacles": [
+        "droit de l'UE"
+      ],
+      "expected_effects_claimed": null,
+      "expected_effects_independent": null,
+      "sources": [
+        "https://www.edouardphilippe.fr/programme/intelligence-artificielle",
+        "https://dechiffrer2027.fr/mesure/philippe/investissement-public"
+      ]
+    },
+    {
+      "id": "de-lpm",
+      "domain": "defense",
+      "title": "Nouvelle loi de programmation militaire de massification",
+      "description": "Elle finance plus de soldats, de munitions, de drones et de navires. L'objectif d'obus passe de 100 000 à l'échelle de 700 000 par an. Aucun pourcentage du PIB n'est donné.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Non chiffré par le candidat.",
+        "url": "https://www.edouardphilippe.fr/programme/defense"
+      },
+      "independent_costings": [
+        {
+          "institution": "monpresident2027.fr (modèle de jeu amateur, source faible)",
+          "net_cost_bn_eur_per_year": 4.5,
+          "low": null,
+          "high": null,
+          "note": "Estimation en fin de mandat. Somme de 1,5 (loi) et 3 (munitions et drones).",
+          "url": "https://monpresident2027.fr/programme-edouard-philippe-2027.html",
+          "date": "2026"
+        }
+      ],
+      "timing": "non précisé",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "majorité parlementaire",
+        "marchés"
+      ],
+      "expected_effects_claimed": null,
+      "expected_effects_independent": "Déchiffrer 2027 ne chiffre pas. La loi du 16 août 2026 prévoit déjà au moins 2,5 % du PIB en 2030 et un objectif de 3,5 % en 2035.",
+      "sources": [
+        "https://www.edouardphilippe.fr/programme/defense",
+        "https://dechiffrer2027.fr/mesure/philippe/budget-defense"
+      ]
+    },
+    {
+      "id": "de-snu",
+      "domain": "defense",
+      "title": "Service national universel obligatoire",
+      "description": "Il concerne 600 000 jeunes par an, avec une option militaire et des options civiles.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Coût non donné.",
+        "url": "https://www.edouardphilippe.fr/programme/defense"
+      },
+      "independent_costings": [],
+      "timing": "non précisé",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "majorité parlementaire",
+        "Conseil constitutionnel",
+        "autre"
+      ],
+      "expected_effects_claimed": null,
+      "expected_effects_independent": null,
+      "sources": [
+        "https://www.edouardphilippe.fr/programme/defense",
+        "https://dechiffrer2027.fr/mesure/philippe/budget-defense"
+      ]
+    },
+    {
+      "id": "de-reserve",
+      "domain": "defense",
+      "title": "Réserve portée de 45 000 à 250 000",
+      "description": "Une réserve civile de 250 000 pompiers volontaires et des Canadair français sont aussi annoncés.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Non chiffré par le candidat.",
+        "url": "https://www.edouardphilippe.fr/programme/defense"
+      },
+      "independent_costings": [
+        {
+          "institution": "monpresident2027.fr (modèle de jeu amateur, source faible)",
+          "net_cost_bn_eur_per_year": 2,
+          "low": null,
+          "high": null,
+          "note": "Estimation en fin de mandat. Volontaires de sécurité civile compris.",
+          "url": "https://monpresident2027.fr/programme-edouard-philippe-2027.html",
+          "date": "2026"
+        }
+      ],
+      "timing": "non précisé",
+      "legal_vehicle": "loi de finances",
+      "obstacles": [
+        "autre"
+      ],
+      "expected_effects_claimed": null,
+      "expected_effects_independent": null,
+      "sources": [
+        "https://www.edouardphilippe.fr/programme/defense",
+        "https://www.edouardphilippe.fr/programme/securite"
+      ]
+    },
+    {
+      "id": "eu-marche",
+      "domain": "europe",
+      "title": "Achever le marché unique et l'union des marchés de capitaux",
+      "description": "L'union des marchés de capitaux est présentée comme prioritaire pour financer les entreprises européennes.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Non chiffré par le candidat.",
+        "url": "https://www.edouardphilippe.fr/programme/entreprises"
+      },
+      "independent_costings": [],
+      "timing": "non précisé",
+      "legal_vehicle": "negociation europeenne",
+      "obstacles": [
+        "droit de l'UE",
+        "autre"
+      ],
+      "expected_effects_claimed": null,
+      "expected_effects_independent": null,
+      "sources": [
+        "https://www.edouardphilippe.fr/programme/entreprises",
+        "https://dechiffrer2027.fr/mesure/philippe/union-europeenne",
+        "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-combative-d-edouard-philippe/"
+      ]
+    },
+    {
+      "id": "eu-armes",
+      "domain": "europe",
+      "title": "Au moins 1 % du PIB de l'UE en armement européen",
+      "description": "Les pays de l'UE consacreraient cette part à des équipements fabriqués en Europe.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Non chiffré par le candidat.",
+        "url": "https://www.edouardphilippe.fr/programme/defense"
+      },
+      "independent_costings": [],
+      "timing": "non précisé",
+      "legal_vehicle": "negociation europeenne",
+      "obstacles": [
+        "droit de l'UE",
+        "autre"
+      ],
+      "expected_effects_claimed": null,
+      "expected_effects_independent": null,
+      "sources": [
+        "https://www.edouardphilippe.fr/programme/defense",
+        "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-combative-d-edouard-philippe/"
+      ]
+    },
+    {
+      "id": "co-chine",
+      "domain": "commerce",
+      "title": "Protection du marché européen face à la Chine",
+      "description": "Transferts de technologie, quotas de production et coentreprises sont exigés dans les secteurs stratégiques.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Non chiffré par le candidat.",
+        "url": "https://www.edouardphilippe.fr/programme/entreprises"
+      },
+      "independent_costings": [],
+      "timing": "non précisé",
+      "legal_vehicle": "negociation europeenne",
+      "obstacles": [
+        "droit de l'UE",
+        "autre"
+      ],
+      "expected_effects_claimed": null,
+      "expected_effects_independent": null,
+      "sources": [
+        "https://www.edouardphilippe.fr/programme/entreprises",
+        "https://dechiffrer2027.fr/mesure/philippe/libre-echange"
+      ]
+    },
+    {
+      "id": "di-ukraine",
+      "domain": "diplomatie",
+      "title": "Soutien à l'Ukraine et vocation à entrer dans l'OTAN",
+      "description": "La France prend sa part du soutien financier et opérationnel. L'Ukraine doit être arrimée à l'UE.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Non chiffré par le candidat.",
+        "url": "https://www.edouardphilippe.fr/programme/defense"
+      },
+      "independent_costings": [
+        {
+          "institution": "Déchiffrer 2027 (comparateur indépendant)",
+          "net_cost_bn_eur_per_year": 0,
+          "low": null,
+          "high": null,
+          "note": "Lu comme le maintien de l'aide actuelle. Calcul statique, année pleine 2032.",
+          "url": "https://dechiffrer2027.fr/mesure/philippe/ukraine",
+          "date": "2026-12"
+        }
+      ],
+      "timing": "non précisé",
+      "legal_vehicle": "traite",
+      "obstacles": [
+        "autre"
+      ],
+      "expected_effects_claimed": null,
+      "expected_effects_independent": null,
+      "sources": [
+        "https://www.edouardphilippe.fr/programme/defense",
+        "https://dechiffrer2027.fr/mesure/philippe/ukraine"
+      ]
+    },
+    {
+      "id": "is-dissol",
+      "domain": "institutions",
+      "title": "Dissolution après l'élection et législatives en juin 2027",
+      "description": "Le candidat dissoudrait l'Assemblée aussitôt élu. Des référendums se tiendraient en même temps.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Non chiffré par le candidat.",
+        "url": "https://www.elyseescope.com/questions/la-strategie-d-edouard-philippe-pour-2027-dissolution-et-trois"
+      },
+      "independent_costings": [],
+      "timing": "100 premiers jours",
+      "legal_vehicle": "decret",
+      "obstacles": [
+        "autre"
+      ],
+      "expected_effects_claimed": null,
+      "expected_effects_independent": null,
+      "sources": [
+        "https://www.elyseescope.com/questions/la-strategie-d-edouard-philippe-pour-2027-dissolution-et-trois",
+        "https://www.planet.fr/politique-strategie-flash-dedouard-philippe-referendums-et-ordonnances-des-lete-2027.2996997.29334.html"
+      ]
+    },
+    {
+      "id": "is-ordo",
+      "domain": "institutions",
+      "title": "Réformes par ordonnances dès l'été 2027",
+      "description": "Justice, éducation et santé seraient réformées par ordonnances. L'habilitation pourrait être donnée par référendum. Le livre du 9 décembre 2026 ajoute des votations annuelles.",
+      "certainty": "ferme",
+      "priority": 1,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Non chiffré par le candidat.",
+        "url": "https://www.planet.fr/politique-strategie-flash-dedouard-philippe-referendums-et-ordonnances-des-lete-2027.2996997.29334.html"
+      },
+      "independent_costings": [],
+      "timing": "100 premiers jours",
+      "legal_vehicle": "referendum art. 11",
+      "obstacles": [
+        "Conseil constitutionnel",
+        "majorité parlementaire"
+      ],
+      "expected_effects_claimed": null,
+      "expected_effects_independent": null,
+      "sources": [
+        "https://www.planet.fr/politique-strategie-flash-dedouard-philippe-referendums-et-ordonnances-des-lete-2027.2996997.29334.html",
+        "https://www.elyseescope.com/questions/la-strategie-d-edouard-philippe-pour-2027-dissolution-et-trois",
+        "https://dechiffrer2027.fr/mesure/philippe/constitution-49-3"
+      ]
+    },
+    {
+      "id": "om-eco",
+      "domain": "outre-mer",
+      "title": "Loi de programmation économique et octroi de mer modernisé",
+      "description": "Le programme soutient la production locale et garde la surrémunération des fonctionnaires. À Mayotte il prévoit la piste longue et un second hôpital.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Non chiffré par le candidat.",
+        "url": "https://www.edouardphilippe.fr/programme/outre-mer"
+      },
+      "independent_costings": [],
+      "timing": "non précisé",
+      "legal_vehicle": "loi ordinaire",
+      "obstacles": [
+        "droit de l'UE",
+        "majorité parlementaire",
+        "autre"
+      ],
+      "expected_effects_claimed": null,
+      "expected_effects_independent": null,
+      "sources": [
+        "https://www.edouardphilippe.fr/programme/outre-mer",
+        "https://www.edouardphilippe.fr/actualites/a-la-reunion-edouard-philippe-mise-sur-la-production-locale-contre-la-vie-chere"
+      ]
+    },
+    {
+      "id": "om-mayotte",
+      "domain": "outre-mer",
+      "title": "Suspension du droit du sol à Mayotte",
+      "description": "L'accès à la nationalité par la naissance est suspendu sur l'île. Le droit du sol est conservé ailleurs, mais sans acquisition automatique.",
+      "certainty": "ferme",
+      "priority": 2,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Non chiffré par le candidat.",
+        "url": "https://www.edouardphilippe.fr/programme/immigration"
+      },
+      "independent_costings": [],
+      "timing": "non précisé",
+      "legal_vehicle": "revision constitutionnelle",
+      "obstacles": [
+        "Conseil constitutionnel",
+        "Sénat"
+      ],
+      "expected_effects_claimed": null,
+      "expected_effects_independent": null,
+      "sources": [
+        "https://www.edouardphilippe.fr/programme/immigration",
+        "https://dechiffrer2027.fr/mesure/philippe/droit-du-sol"
+      ]
+    },
+    {
+      "id": "cu-audio",
+      "domain": "culture",
+      "title": "Audiovisuel public maintenu",
+      "description": "Le candidat refuse de vendre ou de privatiser l'audiovisuel public. Le volet culture du programme est attendu dans le volume 2, début 2027.",
+      "certainty": "evoque",
+      "priority": 3,
+      "candidate_costing": {
+        "cost_bn_eur_per_year": null,
+        "revenue_bn_eur_per_year": null,
+        "note": "Non chiffré par le candidat.",
+        "url": "https://dechiffrer2027.fr/mesure/philippe/audiovisuel-public"
+      },
+      "independent_costings": [],
+      "timing": "non précisé",
+      "legal_vehicle": "autre",
+      "obstacles": [],
+      "expected_effects_claimed": null,
+      "expected_effects_independent": null,
+      "sources": [
+        "https://dechiffrer2027.fr/mesure/philippe/audiovisuel-public"
+      ]
+    }
+  ],
+  "international_stance": {
+    "eu": {
+      "summary": "Position favorable à l'intégration : achever le marché unique et l'union des marchés de capitaux, respecter le droit et la contribution budgétaire de la France. Il refuse une baisse unilatérale de cette contribution. Il admet des divergences avec l'Allemagne sur la défense, l'énergie et l'industrie. Envers Londres, il veut renégocier les accords du Touquet et les dénoncer en cas d'échec.",
+      "sources": [
+        "https://www.edouardphilippe.fr/actualites/a-zuydcoote-edouard-philippe-veut-reprendre-la-maitrise-de-la-frontiere-et",
+        "https://www.edouardphilippe.fr/actualites/a-barcelone-edouard-philippe-defend-une-europe-plus-forte-pour-proteger-les-francais",
+        "https://www.edouardphilippe.fr/actualites/bfmtv-dissuasion-nucleaire-il-y-a-des-sujets-plus-grands-que-nous",
+        "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-combative-d-edouard-philippe/"
+      ]
+    },
+    "nato": {
+      "summary": "Pleine place de la France dans l'OTAN avec un pilier européen renforcé. Il soutient l'entrée de l'Ukraine dans l'Alliance.",
+      "sources": [
+        "https://www.edouardphilippe.fr/programme/defense",
+        "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-combative-d-edouard-philippe/"
+      ]
+    },
+    "ukraine_russia": {
+      "summary": "Soutien financier et opérationnel à l'Ukraine, sans montant. Face à Vladimir Poutine, il défend un rapport de force et le maintien de l'aide.",
+      "sources": [
+        "https://www.edouardphilippe.fr/programme/defense",
+        "https://www.edouardphilippe.fr/actualites/bfmtv-dissuasion-nucleaire-il-y-a-des-sujets-plus-grands-que-nous"
+      ]
+    },
+    "usa": {
+      "summary": "Alliance historique mais sans alignement systématique sur Washington. Il veut éviter que la France soit prise en étau entre les États-Unis et la Chine. Aucune position trouvée sur une riposte aux droits de douane.",
+      "sources": [
+        "https://www.edouardphilippe.fr/actualites/au-sommet-de-leconomie-de-challenges-edouard-philippe-refuse-que-la-france-soit-prise-en-etau-entre-les-etats-unis-et-la-chine"
+      ]
+    },
+    "china": {
+      "summary": "Protection du marché européen : transferts de technologie, quotas de production, coentreprises et prix du carbone aux frontières.",
+      "sources": [
+        "https://www.edouardphilippe.fr/programme/entreprises",
+        "https://dechiffrer2027.fr/mesure/philippe/libre-echange"
+      ]
+    },
+    "africa_maghreb": {
+      "summary": "Dénonciation de l'accord de 1968 avec l'Algérie. Usage de tous les moyens de pression pour obtenir la coopération des Comores sur les retours, et premier centre français de retour en Afrique de l'Est. Pas de doctrine africaine d'ensemble trouvée.",
+      "sources": [
+        "https://www.edouardphilippe.fr/programme/immigration",
+        "https://www.edouardphilippe.fr/actualites/a-mayotte-edouard-philippe-veut-maitriser-l-immigration-et-accelerer-la"
+      ]
+    },
+    "middle_east": {
+      "summary": "Réserves en juillet 2025 sur le moment choisi pour reconnaître l'État de Palestine, sans rejet du principe. Pas de position détaillée trouvée dans le programme de novembre 2026.",
+      "sources": [
+        "https://actu.orange.fr/politique/reconnaissance-de-la-palestine-edouard-philippe-emet-des-reserves-magic-CNT000002jKbdQ.html"
+      ]
+    },
+    "trade": {
+      "summary": "Préférence européenne dans l'armement et la technologie, protections face à la Chine. Aucune position 2026 trouvée sur l'accord avec le Mercosur.",
+      "sources": [
+        "https://dechiffrer2027.fr/mesure/philippe/libre-echange",
+        "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-combative-d-edouard-philippe/"
+      ]
+    },
+    "defense_budget": {
+      "summary": "Nouvelle loi de programmation militaire sans montant ni part du PIB. Un objectif de 3 % circule chez des commentateurs mais n'a pas été retrouvé dans le programme. La dissuasion est modernisée et reste une décision nationale. Référence : la loi du 16 août 2026 prévoit au moins 2,5 % en 2030.",
+      "sources": [
+        "https://www.edouardphilippe.fr/programme/defense",
+        "https://dechiffrer2027.fr/mesure/philippe/budget-defense"
+      ]
+    },
+    "development_aid": {
+      "summary": "Aucune position chiffrée ni trajectoire trouvée pour l'aide au développement.",
+      "sources": [
+        "https://www.edouardphilippe.fr/actualites/a-mayotte-edouard-philippe-veut-maitriser-l-immigration-et-accelerer-la"
+      ]
+    },
+    "climate_diplomacy": {
+      "summary": "Renforcement du prix du carbone aux frontières de l'UE et financement du nucléaire par la BEI. Pas de position trouvée sur les négociations climatiques internationales.",
+      "sources": [
+        "https://www.edouardphilippe.fr/programme/energie",
+        "https://repere2027.fr/programmes/europe-defense/"
+      ]
+    }
+  },
+  "macro_framework": {
+    "claimed_deficit_path": "Sous 2,5 % du PIB en fin de quinquennat (2032). Pas de trajectoire annuelle publiée.",
+    "claimed_total_new_spending_bn": null,
+    "claimed_total_savings_or_revenue_bn": 150,
+    "independent_net_balance_bn": null,
+    "notes": "Convention du fichier : net_cost positif = coût pour les comptes publics, négatif = économie. Les 150 Md€ comprennent un quart attendu de la croissance. Aucun institut établi (OFCE, Rexecode, Institut Montaigne, IPP) n'a publié de chiffrage d'ensemble trouvé au 29 décembre 2026. Déchiffrer 2027 chiffre 11 positions sur 73 : 23 Md€ d'économies (20 à 30), 13 Md€ de dépenses (12 à 19), 1,7 Md€ de baisses de recettes, et refuse d'en publier la somme car la couverture est trop faible. Les 50 Md€ d'impôts et les 50 Md€ d'aides n'y sont pas comptés. monpresident2027.fr, modèle de jeu amateur, donne un coût net de 60 Md€ par an en fin de mandat et un déficit de 8,8 % du PIB en 2032, contre 8,1 % sans réforme dans son propre scénario.",
+    "sources": [
+      "https://www.edouardphilippe.fr/programme/comptes-publics",
+      "https://dechiffrer2027.fr/chiffrage/philippe",
+      "https://monpresident2027.fr/programme-edouard-philippe-2027.html",
+      "https://echosplus.com/2026/11/18/retraites-fonction-publique-ecole-les-principales-mesures-du-programme-dedouard-philippe/",
+      "https://www.ifrap.org/comparateurs/presidentielle-2027"
+    ]
+  },
+  "legislative_prospects": {
+    "summary": "Il annonce une dissolution et des législatives en juin 2027. Le modèle du Millénaire (29 décembre 2026) ne publie pas de scénario pour une victoire de Philippe. Le cas voisin d'une victoire de David Lisnard donne au centre et à la droite 38 % de chances de majorité absolue et une médiane de 266 sièges, dont 47 pour le centre. Aucun accord d'investitures entre Horizons et LR n'a été trouvé.",
+    "sources": [
+      "https://forecast.lemillenaire.org/france/legislatives/2027/",
+      "https://www.planet.fr/politique-strategie-flash-dedouard-philippe-referendums-et-ordonnances-des-lete-2027.2996997.29334.html"
+    ]
+  },
+  "second_round": {
+    "summary": "Face à Marine Le Pen, il recueille 42 à 44 % dans les sondages du 7 au 16 décembre 2026 (Ifop 43, YouGov 42, Elabe 44), contre 47,5 à 48 % mi-octobre. Un sondage Odoxa des 2 et 3 décembre donnait 46,5 %. Face à Jean-Luc Mélenchon, YouGov (9 au 15 décembre) le donne à 62 %.",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l'%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
+      "https://repere2027.fr/sondages/second-tour-2027/"
+    ]
+  },
+  "uncertainties": [
+    "Maintien de la candidature jusqu'en avril 2027 : il dit continuer, un retrait en cas de score très faible est une hypothèse d'analyste (Bruno Cautrès, La Libre).",
+    "Suites de l'information judiciaire du Havre.",
+    "Volume 2 du programme (culture, sport, santé, institutions) attendu début 2027.",
+    "Caractère annuel des 50 Md€ d'impôts de production et liste des aides supprimées.",
+    "Écart entre les 30 Md€ annoncés pour les retraites et les 8,3 Md€ calculés par Déchiffrer 2027.",
+    "Part des économies sociales rendue en salaire net, qui réduirait d'autant l'effort sur le déficit.",
+    "Voie juridique de la règle d'or et des référendums (article 11 ou 89).",
+    "Taux de la capitalisation obligatoire et financement de la transition.",
+    "Budget de défense en part du PIB.",
+    "Mode de scrutin : réticence à la proportionnelle exprimée en 2025, alors qu'un ancien projet Horizons en prévoyait une dose.",
+    "Premier ministre pressenti : aucun nom trouvé.",
+    "Le livret PDF officiel demande un formulaire de données personnelles ; il n'a pas été téléchargé, les pages thématiques du site ont servi de source.",
+    "Le Pari de la vérité et Le prix de nos mensonges n'ont pas été lus dans le texte."
+  ]
+}

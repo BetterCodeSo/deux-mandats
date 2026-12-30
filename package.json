@@ -1,0 +1,20 @@
+{
+  "name": "deux-mandats",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "Simulation de la France de 2027 à 2037 selon le président élu en 2027",
+  "scripts": {
+    "serve": "python3 -m http.server 8787 --bind 127.0.0.1",
+    "calibrate": "node scripts/calibrate_engine.mjs",
+    "calibrate:politics": "node scripts/calibrate_politics.mjs",
+    "batch": "node scripts/batch.mjs",
+    "check": "for f in engine/programmes/*.json; do node scripts/check_programme.mjs $f | tail -1; done",
+    "audit": "node scripts/audit.mjs",
+    "audit:neutralite": "node scripts/audit.mjs neutralite",
+    "audit:convergence": "node scripts/audit.mjs convergence",
+    "audit:sensibilite": "node scripts/audit.mjs sensibilite",
+    "audit:structure": "node scripts/audit.mjs structure",
+    "codage": "node research/audit/codage/reconcilier.mjs"
+  }
+}

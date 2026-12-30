@@ -1,0 +1,4419 @@
+{
+ "meta": {
+  "titre": "Audit du bloc politique : mobilisations, promesses, réélection, présentation",
+  "date": "2026-12-30",
+  "mentions": {
+   "L": "lu dans le document",
+   "S": "source secondaire lue",
+   "M": "extrait de moteur de recherche, document non ouvert"
+  },
+  "copies_brutes": "research/raw/audit-politique/q1 à q4 (hors dépôt)",
+  "instructions_adressees_a_un_agent": "Aucune page lue ne contenait d'instruction adressée à un agent. La page questions.assemblee-nationale.fr/q15/15-15699QE.htm affichait un message de défiguration au lieu du texte attendu ; elle n'a pas été utilisée."
+ },
+ "q1_mobilisations": {
+  "definitions": {
+   "contestataires": {
+    "SJG": "syndicats, jeunesse, associations de gauche",
+    "DCF": "droite, mouvements conservateurs et familiaux",
+    "PEI": "patronat, épargnants, indépendants",
+    "PRO": "profession organisée",
+    "ARR": "agriculteurs, routiers, ruraux, automobilistes",
+    "POL": "syndicats de police",
+    "ECO": "écologistes et associations",
+    "TRV": "mouvement transversal",
+    "INS": "opposition parlementaire ou juge constitutionnel, sans mouvement",
+    "AUC": "aucune contestation organisée recensée"
+   },
+   "niveaux": {
+    "nationale": "journée à 100 000 manifestants ou plus selon la police, blocage ou grève d'ampleur nationale, pétition de plus d'un million de signatures",
+    "limitee": "fronde d'une profession, d'un secteur ou d'une région, ou manifestation de moins de 100 000 personnes selon la police",
+    "non_chiffree": "mobilisation attestée, chiffres introuvables dans les sources lues",
+    "institutionnelle": "pas de mouvement : censure du Conseil constitutionnel, rejet parlementaire ou recul devant la majorité",
+    "faible": "appels syndicaux peu suivis",
+    "aucune": "pas de contestation organisée recensée dans la source"
+   },
+   "types": {
+    "retraites": "Recul de l'âge ou allongement de la durée de cotisation",
+    "pensions": "Gel, baisse ou fiscalité des pensions",
+    "travail": "Droit du travail, contrats, durée du travail",
+    "service_public": "Statut, postes et organisation des services publics, budget social",
+    "ecole_universite": "Réforme de l'école ou de l'université",
+    "ecole_privee": "Financement ou statut de l'école privée",
+    "fiscalite_ecologique": "Fiscalité des carburants, écotaxe, taxe carbone",
+    "fiscalite_capital": "Impôt ciblé sur les entrepreneurs, les épargnants, le patrimoine ou les entreprises",
+    "fiscalite_menages": "Impôt local ou direct touchant un grand nombre de ménages",
+    "professions": "Revenu, tarifs ou monopole d'une profession organisée",
+    "agriculture": "Normes agricoles, chasse, pesticides",
+    "route": "Contrainte générale sur les automobilistes",
+    "societal": "Réforme de société (union, filiation, bioéthique, genre à l'école)",
+    "libertes": "Immigration, sécurité, libertés publiques, police",
+    "prix_loyers": "Encadrement ou blocage des prix et des loyers",
+    "nationalisations": "Nationalisation",
+    "grands_projets": "Grand projet d'infrastructure"
+   },
+   "issues": {
+    "retiree": "mesure retirée, abandonnée, suspendue sans date ou annulée pendant le mandat",
+    "adoucie": "mesure adoptée ou conservée avec une concession sur le point contesté, ou retrait partiel",
+    "maintenue": "mesure adoptée et appliquée sans concession sur le point contesté"
+   }
+  },
+  "episodes": [
+   {
+    "id": "nationalisations-1982",
+    "annee": "1981-1982",
+    "gouvernement": "Mauroy",
+    "bord_gouvernement": "gauche",
+    "majorite_assemblee": "abs",
+    "contestataires": "INS",
+    "niveau_mobilisation": "institutionnelle",
+    "type": "nationalisations",
+    "mesure": "Nationalisation de cinq groupes industriels, 39 banques et deux compagnies financières",
+    "mobilisation": "Bataille parlementaire (près de 1 400 amendements) et saisine du Conseil constitutionnel ; aucune manifestation recensée dans la source lue",
+    "chiffre_police": null,
+    "chiffre_organisateurs": null,
+    "issue": "maintenue",
+    "detail_issue": "Première loi censurée le 16 janvier 1982 sur l'indemnisation, seconde loi promulguée le 11 février 1982",
+    "sources": [
+     {
+      "url": "https://fr.wikipedia.org/wiki/Loi_de_nationalisation_du_11_f%C3%A9vrier_1982",
+      "statut": "source secondaire lue"
+     }
+    ],
+    "dans_le_calcul": true,
+    "jour_des_chiffres": null
+   },
+   {
+    "id": "igf-1982",
+    "annee": "1982",
+    "gouvernement": "Mauroy",
+    "bord_gouvernement": "gauche",
+    "majorite_assemblee": "abs",
+    "contestataires": "AUC",
+    "niveau_mobilisation": "aucune",
+    "type": "fiscalite_capital",
+    "mesure": "Impôt sur les grandes fortunes au-dessus de 3 millions de francs (0,5 à 1,5 %)",
+    "mobilisation": "Aucune mobilisation recensée dans la source lue ; 104 000 déclarants en 1982",
+    "chiffre_police": null,
+    "chiffre_organisateurs": null,
+    "issue": "maintenue",
+    "detail_issue": "Biens professionnels exemptés jusqu'à 2,2 millions de francs ; impôt supprimé au 1er janvier 1987 après l'alternance",
+    "sources": [
+     {
+      "url": "https://fr.wikipedia.org/wiki/Imp%C3%B4t_de_solidarit%C3%A9_sur_la_fortune",
+      "statut": "source secondaire lue"
+     }
+    ],
+    "dans_le_calcul": true,
+    "jour_des_chiffres": null
+   },
+   {
+    "id": "quilliot-1982",
+    "annee": "1982",
+    "gouvernement": "Mauroy",
+    "bord_gouvernement": "gauche",
+    "majorite_assemblee": "abs",
+    "contestataires": "AUC",
+    "niveau_mobilisation": "aucune",
+    "type": "prix_loyers",
+    "mesure": "Loi Quilliot du 22 juin 1982 : encadrement des loyers et droits des locataires",
+    "mobilisation": "Opposition des propriétaires introuvable dans les sources lues",
+    "chiffre_police": null,
+    "chiffre_organisateurs": null,
+    "issue": "maintenue",
+    "detail_issue": "Abrogée par la loi Méhaignerie du 23 décembre 1986 après l'alternance ; une étude de l'ANIL date de 1982 le recul du parc locatif privé",
+    "sources": [
+     {
+      "url": "https://www.banquedesterritoires.fr/sites/default/files/ra/L%27%C3%A9tude%20de%20l%27Anil%20%22bailleurs%20et%20locataires%20dans%20le%20parc%20priv%C3%A9%22%2C%20Jean%20Bosvieux%2C%20novembre%202012.pdf",
+      "statut": "extrait de moteur de recherche, document non ouvert"
+     }
+    ],
+    "dans_le_calcul": true,
+    "jour_des_chiffres": null
+   },
+   {
+    "id": "villepinte-1982",
+    "annee": "1982",
+    "gouvernement": "Mauroy",
+    "bord_gouvernement": "gauche",
+    "majorite_assemblee": "abs",
+    "contestataires": "PEI",
+    "niveau_mobilisation": "limitee",
+    "type": "fiscalite_capital",
+    "mesure": "Hausse des charges sociales et fiscales des entreprises en 1981-1982",
+    "mobilisation": "États généraux de l'entreprise à Villepinte le 14 décembre 1982 : près de 20 000 chefs d'entreprise à l'appel du CNPF",
+    "chiffre_police": null,
+    "chiffre_organisateurs": null,
+    "issue": "indeterminee",
+    "detail_issue": "Suite donnée par le gouvernement introuvable dans les sources lues",
+    "sources": [
+     {
+      "url": "https://www.universalis.fr/chronologie/france/1982/1/",
+      "statut": "extrait de moteur de recherche, document non ouvert"
+     }
+    ],
+    "dans_le_calcul": false,
+    "jour_des_chiffres": null
+   },
+   {
+    "id": "savary-1984",
+    "annee": "1984",
+    "gouvernement": "Mauroy",
+    "bord_gouvernement": "gauche",
+    "majorite_assemblee": "abs",
+    "contestataires": "DCF",
+    "niveau_mobilisation": "nationale",
+    "type": "ecole_privee",
+    "mesure": "Projet Savary de service public unifié de l'éducation",
+    "mobilisation": "Versailles, 4 mars 1984 : plus de 500 000 (police), 800 000 (organisateurs)",
+    "chiffre_police": 850000,
+    "chiffre_organisateurs": 2000000,
+    "issue": "retiree",
+    "detail_issue": "Retrait annoncé par François Mitterrand le 14 juillet 1984 ; démissions d'Alain Savary et de Pierre Mauroy le 17 juillet",
+    "sources": [
+     {
+      "url": "https://fr.wikipedia.org/wiki/Mouvement_de_l%27%C3%89cole_libre_de_1984",
+      "statut": "source secondaire lue"
+     },
+     {
+      "url": "https://fr.wikipedia.org/wiki/Projet_de_loi_Savary",
+      "statut": "source secondaire lue"
+     }
+    ],
+    "dans_le_calcul": true,
+    "jour_des_chiffres": "Paris, 24 juin 1984"
+   },
+   {
+    "id": "devaquet-1986",
+    "annee": "1986",
+    "gouvernement": "Chirac",
+    "bord_gouvernement": "droite",
+    "majorite_assemblee": "abs",
+    "contestataires": "SJG",
+    "niveau_mobilisation": "nationale",
+    "type": "ecole_universite",
+    "mesure": "Projet Devaquet : sélection et droits d'inscription à l'université",
+    "mobilisation": "Au moins 200 000 manifestants le 23 novembre ; 500 000 à Paris le 27 novembre selon l'UNEF-ID ; mort de Malik Oussekine dans la nuit du 5 au 6 décembre",
+    "chiffre_police": null,
+    "chiffre_organisateurs": null,
+    "issue": "retiree",
+    "detail_issue": "Projet retiré le 8 décembre 1986",
+    "sources": [
+     {
+      "url": "https://fr.wikipedia.org/wiki/Projet_de_loi_Devaquet",
+      "statut": "source secondaire lue"
+     }
+    ],
+    "dans_le_calcul": true,
+    "jour_des_chiffres": null
+   },
+   {
+    "id": "permis-points-1992",
+    "annee": "1992",
+    "gouvernement": "Bérégovoy",
+    "bord_gouvernement": "gauche",
+    "majorite_assemblee": "rel",
+    "contestataires": "ARR",
+    "niveau_mobilisation": "nationale",
+    "type": "route",
+    "mesure": "Entrée en vigueur du permis à points le 1er juillet 1992",
+    "mobilisation": "Barrages de routiers : plus de 150 le soir du 6 juillet 1992 ; recours à l'armée pour dégager les axes",
+    "chiffre_police": null,
+    "chiffre_organisateurs": null,
+    "issue": "adoucie",
+    "detail_issue": "Permis maintenu ; commission de suivi, adaptations pour les transporteurs, aide aux entreprises touchées",
+    "sources": [
+     {
+      "url": "https://www.publicsenat.fr/actualites/politique/blocages-quand-beregovoy-envoyait-l-armee-135410",
+      "statut": "extrait de moteur de recherche, document non ouvert"
+     },
+     {
+      "url": "https://www.senat.fr/questions/base/1992/qSEQ920721916.html",
+      "statut": "extrait de moteur de recherche, document non ouvert"
+     }
+    ],
+    "dans_le_calcul": true,
+    "jour_des_chiffres": null
+   },
+   {
+    "id": "retraites-1993",
+    "annee": "1993",
+    "gouvernement": "Balladur",
+    "bord_gouvernement": "droite",
+    "majorite_assemblee": "abs",
+    "contestataires": "AUC",
+    "niveau_mobilisation": "aucune",
+    "type": "retraites",
+    "mesure": "Réforme Balladur des retraites du privé, par décrets pendant l'été",
+    "mobilisation": "Pas de mobilisation notable : calendrier estival, fonction publique épargnée",
+    "chiffre_police": null,
+    "chiffre_organisateurs": null,
+    "issue": "maintenue",
+    "detail_issue": "Appliquée",
+    "sources": [
+     {
+      "url": "https://www.europe1.fr/node/52429",
+      "statut": "extrait de moteur de recherche, document non ouvert"
+     }
+    ],
+    "dans_le_calcul": true,
+    "jour_des_chiffres": null
+   },
+   {
+    "id": "falloux-1994",
+    "annee": "1993-1994",
+    "gouvernement": "Balladur",
+    "bord_gouvernement": "droite",
+    "majorite_assemblee": "abs",
+    "contestataires": "SJG",
+    "niveau_mobilisation": "nationale",
+    "type": "ecole_privee",
+    "mesure": "Révision de la loi Falloux : financement libre des écoles privées par les collectivités",
+    "mobilisation": "Manifestation laïque maintenue après la censure",
+    "chiffre_police": 260000,
+    "chiffre_organisateurs": 1000000,
+    "issue": "retiree",
+    "detail_issue": "Article 2 censuré par le Conseil constitutionnel le 13 janvier 1994 ; pas de nouvelle tentative",
+    "sources": [
+     {
+      "url": "https://fr.wikipedia.org/wiki/Loi_Falloux",
+      "statut": "source secondaire lue"
+     }
+    ],
+    "dans_le_calcul": true,
+    "jour_des_chiffres": "Paris, 16 janvier 1994"
+   },
+   {
+    "id": "cip-1994",
+    "annee": "1994",
+    "gouvernement": "Balladur",
+    "bord_gouvernement": "droite",
+    "majorite_assemblee": "abs",
+    "contestataires": "SJG",
+    "niveau_mobilisation": "non_chiffree",
+    "type": "travail",
+    "mesure": "Contrat d'insertion professionnelle : moins de 26 ans payés 80 % du SMIC",
+    "mobilisation": "Manifestations d'étudiants et de lycéens rejoints par les syndicats après les décrets du 23 février 1994 ; chiffres introuvables dans la source lue ; 55 % d'opposés selon un sondage CSA",
+    "chiffre_police": null,
+    "chiffre_organisateurs": null,
+    "issue": "retiree",
+    "detail_issue": "Suspendu puis retiré le 30 mars 1994, abrogé par la loi du 8 août 1994",
+    "sources": [
+     {
+      "url": "https://fr.wikipedia.org/wiki/Contrat_d%27insertion_professionnelle",
+      "statut": "source secondaire lue"
+     }
+    ],
+    "dans_le_calcul": true,
+    "jour_des_chiffres": null
+   },
+   {
+    "id": "juppe-1995-retraites",
+    "annee": "1995",
+    "gouvernement": "Juppé",
+    "bord_gouvernement": "droite",
+    "majorite_assemblee": "abs",
+    "contestataires": "SJG",
+    "niveau_mobilisation": "nationale",
+    "type": "retraites",
+    "mesure": "Plan Juppé, volet retraites : alignement des régimes spéciaux et de la fonction publique",
+    "mobilisation": "5 à 6 millions de journées de grève selon la DARES",
+    "chiffre_police": 1000000,
+    "chiffre_organisateurs": 2000000,
+    "issue": "retiree",
+    "detail_issue": "Volet retraites retiré le 15 décembre 1995",
+    "sources": [
+     {
+      "url": "https://fr.wikipedia.org/wiki/Gr%C3%A8ves_de_1995_en_France",
+      "statut": "source secondaire lue"
+     },
+     {
+      "url": "https://fr.wikipedia.org/wiki/Plan_Jupp%C3%A9_de_1995",
+      "statut": "source secondaire lue"
+     }
+    ],
+    "dans_le_calcul": true,
+    "jour_des_chiffres": "12 décembre 1995"
+   },
+   {
+    "id": "juppe-1995-secu",
+    "annee": "1995",
+    "gouvernement": "Juppé",
+    "bord_gouvernement": "droite",
+    "majorite_assemblee": "abs",
+    "contestataires": "SJG",
+    "niveau_mobilisation": "nationale",
+    "type": "service_public",
+    "mesure": "Plan Juppé, volet Sécurité sociale : ordonnances, loi de financement annuelle",
+    "mobilisation": "Même mouvement que le volet retraites",
+    "chiffre_police": 1000000,
+    "chiffre_organisateurs": 2000000,
+    "issue": "maintenue",
+    "detail_issue": "Loi d'habilitation du 30 décembre 1995, ordonnances de 1996",
+    "sources": [
+     {
+      "url": "https://fr.wikipedia.org/wiki/Plan_Jupp%C3%A9_de_1995",
+      "statut": "source secondaire lue"
+     }
+    ],
+    "dans_le_calcul": true,
+    "jour_des_chiffres": "12 décembre 1995"
+   },
+   {
+    "id": "debre-1997",
+    "annee": "1997",
+    "gouvernement": "Juppé",
+    "bord_gouvernement": "droite",
+    "majorite_assemblee": "abs",
+    "contestataires": "SJG",
+    "niveau_mobilisation": "nationale",
+    "type": "libertes",
+    "mesure": "Loi Debré sur l'immigration : déclaration des départs par les hébergeants",
+    "mobilisation": "100 000 personnes à Paris le 22 février 1997 derrière l'appel à la désobéissance",
+    "chiffre_police": null,
+    "chiffre_organisateurs": null,
+    "issue": "adoucie",
+    "detail_issue": "Article sur les certificats d'hébergement réécrit par amendement le 26 février ; texte adopté le 27 février par 113 voix contre 61",
+    "sources": [
+     {
+      "url": "https://www.universalis.fr/evenement/7-27-fevrier-1997-mobilisation-contre-le-projet-de-loi-sur-l-immigration/",
+      "statut": "extrait de moteur de recherche, document non ouvert"
+     }
+    ],
+    "dans_le_calcul": true,
+    "jour_des_chiffres": null
+   },
+   {
+    "id": "chasse-1998",
+    "annee": "1998",
+    "gouvernement": "Jospin",
+    "bord_gouvernement": "gauche",
+    "majorite_assemblee": "abs",
+    "contestataires": "ARR",
+    "niveau_mobilisation": "nationale",
+    "type": "agriculture",
+    "mesure": "Application de la directive oiseaux aux dates de chasse des migrateurs",
+    "mobilisation": "Environ 150 000 chasseurs à Paris le 14 février 1998 selon Universalis, « plus de 100 000 » selon un autre titre",
+    "chiffre_police": null,
+    "chiffre_organisateurs": null,
+    "issue": "adoucie",
+    "detail_issue": "Loi du 3 juillet 1998 échelonnant les fermetures du 31 janvier à fin février, compromis accepté par les chasseurs",
+    "sources": [
+     {
+      "url": "https://www.universalis.fr/evenement/14-fevrier-1998-manifestation-de-chasseurs-a-paris/",
+      "statut": "extrait de moteur de recherche, document non ouvert"
+     },
+     {
+      "url": "https://www.senat.fr/leg/98-549.html",
+      "statut": "extrait de moteur de recherche, document non ouvert"
+     }
+    ],
+    "dans_le_calcul": true,
+    "jour_des_chiffres": null
+   },
+   {
+    "id": "pacs-1999",
+    "annee": "1998-1999",
+    "gouvernement": "Jospin",
+    "bord_gouvernement": "gauche",
+    "majorite_assemblee": "abs",
+    "contestataires": "DCF",
+    "niveau_mobilisation": "non_chiffree",
+    "type": "societal",
+    "mesure": "Pacte civil de solidarité",
+    "mobilisation": "Forte opposition de la droite et d'associations familiales ; chiffres des manifestations introuvables dans la source lue",
+    "chiffre_police": null,
+    "chiffre_organisateurs": null,
+    "issue": "maintenue",
+    "detail_issue": "Adopté le 13 octobre 1999, loi du 15 novembre 1999",
+    "sources": [
+     {
+      "url": "https://fr.wikipedia.org/wiki/Pacte_civil_de_solidarit%C3%A9",
+      "statut": "source secondaire lue"
+     }
+    ],
+    "dans_le_calcul": true,
+    "jour_des_chiffres": null
+   },
+   {
+    "id": "35-heures-1999",
+    "annee": "1999",
+    "gouvernement": "Jospin",
+    "bord_gouvernement": "gauche",
+    "majorite_assemblee": "abs",
+    "contestataires": "PEI",
+    "niveau_mobilisation": "limitee",
+    "type": "travail",
+    "mesure": "Seconde loi Aubry sur les 35 heures",
+    "mobilisation": "Rassemblement du MEDEF et de la CGPME à Paris le 4 octobre 1999 ; affluence introuvable",
+    "chiffre_police": null,
+    "chiffre_organisateurs": null,
+    "issue": "maintenue",
+    "detail_issue": "Loi du 19 janvier 2000",
+    "sources": [
+     {
+      "url": "https://www.eurofound.europa.eu/en/resources/article/1999/opposing-demonstrations-over-35-hour-week",
+      "statut": "extrait de moteur de recherche, document non ouvert"
+     },
+     {
+      "url": "https://fr.wikipedia.org/wiki/R%C3%A9duction_du_temps_de_travail_en_France",
+      "statut": "source secondaire lue"
+     }
+    ],
+    "dans_le_calcul": true,
+    "jour_des_chiffres": null
+   },
+   {
+    "id": "carburants-2000",
+    "annee": "2000",
+    "gouvernement": "Jospin",
+    "bord_gouvernement": "gauche",
+    "majorite_assemblee": "abs",
+    "contestataires": "ARR",
+    "niveau_mobilisation": "nationale",
+    "type": "fiscalite_ecologique",
+    "mesure": "Taxation des carburants pendant la flambée du pétrole",
+    "mobilisation": "Blocage de raffineries et de dépôts du 4 au 9 septembre 2000 par les transporteurs, rejoints par des agriculteurs : une centaine de sites sur 300 le 7 septembre",
+    "chiffre_police": null,
+    "chiffre_organisateurs": null,
+    "issue": "adoucie",
+    "detail_issue": "TIPP des transporteurs réduite de 35 centimes par litre en 2000 et de 25 en 2001 ; TIPP flottante dans le budget du 20 septembre, soit 20 centimes de moins à la pompe",
+    "sources": [
+     {
+      "url": "https://www.universalis.fr/evenement/4-20-septembre-2000-mouvements-des-transporteurs-contre-la-hausse-du-prix-des-carburants/",
+      "statut": "source secondaire lue"
+     }
+    ],
+    "dans_le_calcul": true,
+    "jour_des_chiffres": null
+   },
+   {
+    "id": "bercy-2000",
+    "annee": "2000",
+    "gouvernement": "Jospin",
+    "bord_gouvernement": "gauche",
+    "majorite_assemblee": "abs",
+    "contestataires": "SJG",
+    "niveau_mobilisation": "limitee",
+    "type": "service_public",
+    "mesure": "Réforme Sautter du ministère des finances (fusion des réseaux des impôts et du Trésor)",
+    "mobilisation": "Grève des agents des impôts et du Trésor",
+    "chiffre_police": null,
+    "chiffre_organisateurs": null,
+    "issue": "retiree",
+    "detail_issue": "Abandon annoncé le 20 mars 2000 ; démission de Christian Sautter le 27 mars",
+    "sources": [
+     {
+      "url": "https://www.eurofound.europa.eu/en/publications/all/ministry-finance-reform-shelved",
+      "statut": "extrait de moteur de recherche, document non ouvert"
+     },
+     {
+      "url": "https://www.letemps.ch/monde/syndicats-reculer-gouvernement-jospin-poussent-un-ministre-vers-sortie",
+      "statut": "extrait de moteur de recherche, document non ouvert"
+     }
+    ],
+    "dans_le_calcul": true,
+    "jour_des_chiffres": null
+   },
+   {
+    "id": "allegre-2000",
+    "annee": "1998-2000",
+    "gouvernement": "Jospin",
+    "bord_gouvernement": "gauche",
+    "majorite_assemblee": "abs",
+    "contestataires": "SJG",
+    "niveau_mobilisation": "non_chiffree",
+    "type": "ecole_universite",
+    "mesure": "Réformes Allègre du lycée et de l'enseignement professionnel",
+    "mobilisation": "Manifestations lycéennes à l'automne 1998, mobilisation nationale des enseignants le 16 mars 2000 ; chiffres introuvables dans les sources lues",
+    "chiffre_police": null,
+    "chiffre_organisateurs": null,
+    "issue": "retiree",
+    "detail_issue": "Réformes retirées ; Claude Allègre quitte le gouvernement le 27 mars 2000",
+    "sources": [
+     {
+      "url": "https://fr.wikipedia.org/wiki/Claude_All%C3%A8gre",
+      "statut": "source secondaire lue"
+     },
+     {
+      "url": "https://www.universalis.fr/evenement/27-29-mars-2000-remaniement-du-gouvernement/",
+      "statut": "extrait de moteur de recherche, document non ouvert"
+     }
+    ],
+    "dans_le_calcul": true,
+    "jour_des_chiffres": null
+   },
+   {
+    "id": "retraites-2003",
+    "annee": "2003",
+    "gouvernement": "Raffarin",
+    "bord_gouvernement": "droite",
+    "majorite_assemblee": "abs",
+    "contestataires": "SJG",
+    "niveau_mobilisation": "nationale",
+    "type": "retraites",
+    "mesure": "Réforme Fillon : alignement de la fonction publique sur 40 annuités, allongement programmé",
+    "mobilisation": "13 mai 2003 : 1 à 2 millions de manifestants selon les sources",
+    "chiffre_police": null,
+    "chiffre_organisateurs": null,
+    "issue": "maintenue",
+    "detail_issue": "Loi du 21 août 2003",
+    "sources": [
+     {
+      "url": "https://fr.wikipedia.org/wiki/Loi_du_21_ao%C3%BBt_2003_portant_r%C3%A9forme_des_retraites",
+      "statut": "source secondaire lue"
+     }
+    ],
+    "dans_le_calcul": true,
+    "jour_des_chiffres": null
+   },
+   {
+    "id": "buralistes-2003",
+    "annee": "2003",
+    "gouvernement": "Raffarin",
+    "bord_gouvernement": "droite",
+    "majorite_assemblee": "abs",
+    "contestataires": "PRO",
+    "niveau_mobilisation": "limitee",
+    "type": "professions",
+    "mesure": "Hausses répétées des taxes sur le tabac",
+    "mobilisation": "Environ 15 000 buralistes à Paris le 24 novembre 2003",
+    "chiffre_police": null,
+    "chiffre_organisateurs": null,
+    "issue": "adoucie",
+    "detail_issue": "« Contrat d'avenir » du 14 novembre 2003 : gel des hausses pendant quatre ans à partir de janvier 2004, 150 M€ d'aides ; hausse de janvier 2004 limitée à 10 %",
+    "sources": [
+     {
+      "url": "https://www.universalis.fr/evenement/13-26-novembre-2003-dispositions-en-faveur-des-buralistes/",
+      "statut": "source secondaire lue"
+     }
+    ],
+    "dans_le_calcul": true,
+    "jour_des_chiffres": null
+   },
+   {
+    "id": "cpe-2006",
+    "annee": "2006",
+    "gouvernement": "Villepin",
+    "bord_gouvernement": "droite",
+    "majorite_assemblee": "abs",
+    "contestataires": "SJG",
+    "niveau_mobilisation": "nationale",
+    "type": "travail",
+    "mesure": "Contrat première embauche",
+    "mobilisation": "16 mars : 447 500 (police), 500 000 à 800 000 (organisateurs)",
+    "chiffre_police": 1055000,
+    "chiffre_organisateurs": 3000000,
+    "issue": "retiree",
+    "detail_issue": "Retrait annoncé le 10 avril 2006, article remplacé",
+    "sources": [
+     {
+      "url": "https://fr.wikipedia.org/wiki/Mouvement_contre_le_contrat_premi%C3%A8re_embauche_de_2006",
+      "statut": "source secondaire lue"
+     }
+    ],
+    "dans_le_calcul": true,
+    "jour_des_chiffres": "28 mars 2006"
+   },
+   {
+    "id": "lru-2007",
+    "annee": "2007",
+    "gouvernement": "Fillon",
+    "bord_gouvernement": "droite",
+    "majorite_assemblee": "abs",
+    "contestataires": "SJG",
+    "niveau_mobilisation": "non_chiffree",
+    "type": "ecole_universite",
+    "mesure": "Loi sur l'autonomie des universités",
+    "mobilisation": "Blocages d'universités à l'automne 2007 ; chiffres non relevés dans la source lue",
+    "chiffre_police": null,
+    "chiffre_organisateurs": null,
+    "issue": "maintenue",
+    "detail_issue": "Loi du 10 août 2007 appliquée",
+    "sources": [
+     {
+      "url": "https://fr.wikipedia.org/wiki/Loi_relative_aux_libert%C3%A9s_et_responsabilit%C3%A9s_des_universit%C3%A9s",
+      "statut": "source secondaire lue"
+     }
+    ],
+    "dans_le_calcul": true,
+    "jour_des_chiffres": null
+   },
+   {
+    "id": "taxis-2008",
+    "annee": "2008",
+    "gouvernement": "Fillon",
+    "bord_gouvernement": "droite",
+    "majorite_assemblee": "abs",
+    "contestataires": "PRO",
+    "niveau_mobilisation": "limitee",
+    "type": "professions",
+    "mesure": "Déréglementation des taxis proposée par le rapport Attali",
+    "mobilisation": "Manifestations de taxis dans plusieurs villes, audience auprès de Nicolas Sarkozy",
+    "chiffre_police": null,
+    "chiffre_organisateurs": null,
+    "issue": "retiree",
+    "detail_issue": "Propositions enterrées ; hausse tarifaire de 3 à 4 % et compensation de la détaxe carburant",
+    "sources": [
+     {
+      "url": "https://fr.wikipedia.org/wiki/Taxis_parisiens",
+      "statut": "source secondaire lue"
+     }
+    ],
+    "dans_le_calcul": true,
+    "jour_des_chiffres": null
+   },
+   {
+    "id": "taxe-carbone-2010",
+    "annee": "2009-2010",
+    "gouvernement": "Fillon",
+    "bord_gouvernement": "droite",
+    "majorite_assemblee": "abs",
+    "contestataires": "INS",
+    "niveau_mobilisation": "institutionnelle",
+    "type": "fiscalite_ecologique",
+    "mesure": "Taxe carbone à 17 € la tonne au 1er janvier 2010",
+    "mobilisation": "Pas de mouvement ; censure du Conseil constitutionnel le 29 décembre 2009",
+    "chiffre_police": null,
+    "chiffre_organisateurs": null,
+    "issue": "retiree",
+    "detail_issue": "Abandon annoncé par François Fillon le 23 mars 2010",
+    "sources": [
+     {
+      "url": "https://fr.wikipedia.org/wiki/Taxe_carbone_en_France",
+      "statut": "source secondaire lue"
+     }
+    ],
+    "dans_le_calcul": true,
+    "jour_des_chiffres": null
+   },
+   {
+    "id": "retraites-2010",
+    "annee": "2010",
+    "gouvernement": "Fillon",
+    "bord_gouvernement": "droite",
+    "majorite_assemblee": "abs",
+    "contestataires": "SJG",
+    "niveau_mobilisation": "nationale",
+    "type": "retraites",
+    "mesure": "Réforme Woerth : âge légal porté de 60 à 62 ans",
+    "mobilisation": "7 septembre : 1,12 million (Intérieur), 2,735 millions (CGT)",
+    "chiffre_police": 1230000,
+    "chiffre_organisateurs": 3500000,
+    "issue": "maintenue",
+    "detail_issue": "Loi promulguée en novembre 2010",
+    "sources": [
+     {
+      "url": "https://fr.wikipedia.org/wiki/Mouvement_social_contre_la_r%C3%A9forme_des_retraites_en_France_de_2010",
+      "statut": "source secondaire lue"
+     }
+    ],
+    "dans_le_calcul": true,
+    "jour_des_chiffres": "12 octobre 2010"
+   },
+   {
+    "id": "pigeons-2012",
+    "annee": "2012",
+    "gouvernement": "Ayrault",
+    "bord_gouvernement": "gauche",
+    "majorite_assemblee": "abs",
+    "contestataires": "PEI",
+    "niveau_mobilisation": "limitee",
+    "type": "fiscalite_capital",
+    "mesure": "Plus-values de cession imposées au barème de l'impôt sur le revenu",
+    "mobilisation": "Fronde en ligne d'entrepreneurs en octobre 2012",
+    "chiffre_police": null,
+    "chiffre_organisateurs": null,
+    "issue": "adoucie",
+    "detail_issue": "Aménagements annoncés aux Assises de l'entrepreneuriat d'avril 2013, entrés en vigueur avec la loi de finances suivante",
+    "sources": [
+     {
+      "url": "https://fr.wikipedia.org/wiki/Mouvement_des_Pigeons",
+      "statut": "source secondaire lue"
+     }
+    ],
+    "dans_le_calcul": true,
+    "jour_des_chiffres": null
+   },
+   {
+    "id": "taxe-75-2012",
+    "annee": "2012-2013",
+    "gouvernement": "Ayrault",
+    "bord_gouvernement": "gauche",
+    "majorite_assemblee": "abs",
+    "contestataires": "INS",
+    "niveau_mobilisation": "institutionnelle",
+    "type": "fiscalite_capital",
+    "mesure": "Contribution de 18 % portant à 75 % l'imposition des revenus d'activité au-delà d'un million d'euros",
+    "mobilisation": "Pas de mouvement ; censure du Conseil constitutionnel le 29 décembre 2012 (décision 2012-662 DC)",
+    "chiffre_police": null,
+    "chiffre_organisateurs": null,
+    "issue": "adoucie",
+    "detail_issue": "Transformée en taxe payée par les entreprises sur les salaires de plus d'un million d'euros, annoncée le 28 mars 2013",
+    "sources": [
+     {
+      "url": "https://www.moneyvox.fr/actu/35084/loi-de-finances-2013-le-conseil-constitutionnel-censure-la-taxation-a-75-et-plusieurs-dispositions",
+      "statut": "extrait de moteur de recherche, document non ouvert"
+     },
+     {
+      "url": "https://www.legifiscal.fr/actualites-fiscales/110-la-taxe-75-la-charge-des-entreprises.html?pdf=1",
+      "statut": "extrait de moteur de recherche, document non ouvert"
+     }
+    ],
+    "dans_le_calcul": true,
+    "jour_des_chiffres": null
+   },
+   {
+    "id": "poussins-2013",
+    "annee": "2013",
+    "gouvernement": "Ayrault",
+    "bord_gouvernement": "gauche",
+    "majorite_assemblee": "abs",
+    "contestataires": "PEI",
+    "niveau_mobilisation": "limitee",
+    "type": "professions",
+    "mesure": "Projet Pinel : sortie du régime d'auto-entrepreneur au-delà de 19 000 € de chiffre d'affaires deux ans de suite",
+    "mobilisation": "Mouvement des « Poussins », pétition remise le 6 juin 2013",
+    "chiffre_police": null,
+    "chiffre_organisateurs": null,
+    "issue": "adoucie",
+    "detail_issue": "Seuils retirés du projet présenté en août 2013 ; régime conservé par la loi adoptée en commission mixte paritaire",
+    "sources": [
+     {
+      "url": "https://www.webmanagercenter.com/2013/08/13/138625/auto-entrepreneurs-les-poussins-observent-un-premier-signal-positif/",
+      "statut": "extrait de moteur de recherche, document non ouvert"
+     },
+     {
+      "url": "https://www.legifiscal.fr/actualites-fiscales/486-loi-sur-le-commerce-lartisanat-et-les-tpe-les-principes-du-statut-auto-entrepreneur-sauvegardes.html",
+      "statut": "extrait de moteur de recherche, document non ouvert"
+     }
+    ],
+    "dans_le_calcul": true,
+    "jour_des_chiffres": null
+   },
+   {
+    "id": "ecotaxe-2013",
+    "annee": "2013-2014",
+    "gouvernement": "Ayrault",
+    "bord_gouvernement": "gauche",
+    "majorite_assemblee": "abs",
+    "contestataires": "TRV",
+    "niveau_mobilisation": "limitee",
+    "type": "fiscalite_ecologique",
+    "mesure": "Écotaxe sur les poids lourds, votée en 2009, 1,2 Md€ par an attendus",
+    "mobilisation": "Bonnets rouges en Bretagne : 15 000 à 30 000 personnes à Quimper le 2 novembre 2013, 17 000 à 40 000 à Carhaix le 30 novembre ; portiques détruits",
+    "chiffre_police": null,
+    "chiffre_organisateurs": null,
+    "issue": "retiree",
+    "detail_issue": "Suspension annoncée le 29 octobre 2013, définitive le 9 octobre 2014 ; contrat Ecomouv' résilié pour 403 M€ d'indemnités",
+    "sources": [
+     {
+      "url": "https://fr.wikipedia.org/wiki/Mouvement_des_Bonnets_rouges",
+      "statut": "source secondaire lue"
+     },
+     {
+      "url": "https://fr.wikipedia.org/wiki/Taxe_nationale_sur_les_v%C3%A9hicules_de_transport_de_marchandise",
+      "statut": "source secondaire lue"
+     }
+    ],
+    "dans_le_calcul": true,
+    "jour_des_chiffres": null
+   },
+   {
+    "id": "ebe-2013",
+    "annee": "2013",
+    "gouvernement": "Ayrault",
+    "bord_gouvernement": "gauche",
+    "majorite_assemblee": "abs",
+    "contestataires": "PEI",
+    "niveau_mobilisation": "limitee",
+    "type": "fiscalite_capital",
+    "mesure": "Taxe sur l'excédent brut d'exploitation dans le budget 2014",
+    "mobilisation": "Opposition des organisations patronales en octobre 2013",
+    "chiffre_police": null,
+    "chiffre_organisateurs": null,
+    "issue": "adoucie",
+    "detail_issue": "Taxe abandonnée et remplacée par une surtaxe d'impôt sur les sociétés relevée",
+    "sources": [
+     {
+      "url": "https://www.lafinancepourtous.com/2013/10/28/prelevements-sociaux-le-gouvernement-fait-marche-arriere/",
+      "statut": "extrait de moteur de recherche, document non ouvert"
+     }
+    ],
+    "dans_le_calcul": true,
+    "jour_des_chiffres": null
+   },
+   {
+    "id": "pea-pel-2013",
+    "annee": "2013",
+    "gouvernement": "Ayrault",
+    "bord_gouvernement": "gauche",
+    "majorite_assemblee": "abs",
+    "contestataires": "PEI",
+    "niveau_mobilisation": "limitee",
+    "type": "fiscalite_capital",
+    "mesure": "Taux unique de 15,5 % de prélèvements sociaux sur les gains anciens des PEA, PEL, épargne salariale et assurance-vie (600 M€ attendus)",
+    "mobilisation": "Pétition du journal Investir : près de 40 000 signatures ; critiques de l'UMP, du FN et du rapporteur socialiste",
+    "chiffre_police": null,
+    "chiffre_organisateurs": null,
+    "issue": "adoucie",
+    "detail_issue": "PEA, PEL et épargne salariale retirés le 26 octobre 2013 ; une partie de l'assurance-vie reste concernée",
+    "sources": [
+     {
+      "url": "https://www.moneyvox.fr/placement/actualites/40986/prelevements-sociaux-retour-sur-la-polemique-qui-a-fait-plier-le-gouvernement",
+      "statut": "source secondaire lue"
+     }
+    ],
+    "dans_le_calcul": true,
+    "jour_des_chiffres": null
+   },
+   {
+    "id": "mariage-2013",
+    "annee": "2012-2013",
+    "gouvernement": "Ayrault",
+    "bord_gouvernement": "gauche",
+    "majorite_assemblee": "abs",
+    "contestataires": "DCF",
+    "niveau_mobilisation": "nationale",
+    "type": "societal",
+    "mesure": "Mariage et adoption pour les couples de même sexe",
+    "mobilisation": "24 mars : 300 000 (police), 1,4 million (organisateurs)",
+    "chiffre_police": 340000,
+    "chiffre_organisateurs": 1000000,
+    "issue": "maintenue",
+    "detail_issue": "Loi promulguée le 17 mai 2013",
+    "sources": [
+     {
+      "url": "https://fr.wikipedia.org/wiki/Opposition_au_mariage_entre_personnes_de_m%C3%AAme_sexe_et_%C3%A0_l%27homoparentalit%C3%A9_en_France",
+      "statut": "source secondaire lue"
+     }
+    ],
+    "dans_le_calcul": true,
+    "jour_des_chiffres": "13 janvier 2013"
+   },
+   {
+    "id": "loi-famille-2014",
+    "annee": "2014",
+    "gouvernement": "Ayrault",
+    "bord_gouvernement": "gauche",
+    "majorite_assemblee": "abs",
+    "contestataires": "DCF",
+    "niveau_mobilisation": "limitee",
+    "type": "societal",
+    "mesure": "Projet de loi sur la famille, où devait être examinée l'ouverture de la PMA",
+    "mobilisation": "Lyon : 20 000 à 40 000",
+    "chiffre_police": 80000,
+    "chiffre_organisateurs": 500000,
+    "issue": "retiree",
+    "detail_issue": "Projet de loi reporté sans nouvelle date",
+    "sources": [
+     {
+      "url": "https://fr.wikipedia.org/wiki/Opposition_au_mariage_entre_personnes_de_m%C3%AAme_sexe_et_%C3%A0_l%27homoparentalit%C3%A9_en_France",
+      "statut": "source secondaire lue"
+     }
+    ],
+    "dans_le_calcul": true,
+    "jour_des_chiffres": "Paris, 2 février 2014"
+   },
+   {
+    "id": "abcd-2014",
+    "annee": "2013-2014",
+    "gouvernement": "Ayrault puis Valls",
+    "bord_gouvernement": "gauche",
+    "majorite_assemblee": "abs",
+    "contestataires": "DCF",
+    "niveau_mobilisation": "limitee",
+    "type": "societal",
+    "mesure": "ABCD de l'égalité, expérimentation scolaire sur les stéréotypes de genre",
+    "mobilisation": "Campagne de rumeurs et « journées de retrait de l'école »",
+    "chiffre_police": null,
+    "chiffre_organisateurs": null,
+    "issue": "retiree",
+    "detail_issue": "Non généralisés : annonce du 25 juin 2014, remplacement par un plan de formation des enseignants",
+    "sources": [
+     {
+      "url": "https://fr.wikipedia.org/wiki/ABCD_de_l%27%C3%A9galit%C3%A9",
+      "statut": "source secondaire lue"
+     }
+    ],
+    "dans_le_calcul": true,
+    "jour_des_chiffres": null
+   },
+   {
+    "id": "alur-2014",
+    "annee": "2014",
+    "gouvernement": "Valls",
+    "bord_gouvernement": "gauche",
+    "majorite_assemblee": "abs",
+    "contestataires": "PEI",
+    "niveau_mobilisation": "limitee",
+    "type": "prix_loyers",
+    "mesure": "Loi ALUR : encadrement des loyers et garantie universelle des loyers",
+    "mobilisation": "Critiques des professionnels du logement et d'économistes ; aucune manifestation recensée",
+    "chiffre_police": null,
+    "chiffre_organisateurs": null,
+    "issue": "adoucie",
+    "detail_issue": "Le 29 août 2014, Manuel Valls restreint l'encadrement ; la garantie universelle n'est jamais appliquée et laisse place à Visale",
+    "sources": [
+     {
+      "url": "https://fr.wikipedia.org/wiki/Loi_pour_l%27acc%C3%A8s_au_logement_et_un_urbanisme_r%C3%A9nov%C3%A9",
+      "statut": "source secondaire lue"
+     }
+    ],
+    "dans_le_calcul": true,
+    "jour_des_chiffres": null
+   },
+   {
+    "id": "loi-macron-2015",
+    "annee": "2014-2015",
+    "gouvernement": "Valls",
+    "bord_gouvernement": "gauche",
+    "majorite_assemblee": "abs",
+    "contestataires": "PRO",
+    "niveau_mobilisation": "limitee",
+    "type": "professions",
+    "mesure": "Loi Macron : tarifs et installation des notaires, huissiers et autres professions du droit",
+    "mobilisation": "Manifestation des professions du droit à Paris le 10 décembre 2014 ; 30 000 à 50 000 personnes attendues par les organisateurs, comptage introuvable",
+    "chiffre_police": null,
+    "chiffre_organisateurs": null,
+    "issue": "adoucie",
+    "detail_issue": "« Corridor tarifaire » abandonné début 2015 ; loi adoptée par l'article 49.3 et promulguée le 6 août 2015",
+    "sources": [
+     {
+      "url": "https://fr.wikipedia.org/wiki/Loi_pour_la_croissance%2C_l%27activit%C3%A9_et_l%27%C3%A9galit%C3%A9_des_chances_%C3%A9conomiques",
+      "statut": "source secondaire lue"
+     },
+     {
+      "url": "https://paris.notaires.fr/fr/actualites/les-professions-du-droit-manifestaient-paris-le-10-decembre-2014",
+      "statut": "extrait de moteur de recherche, document non ouvert"
+     }
+    ],
+    "dans_le_calcul": true,
+    "jour_des_chiffres": null
+   },
+   {
+    "id": "tiers-payant-2015",
+    "annee": "2014-2017",
+    "gouvernement": "Valls",
+    "bord_gouvernement": "gauche",
+    "majorite_assemblee": "abs",
+    "contestataires": "PRO",
+    "niveau_mobilisation": "limitee",
+    "type": "professions",
+    "mesure": "Loi santé : tiers payant généralisé et obligatoire",
+    "mobilisation": "Fermetures de cabinets fin 2014 ; environ 50 000 professionnels de santé à Paris le 15 mars 2015 selon Le Quotidien du médecin",
+    "chiffre_police": null,
+    "chiffre_organisateurs": null,
+    "issue": "adoucie",
+    "detail_issue": "Loi votée le 17 décembre 2015 ; volet complémentaires censuré par le Conseil constitutionnel ; obligation suspendue par la ministre suivante en 2017",
+    "sources": [
+     {
+      "url": "https://fr.wikipedia.org/wiki/Loi_de_modernisation_du_syst%C3%A8me_de_sant%C3%A9",
+      "statut": "source secondaire lue"
+     },
+     {
+      "url": "https://www.lequotidiendumedecin.fr/actus-medicales/sante-publique/les-medecins-la-bagarre-le-vote-malgre-tout",
+      "statut": "extrait de moteur de recherche, document non ouvert"
+     }
+    ],
+    "dans_le_calcul": true,
+    "jour_des_chiffres": null
+   },
+   {
+    "id": "college-2015",
+    "annee": "2015",
+    "gouvernement": "Valls",
+    "bord_gouvernement": "gauche",
+    "majorite_assemblee": "abs",
+    "contestataires": "SJG",
+    "niveau_mobilisation": "limitee",
+    "type": "ecole_universite",
+    "mesure": "Réforme du collège",
+    "mobilisation": "Grève des enseignants le 19 mai 2015 à l'appel de syndicats réunissant 80 % des voix aux élections professionnelles ; nouvelle journée le 11 juin",
+    "chiffre_police": null,
+    "chiffre_organisateurs": null,
+    "issue": "maintenue",
+    "detail_issue": "Décret publié au lendemain de la grève",
+    "sources": [
+     {
+      "url": "https://fr.wikipedia.org/wiki/R%C3%A9forme_du_coll%C3%A8ge_de_2015",
+      "statut": "source secondaire lue"
+     }
+    ],
+    "dans_le_calcul": true,
+    "jour_des_chiffres": null
+   },
+   {
+    "id": "loi-travail-2016",
+    "annee": "2016",
+    "gouvernement": "Valls",
+    "bord_gouvernement": "gauche",
+    "majorite_assemblee": "abs",
+    "contestataires": "SJG",
+    "niveau_mobilisation": "nationale",
+    "type": "travail",
+    "mesure": "Loi El Khomri",
+    "mobilisation": "Journées d'action au printemps 2016",
+    "chiffre_police": 390000,
+    "chiffre_organisateurs": 1200000,
+    "issue": "adoucie",
+    "detail_issue": "Barème prud'homal rendu indicatif ; loi adoptée par l'article 49.3, promulguée le 8 août 2016",
+    "sources": [
+     {
+      "url": "https://fr.wikipedia.org/wiki/Mouvement_social_contre_la_loi_Travail_en_France_de_2016",
+      "statut": "source secondaire lue"
+     }
+    ],
+    "dans_le_calcul": true,
+    "jour_des_chiffres": "31 mars 2016"
+   },
+   {
+    "id": "ordonnances-2017",
+    "annee": "2017",
+    "gouvernement": "Philippe",
+    "bord_gouvernement": "centre et droite",
+    "majorite_assemblee": "abs",
+    "contestataires": "SJG",
+    "niveau_mobilisation": "non_chiffree",
+    "type": "travail",
+    "mesure": "Ordonnances réformant le code du travail",
+    "mobilisation": "Journée du 12 septembre 2017 à l'appel de la CGT, sans FO ni la CFDT ; chiffres non relevés dans la source lue",
+    "chiffre_police": null,
+    "chiffre_organisateurs": null,
+    "issue": "maintenue",
+    "detail_issue": "Ordonnances ratifiées par la loi du 29 mars 2018",
+    "sources": [
+     {
+      "url": "https://fr.wikipedia.org/wiki/R%C3%A9forme_du_code_du_travail_en_2017",
+      "statut": "source secondaire lue"
+     }
+    ],
+    "dans_le_calcul": true,
+    "jour_des_chiffres": null
+   },
+   {
+    "id": "parcoursup-2018",
+    "annee": "2018",
+    "gouvernement": "Philippe",
+    "bord_gouvernement": "centre et droite",
+    "majorite_assemblee": "abs",
+    "contestataires": "SJG",
+    "niveau_mobilisation": "non_chiffree",
+    "type": "ecole_universite",
+    "mesure": "Loi ORE et Parcoursup",
+    "mobilisation": "Blocages d'universités au printemps 2018 ; chiffres non relevés",
+    "chiffre_police": null,
+    "chiffre_organisateurs": null,
+    "issue": "maintenue",
+    "detail_issue": "Loi du 8 mars 2018 appliquée",
+    "sources": [
+     {
+      "url": "https://fr.wikipedia.org/wiki/Loi_relative_%C3%A0_l%27orientation_et_%C3%A0_la_r%C3%A9ussite_des_%C3%A9tudiants",
+      "statut": "source secondaire lue"
+     }
+    ],
+    "dans_le_calcul": true,
+    "jour_des_chiffres": null
+   },
+   {
+    "id": "sncf-2018",
+    "annee": "2018",
+    "gouvernement": "Philippe",
+    "bord_gouvernement": "centre et droite",
+    "majorite_assemblee": "abs",
+    "contestataires": "SJG",
+    "niveau_mobilisation": "nationale",
+    "type": "service_public",
+    "mesure": "Nouveau pacte ferroviaire : fin des embauches au statut, ouverture à la concurrence",
+    "mobilisation": "36 jours de grève programmés du 3 avril au 28 juin 2018 ; 33,9 % puis 29,7 % de grévistes début avril",
+    "chiffre_police": null,
+    "chiffre_organisateurs": null,
+    "issue": "maintenue",
+    "detail_issue": "Loi adoptée définitivement en juin 2018",
+    "sources": [
+     {
+      "url": "https://www.tourmag.com/SNCF-voici-les-36-jours-de-greve-prevus-jusque-fin-juin-2018_a92189.html",
+      "statut": "extrait de moteur de recherche, document non ouvert"
+     },
+     {
+      "url": "https://fr.euronews.com/2018/04/04/la-greve-a-la-sncf-passee-au-crible",
+      "statut": "extrait de moteur de recherche, document non ouvert"
+     }
+    ],
+    "dans_le_calcul": true,
+    "jour_des_chiffres": null
+   },
+   {
+    "id": "80-kmh-2018",
+    "annee": "2018-2019",
+    "gouvernement": "Philippe",
+    "bord_gouvernement": "centre et droite",
+    "majorite_assemblee": "abs",
+    "contestataires": "ARR",
+    "niveau_mobilisation": "limitee",
+    "type": "route",
+    "mesure": "Vitesse limitée à 80 km/h sur les routes à double sens sans séparateur, au 1er juillet 2018",
+    "mobilisation": "Fronde d'élus locaux et d'associations d'automobilistes ; chiffres introuvables",
+    "chiffre_police": null,
+    "chiffre_organisateurs": null,
+    "issue": "adoucie",
+    "detail_issue": "La loi d'orientation des mobilités du 24 décembre 2019 permet aux départements de revenir à 90 km/h",
+    "sources": [
+     {
+      "url": "https://questions.assemblee-nationale.fr/q15/15-4063QE.htm",
+      "statut": "extrait de moteur de recherche, document non ouvert"
+     }
+    ],
+    "dans_le_calcul": true,
+    "jour_des_chiffres": null
+   },
+   {
+    "id": "csg-retraites-2018",
+    "annee": "2018",
+    "gouvernement": "Philippe",
+    "bord_gouvernement": "centre et droite",
+    "majorite_assemblee": "abs",
+    "contestataires": "TRV",
+    "niveau_mobilisation": "non_chiffree",
+    "type": "pensions",
+    "mesure": "Hausse de la CSG de 1,7 point sur les pensions",
+    "mobilisation": "Manifestations de retraités puis mouvement des Gilets jaunes ; chiffres non relevés",
+    "chiffre_police": null,
+    "chiffre_organisateurs": null,
+    "issue": "adoucie",
+    "detail_issue": "Hausse annulée en décembre 2018 pour les pensions de moins de 2 000 € par mois",
+    "sources": [
+     {
+      "url": "https://fr.wikipedia.org/wiki/Contribution_sociale_g%C3%A9n%C3%A9ralis%C3%A9e",
+      "statut": "source secondaire lue"
+     }
+    ],
+    "dans_le_calcul": true,
+    "jour_des_chiffres": null
+   },
+   {
+    "id": "taxe-carbone-2018",
+    "annee": "2018",
+    "gouvernement": "Philippe",
+    "bord_gouvernement": "centre et droite",
+    "majorite_assemblee": "abs",
+    "contestataires": "TRV",
+    "niveau_mobilisation": "nationale",
+    "type": "fiscalite_ecologique",
+    "mesure": "Hausse programmée de la taxe carbone sur les carburants",
+    "mobilisation": "Gilets jaunes à partir du 17 novembre 2018 : blocages de ronds-points et manifestations chaque samedi ; chiffre du 17 novembre non retrouvé dans l'extrait lu",
+    "chiffre_police": null,
+    "chiffre_organisateurs": null,
+    "issue": "retiree",
+    "detail_issue": "Moratoire de six mois puis annulation ; taxe gelée à 44,60 € la tonne ; mesures d'urgence de 10 Md€",
+    "sources": [
+     {
+      "url": "https://fr.wikipedia.org/wiki/Mouvement_des_Gilets_jaunes",
+      "statut": "source secondaire lue"
+     },
+     {
+      "url": "https://fr.wikipedia.org/wiki/Taxe_carbone_en_France",
+      "statut": "source secondaire lue"
+     }
+    ],
+    "dans_le_calcul": true,
+    "jour_des_chiffres": null
+   },
+   {
+    "id": "pma-2019",
+    "annee": "2019-2021",
+    "gouvernement": "Philippe",
+    "bord_gouvernement": "centre et droite",
+    "majorite_assemblee": "abs",
+    "contestataires": "DCF",
+    "niveau_mobilisation": "limitee",
+    "type": "societal",
+    "mesure": "Ouverture de la PMA aux couples de femmes et aux femmes seules",
+    "mobilisation": "Paris, 6 octobre 2019 : environ 74 500 personnes ; plus de 26 000 lors d'une manifestation suivante",
+    "chiffre_police": null,
+    "chiffre_organisateurs": null,
+    "issue": "maintenue",
+    "detail_issue": "Loi de bioéthique adoptée",
+    "sources": [
+     {
+      "url": "https://pediatrie.lequotidiendumedecin.fr/actus-medicales/ethique/manifestation-anti-pma-pour-toutes-des-medecins-dans-le-cortege",
+      "statut": "extrait de moteur de recherche, document non ouvert"
+     },
+     {
+      "url": "https://www.publicsenat.fr/actualites/societe/pma-la-strategie-de-l-evitement-du-gouvernement-146190",
+      "statut": "extrait de moteur de recherche, document non ouvert"
+     }
+    ],
+    "dans_le_calcul": true,
+    "jour_des_chiffres": null
+   },
+   {
+    "id": "retraites-2019",
+    "annee": "2019-2020",
+    "gouvernement": "Philippe",
+    "bord_gouvernement": "centre et droite",
+    "majorite_assemblee": "abs",
+    "contestataires": "SJG",
+    "niveau_mobilisation": "nationale",
+    "type": "retraites",
+    "mesure": "Système universel de retraite à points avec âge pivot",
+    "mobilisation": "10 décembre : 339 000 (Intérieur), 885 000 (CGT)",
+    "chiffre_police": 806000,
+    "chiffre_organisateurs": 1500000,
+    "issue": "retiree",
+    "detail_issue": "Suspendue le 16 mars 2020, puis abandonnée",
+    "sources": [
+     {
+      "url": "https://fr.wikipedia.org/wiki/Mouvement_social_contre_le_projet_de_r%C3%A9forme_des_retraites_en_France_de_2019-2020",
+      "statut": "source secondaire lue"
+     }
+    ],
+    "dans_le_calcul": true,
+    "jour_des_chiffres": "5 décembre 2019"
+   },
+   {
+    "id": "gnr-btp-2019",
+    "annee": "2019-2024",
+    "gouvernement": "Philippe à Borne",
+    "bord_gouvernement": "centre et droite",
+    "majorite_assemblee": "abs",
+    "contestataires": "PEI",
+    "niveau_mobilisation": "limitee",
+    "type": "fiscalite_ecologique",
+    "mesure": "Suppression du tarif réduit du gazole non routier pour le bâtiment et les travaux publics",
+    "mobilisation": "Protestations des entreprises du secteur",
+    "chiffre_police": null,
+    "chiffre_organisateurs": null,
+    "issue": "adoucie",
+    "detail_issue": "Suppression reportée quatre fois en cinq ans (juillet 2020, juillet 2021, janvier 2023, janvier 2024), aide de 5,99 centimes par litre pour les petites entreprises en 2024",
+    "sources": [
+     {
+      "url": "https://fr.wikipedia.org/wiki/Gazole_non_routier",
+      "statut": "source secondaire lue"
+     },
+     {
+      "url": "https://questions.assemblee-nationale.fr/dyn/16/questions/QANR5L16QE15036.pdf",
+      "statut": "extrait de moteur de recherche, document non ouvert"
+     }
+    ],
+    "dans_le_calcul": true,
+    "jour_des_chiffres": null
+   },
+   {
+    "id": "composante-carbone-2014",
+    "annee": "2014",
+    "gouvernement": "Ayrault",
+    "bord_gouvernement": "gauche",
+    "majorite_assemblee": "abs",
+    "contestataires": "AUC",
+    "niveau_mobilisation": "aucune",
+    "type": "fiscalite_ecologique",
+    "mesure": "Création de la composante carbone à 7 € la tonne",
+    "mobilisation": "Aucune contestation recensée : la hausse est masquée par la baisse des prix du pétrole jusqu'en 2017",
+    "chiffre_police": null,
+    "chiffre_organisateurs": null,
+    "issue": "maintenue",
+    "detail_issue": "Appliquée",
+    "sources": [
+     {
+      "url": "https://fr.wikipedia.org/wiki/Taxe_carbone_en_France",
+      "statut": "source secondaire lue"
+     }
+    ],
+    "dans_le_calcul": true,
+    "jour_des_chiffres": null
+   },
+   {
+    "id": "cle-etranglement-2020",
+    "annee": "2020",
+    "gouvernement": "Philippe",
+    "bord_gouvernement": "centre et droite",
+    "majorite_assemblee": "abs",
+    "contestataires": "POL",
+    "niveau_mobilisation": "limitee",
+    "type": "libertes",
+    "mesure": "Abandon de la clé d'étranglement annoncé le 8 juin 2020",
+    "mobilisation": "Rassemblements de policiers et protestation de leurs syndicats",
+    "chiffre_police": null,
+    "chiffre_organisateurs": null,
+    "issue": "adoucie",
+    "detail_issue": "Interdiction suspendue par une note du 15 juin 2020 ; technique remplacée en juillet 2021",
+    "sources": [
+     {
+      "url": "https://www.lecourrierdelatlas.com/castaner-amnesty-international-denonce-sa-volte-face/",
+      "statut": "extrait de moteur de recherche, document non ouvert"
+     },
+     {
+      "url": "https://www.publicsenat.fr/actualites/politique/police-sous-pression-christophe-castaner-tente-d-apaiser-les-syndicats-183146",
+      "statut": "extrait de moteur de recherche, document non ouvert"
+     }
+    ],
+    "dans_le_calcul": true,
+    "jour_des_chiffres": null
+   },
+   {
+    "id": "securite-globale-2020",
+    "annee": "2020-2021",
+    "gouvernement": "Castex",
+    "bord_gouvernement": "centre et droite",
+    "majorite_assemblee": "abs",
+    "contestataires": "SJG",
+    "niveau_mobilisation": "nationale",
+    "type": "libertes",
+    "mesure": "Loi sécurité globale, article 24 sur la diffusion d'images de policiers",
+    "mobilisation": "Paris : 46 000 (Intérieur), 200 000 (organisateurs)",
+    "chiffre_police": 133000,
+    "chiffre_organisateurs": 500000,
+    "issue": "adoucie",
+    "detail_issue": "Réécriture complète de l'article 24 annoncée le 30 novembre 2020 ; loi adoptée le 15 avril 2021",
+    "sources": [
+     {
+      "url": "https://fr.wikipedia.org/wiki/Loi_pour_une_s%C3%A9curit%C3%A9_globale_pr%C3%A9servant_les_libert%C3%A9s",
+      "statut": "source secondaire lue"
+     }
+    ],
+    "dans_le_calcul": true,
+    "jour_des_chiffres": "28 novembre 2020"
+   },
+   {
+    "id": "nddl-2018",
+    "annee": "2018",
+    "gouvernement": "Philippe",
+    "bord_gouvernement": "centre et droite",
+    "majorite_assemblee": "abs",
+    "contestataires": "ECO",
+    "niveau_mobilisation": "limitee",
+    "type": "grands_projets",
+    "mesure": "Aéroport de Notre-Dame-des-Landes",
+    "mobilisation": "Occupation du site et recours ; consultation locale de 2016 favorable au transfert à 55 %",
+    "chiffre_police": null,
+    "chiffre_organisateurs": null,
+    "issue": "retiree",
+    "detail_issue": "Projet abandonné en 2018 après une mission de médiation",
+    "sources": [
+     {
+      "url": "https://fr.wikipedia.org/wiki/Projet_d%27a%C3%A9roport_du_Grand_Ouest",
+      "statut": "source secondaire lue"
+     }
+    ],
+    "dans_le_calcul": true,
+    "jour_des_chiffres": null
+   },
+   {
+    "id": "retraites-2023",
+    "annee": "2023",
+    "gouvernement": "Borne",
+    "bord_gouvernement": "centre et droite",
+    "majorite_assemblee": "rel",
+    "contestataires": "SJG",
+    "niveau_mobilisation": "nationale",
+    "type": "retraites",
+    "mesure": "Âge légal porté de 62 à 64 ans",
+    "mobilisation": "31 janvier : 1,27 million (Intérieur) ; 23 mars : 1,089 million (Intérieur), 3,5 millions (CGT)",
+    "chiffre_police": 1280000,
+    "chiffre_organisateurs": 3500000,
+    "issue": "maintenue",
+    "detail_issue": "Promulguée en avril 2023 après validation du Conseil constitutionnel le 14 avril ; suspendue à l'automne 2025 par un autre gouvernement du même mandat",
+    "sources": [
+     {
+      "url": "https://fr.wikipedia.org/wiki/Mouvement_social_contre_la_r%C3%A9forme_des_retraites_en_France_de_2023",
+      "statut": "source secondaire lue"
+     }
+    ],
+    "dans_le_calcul": true,
+    "jour_des_chiffres": "7 mars 2023"
+   },
+   {
+    "id": "vente-a-perte-2023",
+    "annee": "2023",
+    "gouvernement": "Borne",
+    "bord_gouvernement": "centre et droite",
+    "majorite_assemblee": "rel",
+    "contestataires": "PEI",
+    "niveau_mobilisation": "limitee",
+    "type": "prix_loyers",
+    "mesure": "Autorisation de la vente à perte des carburants pour six mois",
+    "mobilisation": "Refus public de TotalEnergies, Carrefour, Leclerc, Intermarché et Système U",
+    "chiffre_police": null,
+    "chiffre_organisateurs": null,
+    "issue": "retiree",
+    "detail_issue": "Annoncée le 16 septembre 2023, abandonnée le 24 septembre ; remplacée par des opérations à prix coûtant",
+    "sources": [
+     {
+      "url": "https://maire-info.com/economie/carburants-apres-l%27echec-de-la-vente-%C3%A0-perte-l%27executif-obtient-des-operations-%C3%A0-prix-co%C3%BBtant-des-distributeurs-article-27836",
+      "statut": "extrait de moteur de recherche, document non ouvert"
+     },
+     {
+      "url": "https://lcp.fr/index%2Ephp/actualites/vente-a-perte-de-carburant-la-grande-distribution-dit-non-218586",
+      "statut": "extrait de moteur de recherche, document non ouvert"
+     }
+    ],
+    "dans_le_calcul": true,
+    "jour_des_chiffres": null
+   },
+   {
+    "id": "immigration-2024",
+    "annee": "2023-2024",
+    "gouvernement": "Borne puis Attal",
+    "bord_gouvernement": "centre et droite",
+    "majorite_assemblee": "rel",
+    "contestataires": "SJG",
+    "niveau_mobilisation": "limitee",
+    "type": "libertes",
+    "mesure": "Loi immigration du 26 janvier 2024",
+    "mobilisation": "Quelque 160 marches ; chiffres du ministère de l'Intérieur et de la CGT",
+    "chiffre_police": 75000,
+    "chiffre_organisateurs": 150000,
+    "issue": "adoucie",
+    "detail_issue": "35 articles sur 86 censurés par le Conseil constitutionnel le 25 janvier 2024, dont 32 cavaliers",
+    "sources": [
+     {
+      "url": "https://www.publicsenat.fr/actualites/politique/loi-immigration-le-conseil-constitutionnel-censure-32-articles-du-projet-de-loi",
+      "statut": "extrait de moteur de recherche, document non ouvert"
+     },
+     {
+      "url": "https://fr.wikipedia.org/wiki/Loi_du_26_janvier_2024_pour_contr%C3%B4ler_l%27immigration%2C_am%C3%A9liorer_l%27int%C3%A9gration",
+      "statut": "source secondaire lue"
+     }
+    ],
+    "dans_le_calcul": true,
+    "jour_des_chiffres": "21 janvier 2024"
+   },
+   {
+    "id": "gnr-agricole-2024",
+    "annee": "2024",
+    "gouvernement": "Attal",
+    "bord_gouvernement": "centre et droite",
+    "majorite_assemblee": "rel",
+    "contestataires": "ARR",
+    "niveau_mobilisation": "nationale",
+    "type": "fiscalite_ecologique",
+    "mesure": "Hausse de la fiscalité du gazole non routier agricole",
+    "mobilisation": "Blocages d'autoroutes à partir du 18 janvier 2024, « siège » de Paris annoncé le 27 janvier",
+    "chiffre_police": null,
+    "chiffre_organisateurs": null,
+    "issue": "retiree",
+    "detail_issue": "Hausse abandonnée le 26 janvier 2024",
+    "sources": [
+     {
+      "url": "https://fr.wikipedia.org/wiki/Crise_agricole_fran%C3%A7aise_depuis_2024",
+      "statut": "source secondaire lue"
+     },
+     {
+      "url": "https://www.info.gouv.fr/actualite/des-mesures-en-faveur-du-monde-agricole",
+      "statut": "extrait de moteur de recherche, document non ouvert"
+     }
+    ],
+    "dans_le_calcul": true,
+    "jour_des_chiffres": null
+   },
+   {
+    "id": "ecophyto-2024",
+    "annee": "2024",
+    "gouvernement": "Attal",
+    "bord_gouvernement": "centre et droite",
+    "majorite_assemblee": "rel",
+    "contestataires": "ARR",
+    "niveau_mobilisation": "nationale",
+    "type": "agriculture",
+    "mesure": "Plan Ecophyto de réduction des pesticides",
+    "mobilisation": "Même mouvement ; la FNSEA et les JA suspendent les blocages le 1er février 2024",
+    "chiffre_police": null,
+    "chiffre_organisateurs": null,
+    "issue": "retiree",
+    "detail_issue": "Plan mis à l'arrêt le 1er février 2024, indicateur Nodu abandonné ensuite",
+    "sources": [
+     {
+      "url": "https://fr.wikipedia.org/wiki/Crise_agricole_fran%C3%A7aise_depuis_2024",
+      "statut": "source secondaire lue"
+     },
+     {
+      "url": "https://www.vie-publique.fr/discours/292879-gabriel-attal-01022024-conference-de-presse-sur-les-annonces-agricoles",
+      "statut": "extrait de moteur de recherche, document non ouvert"
+     }
+    ],
+    "dans_le_calcul": true,
+    "jour_des_chiffres": null
+   },
+   {
+    "id": "pensions-2024",
+    "annee": "2024",
+    "gouvernement": "Barnier",
+    "bord_gouvernement": "centre et droite",
+    "majorite_assemblee": "rel",
+    "contestataires": "INS",
+    "niveau_mobilisation": "institutionnelle",
+    "type": "pensions",
+    "mesure": "Report de la revalorisation des pensions dans le budget 2025",
+    "mobilisation": "Pas de mouvement ; gouvernement renversé le 4 décembre 2024",
+    "chiffre_police": null,
+    "chiffre_organisateurs": null,
+    "issue": "retiree",
+    "detail_issue": "Mesure annulée de fait par la non-adoption du texte",
+    "sources": [
+     {
+      "url": "https://fr.wikipedia.org/wiki/Budget_de_l%27%C3%89tat_fran%C3%A7ais_en_2025",
+      "statut": "source secondaire lue"
+     }
+    ],
+    "dans_le_calcul": true,
+    "jour_des_chiffres": null
+   },
+   {
+    "id": "surtaxe-is-2025",
+    "annee": "2025",
+    "gouvernement": "Bayrou",
+    "bord_gouvernement": "centre et droite",
+    "majorite_assemblee": "rel",
+    "contestataires": "AUC",
+    "niveau_mobilisation": "aucune",
+    "type": "fiscalite_capital",
+    "mesure": "Contribution exceptionnelle sur les bénéfices des grandes entreprises (8 Md€ en 2025, environ 440 entreprises)",
+    "mobilisation": "Pas de fronde recensée",
+    "chiffre_police": null,
+    "chiffre_organisateurs": null,
+    "issue": "maintenue",
+    "detail_issue": "Loi de finances du 14 février 2025 ; durée ramenée de deux ans à un an en commission mixte paritaire",
+    "sources": [
+     {
+      "url": "https://fr.wikipedia.org/wiki/Budget_de_l%27%C3%89tat_fran%C3%A7ais_en_2025",
+      "statut": "source secondaire lue"
+     },
+     {
+      "url": "https://www.publicsenat.fr/actualites/economie/budget-la-surtaxe-sur-les-grandes-entreprises-limitee-a-un-an-au-lieu-de-deux",
+      "statut": "extrait de moteur de recherche, document non ouvert"
+     }
+    ],
+    "dans_le_calcul": true,
+    "jour_des_chiffres": null
+   },
+   {
+    "id": "loi-duplomb-2025",
+    "annee": "2025",
+    "gouvernement": "Bayrou",
+    "bord_gouvernement": "centre et droite",
+    "majorite_assemblee": "rel",
+    "contestataires": "ECO",
+    "niveau_mobilisation": "nationale",
+    "type": "agriculture",
+    "mesure": "Loi Duplomb : réintroduction dérogatoire de l'acétamipride",
+    "mobilisation": "Pétition sur le site de l'Assemblée nationale : environ 2,1 millions de signatures",
+    "chiffre_police": null,
+    "chiffre_organisateurs": null,
+    "issue": "adoucie",
+    "detail_issue": "Réintroduction censurée par le Conseil constitutionnel le 7 août 2025, reste de la loi promulgué le 12 août",
+    "sources": [
+     {
+      "url": "https://lcp.fr/actualites/loi-agricole-duplomb-le-conseil-constitutionnel-censure-la-reintroduction-de-l",
+      "statut": "extrait de moteur de recherche, document non ouvert"
+     }
+    ],
+    "dans_le_calcul": true,
+    "jour_des_chiffres": null
+   },
+   {
+    "id": "jours-feries-2025",
+    "annee": "2025",
+    "gouvernement": "Bayrou puis Lecornu",
+    "bord_gouvernement": "centre et droite",
+    "majorite_assemblee": "rel",
+    "contestataires": "SJG",
+    "niveau_mobilisation": "nationale",
+    "type": "travail",
+    "mesure": "Suppression de deux jours fériés (4,2 Md€ attendus)",
+    "mobilisation": "« Bloquons tout » le 10 septembre 2025 : 197 000 (Intérieur), 250 000 (CGT)",
+    "chiffre_police": 500000,
+    "chiffre_organisateurs": 1000000,
+    "issue": "retiree",
+    "detail_issue": "Mesure retirée par Sébastien Lecornu le 13 septembre 2025",
+    "sources": [
+     {
+      "url": "https://fr.wikipedia.org/wiki/Crise_politique_fran%C3%A7aise_depuis_2024",
+      "statut": "source secondaire lue"
+     },
+     {
+      "url": "https://www.letemps.ch/monde/le-premier-ministre-francais-sebastien-lecornu-revient-sur-la-suppression-de-deux-jours-feries",
+      "statut": "extrait de moteur de recherche, document non ouvert"
+     }
+    ],
+    "dans_le_calcul": true,
+    "jour_des_chiffres": "18 septembre 2025"
+   },
+   {
+    "id": "taxe-fonciere-2025",
+    "annee": "2025",
+    "gouvernement": "Lecornu",
+    "bord_gouvernement": "centre et droite",
+    "majorite_assemblee": "rel",
+    "contestataires": "INS",
+    "niveau_mobilisation": "institutionnelle",
+    "type": "fiscalite_menages",
+    "mesure": "Mise à jour des « éléments de confort » de la taxe foncière pour 7,4 millions de contribuables",
+    "mobilisation": "Tollé parlementaire, dont le groupe LR du Sénat ; pas de mouvement",
+    "chiffre_police": null,
+    "chiffre_organisateurs": null,
+    "issue": "retiree",
+    "detail_issue": "Calendrier repoussé au printemps 2026 le 26 novembre 2025, méthode nationale abandonnée",
+    "sources": [
+     {
+      "url": "https://www.publicsenat.fr/actualites/economie/taxe-fonciere-sebastien-lecornu-annonce-changer-de-methode-et-lance-des-travaux-jusquau-printemps",
+      "statut": "source secondaire lue"
+     }
+    ],
+    "dans_le_calcul": true,
+    "jour_des_chiffres": null
+   },
+   {
+    "id": "medecins-2026",
+    "annee": "2026",
+    "gouvernement": "Lecornu",
+    "bord_gouvernement": "centre et droite",
+    "majorite_assemblee": "rel",
+    "contestataires": "PRO",
+    "niveau_mobilisation": "limitee",
+    "type": "professions",
+    "mesure": "Objectifs de réduction des arrêts de travail prescrits et fixation unilatérale de tarifs",
+    "mobilisation": "Grève des médecins libéraux à partir du 5 janvier 2026",
+    "chiffre_police": null,
+    "chiffre_organisateurs": null,
+    "issue": "adoucie",
+    "detail_issue": "Les deux dispositions sont retirées en janvier 2026",
+    "sources": [
+     {
+      "url": "https://entrevue.fr/manifestations-et-conflits-sociaux/arrets-maladie-lexecutif-recule-face-a-la-mobilisation-des-medecins-liberaux-contre-la-reduction-des-prescriptions/",
+      "statut": "source secondaire lue"
+     }
+    ],
+    "dans_le_calcul": true,
+    "jour_des_chiffres": null
+   },
+   {
+    "id": "zfe-2026",
+    "annee": "2025-2026",
+    "gouvernement": "Lecornu",
+    "bord_gouvernement": "centre et droite",
+    "majorite_assemblee": "rel",
+    "contestataires": "ARR",
+    "niveau_mobilisation": "limitee",
+    "type": "route",
+    "mesure": "Zones à faibles émissions",
+    "mobilisation": "Fronde d'automobilistes relayée au Parlement : suppression votée par amendements du RN et de LR, loi adoptée le 15 avril 2026",
+    "chiffre_police": null,
+    "chiffre_organisateurs": null,
+    "issue": "maintenue",
+    "detail_issue": "Suppression censurée comme cavalier législatif le 21 mai 2026 (décision 2026-903 DC) ; les zones restent en vigueur",
+    "sources": [
+     {
+      "url": "https://lcp.fr/actualites/zfe-le-conseil-constitutionnel-censure-la-suppression-des-zones-a-faibles-emissions",
+      "statut": "extrait de moteur de recherche, document non ouvert"
+     },
+     {
+      "url": "https://www.banquedesterritoires.fr/loi-de-simplification-les-zfe-remises-en-piste-apres-la-decision-du-conseil-constitutionnel",
+      "statut": "extrait de moteur de recherche, document non ouvert"
+     }
+    ],
+    "dans_le_calcul": true,
+    "jour_des_chiffres": null
+   },
+   {
+    "id": "postes-enseignants-2026",
+    "annee": "2026",
+    "gouvernement": "Lecornu",
+    "bord_gouvernement": "centre et droite",
+    "majorite_assemblee": "rel",
+    "contestataires": "SJG",
+    "niveau_mobilisation": "nationale",
+    "type": "service_public",
+    "mesure": "Budget 2027 : 1 588 suppressions de postes d'enseignants, dont 836 en lycée",
+    "mobilisation": "Mouvement lycéen et étudiant depuis septembre 2026 (400 lycées bloqués revendiqués le 29 septembre) ; 550 000 à 800 000 manifestants le 17 octobre 2026 avec le mouvement contre la vie chère",
+    "chiffre_police": null,
+    "chiffre_organisateurs": null,
+    "issue": "adoucie",
+    "detail_issue": "836 suppressions annulées le 26 octobre 2026 ; 400 à 500 M€ et d'autres mesures annoncés le 7 décembre",
+    "sources": [
+     {
+      "url": "https://basta.media/Le-gouvernement-a-recule-les-5-conquetes-du-mouvement-lyceen-et-etudiant",
+      "statut": "source secondaire lue"
+     },
+     {
+      "url": "https://fr.wikipedia.org/wiki/Manifestations_du_17_octobre_2026_en_France",
+      "statut": "source secondaire lue"
+     },
+     {
+      "url": "https://fr.wikipedia.org/wiki/Mouvement_lyc%C3%A9en_et_%C3%A9tudiant_de_2026_en_France",
+      "statut": "source secondaire lue"
+     }
+    ],
+    "dans_le_calcul": true,
+    "jour_des_chiffres": null
+   },
+   {
+    "id": "retraites-2013",
+    "annee": "2013",
+    "gouvernement": "Ayrault",
+    "bord_gouvernement": "gauche",
+    "majorite_assemblee": "abs",
+    "contestataires": "SJG",
+    "niveau_mobilisation": "faible",
+    "type": "retraites",
+    "mesure": "Réforme Touraine : durée de cotisation portée à 43 ans",
+    "mobilisation": "Journées des 10 septembre et 15 octobre 2013 : 150 rassemblements, 2 100 à 20 000 personnes à Marseille selon les sources",
+    "chiffre_police": null,
+    "chiffre_organisateurs": null,
+    "issue": "maintenue",
+    "detail_issue": "Loi promulguée en janvier 2014",
+    "sources": [
+     {
+      "url": "https://fr.wikipedia.org/wiki/R%C3%A9forme_des_retraites_en_France_en_2013-2014",
+      "statut": "source secondaire lue"
+     }
+    ],
+    "dans_le_calcul": true,
+    "jour_des_chiffres": null
+   },
+   {
+    "id": "taxe-zucman-2025",
+    "annee": "2025",
+    "gouvernement": "proposition de l'opposition",
+    "bord_gouvernement": "gauche",
+    "majorite_assemblee": "rel",
+    "contestataires": "PEI",
+    "niveau_mobilisation": "limitee",
+    "type": "fiscalite_capital",
+    "mesure": "Impôt plancher de 2 % sur les patrimoines de plus de 100 M€",
+    "mobilisation": "Rassemblement patronal du MEDEF prévu le 13 octobre 2025, reporté le 6 octobre",
+    "chiffre_police": null,
+    "chiffre_organisateurs": null,
+    "issue": "rejetee",
+    "detail_issue": "Adoptée par l'Assemblée le 20 février 2025, rejetée par le Sénat le 12 juin, rejetée par l'Assemblée le 31 octobre 2025",
+    "sources": [
+     {
+      "url": "https://fr.wikipedia.org/wiki/Taxe_Zucman",
+      "statut": "source secondaire lue"
+     },
+     {
+      "url": "https://www.publicsenat.fr/actualites/politique/crise-politique-le-medef-reporte-son-rassemblement-prevu-a-bercy-apres-la-demission-de-sebastien-lecornu",
+      "statut": "extrait de moteur de recherche, document non ouvert"
+     }
+    ],
+    "dans_le_calcul": false,
+    "jour_des_chiffres": null
+   },
+   {
+    "id": "snu-2025",
+    "annee": "2018-2025",
+    "gouvernement": "Philippe à Lecornu",
+    "bord_gouvernement": "centre et droite",
+    "majorite_assemblee": "rel",
+    "contestataires": "AUC",
+    "niveau_mobilisation": "aucune",
+    "type": "service_public",
+    "mesure": "Généralisation du service national universel",
+    "mobilisation": "Pas de mouvement de masse ; coût d'une généralisation estimé de 3,5 à 5 Md€ par an par la Cour des comptes",
+    "chiffre_police": null,
+    "chiffre_organisateurs": null,
+    "issue": "retiree",
+    "detail_issue": "Jamais généralisé ; mise en extinction annoncée en septembre 2025 pour raison budgétaire",
+    "sources": [
+     {
+      "url": "https://www.banquedesterritoires.fr/snu-les-parlementaires-votent-sa-suppresssion-le-gouvernement-maintient-sa-position",
+      "statut": "extrait de moteur de recherche, document non ouvert"
+     },
+     {
+      "url": "https://www.publicsenat.fr/actualites/parlementaire/le-ministre-confirme-que-le-snu-ne-sera-pas-generalise-en-2026-haro-des-senateurs-sur-un-dispositif-tres-couteux",
+      "statut": "extrait de moteur de recherche, document non ouvert"
+     }
+    ],
+    "dans_le_calcul": false,
+    "jour_des_chiffres": null
+   }
+  ],
+  "episodes_ecartes": [
+   "Régimes spéciaux de retraite, 2007 : grèves de novembre, réforme maintenue ; page lue hors sujet, non vérifié",
+   "Déchéance de nationalité, 2016 : abandon ; page lue trop courte, non vérifié",
+   "Passe sanitaire, 2021 : manifestations de l'été ; page lue hors sujet, non vérifié",
+   "Taxe à 75 % et menace de grève des clubs de football, 2013 : non retrouvé",
+   "Abattement de 10 % des retraités, 2026 : mesure réduite selon un extrait de moteur, lien non conservé",
+   "Loi sur le 1er-Mai, 2026 : texte abandonné après mobilisation syndicale selon un extrait de moteur tiré d'un site peu fiable",
+   "Hausses d'impôts de 2011 à 2013 et surtaxe d'impôt sur les sociétés de 2017 adoptées sans retrait : non vérifié",
+   "Nationalisation temporaire de Florange, 2012 : menace abandonnée par arbitrage interne après un accord avec ArcelorMittal (extrait de moteur), hors du champ des mesures contestées",
+   "Régularisations de 1981-1982 et de 1997-1998 : aucune mobilisation connue, non vérifié",
+   "Barrage de Sivens, autoroute A69, retenues d'eau de Sainte-Soline : non traités"
+  ],
+  "frequences": {
+   "global": {
+    "tentatives": 66,
+    "contestees": 55,
+    "nationales": 24,
+    "sans_mouvement": 11,
+    "retiree": 22,
+    "retiree_parmi_contestees": 19,
+    "adoucie": 23,
+    "adoucie_parmi_contestees": 22,
+    "maintenue": 21,
+    "maintenue_parmi_contestees": 14,
+    "part_contestees": 0.83,
+    "part_retrait_parmi_contestees": 0.35,
+    "part_adoucie_parmi_contestees": 0.4,
+    "part_maintenue_parmi_contestees": 0.25
+   },
+   "par_type": {
+    "retraites": {
+     "tentatives": 7,
+     "contestees": 5,
+     "nationales": 5,
+     "sans_mouvement": 2,
+     "retiree": 2,
+     "retiree_parmi_contestees": 2,
+     "adoucie": 0,
+     "adoucie_parmi_contestees": 0,
+     "maintenue": 5,
+     "maintenue_parmi_contestees": 3,
+     "part_contestees": 0.71,
+     "part_retrait_parmi_contestees": 0.4,
+     "part_adoucie_parmi_contestees": 0.0,
+     "part_maintenue_parmi_contestees": 0.6
+    },
+    "pensions": {
+     "tentatives": 2,
+     "contestees": 1,
+     "nationales": 0,
+     "sans_mouvement": 1,
+     "retiree": 1,
+     "retiree_parmi_contestees": 0,
+     "adoucie": 1,
+     "adoucie_parmi_contestees": 1,
+     "maintenue": 0,
+     "maintenue_parmi_contestees": 0,
+     "part_contestees": 0.5,
+     "part_retrait_parmi_contestees": 0.0,
+     "part_adoucie_parmi_contestees": 1.0,
+     "part_maintenue_parmi_contestees": 0.0
+    },
+    "travail": {
+     "tentatives": 6,
+     "contestees": 6,
+     "nationales": 3,
+     "sans_mouvement": 0,
+     "retiree": 3,
+     "retiree_parmi_contestees": 3,
+     "adoucie": 1,
+     "adoucie_parmi_contestees": 1,
+     "maintenue": 2,
+     "maintenue_parmi_contestees": 2,
+     "part_contestees": 1.0,
+     "part_retrait_parmi_contestees": 0.5,
+     "part_adoucie_parmi_contestees": 0.17,
+     "part_maintenue_parmi_contestees": 0.33
+    },
+    "service_public": {
+     "tentatives": 4,
+     "contestees": 4,
+     "nationales": 3,
+     "sans_mouvement": 0,
+     "retiree": 1,
+     "retiree_parmi_contestees": 1,
+     "adoucie": 1,
+     "adoucie_parmi_contestees": 1,
+     "maintenue": 2,
+     "maintenue_parmi_contestees": 2,
+     "part_contestees": 1.0,
+     "part_retrait_parmi_contestees": 0.25,
+     "part_adoucie_parmi_contestees": 0.25,
+     "part_maintenue_parmi_contestees": 0.5
+    },
+    "ecole_universite": {
+     "tentatives": 5,
+     "contestees": 5,
+     "nationales": 1,
+     "sans_mouvement": 0,
+     "retiree": 2,
+     "retiree_parmi_contestees": 2,
+     "adoucie": 0,
+     "adoucie_parmi_contestees": 0,
+     "maintenue": 3,
+     "maintenue_parmi_contestees": 3,
+     "part_contestees": 1.0,
+     "part_retrait_parmi_contestees": 0.4,
+     "part_adoucie_parmi_contestees": 0.0,
+     "part_maintenue_parmi_contestees": 0.6
+    },
+    "ecole_privee": {
+     "tentatives": 2,
+     "contestees": 2,
+     "nationales": 2,
+     "sans_mouvement": 0,
+     "retiree": 2,
+     "retiree_parmi_contestees": 2,
+     "adoucie": 0,
+     "adoucie_parmi_contestees": 0,
+     "maintenue": 0,
+     "maintenue_parmi_contestees": 0,
+     "part_contestees": 1.0,
+     "part_retrait_parmi_contestees": 1.0,
+     "part_adoucie_parmi_contestees": 0.0,
+     "part_maintenue_parmi_contestees": 0.0
+    },
+    "fiscalite_ecologique": {
+     "tentatives": 7,
+     "contestees": 5,
+     "nationales": 3,
+     "sans_mouvement": 2,
+     "retiree": 4,
+     "retiree_parmi_contestees": 3,
+     "adoucie": 2,
+     "adoucie_parmi_contestees": 2,
+     "maintenue": 1,
+     "maintenue_parmi_contestees": 0,
+     "part_contestees": 0.71,
+     "part_retrait_parmi_contestees": 0.6,
+     "part_adoucie_parmi_contestees": 0.4,
+     "part_maintenue_parmi_contestees": 0.0
+    },
+    "fiscalite_capital": {
+     "tentatives": 6,
+     "contestees": 3,
+     "nationales": 0,
+     "sans_mouvement": 3,
+     "retiree": 0,
+     "retiree_parmi_contestees": 0,
+     "adoucie": 4,
+     "adoucie_parmi_contestees": 3,
+     "maintenue": 2,
+     "maintenue_parmi_contestees": 0,
+     "part_contestees": 0.5,
+     "part_retrait_parmi_contestees": 0.0,
+     "part_adoucie_parmi_contestees": 1.0,
+     "part_maintenue_parmi_contestees": 0.0
+    },
+    "fiscalite_menages": {
+     "tentatives": 1,
+     "contestees": 0,
+     "nationales": 0,
+     "sans_mouvement": 1,
+     "retiree": 1,
+     "retiree_parmi_contestees": 0,
+     "adoucie": 0,
+     "adoucie_parmi_contestees": 0,
+     "maintenue": 0,
+     "maintenue_parmi_contestees": 0,
+     "part_contestees": 0.0,
+     "part_retrait_parmi_contestees": null,
+     "part_adoucie_parmi_contestees": null,
+     "part_maintenue_parmi_contestees": null
+    },
+    "professions": {
+     "tentatives": 6,
+     "contestees": 6,
+     "nationales": 0,
+     "sans_mouvement": 0,
+     "retiree": 1,
+     "retiree_parmi_contestees": 1,
+     "adoucie": 5,
+     "adoucie_parmi_contestees": 5,
+     "maintenue": 0,
+     "maintenue_parmi_contestees": 0,
+     "part_contestees": 1.0,
+     "part_retrait_parmi_contestees": 0.17,
+     "part_adoucie_parmi_contestees": 0.83,
+     "part_maintenue_parmi_contestees": 0.0
+    },
+    "agriculture": {
+     "tentatives": 3,
+     "contestees": 3,
+     "nationales": 3,
+     "sans_mouvement": 0,
+     "retiree": 1,
+     "retiree_parmi_contestees": 1,
+     "adoucie": 2,
+     "adoucie_parmi_contestees": 2,
+     "maintenue": 0,
+     "maintenue_parmi_contestees": 0,
+     "part_contestees": 1.0,
+     "part_retrait_parmi_contestees": 0.33,
+     "part_adoucie_parmi_contestees": 0.67,
+     "part_maintenue_parmi_contestees": 0.0
+    },
+    "route": {
+     "tentatives": 3,
+     "contestees": 3,
+     "nationales": 1,
+     "sans_mouvement": 0,
+     "retiree": 0,
+     "retiree_parmi_contestees": 0,
+     "adoucie": 2,
+     "adoucie_parmi_contestees": 2,
+     "maintenue": 1,
+     "maintenue_parmi_contestees": 1,
+     "part_contestees": 1.0,
+     "part_retrait_parmi_contestees": 0.0,
+     "part_adoucie_parmi_contestees": 0.67,
+     "part_maintenue_parmi_contestees": 0.33
+    },
+    "societal": {
+     "tentatives": 5,
+     "contestees": 5,
+     "nationales": 1,
+     "sans_mouvement": 0,
+     "retiree": 2,
+     "retiree_parmi_contestees": 2,
+     "adoucie": 0,
+     "adoucie_parmi_contestees": 0,
+     "maintenue": 3,
+     "maintenue_parmi_contestees": 3,
+     "part_contestees": 1.0,
+     "part_retrait_parmi_contestees": 0.4,
+     "part_adoucie_parmi_contestees": 0.0,
+     "part_maintenue_parmi_contestees": 0.6
+    },
+    "libertes": {
+     "tentatives": 4,
+     "contestees": 4,
+     "nationales": 2,
+     "sans_mouvement": 0,
+     "retiree": 0,
+     "retiree_parmi_contestees": 0,
+     "adoucie": 4,
+     "adoucie_parmi_contestees": 4,
+     "maintenue": 0,
+     "maintenue_parmi_contestees": 0,
+     "part_contestees": 1.0,
+     "part_retrait_parmi_contestees": 0.0,
+     "part_adoucie_parmi_contestees": 1.0,
+     "part_maintenue_parmi_contestees": 0.0
+    },
+    "prix_loyers": {
+     "tentatives": 3,
+     "contestees": 2,
+     "nationales": 0,
+     "sans_mouvement": 1,
+     "retiree": 1,
+     "retiree_parmi_contestees": 1,
+     "adoucie": 1,
+     "adoucie_parmi_contestees": 1,
+     "maintenue": 1,
+     "maintenue_parmi_contestees": 0,
+     "part_contestees": 0.67,
+     "part_retrait_parmi_contestees": 0.5,
+     "part_adoucie_parmi_contestees": 0.5,
+     "part_maintenue_parmi_contestees": 0.0
+    },
+    "nationalisations": {
+     "tentatives": 1,
+     "contestees": 0,
+     "nationales": 0,
+     "sans_mouvement": 1,
+     "retiree": 0,
+     "retiree_parmi_contestees": 0,
+     "adoucie": 0,
+     "adoucie_parmi_contestees": 0,
+     "maintenue": 1,
+     "maintenue_parmi_contestees": 0,
+     "part_contestees": 0.0,
+     "part_retrait_parmi_contestees": null,
+     "part_adoucie_parmi_contestees": null,
+     "part_maintenue_parmi_contestees": null
+    },
+    "grands_projets": {
+     "tentatives": 1,
+     "contestees": 1,
+     "nationales": 0,
+     "sans_mouvement": 0,
+     "retiree": 1,
+     "retiree_parmi_contestees": 1,
+     "adoucie": 0,
+     "adoucie_parmi_contestees": 0,
+     "maintenue": 0,
+     "maintenue_parmi_contestees": 0,
+     "part_contestees": 1.0,
+     "part_retrait_parmi_contestees": 1.0,
+     "part_adoucie_parmi_contestees": 0.0,
+     "part_maintenue_parmi_contestees": 0.0
+    }
+   },
+   "par_contestataires": {
+    "SJG": {
+     "tentatives": 24,
+     "contestees": 23,
+     "nationales": 15,
+     "sans_mouvement": 1,
+     "retiree": 9,
+     "retiree_parmi_contestees": 9,
+     "adoucie": 5,
+     "adoucie_parmi_contestees": 5,
+     "maintenue": 10,
+     "maintenue_parmi_contestees": 9,
+     "part_contestees": 0.96,
+     "part_retrait_parmi_contestees": 0.39,
+     "part_adoucie_parmi_contestees": 0.22,
+     "part_maintenue_parmi_contestees": 0.39
+    },
+    "DCF": {
+     "tentatives": 6,
+     "contestees": 6,
+     "nationales": 2,
+     "sans_mouvement": 0,
+     "retiree": 3,
+     "retiree_parmi_contestees": 3,
+     "adoucie": 0,
+     "adoucie_parmi_contestees": 0,
+     "maintenue": 3,
+     "maintenue_parmi_contestees": 3,
+     "part_contestees": 1.0,
+     "part_retrait_parmi_contestees": 0.5,
+     "part_adoucie_parmi_contestees": 0.0,
+     "part_maintenue_parmi_contestees": 0.5
+    },
+    "PEI": {
+     "tentatives": 8,
+     "contestees": 8,
+     "nationales": 0,
+     "sans_mouvement": 0,
+     "retiree": 1,
+     "retiree_parmi_contestees": 1,
+     "adoucie": 6,
+     "adoucie_parmi_contestees": 6,
+     "maintenue": 1,
+     "maintenue_parmi_contestees": 1,
+     "part_contestees": 1.0,
+     "part_retrait_parmi_contestees": 0.12,
+     "part_adoucie_parmi_contestees": 0.75,
+     "part_maintenue_parmi_contestees": 0.12
+    },
+    "PRO": {
+     "tentatives": 5,
+     "contestees": 5,
+     "nationales": 0,
+     "sans_mouvement": 0,
+     "retiree": 1,
+     "retiree_parmi_contestees": 1,
+     "adoucie": 4,
+     "adoucie_parmi_contestees": 4,
+     "maintenue": 0,
+     "maintenue_parmi_contestees": 0,
+     "part_contestees": 1.0,
+     "part_retrait_parmi_contestees": 0.2,
+     "part_adoucie_parmi_contestees": 0.8,
+     "part_maintenue_parmi_contestees": 0.0
+    },
+    "ARR": {
+     "tentatives": 7,
+     "contestees": 7,
+     "nationales": 5,
+     "sans_mouvement": 0,
+     "retiree": 2,
+     "retiree_parmi_contestees": 2,
+     "adoucie": 4,
+     "adoucie_parmi_contestees": 4,
+     "maintenue": 1,
+     "maintenue_parmi_contestees": 1,
+     "part_contestees": 1.0,
+     "part_retrait_parmi_contestees": 0.29,
+     "part_adoucie_parmi_contestees": 0.57,
+     "part_maintenue_parmi_contestees": 0.14
+    },
+    "POL": {
+     "tentatives": 1,
+     "contestees": 1,
+     "nationales": 0,
+     "sans_mouvement": 0,
+     "retiree": 0,
+     "retiree_parmi_contestees": 0,
+     "adoucie": 1,
+     "adoucie_parmi_contestees": 1,
+     "maintenue": 0,
+     "maintenue_parmi_contestees": 0,
+     "part_contestees": 1.0,
+     "part_retrait_parmi_contestees": 0.0,
+     "part_adoucie_parmi_contestees": 1.0,
+     "part_maintenue_parmi_contestees": 0.0
+    },
+    "ECO": {
+     "tentatives": 2,
+     "contestees": 2,
+     "nationales": 1,
+     "sans_mouvement": 0,
+     "retiree": 1,
+     "retiree_parmi_contestees": 1,
+     "adoucie": 1,
+     "adoucie_parmi_contestees": 1,
+     "maintenue": 0,
+     "maintenue_parmi_contestees": 0,
+     "part_contestees": 1.0,
+     "part_retrait_parmi_contestees": 0.5,
+     "part_adoucie_parmi_contestees": 0.5,
+     "part_maintenue_parmi_contestees": 0.0
+    },
+    "TRV": {
+     "tentatives": 3,
+     "contestees": 3,
+     "nationales": 1,
+     "sans_mouvement": 0,
+     "retiree": 2,
+     "retiree_parmi_contestees": 2,
+     "adoucie": 1,
+     "adoucie_parmi_contestees": 1,
+     "maintenue": 0,
+     "maintenue_parmi_contestees": 0,
+     "part_contestees": 1.0,
+     "part_retrait_parmi_contestees": 0.67,
+     "part_adoucie_parmi_contestees": 0.33,
+     "part_maintenue_parmi_contestees": 0.0
+    },
+    "INS": {
+     "tentatives": 5,
+     "contestees": 0,
+     "nationales": 0,
+     "sans_mouvement": 5,
+     "retiree": 3,
+     "retiree_parmi_contestees": 0,
+     "adoucie": 1,
+     "adoucie_parmi_contestees": 0,
+     "maintenue": 1,
+     "maintenue_parmi_contestees": 0,
+     "part_contestees": 0.0,
+     "part_retrait_parmi_contestees": null,
+     "part_adoucie_parmi_contestees": null,
+     "part_maintenue_parmi_contestees": null
+    },
+    "AUC": {
+     "tentatives": 5,
+     "contestees": 0,
+     "nationales": 0,
+     "sans_mouvement": 5,
+     "retiree": 0,
+     "retiree_parmi_contestees": 0,
+     "adoucie": 0,
+     "adoucie_parmi_contestees": 0,
+     "maintenue": 5,
+     "maintenue_parmi_contestees": 0,
+     "part_contestees": 0.0,
+     "part_retrait_parmi_contestees": null,
+     "part_adoucie_parmi_contestees": null,
+     "part_maintenue_parmi_contestees": null
+    }
+   },
+   "par_bord_gouvernement": {
+    "gauche": {
+     "tentatives": 27,
+     "contestees": 21,
+     "nationales": 6,
+     "sans_mouvement": 6,
+     "retiree": 6,
+     "retiree_parmi_contestees": 6,
+     "adoucie": 12,
+     "adoucie_parmi_contestees": 11,
+     "maintenue": 9,
+     "maintenue_parmi_contestees": 4,
+     "part_contestees": 0.78,
+     "part_retrait_parmi_contestees": 0.29,
+     "part_adoucie_parmi_contestees": 0.52,
+     "part_maintenue_parmi_contestees": 0.19
+    },
+    "droite": {
+     "tentatives": 14,
+     "contestees": 12,
+     "nationales": 8,
+     "sans_mouvement": 2,
+     "retiree": 7,
+     "retiree_parmi_contestees": 6,
+     "adoucie": 2,
+     "adoucie_parmi_contestees": 2,
+     "maintenue": 5,
+     "maintenue_parmi_contestees": 4,
+     "part_contestees": 0.86,
+     "part_retrait_parmi_contestees": 0.5,
+     "part_adoucie_parmi_contestees": 0.17,
+     "part_maintenue_parmi_contestees": 0.33
+    },
+    "centre et droite": {
+     "tentatives": 25,
+     "contestees": 22,
+     "nationales": 10,
+     "sans_mouvement": 3,
+     "retiree": 9,
+     "retiree_parmi_contestees": 7,
+     "adoucie": 9,
+     "adoucie_parmi_contestees": 9,
+     "maintenue": 7,
+     "maintenue_parmi_contestees": 6,
+     "part_contestees": 0.88,
+     "part_retrait_parmi_contestees": 0.32,
+     "part_adoucie_parmi_contestees": 0.41,
+     "part_maintenue_parmi_contestees": 0.27
+    }
+   },
+   "par_majorite": {
+    "abs": {
+     "tentatives": 52,
+     "contestees": 44,
+     "nationales": 17,
+     "sans_mouvement": 8,
+     "retiree": 16,
+     "retiree_parmi_contestees": 15,
+     "adoucie": 18,
+     "adoucie_parmi_contestees": 17,
+     "maintenue": 18,
+     "maintenue_parmi_contestees": 12,
+     "part_contestees": 0.85,
+     "part_retrait_parmi_contestees": 0.34,
+     "part_adoucie_parmi_contestees": 0.39,
+     "part_maintenue_parmi_contestees": 0.27
+    },
+    "rel": {
+     "tentatives": 14,
+     "contestees": 11,
+     "nationales": 7,
+     "sans_mouvement": 3,
+     "retiree": 6,
+     "retiree_parmi_contestees": 4,
+     "adoucie": 5,
+     "adoucie_parmi_contestees": 5,
+     "maintenue": 3,
+     "maintenue_parmi_contestees": 2,
+     "part_contestees": 0.79,
+     "part_retrait_parmi_contestees": 0.36,
+     "part_adoucie_parmi_contestees": 0.45,
+     "part_maintenue_parmi_contestees": 0.18
+    }
+   },
+   "par_famille": {
+    "mouvements de rue et de grève (SJG, DCF, TRV, ECO)": {
+     "tentatives": 35,
+     "contestees": 34,
+     "nationales": 19,
+     "sans_mouvement": 1,
+     "retiree": 15,
+     "retiree_parmi_contestees": 15,
+     "adoucie": 7,
+     "adoucie_parmi_contestees": 7,
+     "maintenue": 13,
+     "maintenue_parmi_contestees": 12,
+     "part_contestees": 0.97,
+     "part_retrait_parmi_contestees": 0.44,
+     "part_adoucie_parmi_contestees": 0.21,
+     "part_maintenue_parmi_contestees": 0.35
+    },
+    "frondes de professions, de secteurs et du patronat (PEI, PRO, ARR, POL)": {
+     "tentatives": 21,
+     "contestees": 21,
+     "nationales": 5,
+     "sans_mouvement": 0,
+     "retiree": 4,
+     "retiree_parmi_contestees": 4,
+     "adoucie": 15,
+     "adoucie_parmi_contestees": 15,
+     "maintenue": 2,
+     "maintenue_parmi_contestees": 2,
+     "part_contestees": 1.0,
+     "part_retrait_parmi_contestees": 0.19,
+     "part_adoucie_parmi_contestees": 0.71,
+     "part_maintenue_parmi_contestees": 0.1
+    }
+   },
+   "mouvements_nationaux": {
+    "tentatives": 24,
+    "contestees": 24,
+    "nationales": 24,
+    "sans_mouvement": 0,
+    "retiree": 10,
+    "retiree_parmi_contestees": 10,
+    "adoucie": 8,
+    "adoucie_parmi_contestees": 8,
+    "maintenue": 6,
+    "maintenue_parmi_contestees": 6,
+    "part_contestees": 1.0,
+    "part_retrait_parmi_contestees": 0.42,
+    "part_adoucie_parmi_contestees": 0.33,
+    "part_maintenue_parmi_contestees": 0.25
+   },
+   "mouvements_limites": {
+    "tentatives": 31,
+    "contestees": 31,
+    "nationales": 0,
+    "sans_mouvement": 0,
+    "retiree": 9,
+    "retiree_parmi_contestees": 9,
+    "adoucie": 14,
+    "adoucie_parmi_contestees": 14,
+    "maintenue": 8,
+    "maintenue_parmi_contestees": 8,
+    "part_contestees": 1.0,
+    "part_retrait_parmi_contestees": 0.29,
+    "part_adoucie_parmi_contestees": 0.45,
+    "part_maintenue_parmi_contestees": 0.26
+   }
+  },
+  "biais_de_selection": "La liste part des épisodes contestés. La part de tentatives contestées est donc surestimée pour les types dont les tentatives sans histoire n'ont pas été recensées. Les valeurs proposées sont arrondies vers le bas quand le dénominateur manque.",
+  "echelle_symetrique": {
+   "question_posee": "Quand un gouvernement a tenté ce type de mesure depuis 1981, à quelle fréquence une contestation organisée de portée nationale a-t-elle suivi ?",
+   "criteres": [
+    "Perdants identifiables et organisés : la mesure impose une perte immédiate et visible à un groupe doté d'une organisation capable d'agir à l'échelle du pays (confédérations syndicales, organisations lycéennes et étudiantes, ordre ou syndicat d'une profession, syndicats agricoles, fédérations de transporteurs, organisations patronales, réseaux familiaux et confessionnels, syndicats de police, associations écologistes).",
+    "Précédents français depuis 1981 pour le même type de mesure : part des tentatives suivies d'une contestation organisée, et ampleur de celle-ci (nationale à partir de 100 000 manifestants selon la police, d'un blocage ou d'une grève d'ampleur nationale, ou d'une pétition de plus d'un million de signatures ; sectorielle en dessous).",
+    "Ampleur de la mesure : seuils écrits dans le barème (plus de 150 000 postes, généralisation à tout le territoire, plusieurs millions de ménages perdants)."
+   ],
+   "regles_de_symetrie": [
+    "La valeur dépend du type et de l'ampleur de la mesure, jamais du candidat qui la porte.",
+    "Deux programmes qui contiennent la même mesure reçoivent la même valeur.",
+    "Une mesure et son inverse se notent de la même façon, en regardant qui perd : l'école privée a mobilisé contre le projet Savary en 1984 et l'école publique contre la révision de la loi Falloux en 1994.",
+    "Compte comme contestation toute action organisée qui a obligé le gouvernement à répondre : manifestation, grève, blocage, fronde d'une profession ou d'un secteur, pétition de plus d'un million de signatures.",
+    "L'obstacle parlementaire et le Conseil constitutionnel ne passent pas par `conflict` : ils relèvent de la voie d'adoption et des champs `pLegal` et `cons`."
+   ],
+   "niveaux": [
+    {
+     "valeur": 0.7,
+     "critere": "Au moins deux tiers des tentatives suivies d'un mouvement national, sur trois précédents ou plus."
+    },
+    {
+     "valeur": 0.6,
+     "critere": "Chaque tentative suivie d'un mouvement national de plus de 250 000 manifestants selon la police, moins de trois précédents."
+    },
+    {
+     "valeur": 0.5,
+     "critere": "Au moins la moitié des tentatives suivies d'un mouvement national ou d'un blocage, perte immédiate pour plusieurs millions de personnes ou pour un statut entier."
+    },
+    {
+     "valeur": 0.4,
+     "critere": "La plupart des tentatives contestées par un groupe capable de faire grève ou de bloquer, à l'échelle nationale ou sectorielle."
+    },
+    {
+     "valeur": 0.3,
+     "critere": "Contestation récurrente, le plus souvent sectorielle ou inférieure à 100 000 manifestants, ou nationale avec une loi le plus souvent maintenue."
+    },
+    {
+     "valeur": 0.15,
+     "critere": "Opposants organisés identifiés, sans précédent français de mouvement depuis 1981, ou précédents limités au Parlement et au Conseil constitutionnel."
+    },
+    {
+     "valeur": 0.0,
+     "critere": "Pas de perdants organisés : le champ reste vide."
+    }
+   ],
+   "bareme": [
+    {
+     "conflict": 0.7,
+     "part_de_retraits_conseillee": 0.4,
+     "statut": "inchangé",
+     "type": "Recul de l'âge légal ou allongement de la durée de cotisation",
+     "base_observee": "7 tentatives depuis 1993 : 5 mouvements nationaux (1995, 2003, 2010, 2019-2020, 2023), 1 mobilisation faible (2013), 1 sans mouvement (1993) ; 2 retraits sur 5 mouvements",
+     "programmes_typiques": "droite et centre"
+    },
+    {
+     "conflict": 0.6,
+     "part_de_retraits_conseillee": 0.8,
+     "statut": "nouveau",
+     "type": "Remise en cause du financement ou du statut de l'école privée, dans un sens ou dans l'autre",
+     "base_observee": "2 tentatives (1984, 1993-1994), 2 mouvements nationaux (850 000 et 260 000 manifestants selon la police), 2 échecs",
+     "programmes_typiques": "gauche si le financement est réduit, droite s'il est étendu"
+    },
+    {
+     "conflict": 0.5,
+     "part_de_retraits_conseillee": 0.6,
+     "statut": "étendu",
+     "type": "Hausse visible de la fiscalité des carburants, écotaxe sur les poids lourds, taxe carbone",
+     "base_observee": "7 tentatives : 5 contestées dont 3 à l'échelle nationale (2000, 2018, 2024), 1 abandon après censure (2010), 1 sans contestation (2014) ; 4 retraits, 2 adoucissements",
+     "programmes_typiques": "écologistes, gauche, centre"
+    },
+    {
+     "conflict": 0.5,
+     "part_de_retraits_conseillee": 0.5,
+     "statut": "inchangé",
+     "type": "Baisse ou gel des pensions",
+     "base_observee": "2 tentatives : hausse de CSG de 2018 adoucie, gel de 2024 annulé par la censure du gouvernement",
+     "programmes_typiques": "droite et centre"
+    },
+    {
+     "conflict": 0.5,
+     "part_de_retraits_conseillee": 0.3,
+     "statut": "inchangé",
+     "type": "Plus de 150 000 postes publics supprimés, fin du statut",
+     "base_observee": "4 épisodes sur le statut, les postes et l'organisation des services publics, tous contestés : 1 retrait (Bercy, 2000), 1 adoucissement (postes d'enseignants, 2026), 2 maintiens (Sécurité sociale 1995, SNCF 2018)",
+     "programmes_typiques": "droite et centre"
+    },
+    {
+     "conflict": 0.4,
+     "part_de_retraits_conseillee": 0.5,
+     "statut": "étendu",
+     "type": "Assouplissement du droit du travail, hausse de la durée du travail, suppression de jours fériés",
+     "base_observee": "6 tentatives, toutes contestées, 3 à l'échelle nationale ; 3 retraits (CIP 1994, CPE 2006, jours fériés 2025), 1 adoucissement, 2 maintiens",
+     "programmes_typiques": "droite et centre"
+    },
+    {
+     "conflict": 0.4,
+     "part_de_retraits_conseillee": 0.2,
+     "statut": "nouveau",
+     "type": "Revenu, tarifs, installation ou monopole d'une profession organisée (médecins, professions du droit, taxis, buralistes, indépendants)",
+     "base_observee": "6 épisodes, tous contestés par la profession ; 1 retrait (taxis, 2008), 5 adoucissements",
+     "programmes_typiques": "tous bords"
+    },
+    {
+     "conflict": 0.4,
+     "part_de_retraits_conseillee": 0.5,
+     "statut": "nouveau",
+     "type": "Durcissement des normes agricoles, restriction des pesticides ou de la chasse",
+     "base_observee": "2 épisodes (chasse 1998, plan Ecophyto 2024), 2 mouvements nationaux ; 1 adoucissement, 1 retrait",
+     "programmes_typiques": "écologistes et gauche"
+    },
+    {
+     "conflict": 0.4,
+     "part_de_retraits_conseillee": 0.2,
+     "statut": "nouveau",
+     "type": "Contrainte générale sur les automobilistes : limitation de vitesse, permis, zones à faibles émissions",
+     "base_observee": "3 épisodes, tous contestés (1992, 2018, 2025-2026) ; 2 adoucissements, 1 maintien obtenu par la censure de la suppression votée",
+     "programmes_typiques": "écologistes, gauche, centre"
+    },
+    {
+     "conflict": 0.3,
+     "part_de_retraits_conseillee": 0.1,
+     "statut": "nouveau",
+     "type": "Impôt nouveau ou alourdi visant les entrepreneurs, les épargnants, le patrimoine financier ou professionnel, les très hauts revenus",
+     "base_observee": "6 tentatives : 3 frondes (plus-values 2012, taxe sur l'EBE 2013, PEA et PEL 2013), 1 censure (taxe à 75 %), 2 sans contestation (IGF 1982, surtaxe de 2025) ; aucun retrait complet, 4 adoucissements",
+     "programmes_typiques": "gauche, et droite nationale pour l'impôt sur la fortune financière"
+    },
+    {
+     "conflict": 0.3,
+     "part_de_retraits_conseillee": 0.4,
+     "statut": "nouveau",
+     "type": "Encadrement ou blocage des prix, des marges ou des loyers imposé à un secteur",
+     "base_observee": "3 tentatives : 1 retrait en huit jours (vente à perte, 2023), 1 adoucissement (loi ALUR, 2014), 1 maintien jusqu'à l'alternance (loi Quilliot, 1982)",
+     "programmes_typiques": "gauche"
+    },
+    {
+     "conflict": 0.3,
+     "part_de_retraits_conseillee": 0.4,
+     "statut": "nouveau",
+     "type": "Réforme de société clivante : union, filiation, bioéthique, genre à l'école",
+     "base_observee": "5 épisodes, tous contestés : 3 lois maintenues (PACS, mariage, PMA), 2 projets retirés (loi famille et ABCD de l'égalité, 2014)",
+     "programmes_typiques": "gauche et centre"
+    },
+    {
+     "conflict": 0.3,
+     "part_de_retraits_conseillee": 0.3,
+     "statut": "nouveau",
+     "type": "Assouplissement contesté de normes environnementales (pesticides, eau, artificialisation, zones à faibles émissions), grand projet d'infrastructure",
+     "base_observee": "3 épisodes : loi Duplomb adoucie par censure (2025, pétition de 2,1 millions de signatures), suppression des ZFE censurée (2026), aéroport de Notre-Dame-des-Landes abandonné (2018)",
+     "programmes_typiques": "droite"
+    },
+    {
+     "conflict": 0.3,
+     "part_de_retraits_conseillee": 0.3,
+     "statut": "nouveau",
+     "type": "Réforme de la doctrine ou des unités de police contestée par les syndicats de policiers",
+     "base_observee": "1 épisode (clé d'étranglement, 2020) : recul en une semaine. Valeur de jugement, un seul précédent",
+     "programmes_typiques": "gauche"
+    },
+    {
+     "conflict": 0.3,
+     "part_de_retraits_conseillee": 0.4,
+     "statut": "inchangé",
+     "type": "Assurance chômage, loi immigration restrictive, réforme contestée de l'école ou de l'université, privatisation",
+     "base_observee": "École et université : 5 épisodes contestés, 2 retraits. Immigration et libertés : 3 lois contestées par la gauche, toutes adoucies, aucune retirée",
+     "programmes_typiques": "droite et centre ; gauche pour l'école"
+    },
+    {
+     "conflict": 0.15,
+     "part_de_retraits_conseillee": 0.2,
+     "statut": "étendu",
+     "type": "Surtaxe sur les bénéfices des grands groupes, suppression d'aides aux entreprises, nationalisation indemnisée, contrainte nouvelle sur les employeurs (durée du travail réduite, salaires indexés), service national ou civique obligatoire, régularisation, autre mesure contestée",
+     "base_observee": "35 heures en 1999 : rassemblement patronal, loi maintenue. Nationalisations de 1982 : bataille parlementaire et constitutionnelle, loi maintenue. Surtaxe de 2025 adoptée sans fronde. Service national universel jamais généralisé, pour son coût. Aucun mouvement recensé contre une régularisation",
+     "programmes_typiques": "tous bords"
+    }
+   ]
+  },
+  "application_indicative": {
+   "melenchon": {
+    "mesures": [
+     {
+      "id": "isf-capital",
+      "titre": "ISF climatique, revenus du capital imposés au barème",
+      "actuel": null,
+      "propose": 0.3,
+      "type": "impôt visant entrepreneurs, épargnants, patrimoine"
+     },
+     {
+      "id": "zucman",
+      "titre": "Impôt plancher de 2 % sur les patrimoines de plus de 100 M€",
+      "actuel": null,
+      "propose": 0.3,
+      "type": "impôt visant entrepreneurs, épargnants, patrimoine"
+     },
+     {
+      "id": "successions",
+      "titre": "Héritage plafonné à 12 M€, barème des successions plus progressif",
+      "actuel": null,
+      "propose": 0.3,
+      "type": "impôt visant entrepreneurs, épargnants, patrimoine"
+     },
+     {
+      "id": "superprofits",
+      "titre": "Taxe sur les superprofits des grandes entreprises",
+      "actuel": null,
+      "propose": 0.15,
+      "type": "surtaxe ou aides des entreprises"
+     },
+     {
+      "id": "fiscalite-entreprises",
+      "titre": "Impôt sur les sociétés progressif, CVAE, taxes sur la finance",
+      "actuel": null,
+      "propose": 0.15,
+      "type": "surtaxe ou aides des entreprises"
+     },
+     {
+      "id": "impot-universel",
+      "titre": "Taxe universelle sur les multinationales, taxe GAFAM à 15 %",
+      "actuel": null,
+      "propose": 0.15,
+      "type": "surtaxe ou aides des entreprises"
+     },
+     {
+      "id": "niches",
+      "titre": "22 Md€ de niches fiscales et sociales supprimées",
+      "actuel": null,
+      "propose": 0.15,
+      "type": "surtaxe ou aides des entreprises"
+     },
+     {
+      "id": "ir-14",
+      "titre": "Impôt sur le revenu à 14 tranches, fin du quotient conjugal",
+      "actuel": null,
+      "propose": 0.15,
+      "type": "autre mesure contestée (impôt direct des ménages)"
+     },
+     {
+      "id": "loyers",
+      "titre": "Loyers gelés puis encadrés dans tout le pays",
+      "actuel": null,
+      "propose": 0.3,
+      "type": "encadrement des prix, des marges ou des loyers"
+     },
+     {
+      "id": "blocage-prix",
+      "titre": "Blocage des prix de première nécessité, carburant à 1,70 € le litre",
+      "actuel": null,
+      "propose": 0.3,
+      "type": "encadrement des prix, des marges ou des loyers"
+     },
+     {
+      "id": "nationalisations",
+      "titre": "Nationalisation des autoroutes, d'aéroports, d'Engie et d'autres",
+      "actuel": null,
+      "propose": 0.15,
+      "type": "nationalisation indemnisée"
+     },
+     {
+      "id": "pole-bancaire",
+      "titre": "Pôle public bancaire, 100 Md€ de financements de plus par an",
+      "actuel": null,
+      "propose": 0.15,
+      "type": "nationalisation indemnisée"
+     },
+     {
+      "id": "energie",
+      "titre": "Arrêt des EPR2, 100 % renouvelables, pôle public de l'énergie",
+      "actuel": null,
+      "propose": 0.15,
+      "type": "autre mesure contestée, sans précédent de mouvement"
+     },
+     {
+      "id": "secu-100",
+      "titre": "100 % Sécu : remboursement intégral des soins prescrits",
+      "actuel": null,
+      "propose": 0.4,
+      "type": "profession organisée"
+     },
+     {
+      "id": "code-travail",
+      "titre": "Lois El Khomri et Pénicaud abrogées, 32 heures et sixième semaine",
+      "actuel": null,
+      "propose": 0.15,
+      "type": "contrainte nouvelle sur les employeurs"
+     },
+     {
+      "id": "indexation-salaires",
+      "titre": "Salaires indexés sur l'inflation",
+      "actuel": null,
+      "propose": 0.15,
+      "type": "contrainte nouvelle sur les employeurs"
+     },
+     {
+      "id": "police",
+      "titre": "Police de proximité, suppression des BAC et de la BRAV-M",
+      "actuel": 0.15,
+      "propose": 0.3,
+      "type": "doctrine et unités de police"
+     },
+     {
+      "id": "regularisation",
+      "titre": "Régularisation des travailleurs, étudiants et parents sans papiers",
+      "actuel": null,
+      "propose": 0.15,
+      "type": "autre mesure contestée, sans précédent de mouvement"
+     },
+     {
+      "id": "cannabis",
+      "titre": "Cannabis légalisé sous monopole d'État",
+      "actuel": null,
+      "propose": 0.15,
+      "type": "autre mesure contestée, sans précédent de mouvement"
+     }
+    ],
+    "somme_actuelle": 0.3,
+    "somme_proposee": 4.15,
+    "mesures_notees_avant": 2,
+    "mesures_notees_apres": 20,
+    "mesures_total": 45
+   },
+   "glucksmann": {
+    "mesures": [
+     {
+      "id": "mega-heritages",
+      "titre": "Taxe sur les plus grosses successions",
+      "actuel": null,
+      "propose": 0.3,
+      "type": "impôt visant entrepreneurs, épargnants, patrimoine"
+     },
+     {
+      "id": "cepic",
+      "titre": "Contribution exceptionnelle sur les patrimoines de plus de 100 M€",
+      "actuel": null,
+      "propose": 0.3,
+      "type": "impôt visant entrepreneurs, épargnants, patrimoine"
+     },
+     {
+      "id": "taxe-zucman",
+      "titre": "Impôt plancher de 2 % sur les patrimoines de plus de 100 M€",
+      "actuel": null,
+      "propose": 0.3,
+      "type": "impôt visant entrepreneurs, épargnants, patrimoine"
+     },
+     {
+      "id": "niches-entreprises",
+      "titre": "Révision des niches et des aides aux entreprises",
+      "actuel": null,
+      "propose": 0.15,
+      "type": "surtaxe ou aides des entreprises"
+     },
+     {
+      "id": "superprofits-energie",
+      "titre": "Taxe européenne sur les superprofits pétroliers et gaziers",
+      "actuel": null,
+      "propose": 0.15,
+      "type": "surtaxe ou aides des entreprises"
+     },
+     {
+      "id": "fiscalite-aerienne",
+      "titre": "Taxation du transport aérien, des jets privés et des yachts",
+      "actuel": null,
+      "propose": 0.15,
+      "type": "surtaxe ou aides des entreprises"
+     },
+     {
+      "id": "marges-carburant",
+      "titre": "Baisse de 20 centimes par litre de carburant",
+      "actuel": null,
+      "propose": 0.3,
+      "type": "encadrement des prix, des marges ou des loyers"
+     },
+     {
+      "id": "logement",
+      "titre": "Objectif de 420 000 logements et encadrement des loyers",
+      "actuel": null,
+      "propose": 0.3,
+      "type": "encadrement des prix, des marges ou des loyers"
+     },
+     {
+      "id": "agriculture",
+      "titre": "Réforme de la PAC, prix planchers, sortie de pesticides",
+      "actuel": 0.15,
+      "propose": 0.4,
+      "type": "durcissement des normes agricoles"
+     },
+     {
+      "id": "ecole-mixite-orientation",
+      "titre": "Parcoursup abrogé, aide à l'école privée liée à la mixité sociale",
+      "actuel": 0.15,
+      "propose": 0.3,
+      "type": "réforme contestée de l'école"
+     },
+     {
+      "id": "regularisation",
+      "titre": "Régularisation d'environ 300 000 travailleurs sans papiers",
+      "actuel": null,
+      "propose": 0.15,
+      "type": "autre mesure contestée, sans précédent de mouvement"
+     }
+    ],
+    "somme_actuelle": 0.45,
+    "somme_proposee": 2.95,
+    "mesures_notees_avant": 3,
+    "mesures_notees_apres": 12,
+    "mesures_total": 41
+   },
+   "le-pen": {
+    "mesures": [
+     {
+      "id": "fortune-financiere",
+      "titre": "Impôt sur la fortune financière à la place de l'IFI",
+      "actuel": null,
+      "propose": 0.3,
+      "type": "impôt visant entrepreneurs, épargnants, patrimoine"
+     },
+     {
+      "id": "grands-groupes",
+      "titre": "Impôt sur les sociétés assis sur le chiffre d'affaires en France",
+      "actuel": null,
+      "propose": 0.15,
+      "type": "surtaxe ou aides des entreprises"
+     },
+     {
+      "id": "rachats-actions-exceptionnelle",
+      "titre": "Taxe exceptionnelle sur les rachats d'actions et superdividendes",
+      "actuel": null,
+      "propose": 0.15,
+      "type": "surtaxe ou aides des entreprises"
+     },
+     {
+      "id": "autoroutes-fonds-souverain",
+      "titre": "Nationalisation des autoroutes et fonds souverain",
+      "actuel": null,
+      "propose": 0.15,
+      "type": "nationalisation indemnisée"
+     },
+     {
+      "id": "moratoire-renouvelables",
+      "titre": "Moratoire sur l'éolien et le solaire, fin des subventions",
+      "actuel": null,
+      "propose": 0.15,
+      "type": "autre mesure contestée, sans précédent de mouvement"
+     },
+     {
+      "id": "logement-construction",
+      "titre": "Fin de la loi SRU et du zéro artificialisation nette",
+      "actuel": null,
+      "propose": 0.3,
+      "type": "assouplissement de normes environnementales"
+     },
+     {
+      "id": "simplification",
+      "titre": "Ordonnances de simplification, fin des surtranspositions",
+      "actuel": null,
+      "propose": 0.15,
+      "type": "assouplissement de normes environnementales"
+     }
+    ],
+    "somme_actuelle": 1.8,
+    "somme_proposee": 3.15,
+    "mesures_notees_avant": 9,
+    "mesures_notees_apres": 16,
+    "mesures_total": 45
+   },
+   "lisnard": {
+    "mesures": [
+     {
+      "id": "sru-zan",
+      "titre": "Suppression du ZAN, des ZFE et de l'article 55 de la loi SRU",
+      "actuel": null,
+      "propose": 0.3,
+      "type": "assouplissement de normes environnementales"
+     },
+     {
+      "id": "agriculture",
+      "titre": "Agriculture : fin des surtranspositions, NTG, stockage d'eau",
+      "actuel": null,
+      "propose": 0.3,
+      "type": "assouplissement de normes environnementales"
+     },
+     {
+      "id": "normes",
+      "titre": "Moratoire sur les normes et fin des surtranspositions",
+      "actuel": null,
+      "propose": 0.15,
+      "type": "assouplissement de normes environnementales"
+     },
+     {
+      "id": "enr",
+      "titre": "Renouvelables sans soutien public particulier",
+      "actuel": null,
+      "propose": 0.15,
+      "type": "autre mesure contestée, sans précédent de mouvement"
+     },
+     {
+      "id": "aides-entreprises",
+      "titre": "Fin des subventions qui compensent les charges",
+      "actuel": null,
+      "propose": 0.15,
+      "type": "surtaxe ou aides des entreprises"
+     }
+    ],
+    "somme_actuelle": 4.85,
+    "somme_proposee": 5.9,
+    "mesures_notees_avant": 17,
+    "mesures_notees_apres": 22,
+    "mesures_total": 44
+   },
+   "philippe": {
+    "mesures": [
+     {
+      "id": "soins-organisation",
+      "titre": "Déserts médicaux, formation des soignants, autonomie des hôpitaux",
+      "actuel": 0.15,
+      "propose": 0.4,
+      "type": "profession organisée"
+     },
+     {
+      "id": "capitalisation",
+      "titre": "Capitalisation collective obligatoire, PER à 500 €",
+      "actuel": null,
+      "propose": 0.15,
+      "type": "autre mesure contestée, sans précédent de mouvement"
+     },
+     {
+      "id": "regroupement-familial",
+      "titre": "Moratoire sur le regroupement familial",
+      "actuel": null,
+      "propose": 0.3,
+      "type": "loi immigration restrictive"
+     },
+     {
+      "id": "aides-etrangers",
+      "titre": "Aides sociales aux étrangers alignées sur la moyenne européenne",
+      "actuel": null,
+      "propose": 0.15,
+      "type": "autre mesure contestée, sans précédent de mouvement"
+     },
+     {
+      "id": "pacte-fiscal",
+      "titre": "50 Md€ d'impôts de production et 50 Md€ d'aides en moins",
+      "actuel": null,
+      "propose": 0.15,
+      "type": "surtaxe ou aides des entreprises"
+     },
+     {
+      "id": "normes-simplification",
+      "titre": "Loi annuelle de suppression de normes, fin des surtranspositions",
+      "actuel": null,
+      "propose": 0.15,
+      "type": "assouplissement de normes environnementales"
+     },
+     {
+      "id": "logements-normes",
+      "titre": "4 millions de logements en dix ans, moratoire sur les normes",
+      "actuel": null,
+      "propose": 0.15,
+      "type": "assouplissement de normes environnementales"
+     }
+    ],
+    "somme_actuelle": 4.65,
+    "somme_proposee": 5.95,
+    "mesures_notees_avant": 15,
+    "mesures_notees_apres": 21,
+    "mesures_total": 38
+   }
+  },
+  "conseil_constitutionnel": {
+   "bilan_officiel_dc": {
+    "periode": "1er janvier 1959 au 30 juin 2026",
+    "conformite": 464,
+    "non_conformite_partielle": 407,
+    "non_conformite_totale": 20,
+    "autres": 10,
+    "total": 901,
+    "part_avec_censure": 0.474,
+    "url": "https://www.conseil-constitutionnel.fr/bilan-statistique",
+    "statut": "source secondaire lue (page du Conseil lue par un outil de résumé)"
+   },
+   "bilan_officiel_qpc": {
+    "periode": "1er mars 2010 au 30 juin 2026",
+    "conformite": 697,
+    "non_conformite_partielle": 79,
+    "non_conformite_totale": 269,
+    "autres": 46,
+    "total": 1091,
+    "part_avec_censure": 0.319,
+    "url": "https://www.conseil-constitutionnel.fr/bilan-statistique",
+    "statut": "source secondaire lue (page du Conseil lue par un outil de résumé)"
+   },
+   "stock_par_type": {
+    "Loi ordinaire": 622,
+    "Loi organique": 188,
+    "Règlement des assemblées": 90,
+    "Traité": 14,
+    "Total DC": 914,
+    "url": "https://www.conseil-constitutionnel.fr/les-decisions/type/dc"
+   },
+   "echantillon_par_type": {
+    "lois_de_finances": {
+     "decisions": 6,
+     "avec_censure": 5,
+     "avec_reserve": 2,
+     "conformes_sans_reserve": 0,
+     "part_censure": 0.83,
+     "part_reserve": 0.33,
+     "part_conforme": 0.0,
+     "part_censure_ou_reserve": 1.0
+    },
+    "lois_de_financement_securite_sociale": {
+     "decisions": 6,
+     "avec_censure": 6,
+     "avec_reserve": 2,
+     "conformes_sans_reserve": 0,
+     "part_censure": 1.0,
+     "part_reserve": 0.33,
+     "part_conforme": 0.0,
+     "part_censure_ou_reserve": 1.0
+    },
+    "autres_lois_ordinaires": {
+     "decisions": 64,
+     "avec_censure": 38,
+     "avec_reserve": 30,
+     "conformes_sans_reserve": 18,
+     "part_censure": 0.59,
+     "part_reserve": 0.47,
+     "part_conforme": 0.28,
+     "part_censure_ou_reserve": 0.72
+    },
+    "toutes_lois_ordinaires": {
+     "decisions": 76,
+     "avec_censure": 49,
+     "avec_reserve": 34,
+     "conformes_sans_reserve": 18,
+     "part_censure": 0.64,
+     "part_reserve": 0.45,
+     "part_conforme": 0.24,
+     "part_censure_ou_reserve": 0.76
+    },
+    "lois_organiques": {
+     "decisions": 40,
+     "avec_censure": 8,
+     "avec_reserve": 11,
+     "conformes_sans_reserve": 26,
+     "part_censure": 0.2,
+     "part_reserve": 0.28,
+     "part_conforme": 0.65,
+     "part_censure_ou_reserve": 0.35
+    },
+    "lois_ordinaires_majorite_absolue_2021_2022": {
+     "decisions": 17,
+     "avec_censure": 13,
+     "avec_reserve": 7,
+     "conformes_sans_reserve": 3,
+     "part_censure": 0.76,
+     "part_reserve": 0.41,
+     "part_conforme": 0.18,
+     "part_censure_ou_reserve": 0.82
+    },
+    "lois_ordinaires_majorite_relative_2022_2026": {
+     "decisions": 59,
+     "avec_censure": 36,
+     "avec_reserve": 27,
+     "conformes_sans_reserve": 15,
+     "part_censure": 0.61,
+     "part_reserve": 0.46,
+     "part_conforme": 0.25,
+     "part_censure_ou_reserve": 0.75
+    },
+    "periode_lois_ordinaires": "20 mai 2021 au 17 décembre 2026, 76 décisions",
+    "periode_lois_organiques": "28 juillet 2016 au 23 juillet 2026, 40 décisions",
+    "urls": [
+     "https://www.conseil-constitutionnel.fr/les-decisions/type/dc-loi",
+     "https://www.conseil-constitutionnel.fr/les-decisions/type/dc-lo"
+    ],
+    "statut": "source secondaire lue (liste du site du Conseil lue par un outil de résumé, classement par type fait ici)"
+   },
+   "decisions_lois_ordinaires": [
+    {
+     "numero": "2026-916",
+     "type": "autre",
+     "solution": "C-R"
+    },
+    {
+     "numero": "2026-910",
+     "type": "autre",
+     "solution": "C-R"
+    },
+    {
+     "numero": "2026-911",
+     "type": "autre",
+     "solution": "NCP"
+    },
+    {
+     "numero": "2026-915",
+     "type": "autre",
+     "solution": "NCP-R"
+    },
+    {
+     "numero": "2026-912",
+     "type": "autre",
+     "solution": "C"
+    },
+    {
+     "numero": "2026-913",
+     "type": "autre",
+     "solution": "C"
+    },
+    {
+     "numero": "2026-914",
+     "type": "autre",
+     "solution": "NCP-R"
+    },
+    {
+     "numero": "2026-907",
+     "type": "autre",
+     "solution": "C"
+    },
+    {
+     "numero": "2026-909",
+     "type": "autre",
+     "solution": "NCP-R"
+    },
+    {
+     "numero": "2026-906",
+     "type": "autre",
+     "solution": "C-R"
+    },
+    {
+     "numero": "2026-904",
+     "type": "autre",
+     "solution": "NCP-R"
+    },
+    {
+     "numero": "2026-903",
+     "type": "autre",
+     "solution": "NCP"
+    },
+    {
+     "numero": "2026-902",
+     "type": "autre",
+     "solution": "C-R"
+    },
+    {
+     "numero": "2026-901",
+     "type": "lf",
+     "solution": "NCP-R"
+    },
+    {
+     "numero": "2026-900",
+     "type": "autre",
+     "solution": "C-R"
+    },
+    {
+     "numero": "2025-899",
+     "type": "lfss",
+     "solution": "NCP"
+    },
+    {
+     "numero": "2025-896",
+     "type": "autre",
+     "solution": "NCP"
+    },
+    {
+     "numero": "2025-892",
+     "type": "autre",
+     "solution": "C"
+    },
+    {
+     "numero": "2025-891",
+     "type": "autre",
+     "solution": "NCP-R"
+    },
+    {
+     "numero": "2025-895",
+     "type": "autre",
+     "solution": "NCP-R"
+    },
+    {
+     "numero": "2025-894",
+     "type": "autre",
+     "solution": "C-R"
+    },
+    {
+     "numero": "2025-890",
+     "type": "autre",
+     "solution": "C"
+    },
+    {
+     "numero": "2025-889",
+     "type": "autre",
+     "solution": "C"
+    },
+    {
+     "numero": "2025-887",
+     "type": "autre",
+     "solution": "NCP"
+    },
+    {
+     "numero": "2025-886",
+     "type": "autre",
+     "solution": "NCP"
+    },
+    {
+     "numero": "2025-885",
+     "type": "autre",
+     "solution": "NCP-R"
+    },
+    {
+     "numero": "2025-883",
+     "type": "autre",
+     "solution": "C"
+    },
+    {
+     "numero": "2025-881",
+     "type": "autre",
+     "solution": "C-R"
+    },
+    {
+     "numero": "2025-879",
+     "type": "autre",
+     "solution": "C"
+    },
+    {
+     "numero": "2025-878",
+     "type": "autre",
+     "solution": "NCP-R"
+    },
+    {
+     "numero": "2025-876",
+     "type": "autre",
+     "solution": "NCP"
+    },
+    {
+     "numero": "2025-875",
+     "type": "lfss",
+     "solution": "NCP-R"
+    },
+    {
+     "numero": "2025-874",
+     "type": "lf",
+     "solution": "NCP"
+    },
+    {
+     "numero": "2024-869",
+     "type": "autre",
+     "solution": "NCP-R"
+    },
+    {
+     "numero": "2024-868",
+     "type": "autre",
+     "solution": "C"
+    },
+    {
+     "numero": "2024-866",
+     "type": "autre",
+     "solution": "NCP-R"
+    },
+    {
+     "numero": "2024-865",
+     "type": "autre",
+     "solution": "NCP"
+    },
+    {
+     "numero": "2023-863",
+     "type": "autre",
+     "solution": "NCP-R"
+    },
+    {
+     "numero": "2023-862",
+     "type": "lf",
+     "solution": "NCP"
+    },
+    {
+     "numero": "2023-859",
+     "type": "autre",
+     "solution": "C"
+    },
+    {
+     "numero": "2023-860",
+     "type": "lfss",
+     "solution": "NCP-R"
+    },
+    {
+     "numero": "2023-858",
+     "type": "autre",
+     "solution": "NCP-R"
+    },
+    {
+     "numero": "2023-857",
+     "type": "autre",
+     "solution": "C"
+    },
+    {
+     "numero": "2023-855",
+     "type": "autre",
+     "solution": "NCP-R"
+    },
+    {
+     "numero": "2023-854",
+     "type": "autre",
+     "solution": "NCP"
+    },
+    {
+     "numero": "2023-853",
+     "type": "autre",
+     "solution": "NCP-R"
+    },
+    {
+     "numero": "2023-852",
+     "type": "autre",
+     "solution": "C"
+    },
+    {
+     "numero": "2023-851",
+     "type": "autre",
+     "solution": "NCP"
+    },
+    {
+     "numero": "2023-850",
+     "type": "autre",
+     "solution": "NCP-R"
+    },
+    {
+     "numero": "2023-849",
+     "type": "lfss",
+     "solution": "NCP"
+    },
+    {
+     "numero": "2023-848",
+     "type": "autre",
+     "solution": "NCP"
+    },
+    {
+     "numero": "2022-846",
+     "type": "autre",
+     "solution": "NCP"
+    },
+    {
+     "numero": "2022-847",
+     "type": "lf",
+     "solution": "NCP"
+    },
+    {
+     "numero": "2022-845",
+     "type": "lfss",
+     "solution": "NCP"
+    },
+    {
+     "numero": "2022-844",
+     "type": "autre",
+     "solution": "C"
+    },
+    {
+     "numero": "2022-841",
+     "type": "autre",
+     "solution": "C"
+    },
+    {
+     "numero": "2022-843",
+     "type": "autre",
+     "solution": "NCP-R"
+    },
+    {
+     "numero": "2022-842",
+     "type": "lf",
+     "solution": "C-R"
+    },
+    {
+     "numero": "2022-840",
+     "type": "autre",
+     "solution": "C"
+    },
+    {
+     "numero": "2022-839",
+     "type": "autre",
+     "solution": "NCP"
+    },
+    {
+     "numero": "2022-837",
+     "type": "autre",
+     "solution": "C"
+    },
+    {
+     "numero": "2022-835",
+     "type": "autre",
+     "solution": "NCP-R"
+    },
+    {
+     "numero": "2021-834",
+     "type": "autre",
+     "solution": "NCP-R"
+    },
+    {
+     "numero": "2021-833",
+     "type": "lf",
+     "solution": "NCP"
+    },
+    {
+     "numero": "2021-830",
+     "type": "autre",
+     "solution": "C"
+    },
+    {
+     "numero": "2021-832",
+     "type": "lfss",
+     "solution": "NCP"
+    },
+    {
+     "numero": "2021-828",
+     "type": "autre",
+     "solution": "NCP"
+    },
+    {
+     "numero": "2021-826",
+     "type": "autre",
+     "solution": "NCP"
+    },
+    {
+     "numero": "2021-825",
+     "type": "autre",
+     "solution": "NCP"
+    },
+    {
+     "numero": "2021-823",
+     "type": "autre",
+     "solution": "NCP-R"
+    },
+    {
+     "numero": "2021-824",
+     "type": "autre",
+     "solution": "NCP-R"
+    },
+    {
+     "numero": "2021-822",
+     "type": "autre",
+     "solution": "NCP-R"
+    },
+    {
+     "numero": "2021-821",
+     "type": "autre",
+     "solution": "C"
+    },
+    {
+     "numero": "2021-819",
+     "type": "autre",
+     "solution": "C-R"
+    },
+    {
+     "numero": "2021-818",
+     "type": "autre",
+     "solution": "NCP"
+    },
+    {
+     "numero": "2021-817",
+     "type": "autre",
+     "solution": "NCP-R"
+    }
+   ],
+   "voies_particulieres": [
+    {
+     "voie": "Loi adoptée par référendum (article 11)",
+     "controle": "aucun contrôle après le vote : le Conseil se déclare incompétent",
+     "source": "Décision n° 62-20 DC du 6 novembre 1962",
+     "url": "https://www.conseil-constitutionnel.fr/decision/1962/6220DC.htm",
+     "statut": "source secondaire lue"
+    },
+    {
+     "voie": "Révision constitutionnelle (article 89)",
+     "controle": "aucun contrôle : le Conseil se déclare incompétent",
+     "source": "Décision n° 2003-469 DC du 26 mars 2003",
+     "url": "https://www.conseil-constitutionnel.fr/decision/2003/2003469DC.htm",
+     "statut": "source secondaire lue"
+    },
+    {
+     "voie": "Référendum d'initiative partagée",
+     "controle": "contrôle préalable de la proposition : 1 conforme (aérodromes de Paris, 2019) et 6 non conformes sur 7 propositions de 2019 à 2026",
+     "source": "Liste des décisions RIP",
+     "url": "https://www.conseil-constitutionnel.fr/les-decisions/type/rip",
+     "statut": "source secondaire lue"
+    },
+    {
+     "voie": "Ordonnance, décret",
+     "controle": "relèvent du Conseil d'État tant que l'ordonnance n'est pas ratifiée ; taux d'annulation non recherché",
+     "source": "",
+     "url": "",
+     "statut": "non traité"
+    }
+   ],
+   "reserves": "environ un quart des décisions selon Olivier Dutheillet de Lamothe (extrait de moteur de recherche, document non ouvert)",
+   "lecture": "Ces taux comptent les décisions qui censurent au moins une disposition, souvent un cavalier. Ils ne donnent pas la probabilité que la mesure centrale d'un texte tombe."
+  }
+ },
+ "q2_promesses": {
+  "chiffres": [
+   {
+    "id": "thomson-gouvernement-tous",
+    "label": "Promesses des partis au gouvernement tenues au moins en partie, 12 pays",
+    "value": 59,
+    "low": null,
+    "high": null,
+    "unit": "%",
+    "source": "Thomson et al., « The Fulfillment of Parties' Election Pledges », American Journal of Political Science 61(3), 2017, manuscrit accepté",
+    "url": "https://strathprints.strath.ac.uk/59403/1/Thomson_etal_AJPS_2016_The_fulfillment_of_parties_election_pledges.pdf",
+    "date": "2017",
+    "statut": "lu dans le document",
+    "note": "5 044 promesses sur 8 547"
+   },
+   {
+    "id": "thomson-majorite-un-parti",
+    "label": "Gouvernement majoritaire d'un seul parti",
+    "value": 74,
+    "low": null,
+    "high": null,
+    "unit": "%",
+    "source": "Thomson et al., « The Fulfillment of Parties' Election Pledges », American Journal of Political Science 61(3), 2017, manuscrit accepté",
+    "url": "https://strathprints.strath.ac.uk/59403/1/Thomson_etal_AJPS_2016_The_fulfillment_of_parties_election_pledges.pdf",
+    "date": "2017",
+    "statut": "lu dans le document, valeur relevée sur un graphique à un point près",
+    "note": "N = 1 575"
+   },
+   {
+    "id": "thomson-minoritaire-un-parti",
+    "label": "Gouvernement minoritaire d'un seul parti",
+    "value": 65.5,
+    "low": null,
+    "high": null,
+    "unit": "%",
+    "source": "Thomson et al., « The Fulfillment of Parties' Election Pledges », American Journal of Political Science 61(3), 2017, manuscrit accepté",
+    "url": "https://strathprints.strath.ac.uk/59403/1/Thomson_etal_AJPS_2016_The_fulfillment_of_parties_election_pledges.pdf",
+    "date": "2017",
+    "statut": "lu dans le document, valeur relevée sur un graphique à un point près",
+    "note": "N = 1 667"
+   },
+   {
+    "id": "thomson-coalition-majoritaire",
+    "label": "Coalition majoritaire",
+    "value": 52.5,
+    "low": null,
+    "high": null,
+    "unit": "%",
+    "source": "Thomson et al., « The Fulfillment of Parties' Election Pledges », American Journal of Political Science 61(3), 2017, manuscrit accepté",
+    "url": "https://strathprints.strath.ac.uk/59403/1/Thomson_etal_AJPS_2016_The_fulfillment_of_parties_election_pledges.pdf",
+    "date": "2017",
+    "statut": "lu dans le document, valeur relevée sur un graphique à un point près",
+    "note": "N = 4 515"
+   },
+   {
+    "id": "thomson-coalition-minoritaire",
+    "label": "Coalition minoritaire",
+    "value": 53,
+    "low": null,
+    "high": null,
+    "unit": "%",
+    "source": "Thomson et al., « The Fulfillment of Parties' Election Pledges », American Journal of Political Science 61(3), 2017, manuscrit accepté",
+    "url": "https://strathprints.strath.ac.uk/59403/1/Thomson_etal_AJPS_2016_The_fulfillment_of_parties_election_pledges.pdf",
+    "date": "2017",
+    "statut": "lu dans le document, valeur relevée sur un graphique à un point près",
+    "note": "N = 790"
+   },
+   {
+    "id": "thomson-opposition-tous",
+    "label": "Partis d'opposition, tous cas",
+    "value": 34,
+    "low": null,
+    "high": null,
+    "unit": "%",
+    "source": "Thomson et al., « The Fulfillment of Parties' Election Pledges », American Journal of Political Science 61(3), 2017, manuscrit accepté",
+    "url": "https://strathprints.strath.ac.uk/59403/1/Thomson_etal_AJPS_2016_The_fulfillment_of_parties_election_pledges.pdf",
+    "date": "2017",
+    "statut": "lu dans le document, valeur relevée sur un graphique à un point près",
+    "note": "N = 10 196"
+   },
+   {
+    "id": "thomson-opposition-face-majorite",
+    "label": "Partis d'opposition face à un gouvernement majoritaire d'un seul parti",
+    "value": 27.5,
+    "low": null,
+    "high": null,
+    "unit": "%",
+    "source": "Thomson et al., « The Fulfillment of Parties' Election Pledges », American Journal of Political Science 61(3), 2017, manuscrit accepté",
+    "url": "https://strathprints.strath.ac.uk/59403/1/Thomson_etal_AJPS_2016_The_fulfillment_of_parties_election_pledges.pdf",
+    "date": "2017",
+    "statut": "lu dans le document, valeur relevée sur un graphique à un point près",
+    "note": "N = 2 909"
+   },
+   {
+    "id": "thomson-royaume-uni",
+    "label": "Royaume-Uni, partis au gouvernement",
+    "value": 86,
+    "low": null,
+    "high": null,
+    "unit": "%",
+    "source": "Thomson et al., « The Fulfillment of Parties' Election Pledges », American Journal of Political Science 61(3), 2017, manuscrit accepté",
+    "url": "https://strathprints.strath.ac.uk/59403/1/Thomson_etal_AJPS_2016_The_fulfillment_of_parties_election_pledges.pdf",
+    "date": "2017",
+    "statut": "lu dans le document",
+    "note": "494 sur 575"
+   },
+   {
+    "id": "thomson-suede-minoritaire",
+    "label": "Suède, gouvernements minoritaires d'un seul parti",
+    "value": 87,
+    "low": null,
+    "high": null,
+    "unit": "%",
+    "source": "Thomson et al., « The Fulfillment of Parties' Election Pledges », American Journal of Political Science 61(3), 2017, manuscrit accepté",
+    "url": "https://strathprints.strath.ac.uk/59403/1/Thomson_etal_AJPS_2016_The_fulfillment_of_parties_election_pledges.pdf",
+    "date": "2017",
+    "statut": "lu dans le document",
+    "note": "112 sur 129 ; coalition majoritaire suédoise : 68 %, 92 sur 135"
+   },
+   {
+    "id": "thomson-proba-minoritaire-un-parti",
+    "label": "Probabilité prédite, gouvernement minoritaire d'un seul parti",
+    "value": 0.83,
+    "low": 0.77,
+    "high": 0.89,
+    "unit": "probabilité",
+    "source": "Thomson et al., « The Fulfillment of Parties' Election Pledges », American Journal of Political Science 61(3), 2017, manuscrit accepté",
+    "url": "https://strathprints.strath.ac.uk/59403/1/Thomson_etal_AJPS_2016_The_fulfillment_of_parties_election_pledges.pdf",
+    "date": "2017",
+    "statut": "lu dans le document, valeur relevée sur un graphique à un point près",
+    "note": "figure 2"
+   },
+   {
+    "id": "thomson-proba-majoritaire-un-parti",
+    "label": "Probabilité prédite, gouvernement majoritaire d'un seul parti",
+    "value": 0.78,
+    "low": 0.7,
+    "high": 0.86,
+    "unit": "probabilité",
+    "source": "Thomson et al., « The Fulfillment of Parties' Election Pledges », American Journal of Political Science 61(3), 2017, manuscrit accepté",
+    "url": "https://strathprints.strath.ac.uk/59403/1/Thomson_etal_AJPS_2016_The_fulfillment_of_parties_election_pledges.pdf",
+    "date": "2017",
+    "statut": "lu dans le document, valeur relevée sur un graphique à un point près",
+    "note": "figure 2"
+   },
+   {
+    "id": "thomson-proba-coalition-min-principal",
+    "label": "Probabilité prédite, parti principal d'une coalition minoritaire",
+    "value": 0.525,
+    "low": 0.36,
+    "high": 0.69,
+    "unit": "probabilité",
+    "source": "Thomson et al., « The Fulfillment of Parties' Election Pledges », American Journal of Political Science 61(3), 2017, manuscrit accepté",
+    "url": "https://strathprints.strath.ac.uk/59403/1/Thomson_etal_AJPS_2016_The_fulfillment_of_parties_election_pledges.pdf",
+    "date": "2017",
+    "statut": "lu dans le document, valeur relevée sur un graphique à un point près",
+    "note": "figure 2"
+   },
+   {
+    "id": "thomson-proba-coalition-maj-principal",
+    "label": "Probabilité prédite, parti principal d'une coalition majoritaire",
+    "value": 0.61,
+    "low": 0.5,
+    "high": 0.72,
+    "unit": "probabilité",
+    "source": "Thomson et al., « The Fulfillment of Parties' Election Pledges », American Journal of Political Science 61(3), 2017, manuscrit accepté",
+    "url": "https://strathprints.strath.ac.uk/59403/1/Thomson_etal_AJPS_2016_The_fulfillment_of_parties_election_pledges.pdf",
+    "date": "2017",
+    "statut": "lu dans le document, valeur relevée sur un graphique à un point près",
+    "note": "figure 2"
+   },
+   {
+    "id": "thomson-coef-minoritaire",
+    "label": "Coefficient logit, minoritaire d'un seul parti contre majoritaire",
+    "value": 0.33,
+    "low": null,
+    "high": null,
+    "unit": "logit",
+    "source": "Thomson et al., « The Fulfillment of Parties' Election Pledges », American Journal of Political Science 61(3), 2017, manuscrit accepté",
+    "url": "https://strathprints.strath.ac.uk/59403/1/Thomson_etal_AJPS_2016_The_fulfillment_of_parties_election_pledges.pdf",
+    "date": "2017",
+    "statut": "lu dans le document",
+    "note": "tableau 2, modèle 2, erreur type 0,19, p = 0,08"
+   },
+   {
+    "id": "thomson-coef-duree",
+    "label": "Coefficient logit par année de durée du gouvernement",
+    "value": 0.28,
+    "low": null,
+    "high": null,
+    "unit": "logit",
+    "source": "Thomson et al., « The Fulfillment of Parties' Election Pledges », American Journal of Political Science 61(3), 2017, manuscrit accepté",
+    "url": "https://strathprints.strath.ac.uk/59403/1/Thomson_etal_AJPS_2016_The_fulfillment_of_parties_election_pledges.pdf",
+    "date": "2017",
+    "statut": "lu dans le document",
+    "note": "tableau 2, modèle 2, erreur type 0,08"
+   },
+   {
+    "id": "thomson-coef-sans-experience",
+    "label": "Coefficient logit, parti sans expérience du gouvernement, référence : sortants",
+    "value": -0.8,
+    "low": null,
+    "high": null,
+    "unit": "logit",
+    "source": "Thomson et al., « The Fulfillment of Parties' Election Pledges », American Journal of Political Science 61(3), 2017, manuscrit accepté",
+    "url": "https://strathprints.strath.ac.uk/59403/1/Thomson_etal_AJPS_2016_The_fulfillment_of_parties_election_pledges.pdf",
+    "date": "2017",
+    "statut": "lu dans le document",
+    "note": "tableau 2, modèle 2, erreur type 0,21, rapport de cotes 0,50"
+   },
+   {
+    "id": "partipol-moyenne",
+    "label": "France, cinq mandats de 1995 à 2022, promesses tenues en entier ou en partie",
+    "value": 60,
+    "low": null,
+    "high": null,
+    "unit": "%",
+    "source": "Guinaudeau et Grossman, Sciences Po, projet Partipol, 921 promesses",
+    "url": "https://www.sciencespo.fr/centre-etudes-europeennes/fr/actualites/en-france-tenir-ses-promesses-electorales-ne-rapporte-rien/",
+    "date": "2026-03-19",
+    "statut": "lu dans le document",
+    "note": "Macron 2017-2022 : plus de 70 % ; Sarkozy : 54 % ; Chirac 1995-2002 : 30 % ; promesses rarement tenues après la deuxième année"
+   },
+   {
+    "id": "luipresident-hollande",
+    "label": "Hollande 2012-2017, promesses tenues ou partiellement tenues",
+    "value": 64.9,
+    "low": null,
+    "high": null,
+    "unit": "%",
+    "source": "Lui Président",
+    "url": "https://www.luipresident.fr/",
+    "date": "2026-12-30",
+    "statut": "lu dans le document",
+    "note": "539 promesses : 221 tenues, 129 partiellement tenues, 128 non tenues, 61 inévaluables ; 73,2 % hors inévaluables ; ratios calculés ici"
+   },
+   {
+    "id": "luipresident-macron",
+    "label": "Macron 2017-2022, promesses tenues ou partiellement tenues",
+    "value": 60.3,
+    "low": null,
+    "high": null,
+    "unit": "%",
+    "source": "Lui Président",
+    "url": "https://www.luipresident.fr/",
+    "date": "2026-12-30",
+    "statut": "lu dans le document",
+    "note": "398 promesses : 170 tenues, 70 partiellement tenues, 125 non tenues, 33 inévaluables ; 65,8 % hors inévaluables ; ratios calculés ici"
+   },
+   {
+    "id": "bouillaud-sarkozy",
+    "label": "Sarkozy 2007-2012, promesses tenues",
+    "value": 50,
+    "low": null,
+    "high": null,
+    "unit": "%",
+    "source": "Bouillaud, Guinaudeau et Persico, Gouvernement et action publique, 2017/3",
+    "url": "",
+    "date": "2017",
+    "statut": "extrait de moteur de recherche, document non ouvert",
+    "note": "« un peu plus de la moitié des 164 promesses » ; article non ouvert"
+   },
+   {
+    "id": "duval-petry",
+    "label": "Canada, 1 431 promesses de sept gouvernements, 1993-2015",
+    "value": null,
+    "low": null,
+    "high": null,
+    "unit": "",
+    "source": "Duval et Pétry, Political Studies, doi 10.1177/0032321718762882",
+    "url": "https://doi.org/10.1177/0032321718762882",
+    "date": "2018",
+    "statut": "résumé officiel lu, article non ouvert",
+    "note": "une promesse non tenue dans la première moitié du mandat a peu de chances de l'être ensuite"
+   },
+   {
+    "id": "macron-2-bilan",
+    "label": "Macron 2022-2027, bilan des promesses",
+    "value": null,
+    "low": null,
+    "high": null,
+    "unit": "",
+    "source": "fais-le-bilan.fr",
+    "url": "https://fais-le-bilan.fr/",
+    "date": "2026-12",
+    "statut": "extrait de moteur de recherche, document non ouvert",
+    "note": "13 promesses suivies : 2 tenues, 2 partielles, 9 non tenues ; méthode non vérifiée ; aucun décompte universitaire trouvé"
+   }
+  ]
+ },
+ "q3_reelection": {
+  "chiffres": [
+   {
+    "id": "nannestad-paldam",
+    "label": "Coût de gouverner : variation moyenne du score du gouvernement sortant, 282 élections, 19 pays, 1948-1997",
+    "value": -2.54,
+    "low": null,
+    "high": null,
+    "unit": "points",
+    "source": "Nannestad et Paldam, document de travail 1999-9, Aarhus",
+    "url": "https://repec.econ.au.dk/repec/afn/wp/99/wp99_9.pdf",
+    "date": "1999",
+    "statut": "lu dans le document",
+    "note": "écart type 5,97 ; France, législatives, N = 14 : −3,27"
+   },
+   {
+    "id": "cuzan-reelection",
+    "label": "Part des élections où le parti sortant garde le pouvoir, 882 scrutins",
+    "value": 0.57,
+    "low": null,
+    "high": null,
+    "unit": "part",
+    "source": "Cuzán, PS: Political Science & Politics 52(3), prépublication",
+    "url": "https://ircommons.uwf.edu/view/pdfCoverPage?instCode=01FALSC_UWF&filePid=13216485360006600&download=true",
+    "date": "2019",
+    "statut": "lu dans le document",
+    "note": "0,61 en régime parlementaire (628), 0,50 en régime présidentiel (254) ; perte moyenne de 4,4 points"
+   },
+   {
+    "id": "brender-drazen",
+    "label": "Dirigeants candidats réélus, 74 démocraties, 1960-2003",
+    "value": 0.498,
+    "low": null,
+    "high": null,
+    "unit": "part",
+    "source": "Brender et Drazen, document de travail Foerder 13-2006, paru dans l'American Economic Review en 2008",
+    "url": "https://en-econ.tau.ac.il/sites/economy_en.tau.ac.il/files/media_server/Economics/foerder/papers/13-2006.pdf",
+    "date": "2006",
+    "statut": "lu dans le document",
+    "note": "127 sur 255 ; pays développés : 86 sur 164, soit 52,4 %"
+   },
+   {
+    "id": "mayhew",
+    "label": "États-Unis : le parti garde la présidence quand le sortant se représente",
+    "value": 0.69,
+    "low": null,
+    "high": null,
+    "unit": "part",
+    "source": "Mayhew, chapitre de 2013 mettant à jour Political Science Quarterly 123(2)",
+    "url": "https://isps.yale.edu/resource/download/864",
+    "date": "2013",
+    "statut": "lu dans le document",
+    "note": "22 sur 32 ; 11 sur 23, soit 48 %, sans sortant candidat"
+   },
+   {
+    "id": "gallup",
+    "label": "États-Unis : tous les sortants à 50 % d'approbation ou plus ont été réélus",
+    "value": 50,
+    "low": null,
+    "high": null,
+    "unit": "% d'approbation",
+    "source": "Gallup",
+    "url": "https://news.gallup.com/poll/311825/presidential-job-approval-related-reelection-historically.aspx",
+    "date": "2020-05-29",
+    "statut": "lu dans le document",
+    "note": "Bush en 2004 réélu à 48 %, Trump en 2020 battu à 46 %, Carter à 37 % et Bush père à 34 % battus"
+   },
+   {
+    "id": "lewis-beck-1995",
+    "label": "France, vote du second tour pour le sortant ou son camp = 27,44 + 0,47 × satisfaits six mois avant (Ifop)",
+    "value": 48.0,
+    "low": null,
+    "high": null,
+    "unit": "% de satisfaits au seuil de 50 % des voix",
+    "source": "Lewis-Beck, Journal de la Société de statistique de Paris 136(1)",
+    "url": "https://www.numdam.org/item/JSFS_1995__136_1_29_0.pdf",
+    "date": "1995",
+    "statut": "lu dans le document",
+    "note": "N = 5 scrutins de 1965 à 1988, R² 0,60, erreur type 2,65 ; seuil calculé ici"
+   },
+   {
+    "id": "lafay-1995",
+    "label": "France, hors cohabitation : majorités battues à 46 % de satisfaits ou moins, reconduites à 54 % ou plus",
+    "value": null,
+    "low": null,
+    "high": null,
+    "unit": "",
+    "source": "Lafay, même numéro",
+    "url": "https://www.numdam.org/item/JSFS_1995__136_1_17_0.pdf",
+    "date": "1995",
+    "statut": "lu dans le document",
+    "note": ""
+   },
+   {
+    "id": "lewis-beck-dassonneville",
+    "label": "France, vote du premier tour du parti sortant : erreur quadratique moyenne du modèle synthétique",
+    "value": 6.4,
+    "low": null,
+    "high": null,
+    "unit": "points",
+    "source": "Lewis-Beck et Dassonneville, Electoral Studies, version acceptée",
+    "url": "https://lirias.kuleuven.be/server/api/core/bitstreams/2ef8a9b4-48d5-4a5e-b370-3a1baa261c87/content",
+    "date": "2015",
+    "statut": "lu dans le document",
+    "note": "N = 8"
+   },
+   {
+    "id": "jerome-2022",
+    "label": "France, prévision 2022 : erreur type de la régression",
+    "value": 4.47,
+    "low": null,
+    "high": null,
+    "unit": "points",
+    "source": "Jérôme, Mongrain et Nadeau, annexe en ligne, PS 55(4)",
+    "url": "https://static.cambridge.org/content/id/urn:cambridge.org:id:article:S1049096522000488/resource/name/S1049096522000488sup001.pdf",
+    "date": "2022",
+    "statut": "lu dans le document",
+    "note": ""
+   },
+   {
+    "id": "grand-continent-2027",
+    "label": "Prévision publiée pour 2027 : probabilité de victoire de Marine Le Pen",
+    "value": 0.73,
+    "low": null,
+    "high": null,
+    "unit": "probabilité",
+    "source": "Le Grand Continent et BLUE, modèle fondé sur les sondages",
+    "url": "https://legrandcontinent.eu/fr/2026/12/07/marine-le-pen-a-73-de-chances-de-remporter-lelection-presidentielle-de-2027/",
+    "date": "2026-12-07",
+    "statut": "lu dans le document",
+    "note": "David Lisnard : 17 % ; chiffre de contexte, non repris dans le modèle"
+   }
+  ],
+  "sortants_francais": [
+   {
+    "president": "Giscard d'Estaing",
+    "scrutin": "1981-04-26",
+    "issue": "battu",
+    "cohabitation": false,
+    "satisfaits_3_derniers_mois": 40.2,
+    "sondages_3_mois": 6,
+    "satisfaits_7_a_5_mois_avant": 47.0,
+    "sondages_7_5": 2,
+    "p_centre_36": 0.67,
+    "p_centre_41": 0.47
+   },
+   {
+    "president": "Mitterrand",
+    "scrutin": "1988-04-24",
+    "issue": "réélu",
+    "cohabitation": true,
+    "satisfaits_3_derniers_mois": 59.0,
+    "sondages_3_mois": 9,
+    "satisfaits_7_a_5_mois_avant": 56.4,
+    "sondages_7_5": 7,
+    "p_centre_36": 0.98,
+    "p_centre_41": 0.95
+   },
+   {
+    "president": "Chirac",
+    "scrutin": "2002-04-21",
+    "issue": "réélu",
+    "cohabitation": true,
+    "satisfaits_3_derniers_mois": 48.8,
+    "sondages_3_mois": 14,
+    "satisfaits_7_a_5_mois_avant": 57.6,
+    "sondages_7_5": 9,
+    "p_centre_36": 0.89,
+    "p_centre_41": 0.79
+   },
+   {
+    "president": "Sarkozy",
+    "scrutin": "2012-04-22",
+    "issue": "battu",
+    "cohabitation": false,
+    "satisfaits_3_derniers_mois": 33.1,
+    "sondages_3_mois": 13,
+    "satisfaits_7_a_5_mois_avant": 32.2,
+    "sondages_7_5": 10,
+    "p_centre_36": 0.38,
+    "p_centre_41": 0.21
+   },
+   {
+    "president": "Hollande",
+    "scrutin": "2017-04-23",
+    "issue": "ne se représente pas",
+    "cohabitation": false,
+    "satisfaits_3_derniers_mois": 21.2,
+    "sondages_3_mois": 14,
+    "satisfaits_7_a_5_mois_avant": 15.3,
+    "sondages_7_5": 9,
+    "p_centre_36": 0.08,
+    "p_centre_41": 0.04
+   },
+   {
+    "president": "Macron",
+    "scrutin": "2022-04-10",
+    "issue": "réélu",
+    "cohabitation": false,
+    "satisfaits_3_derniers_mois": 41.0,
+    "sondages_3_mois": 22,
+    "satisfaits_7_a_5_mois_avant": 38.8,
+    "sondages_7_5": 12,
+    "p_centre_36": 0.7,
+    "p_centre_41": 0.5
+   }
+  ],
+  "perte_logarithmique_par_centre": {
+   "34": 0.406,
+   "35": 0.381,
+   "36": 0.36,
+   "37": 0.342,
+   "38": 0.329,
+   "39": 0.32,
+   "40": 0.315,
+   "41": 0.314,
+   "42": 0.318,
+   "43": 0.325,
+   "44": 0.337,
+   "45": 0.353,
+   "46": 0.373,
+   "47": 0.397,
+   "48": 0.425
+  },
+  "centre_minimisant_la_perte": 41
+ },
+ "q4_presentation": {
+  "chiffres": [
+   {
+    "id": "miller-krosnick",
+    "label": "Ohio 1992, 118 scrutins : gain moyen du premier nom sur le bulletin",
+    "value": 2.33,
+    "low": null,
+    "high": null,
+    "unit": "points",
+    "source": "Miller et Krosnick, Public Opinion Quarterly 62(3), 1998, via le communiqué de l'Ohio State University",
+    "url": "https://news.osu.edu/candidates-whose-names-are-first-on-ballot-receive-election-boost/",
+    "date": "1998-06-30",
+    "statut": "source secondaire lue",
+    "note": "48 % des scrutins touchés de façon significative, jusqu'à 6 points ; article non ouvert"
+   },
+   {
+    "id": "ho-imai",
+    "label": "Californie 1978-2002 : effet du premier rang dans les primaires",
+    "value": 2,
+    "low": null,
+    "high": null,
+    "unit": "points",
+    "source": "Ho et Imai, Public Opinion Quarterly 72(2), 2008",
+    "url": "https://dho.stanford.edu/wp-content/uploads/alphabet.pdf",
+    "date": "2008",
+    "statut": "lu dans le document",
+    "note": "1 à 3 points ; aucun effet détectable pour les candidats des grands partis aux élections générales"
+   },
+   {
+    "id": "macinnis",
+    "label": "New Hampshire : effet de primauté dans 86 % de 84 tests",
+    "value": 86,
+    "low": null,
+    "high": null,
+    "unit": "%",
+    "source": "MacInnis et al., PLoS ONE 16(3)",
+    "url": "https://pprg.stanford.edu/sites/g/files/sbiybj27141/files/media/file/journal.pone_.0248049.pdf",
+    "date": "2021",
+    "statut": "lu dans le document",
+    "note": "2016 : +1,7 point pour Trump et +1,5 pour Clinton en tête de bulletin"
+   },
+   {
+    "id": "meredith-salant",
+    "label": "Californie, élections locales : le premier nom est élu 4 à 5 points plus souvent",
+    "value": 4.5,
+    "low": null,
+    "high": null,
+    "unit": "points",
+    "source": "Meredith et Salant, Political Behavior 35(1)",
+    "url": "https://www.kellogg.northwestern.edu/academics-research/research/detail/2013/on-the-causes-and-consequences-of-ballot-order-effects/",
+    "date": "2013",
+    "statut": "résumé officiel lu, article non ouvert",
+    "note": ""
+   },
+   {
+    "id": "grant-texas",
+    "label": "Texas, primaires judiciaires peu médiatisées : environ 10 points",
+    "value": 10,
+    "low": null,
+    "high": null,
+    "unit": "points",
+    "source": "Grant, Public Choice 172(3-4)",
+    "url": "https://doi.org/10.1007/s11127-017-0454-8",
+    "date": "2017",
+    "statut": "résumé officiel lu, article non ouvert",
+    "note": ""
+   },
+   {
+    "id": "van-erkel",
+    "label": "Belgique : la première place sur la liste multiplie les voix de préférence par 2,32",
+    "value": 2.32,
+    "low": null,
+    "high": null,
+    "unit": "facteur",
+    "source": "van Erkel et Thijssen, Electoral Studies 44",
+    "url": "https://repository.uantwerpen.be/docman/irua/c5e238/135235_2019_12_01.pdf",
+    "date": "2016",
+    "statut": "résumé officiel lu, article non ouvert",
+    "note": ""
+   },
+   {
+    "id": "epstein-robertson",
+    "label": "Classement biaisé de résultats de recherche : déplacement des préférences des indécis",
+    "value": 20,
+    "low": null,
+    "high": null,
+    "unit": "% ou plus",
+    "source": "Epstein et Robertson, PNAS 112(33)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4547273/",
+    "date": "2015",
+    "statut": "lu dans le document",
+    "note": "32,5 % des clics sur le premier résultat"
+   },
+   {
+    "id": "smartvote-departage",
+    "label": "Smartvote : gain maximal de visibilité selon la règle de départage des ex æquo",
+    "value": 210,
+    "low": null,
+    "high": null,
+    "unit": "%",
+    "source": "Berdoz et al., arXiv 2505.13329",
+    "url": "https://arxiv.org/pdf/2505.13329",
+    "date": "2025-05-19",
+    "statut": "lu dans le document",
+    "note": "méthode d'appariement : 105 % ; choix des questions : 261 % ; ordre des questions : 6 %"
+   },
+   {
+    "id": "cc-tirage-2022",
+    "label": "Ordre officiel de la liste des candidats : tirage au sort par le Conseil constitutionnel",
+    "value": null,
+    "low": null,
+    "high": null,
+    "unit": "",
+    "source": "Décision n° 2021-150 ORGA, article 1er ; décision n° 2022-187 PDR du 7 mars 2022",
+    "url": "https://www.conseil-constitutionnel.fr/decision/2021/2021150ORGA.htm",
+    "date": "2021-10-21",
+    "statut": "lu dans le document",
+    "note": "décret n° 2001-213, articles 7, 16 et 23 ; décision d'organisation pour 2027 introuvable"
+   },
+   {
+    "id": "calendrier-2027",
+    "label": "Premier tour le 11 avril 2027, second tour le 25 avril",
+    "value": null,
+    "low": null,
+    "high": null,
+    "unit": "",
+    "source": "Communiqué de l'Élysée",
+    "url": "https://www.elysee.fr/emmanuel-macron/2026/12/23/communique-de-presse-1",
+    "date": "2026-12-23",
+    "statut": "lu dans le document",
+    "note": "liste des candidats attendue au Journal officiel le 9 mars 2027 selon des sources secondaires"
+   },
+   {
+    "id": "arcom-2027",
+    "label": "Arcom : équité du 4 janvier au 15 mars 2027, équité renforcée ensuite, égalité pendant la campagne officielle",
+    "value": null,
+    "low": null,
+    "high": null,
+    "unit": "",
+    "source": "Recommandation n° 2026-02 du 4 novembre 2026",
+    "url": "https://www.arcom.fr/sites/default/files/2026-12/Arcom-Recommandation-4-novembre-2026-de-Arcom-aux-services-communication-audiovisuelle-en-vue-de-election-du-President-de-la-Republique-01.pdf",
+    "date": "2026-11-04",
+    "statut": "lu dans le document",
+    "note": "calendrier écrit pour un premier tour le 18 avril ; rien sur l'ordre d'affichage"
+   },
+   {
+    "id": "commission-sondages",
+    "label": "Sondages : marges d'erreur obligatoires ; la liste officielle s'impose aux instituts une fois arrêtée",
+    "value": null,
+    "low": null,
+    "high": null,
+    "unit": "",
+    "source": "Loi n° 77-808, article 2 ; rapport d'activité 2024 de la Commission des sondages, section 3.2",
+    "url": "https://www.commission-des-sondages.fr/oblig/obligations.htm",
+    "date": "2024",
+    "statut": "lu dans le document",
+    "note": "aucune règle écrite sur l'ordre aléatoire des noms"
+   },
+   {
+    "id": "wahl-o-mat",
+    "label": "Wahl-O-Mat : aucun parti présélectionné ; ordre selon le résultat précédent puis alphabétique",
+    "value": null,
+    "low": null,
+    "high": null,
+    "unit": "",
+    "source": "Bundeszentrale für politische Bildung, questions fréquentes 2025",
+    "url": "https://www.bpb.de/themen/wahl-o-mat/bundestagswahl-2025/558464/haeufig-gestellte-fragen-zum-wahl-o-mat",
+    "date": "2025",
+    "statut": "lu dans le document",
+    "note": "mention « pas une recommandation de vote »"
+   },
+   {
+    "id": "elyze-2022",
+    "label": "Elyze, janvier 2022 : ex æquo affichés dans l'ordre de la base, Emmanuel Macron en premier, corrigé ensuite",
+    "value": null,
+    "low": null,
+    "high": null,
+    "unit": "",
+    "source": "L'Éclaireur Fnac",
+    "url": "https://leclaireur.fnac.com/article/62547-elyze-le-tinder-de-la-presidentielle-sexplique-apres-des-failles-informatiques/",
+    "date": "2022-01-24",
+    "statut": "source secondaire lue",
+    "note": ""
+   },
+   {
+    "id": "ocde-jrc",
+    "label": "Indicateurs composites : les pondérations sont des jugements de valeur, l'analyse de sensibilité est attendue",
+    "value": null,
+    "low": null,
+    "high": null,
+    "unit": "",
+    "source": "OCDE et Centre commun de recherche, Handbook on Constructing Composite Indicators",
+    "url": "https://www.unescap.org/sites/default/files/JRC-OECD_Handbook%20Composite%20Indicators.pdf",
+    "date": "2008",
+    "statut": "lu dans le document",
+    "note": "p. 31 et section 1.7"
+   },
+   {
+    "id": "louwerse-rosema",
+    "label": "Applications d'aide au vote : une majorité d'utilisateurs recevrait un autre conseil avec un autre modèle spatial",
+    "value": null,
+    "low": null,
+    "high": null,
+    "unit": "",
+    "source": "Louwerse et Rosema, Acta Politica 49(3)",
+    "url": "https://www.tomlouwerse.nl/publications/2014-louwerse-rosema-actapolitica/",
+    "date": "2014",
+    "statut": "résumé officiel lu, article non ouvert",
+    "note": ""
+   }
+  ],
+  "recommandations": [
+   "Tirer l'ordre des cinq candidats au hasard à chaque visite, le garder identique dans tous les composants de la page et l'écrire sur la page.",
+   "Après la publication de la liste officielle, prévue le 9 mars 2027, proposer l'ordre tiré au sort par le Conseil constitutionnel comme second ordre de référence ; éviter l'ordre alphabétique et l'ordre d'insertion dans le code.",
+   "Ne présélectionner aucun candidat : état initial vide ou bouton « tous ».",
+   "Ne trier par score qu'à la demande du visiteur, avec un libellé qui nomme l'indicateur et le sens du tri.",
+   "Afficher les ex æquo comme tels, dans un ordre interne aléatoire, et traiter deux intervalles qui se recouvrent comme un ex æquo.",
+   "Donner à chaque candidat la même taille, la même graisse et le même traitement du portrait, sans couleur de rang.",
+   "Publier un intervalle pour chaque chiffre simulé, nommer la simulation comme telle et la tenir à l'écart des sondages.",
+   "Ne publier aucun classement composite par défaut. Publier la dominance de Pareto, les parts de premier rang sur l'ensemble des pondérations (méthode SMAA) et le meilleur score de chaque candidat sous la pondération qui lui est la plus favorable : un candidat n'apparaît premier que si une pondération le place premier.",
+   "Écrire la règle d'inclusion des candidats et la date de passage à la liste officielle.",
+   "Publier la méthode, les données, la règle d'ordre et le code, avec la mention « ceci n'est pas un conseil de vote ».",
+   "Fixer l'ordre des indicateurs une fois pour toutes et le documenter."
+  ]
+ },
+ "parametres": [
+  {
+   "parametre": "barème de `conflict`",
+   "fichier": "docs/format-programme.md",
+   "actuel": "12 types sur 5 niveaux, dont 11 contestés par les syndicats ou la gauche",
+   "propose": "16 lignes, critères écrits, dont 9 nouvelles et 3 étendues",
+   "plage": "",
+   "source": "69 épisodes de 1981 à 2026, section 1",
+   "nature": "mesuré sur la liste, arrondi à la grille existante"
+  },
+  {
+   "parametre": "définition de `conflict`",
+   "fichier": "docs/format-programme.md",
+   "actuel": "probabilité d'un mouvement social d'ampleur nationale",
+   "propose": "probabilité d'une contestation organisée de portée nationale : rue, grève, blocage ou fronde d'une profession ou d'un secteur",
+   "plage": "",
+   "source": "section 1",
+   "nature": "définition"
+  },
+  {
+   "parametre": "`pol.pWithdraw`",
+   "fichier": "engine/params.js",
+   "actuel": "0,5",
+   "propose": "0,44 pour un mouvement de rue ou de grève, 0,19 pour une fronde de profession ou de secteur ; 0,35 si le moteur garde une seule valeur",
+   "plage": "0,23 à 0,48 pour la valeur unique (intervalle de Wilson à 95 %, n = 55)",
+   "source": "fréquences de la liste",
+   "nature": "mesuré, échantillon sélectionné"
+  },
+  {
+   "parametre": "majoration du retrait en majorité relative",
+   "fichier": "engine/engine.js, ligne 434",
+   "actuel": "× 1,3",
+   "propose": "inchangé",
+   "plage": "",
+   "source": "4 retraits sur 11 épisodes contestés en majorité relative, 15 sur 44 en majorité absolue",
+   "nature": "non contredit, échantillon trop petit pour trancher"
+  },
+  {
+   "parametre": "coefficient d'une mesure adoucie",
+   "fichier": "engine/engine.js",
+   "actuel": "× 0,78 pour toute mesure contestée et non retirée",
+   "propose": "× 0,78 conservé après un mouvement de rue ; × 0,65 après une fronde",
+   "plage": "",
+   "source": "après un mouvement de rue non suivi de retrait, 7 mesures adoucies pour 12 maintenues ; après une fronde, 15 pour 2",
+   "nature": "jugement : la fréquence des adoucissements est mesurée, leur ampleur ne l'est pas"
+  },
+  {
+   "parametre": "centre de la logistique de réélection",
+   "fichier": "engine/engine.js, ligne 369",
+   "actuel": "36",
+   "propose": "41",
+   "plage": "38 à 46",
+   "source": "popularite.csv, six sortants de 1981 à 2022 ; Lewis-Beck 1995 (seuil à 48 avec l'Ifop six mois avant) ; Lafay 1995 ; Gallup",
+   "nature": "mesuré sur six cas, puis jugement"
+  },
+  {
+   "parametre": "échelle de la logistique de réélection",
+   "fichier": "engine/engine.js, ligne 369",
+   "actuel": "6",
+   "propose": "6",
+   "plage": "5 à 7",
+   "source": "erreurs de prévision hors échantillon de 4,1 à 5,5 points de vote et pente de 0,47 (Lewis-Beck 1995, Jérôme et al. 2022)",
+   "nature": "dérivé"
+  },
+  {
+   "parametre": "bornes de la probabilité de réélection",
+   "fichier": "engine/engine.js",
+   "actuel": "aucune",
+   "propose": "0,05 à 0,95",
+   "plage": "",
+   "source": "un sortant à 21 % ne s'est pas représenté en 2017 ; aucun cas observé au-delà de 59 %",
+   "nature": "jugement"
+  },
+  {
+   "parametre": "second mandat",
+   "fichier": "engine/engine.js",
+   "actuel": "simulé pour tous les tirages",
+   "propose": "tiré à pile ou face avec la probabilité de réélection ; résultats 2032-2037 calculés sur les tirages réélus et affichés comme conditionnels, avec la part de tirages concernés",
+   "plage": "",
+   "source": "50 à 57 % de sortants reconduits dans les comparaisons internationales (Brender et Drazen, Cuzán)",
+   "nature": "méthode"
+  },
+  {
+   "parametre": "cible de promesses tenues à cinq ans, majorité absolue",
+   "fichier": "research/contexte/politique-institutions.md",
+   "actuel": "0,65",
+   "propose": "0,65",
+   "plage": "0,54 à 0,74",
+   "source": "Thomson et al. 2017 (74 %), Partipol (60 % en moyenne, 54 à plus de 70 %), Lui Président (65 % et 60 %)",
+   "nature": "confirmé"
+  },
+  {
+   "parametre": "cible de promesses tenues à cinq ans, majorité relative",
+   "fichier": "research/contexte/politique-institutions.md",
+   "actuel": "0,45",
+   "propose": "0,50",
+   "plage": "0,45 à 0,58",
+   "source": "Thomson et al. 2017 : rapport de 0,72 (coalition minoritaire) à 0,89 (minoritaire d'un seul parti) avec le gouvernement majoritaire d'un seul parti, appliqué à 0,65",
+   "nature": "jugement fondé sur un rapport ; aucun décompte français en majorité relative"
+  },
+  {
+   "parametre": "cible de promesses tenues à cinq ans, cohabitation",
+   "fichier": "research/contexte/politique-institutions.md",
+   "actuel": "0,28",
+   "propose": "0,28",
+   "plage": "0,25 à 0,38",
+   "source": "Thomson et al. 2017 (opposition : 27,5 % à 38 %), Partipol (Chirac 1995-2002 : 30 %)",
+   "nature": "confirmé"
+  },
+  {
+   "parametre": "`pol.secondTerm`",
+   "fichier": "engine/params.js",
+   "actuel": "0,5",
+   "propose": "0,5",
+   "plage": "0,3 à 1",
+   "source": "aucune étude sur un second mandat français ; promesses rarement tenues après la deuxième année (Partipol), chute après la première moitié du mandat (Duval et Pétry)",
+   "nature": "jugement, à garder en analyse de sensibilité"
+  },
+  {
+   "parametre": "effet « sans expérience du gouvernement »",
+   "fichier": "absent",
+   "actuel": "absent",
+   "propose": "ne pas l'introduire par défaut ; test de sensibilité étiqueté",
+   "plage": "rapport de cotes 0,50",
+   "source": "Thomson et al. 2017, tableau 2",
+   "nature": "l'effet pèserait sur deux candidats sur cinq à partir de peu de cas étrangers"
+  }
+ ],
+ "non_verifie": [
+  "Thomson et al. 2017 : les taux par type de gouvernement sont relevés sur les graphiques du manuscrit accepté, à un point près ; la version publiée n'a pas été ouverte.",
+  "Bouillaud, Guinaudeau et Persico (2017) sur Nicolas Sarkozy, Duval et Pétry sur le Canada, le numéro de 2018 de la Revue française de science politique : articles non ouverts.",
+  "Bilans des Décodeurs du Monde sur François Hollande et Emmanuel Macron : non ouverts. Aucun décompte universitaire du second mandat d'Emmanuel Macron.",
+  "Mass Mobilization Project (Clark et Regan) : téléchargement refusé par le serveur (HTTP 429), base non consultée.",
+  "Ouvrages de Danielle Tartakowsky (Les droites et la rue, 2014), d'Alexis Spire (Résistances à l'impôt, attachement à l'État, 2018) et de Nicolas Delalande (Les batailles de l'impôt, 2011) : existence vérifiée, contenu non lu.",
+  "Chiffres de manifestants : la plupart viennent de Wikipédia en français, qui cite la presse ; les communiqués du ministère de l'Intérieur n'ont pas été ouverts.",
+  "18 épisodes sur 69 ne reposent que sur des extraits de moteur de recherche, et 29 en citent au moins un (mention M dans le tableau).",
+  "Conseil constitutionnel : le bilan officiel ne ventile pas les solutions par type de texte ; les taux par type viennent d'un échantillon de 116 décisions relevé sur la liste du site, lue par un outil de résumé. La réponse ministérielle à la question écrite n° 15699, qui donnait les censures par année, était remplacée par une page de défiguration le 30 décembre 2026.",
+  "Effets d'ordre : la plupart des articles n'ont été lus que par leur résumé ; aucune méta-analyse trouvée. Déclaration de Lausanne sur les applications d'aide au vote : texte introuvable. Légifrance : non ouvert.",
+  "Popularité de Charles de Gaulle avant 1965 : absente du fichier popularite.csv, qui commence en 1978."
+ ]
+}
