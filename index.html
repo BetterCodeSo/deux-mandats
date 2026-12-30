@@ -323,13 +323,11 @@ h2.start { margin-top: 48px; padding-top: 28px; border-top: 1px solid var(--line
   <div class="controls">
     <div class="ctl" role="group" aria-label="Président"><span class="lab">Président</span><div class="chips" id="chips-resume"></div></div>
     <div class="ctl" role="group" aria-label="Horizon"><span class="lab">Quand</span><div class="row"><button class="btn" data-h="5">2032, après un mandat</button><button class="btn" data-h="10">2037, après deux mandats</button></div></div>
-    <div class="ctl" role="group" aria-label="Mondes pris en compte" id="reel-row"><span class="lab">Mondes pris en compte</span><div class="row"><button class="btn" data-reel="0">Tous, à égalité</button><button class="btn" data-reel="1">Pesés par la chance de réélection</button></div></div>
   </div>
   <div class="brefs" id="resume"></div>
   <details style="margin-top:18px"><summary>Comment ces moyennes sont calculées</summary>
     <p class="muted" style="margin-top:8px">Chaque monde est tiré au sort selon sa probabilité : les crises rares y sont rares, les situations courantes fréquentes. La moyenne des mondes est donc déjà pondérée par leur probabilité, selon la méthode de Monte-Carlo. Avec 20 000 tirages, l'incertitude de calcul est faible. L'incertitude sur l'avenir se lit dans la fourchette « neuf mondes sur dix ».</p>
     <p class="muted" style="margin-top:8px">Un candidat est dit au-dessus ou en dessous de la moyenne des cinq quand l'écart, mesuré monde par monde, dépasse trois erreurs types et se voit à la précision affichée.</p>
-    <p class="muted" style="margin-top:8px">En 2037, vous pouvez peser chaque monde par la probabilité de réélection que le modèle y estime. Cette moyenne est plus favorable par construction : un président est plus souvent réélu dans les mondes où le pays va mieux.</p>
   </details>
   <p class="muted order-note" style="font-size:13px;margin-top:14px"></p>
 </section>

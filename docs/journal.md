@@ -4,7 +4,7 @@ Une entrée par semaine, la plus récente en haut : faits retenus avec leur sour
 
 ## 30 décembre 2026, refonte de la lecture
 
-Aucun fait nouveau ni changement de calcul. Les textes sont raccourcis, la page Programmes replie les mesures par domaine, l'onglet L'essentiel décrit en phrases la moyenne des 20 000 mondes, l'onglet Mes priorités remplace la grille des barèmes par des priorités en langage courant, et l'onglet Tous les mondes pose une question par graphique. `scripts/batch.mjs` écrit en plus les moyennes, leurs erreurs types et une moyenne pesée par la probabilité de réélection ; les quantiles et les classements sont inchangés.
+Aucun fait nouveau ni changement de calcul. Les textes sont raccourcis, la page Programmes replie les mesures par domaine, l'onglet L'essentiel décrit en phrases la moyenne des 20 000 mondes, l'onglet Mes priorités remplace la grille des barèmes par des priorités en langage courant, et l'onglet Tous les mondes pose une question par graphique. `scripts/batch.mjs` écrit en plus les moyennes et leurs erreurs types ; les quantiles et les classements sont inchangés.
 
 ## 30 décembre 2026, version 0.2.0
 

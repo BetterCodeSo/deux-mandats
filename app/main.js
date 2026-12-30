@@ -55,7 +55,7 @@ const ENGAGEMENTS = [
 ];
 
 // état de la page, conservé d'une version à l'autre de l'artefact
-const S = { cand: '', world: null, t: 0, speed: 1, ind: 'debt', h: 10, mode: 'val', sorted: false, weights: {}, order: '', reel: false };
+const S = { cand: '', world: null, t: 0, speed: 1, ind: 'debt', h: 10, mode: 'val', sorted: false, weights: {}, order: '' };
 const PALETTE = ['#B7933F', '#2BA9C2', '#9085FB', '#953D7C', '#4460A2'];
 let D, F, AGG, CLS, CAND = {}, ORDER = [], ALLP = [], N = 0, cells = [], cellAt, LIVE = {}, MEAN = {}, CONJ, order, done = 0, SCALE = {};
 let W = null, RUNS = null, playing = false, timer = 0, scene = null, mosaicMap = null, lastYearShown = -1;
@@ -379,16 +379,12 @@ const scaleCache = new Map();
 function buildResumeView() {
   chips($('chips-resume'), () => S.cand, (id) => { setCand(id); renderResume(); });
   bindToggles('v-resume', renderResume);
-  document.querySelectorAll('#v-resume [data-reel]').forEach((b) => b.addEventListener('click', () => { S.reel = b.dataset.reel === '1'; renderResume(); }));
 }
 function renderResume() {
   syncToggles('v-resume');
   const c = CAND[S.cand], A = AGG.progs[S.cand], hi = S.h === 5 ? 0 : 1, year = Y0 + S.h, box = $('resume'); box.innerHTML = '';
   setCandColor(S.cand);
   const li = (t) => h('li', {}, t);
-  const pond = hi === 1 && !!S.reel;
-  $('reel-row').hidden = hi !== 1;
-  document.querySelectorAll('#v-resume [data-reel]').forEach((b) => b.setAttribute('aria-pressed', String((b.dataset.reel === '1') === pond)));
   box.append(h('div', { class: 'panel bref', style: 'border-top:4px solid var(--cand)' },
     h('h3', {}, `${c.name}, ${year}`), h('span', { class: 'lab' }, hi ? 'Fin du second mandat' : 'Fin du premier mandat'),
     h('ul', { class: 'faits' },
@@ -400,11 +396,11 @@ function renderResume() {
     const card = h('div', { class: 'panel bref' }, h('h3', {}, sec.titre));
     for (const it of sec.items) {
       const ind = IND[it.k], mo = A.moy[it.k][hi], q = A.q[it.k][S.h];
-      const m = pond ? mo.wm : mo.m, d = pond ? mo.wd : mo.d, dse = pond ? mo.wdse : mo.dse;
+      const m = mo.m, d = mo.d, dse = mo.dse;
       card.append(h('div', { class: 'fait', 'data-k': it.k },
         h('p', { class: 'dire' }, it.dire(m, ind.v0)),
         h('p', { class: 'sous' }, h('span', { class: 'tag' }, place(it, m, d, dse)),
-          `Moyenne des cinq : ${it.val(m - d)}.${pond ? '' : ` Neuf mondes sur dix : de ${it.val(q[0])} à ${it.val(q[4])}.`}`)));
+          `Moyenne des cinq : ${it.val(m - d)}. Neuf mondes sur dix : de ${it.val(q[0])} à ${it.val(q[4])}.`)));
     }
     box.append(card);
   }

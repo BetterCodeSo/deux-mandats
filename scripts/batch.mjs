@@ -99,26 +99,20 @@ if (isMain) {
     }
     // Moyennes sur tous les mondes, pour la page « L'essentiel ». Chaque monde est tiré selon sa probabilité : la moyenne
     // simple des tirages estime donc l'espérance (méthode de Monte-Carlo), avec une erreur type de s / racine de N.
-    // En 2037, une seconde moyenne pèse chaque monde par la probabilité de réélection que le modèle y estime
-    // (pondération auto-normalisée, Hesterberg 1995) ; ess est la taille d'échantillon équivalente de Kish (1965).
     // d : écart moyen à la moyenne des cinq dans le même monde, se et dse : erreurs types.
-    const moy = {}; let ess = N;
+    const moy = {};
     if (!TECH.includes(p.id)) {
-      const w = reel[p.id]; let sw = 0, sw2 = 0; for (let i = 0; i < N; i++) { sw += w[i]; sw2 += w[i] * w[i]; }
-      ess = sw2 > 0 ? Math.round(sw * sw / sw2) : 0;
-      const stat = (x, wt) => {
-        let a = 0, b = 0; for (let i = 0; i < N; i++) { const wi = wt ? wt[i] : 1; a += wi * x[i]; b += wi; }
-        const m = a / b; let v = 0; for (let i = 0; i < N; i++) { const wi = wt ? wt[i] : 1; v += wi * wi * (x[i] - m) ** 2; }
-        return [m, Math.sqrt(v) / b];
+      const stat = (x) => {
+        let a = 0; for (let i = 0; i < N; i++) a += x[i];
+        const m = a / N; let v = 0; for (let i = 0; i < N; i++) v += (x[i] - m) ** 2;
+        return [m, Math.sqrt(v) / N];
       };
       for (const k of keys) {
         moy[k] = [5, 10].map((t) => {
           const x = store[p.id][k][t], d = new Float32Array(N);
           for (let i = 0; i < N; i++) { let m = 0; for (const c of cands) m += store[c][k][t][i]; d[i] = x[i] - m / cands.length; }
           const [m, se] = stat(x), [dm, dse] = stat(d);
-          const o = { m: round(m, 3), se: round(se, 4), d: round(dm, 3), dse: round(dse, 4) };
-          if (t === 10) { const [wm, wse] = stat(x, w), [wd, wdse] = stat(d, w); Object.assign(o, { wm: round(wm, 3), wse: round(wse, 4), wd: round(wd, 3), wdse: round(wdse, 4) }); }
-          return o;
+          return { m: round(m, 3), se: round(se, 4), d: round(dm, 3), dse: round(dse, 4) };
         });
       }
     }
@@ -129,7 +123,7 @@ if (isMain) {
     }
     const events = {}; for (const [k, v] of Object.entries(st.events)) events[k] = round(v / N, 3);
     out.progs[p.id] = {
-      q, dev, moy, ess, measures, events,
+      q, dev, moy, measures, events,
       maj: { abs: round(st.maj.abs / N, 3), rel: round(st.maj.rel / N, 3), cohab: round(st.maj.cohab / N, 3) },
       impl: { abs: round(st.impl.abs[0] / Math.max(1, st.impl.abs[1]), 1), rel: round(st.impl.rel[0] / Math.max(1, st.impl.rel[1]), 1), cohab: round(st.impl.cohab[0] / Math.max(1, st.impl.cohab[1]), 1) },
       kept: { abs: round(100 * st.kept.abs / Math.max(1, st.impl.abs[1]), 1), rel: round(100 * st.kept.rel / Math.max(1, st.impl.rel[1]), 1), cohab: round(100 * st.kept.cohab / Math.max(1, st.impl.cohab[1]), 1) },
