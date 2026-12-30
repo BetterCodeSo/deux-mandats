@@ -94,7 +94,7 @@ svg .endlabel.dim { fill: var(--muted); }
 .hero .sub { font-family: var(--display); font-style: italic; font-size: clamp(20px, 2.4vw, 28px); color: var(--muted); margin-top: 6px; }
 .mapbox { display: grid; gap: 8px; justify-items: center; }
 #map { width: min(100%, 470px); cursor: crosshair; }
-.cands { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; margin-top: 36px; }
+.cands { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; margin-top: 16px; }
 @media (min-width: 1100px) { .cands { grid-template-columns: repeat(5, 1fr); } }
 .cand { background: var(--panel); border: 1px solid var(--line); border-top: 4px solid var(--c); padding: 14px; display: grid; gap: 10px; align-content: start; }
 .cand .top { display: flex; gap: 12px; align-items: center; }
@@ -205,6 +205,66 @@ details.dom > summary { font-size: 18px; }
 
 @media (max-width: 1080px) { .cols { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } .cols > .stack:nth-child(2) { grid-column: 1 / -1; order: -1; } .duo { grid-template-columns: 1fr; } }
 @media (max-width: 760px) { .hero { grid-template-columns: 1fr; } .cols { grid-template-columns: 1fr; } .mes { grid-template-columns: 1fr; } .tabs a { padding: 10px 8px 8px; } .wrap { padding: 20px 16px 60px; } }
+/* lisibilité : corps plus grand, libellés moins petits, cibles tactiles de 40 px au moins */
+:root { --muted: #A9B3C6; --dim: #8892A8; }
+body { font-size: 16px; line-height: 1.6; }
+.lab { font-size: 12px; }
+h2 { margin-bottom: 6px; }
+p.intro { font-size: 18px; line-height: 1.5; margin-top: 8px; max-width: 62ch; }
+p.how { font-size: 15px; margin-top: 6px; }
+.panel { padding: 20px; }
+.panel > h3 { margin-bottom: 2px; }
+.btn { font-size: 13px; padding: 10px 14px; min-height: 40px; }
+.chip { font-size: 13px; padding: 9px 12px; min-height: 40px; }
+select { font-size: 14px; min-height: 40px; }
+.tabs a { font-size: 13px; }
+th { font-size: 12px; } table { font-size: 14px; }
+.kv { font-size: 14px; }
+.gauge .name, .gauge .val { font-size: 14px; } .gauge .sub { font-size: 12px; }
+.focus small { font-size: 12px; }
+svg text { font-size: 12px; }
+details > summary { font-size: 13px; padding: 10px 0; }
+.tip { font-size: 13px; }
+.legend { font-size: 13px; }
+.mes .meta { font-size: 12px; }
+.timeline button { height: 28px; font-size: 11px; }
+#strips, #fan { display: block; width: 100%; max-width: 900px; }
+h2.start { margin-top: 48px; padding-top: 28px; border-top: 1px solid var(--line); }
+.entries { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 12px; margin-top: 16px; }
+.entry { display: grid; gap: 6px; padding: 18px; border: 1px solid var(--line); background: var(--panel); text-decoration: none; }
+.entry:hover { border-color: var(--paper); }
+.entry b { font-family: var(--display); font-size: 22px; font-weight: 600; }
+.entry b::after { content: ' →'; color: var(--muted); }
+.entry span { color: var(--muted); font-size: 15px; line-height: 1.45; }
+.brefs { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 14px; }
+.brefs .panel:first-child { grid-column: 1 / -1; }
+.bref h3 { margin-bottom: 10px; }
+.faits { margin: 10px 0 0; padding-left: 20px; display: grid; gap: 6px; max-width: 80ch; }
+.fait { padding: 12px 0; border-top: 1px solid var(--line); }
+.fait .dire { font-size: 17px; line-height: 1.45; max-width: none; }
+.fait .sous { font-size: 13px; color: var(--muted); margin-top: 6px; max-width: none; }
+.tag { display: inline-block; border: 1px solid var(--dim); color: var(--paper); font-family: var(--mono); font-size: 12px; padding: 1px 7px; margin-right: 6px; }
+.prio-layout { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(300px, .75fr); gap: 28px; align-items: start; margin-top: 22px; }
+.result { position: sticky; top: 72px; }
+.step { display: inline-grid; place-items: center; width: 30px; height: 30px; margin-right: 10px; background: var(--paper); color: var(--ink); font: 600 15px var(--mono); vertical-align: 3px; }
+.pgroup { margin-top: 18px; }
+.pgroup .lab { display: block; margin-bottom: 8px; }
+.pchips { display: flex; flex-wrap: wrap; gap: 8px; }
+.pair { display: inline-flex; gap: 0; }
+.pair .prio + .prio { border-left: 0; }
+.prio { font: 15px/1.2 var(--body); min-height: 44px; padding: 10px 14px; background: transparent; border: 1px solid var(--line); color: var(--paper); cursor: pointer; text-align: left; }
+.prio:hover { border-color: var(--paper); }
+.prio[aria-pressed="true"] { background: var(--paper); color: var(--ink); border-color: var(--paper); font-weight: 600; }
+.prio[data-w="2"]::after { content: ' ×2'; font-family: var(--mono); font-size: 12px; }
+.result .head { font-family: var(--display); font-size: 26px; line-height: 1.2; margin: 6px 0 14px; max-width: none; }
+.podium .line { grid-template-columns: 1fr; gap: 4px; font-size: 15px; }
+.podium .line .who { display: flex; justify-content: space-between; gap: 10px; align-items: baseline; }
+.podium .line .who b { font-weight: 600; }
+.podium .line .who span { font-family: var(--mono); font-size: 13px; color: var(--muted); }
+.podium .barw { height: 16px; }
+.result-bar { display: none; }
+@media (max-width: 900px) { .result-bar:not([hidden]) { display: block; position: fixed; left: 0; right: 0; bottom: 0; z-index: 30; border: 0; border-top: 1px solid var(--line); background: var(--paper); color: var(--ink); font: 600 15px/1.3 var(--body); padding: 14px 16px; text-align: left; cursor: pointer; } #v-bareme { padding-bottom: 70px; } .prio-layout { grid-template-columns: 1fr; } .result { position: static; } .pair { display: flex; flex-wrap: wrap; } .pair .prio + .prio { border-left: 1px solid var(--line); } }
+@media (max-width: 760px) { .nav-in { flex-wrap: nowrap; overflow-x: auto; } .tabs { flex-wrap: nowrap; } .tabs a { white-space: nowrap; padding: 14px 10px 11px; } }
 @media (prefers-reduced-motion: reduce) { .journal li.new { animation: none; } }
 </style>
 </head>
@@ -214,9 +274,10 @@ details.dom > summary { font-size: 18px; }
     <a class="brand" href="#accueil">Deux mandats</a>
     <nav class="tabs" aria-label="Vues">
       <a href="#accueil">Accueil</a>
+      <a href="#resume">L'essentiel</a>
+      <a href="#bareme">Mes priorités</a>
       <a href="#monde">Un monde</a>
-      <a href="#eventail">L'éventail</a>
-      <a href="#bareme">Barèmes</a>
+      <a href="#eventail">Tous les mondes</a>
       <a href="#programmes">Programmes</a>
       <a href="#methode">Méthode</a>
     </nav>
@@ -236,7 +297,7 @@ details.dom > summary { font-size: 18px; }
       <p class="muted num" id="progress" style="font-size:14px;margin-top:6px"></p>
       <div class="row" style="margin-top:22px">
         <button class="btn solid" id="go-random">Tirer un monde au hasard</button>
-        <a class="btn" href="#methode" style="text-decoration:none">Comment c'est calculé</a>
+        <a class="btn" href="#resume" style="text-decoration:none">Lire le résumé</a>
       </div>
     </div>
     <div class="mapbox">
@@ -244,13 +305,33 @@ details.dom > summary { font-size: 18px; }
       <span class="lab" id="map-cap">1 pixel = 1 monde. Cliquez sur un pixel pour l'ouvrir.</span>
     </div>
   </div>
-  <div class="cands" id="cands"></div>
-  <div class="howto">
-    <div><b>Un monde</b><p class="muted">Suivez un candidat année par année, puis changez de candidat dans le même monde.</p></div>
-    <div><b>L'éventail</b><p class="muted">Tous les mondes à la fois, pour un indicateur : la part du hasard et celle du programme.</p></div>
-    <div><b>Barèmes</b><p class="muted">La page ne classe personne. Dites ce qui compte pour vous, le classement suit.</p></div>
-    <div><b>Les limites</b><p class="muted">Programmes incomplets fin 2026, chiffrages manquants, dix ans d'incertitude. Le détail est dans la méthode.</p></div>
+  <h2 class="start">Par où commencer</h2>
+  <div class="entries">
+    <a class="entry" href="#resume"><b>L'essentiel</b><span>Ce qui change en moyenne avec chaque président, en phrases simples.</span></a>
+    <a class="entry" href="#bareme"><b>Mes priorités</b><span>Dites ce qui compte pour vous et voyez qui obtient les meilleurs résultats.</span></a>
+    <a class="entry" href="#monde"><b>Un monde</b><span>Suivez un président année par année, dans un avenir tiré au sort.</span></a>
+    <a class="entry" href="#eventail"><b>Tous les mondes</b><span>L'étendue des résultats possibles, indicateur par indicateur.</span></a>
   </div>
+  <h2 class="start">Les cinq candidats</h2>
+  <div class="cands" id="cands"></div>
+  <p class="muted" style="margin-top:18px">Un modèle simplifie : programmes incomplets fin 2026, chiffrages manquants, dix ans d'incertitude. Le détail est dans <a href="#methode">la méthode</a>.</p>
+</section>
+
+<section class="view" id="v-resume">
+  <h2>L'essentiel : la France avec chaque président</h2>
+  <p class="muted intro">Ce qui change en moyenne, sur tous les mondes simulés. Les mêmes phrases servent aux cinq candidats, et aucune ne dit si un chiffre est bon ou mauvais.</p>
+  <div class="controls">
+    <div class="ctl" role="group" aria-label="Président"><span class="lab">Président</span><div class="chips" id="chips-resume"></div></div>
+    <div class="ctl" role="group" aria-label="Horizon"><span class="lab">Quand</span><div class="row"><button class="btn" data-h="5">2032, après un mandat</button><button class="btn" data-h="10">2037, après deux mandats</button></div></div>
+    <div class="ctl" role="group" aria-label="Mondes pris en compte" id="reel-row"><span class="lab">Mondes pris en compte</span><div class="row"><button class="btn" data-reel="0">Tous, à égalité</button><button class="btn" data-reel="1">Pesés par la chance de réélection</button></div></div>
+  </div>
+  <div class="brefs" id="resume"></div>
+  <details style="margin-top:18px"><summary>Comment ces moyennes sont calculées</summary>
+    <p class="muted" style="margin-top:8px">Chaque monde est tiré au sort selon sa probabilité : les crises rares y sont rares, les situations courantes fréquentes. La moyenne des mondes est donc déjà pondérée par leur probabilité, selon la méthode de Monte-Carlo. Avec 20 000 tirages, l'incertitude de calcul est faible. L'incertitude sur l'avenir se lit dans la fourchette « neuf mondes sur dix ».</p>
+    <p class="muted" style="margin-top:8px">Un candidat est dit au-dessus ou en dessous de la moyenne des cinq quand l'écart, mesuré monde par monde, dépasse trois erreurs types et se voit à la précision affichée.</p>
+    <p class="muted" style="margin-top:8px">En 2037, vous pouvez peser chaque monde par la probabilité de réélection que le modèle y estime. Cette moyenne est plus favorable par construction : un président est plus souvent réélu dans les mondes où le pays va mieux.</p>
+  </details>
+  <p class="muted order-note" style="font-size:13px;margin-top:14px"></p>
 </section>
 
 <section class="view" id="v-monde">
@@ -298,50 +379,74 @@ details.dom > summary { font-size: 18px; }
 </section>
 
 <section class="view" id="v-eventail">
-  <h2>L'éventail des mondes</h2>
-  <p class="muted" style="margin-top:8px">Un pixel par monde, coloré selon l'indicateur. L'échelle est la même pour tous les candidats.</p>
+  <h2>Tous les mondes, indicateur par indicateur</h2>
+  <p class="muted intro">Choisissez un indicateur. Chaque graphique répond à une question.</p>
   <div class="controls">
-    <div class="ctl" role="group" aria-label="Président"><span class="lab">Président</span><div class="chips" id="chips-eventail"></div></div>
     <label class="ctl"><span class="lab">Indicateur</span><select id="sel-ind"></select></label>
-    <div class="ctl" role="group" aria-label="Horizon"><span class="lab">Horizon</span><div class="row"><button class="btn" data-h="5">2032</button><button class="btn" data-h="10">2037</button></div></div>
-    <div class="ctl" role="group" aria-label="Couleur"><span class="lab">Couleur</span><div class="row"><button class="btn" data-mode="val">Valeur</button><button class="btn" data-mode="diff">Écart à la moyenne des cinq</button></div></div>
-    <div class="ctl" role="group" aria-label="Ordre"><span class="lab">Ordre</span><div class="row"><button class="btn" data-sort="0">Au hasard</button><button class="btn" data-sort="1">Trié</button></div></div>
+    <div class="ctl" role="group" aria-label="Horizon"><span class="lab">Quand</span><div class="row"><button class="btn" data-h="5">2032</button><button class="btn" data-h="10">2037</button></div></div>
   </div>
-  <div class="duo">
+  <div class="stack">
     <div class="panel">
+      <h3>Où finit chaque candidat ?</h3>
+      <p class="muted how">Une ligne par candidat. Le point est le résultat du milieu : la moitié des mondes finit au-dessus, l'autre moitié en dessous. La barre épaisse contient un monde sur deux, le trait fin neuf mondes sur dix.</p>
+      <span class="lab" id="strips-lab"></span><svg id="strips"></svg>
+      <p class="muted" id="strips-cap" style="font-size:14px;margin-top:6px"></p>
+    </div>
+    <div class="panel">
+      <h3>Comment ça évolue, année après année ?</h3>
+      <p class="muted how">La ligne suit le résultat du milieu. Plus la bande est large, plus l'avenir est incertain.</p>
+      <div class="ctl" role="group" aria-label="Président" style="margin:12px 0"><div class="chips" id="chips-eventail"></div></div>
+      <span class="lab" id="fan-lab"></span><svg id="fan"></svg>
+      <div class="legend"><span><i style="background:var(--cand);opacity:.2;border:0"></i>neuf mondes sur dix</span><span><i style="background:var(--cand);opacity:.45;border:0"></i>un monde sur deux</span><span><i style="background:var(--cand);height:2px;border:0"></i>résultat du milieu</span><span><i style="background:var(--paper);height:2px;border:0"></i>le monde que vous avez ouvert</span></div>
+      <details style="margin-top:8px"><summary>Voir les chiffres</summary><div class="scroll-x"><table id="fan-table"></table></div></details>
+    </div>
+  </div>
+  <details class="fold">
+    <summary>Les candidats deux à deux</summary>
+    <p class="muted">Les deux candidats affrontent le même monde. Une valeur plus élevée ne veut pas dire un meilleur résultat. Survolez une case pour lire l'écart du milieu.</p>
+    <div class="panel" style="margin-top:12px"><span class="lab" id="pairs-lab"></span><div class="scroll-x"><table id="pairs"></table></div></div>
+  </details>
+  <details class="fold">
+    <summary>Chaque monde, un pixel par monde</summary>
+    <p class="muted">Un pixel par monde, coloré selon l'indicateur. L'échelle est la même pour tous les candidats. Cliquez sur un pixel pour ouvrir ce monde.</p>
+    <div class="controls">
+      <div class="ctl" role="group" aria-label="Couleur"><span class="lab">Couleur</span><div class="row"><button class="btn" data-mode="val">Valeur</button><button class="btn" data-mode="diff">Écart à la moyenne des cinq</button></div></div>
+      <div class="ctl" role="group" aria-label="Ordre"><span class="lab">Ordre</span><div class="row"><button class="btn" data-sort="0">Au hasard</button><button class="btn" data-sort="1">Trié</button></div></div>
+    </div>
+    <div class="panel" style="max-width:520px">
       <canvas id="mosaic" class="px" aria-label="Mosaïque des mondes simulés en forme de France"></canvas>
       <div class="scale"><span id="scale-lo" class="num"></span><canvas id="scale" class="px" width="64" height="1"></canvas><span id="scale-hi" class="num"></span></div>
-      <p class="muted" id="mosaic-cap" style="font-size:13px;margin-top:8px"></p>
+      <p class="muted" id="mosaic-cap" style="font-size:14px;margin-top:8px"></p>
     </div>
-    <div class="stack">
-      <div class="panel"><span class="lab" id="fan-lab"></span><svg id="fan"></svg>
-        <div class="legend"><span><i style="background:var(--cand);opacity:.2;border:0"></i>neuf mondes sur dix</span><span><i style="background:var(--cand);opacity:.45;border:0"></i>un monde sur deux</span><span><i style="background:var(--cand);height:2px;border:0"></i>médiane</span><span><i style="background:var(--paper);height:2px;border:0"></i>le monde que vous avez ouvert</span></div>
-        <details style="margin-top:8px"><summary>Voir les chiffres</summary><div class="scroll-x"><table id="fan-table"></table></div></details>
-      </div>
-      <div class="panel"><span class="lab" id="strips-lab"></span><svg id="strips"></svg>
-        <p class="muted" id="strips-cap" style="font-size:13px;margin-top:6px"></p>
-      </div>
-      <div class="panel"><span class="lab" id="pairs-lab"></span><div class="scroll-x"><table id="pairs"></table></div>
-        <p class="muted" style="font-size:13px;margin-top:6px">Les deux candidats affrontent le même monde. Une valeur plus élevée ne veut pas dire un meilleur résultat. Survolez une case pour lire l'écart médian.</p>
-      </div>
-    </div>
-  </div>
+  </details>
 </section>
 
 <section class="view" id="v-bareme">
-  <h2>Barèmes et classements</h2>
-  <p class="muted" style="margin-top:8px">Sans barème, la page ne classe personne. Posez le vôtre, ou ouvrez plus bas les classements calculés par des règles identiques pour les cinq candidats.</p>
-  <div class="controls">
-    <div class="ctl" role="group" aria-label="Horizon"><span class="lab">Horizon</span><div class="row"><button class="btn" data-h="5">2032, fin du premier mandat</button><button class="btn" data-h="10">2037, fin du second</button></div></div>
-    <span class="muted order-note" style="font-size:12px"></span>
+  <h2>Qui obtient les meilleurs résultats selon vos priorités ?</h2>
+  <p class="muted intro">Choisissez ce qui compte pour vous. Le résultat se calcule aussitôt, dans les mêmes mondes pour les cinq candidats.</p>
+  <div class="prio-layout">
+    <div>
+      <h3><span class="step">1</span>Vos priorités</h3>
+      <p class="muted how">Un clic : ça compte. Un second clic : ça compte double. Un troisième : retiré.</p>
+      <div class="row" style="margin:14px 0 4px"><span class="lab">Partir d'un exemple</span><div class="row" id="presets"></div></div>
+      <div id="prios"></div>
+      <details style="margin-top:16px"><summary>Réglage fin, critère par critère</summary>
+        <p class="muted" style="font-size:14px;margin-top:8px">Pour chaque critère, de −2 (vous voulez une forte baisse) à +2 (une forte hausse). À 0, le critère ne compte pas.</p>
+        <div class="panel" style="margin-top:10px"><div class="weights" id="weights"></div></div>
+      </details>
+    </div>
+    <aside class="panel result" id="result" aria-live="polite">
+      <h3><span class="step">2</span>Le résultat</h3>
+      <div class="row" role="group" aria-label="Horizon" style="margin:12px 0"><button class="btn" data-h="5">2032, après un mandat</button><button class="btn" data-h="10">2037, après deux mandats</button></div>
+      <p class="head" id="podium-head"></p>
+      <span class="lab" id="podium-lab">Vos priorités</span>
+      <div class="podium" id="podium"></div>
+      <p class="muted" id="podium-cap" style="font-size:14px;margin-top:12px;max-width:none"></p>
+      <p class="muted order-note" style="font-size:13px;margin-top:10px"></p>
+    </aside>
   </div>
 
-  <h3>Votre barème</h3>
-  <p class="muted" style="font-size:14px;margin-top:8px">Pour chaque critère, de −2 (vous voulez une forte baisse) à +2 (une forte hausse). À 0, le critère ne compte pas.</p>
-  <div class="row" style="margin:12px 0"><span class="lab">Barèmes thématiques</span><div class="row" id="presets"></div></div>
-  <div class="panel"><div class="weights" id="weights"></div></div>
-  <div class="panel" style="margin-top:14px"><span class="lab" id="podium-lab">Votre barème</span><div class="podium" id="podium"></div><p class="muted" id="podium-cap" style="font-size:13px;margin-top:10px;max-width:none"></p></div>
-
+  <button class="result-bar" id="result-bar" hidden></button>
   <div class="sect">
     <h3>Classements calculés par la page</h3>
     <p class="muted">Chacun vaut pour le barème écrit sur sa ligne. Il n'existe pas de classement général.</p>
@@ -352,7 +457,7 @@ details.dom > summary { font-size: 18px; }
     </details>
     <details class="fold" id="fold-themes">
       <summary>Barèmes thématiques</summary>
-      <p class="muted">Par thème, tous les critères au sens admis par tous, à poids égal. Il n'existe pas de barème « tous critères » : il pèserait chaque thème par son nombre d'indicateurs.</p>
+      <p class="muted">Quatre thèmes fixés par règle : dans chacun, tous les critères au sens admis par tous, à poids égal. Il n'existe pas de barème « tous critères » : il pèserait chaque thème par son nombre d'indicateurs.</p>
       <div class="panel" style="margin-top:12px"><span class="lab" id="themes-lab"></span><div class="scroll-x"><table id="themes"></table></div></div>
     </details>
     <details class="fold" id="fold-best">
@@ -377,7 +482,7 @@ details.dom > summary { font-size: 18px; }
     <span class="lab">Méthode, hypothèses et limites</span>
     <h2>Ce que la page calcule</h2>
     <p>Pour chaque candidat, le modèle joue onze années, de 2027 à 2037. Chaque année, il tire ce qui est voté, calcule la croissance, l'emploi, les comptes publics et la réaction des marchés, puis passe à l'année suivante. Il recommence dans <span id="m-n" class="num"></span> mondes, soit <span id="m-traj" class="num"></span> trajectoires calculées le <span id="m-date" class="num"></span>. Votre navigateur en rejoue <span id="m-live" class="num"></span> à l'ouverture, un par pixel de la carte.</p>
-    <p>Un résultat se lit comme une distribution. La médiane dit où finit un monde sur deux, la bande large où finissent neuf mondes sur dix. Un tirage isolé ne vaut pas prévision.</p>
+    <p>Un résultat se lit comme une distribution. La médiane dit où finit un monde sur deux, la bande large où finissent neuf mondes sur dix. Un tirage isolé ne vaut pas prévision. L'onglet L'essentiel donne la moyenne de tous les mondes : chaque monde étant tiré selon sa probabilité, cette moyenne est déjà pondérée par elle.</p>
 
     <h2>Le même monde pour tous</h2>
     <p>Un monde fixe ce qui ne dépend pas du président : conjoncture mondiale, énergie, taux, guerre en Ukraine, élection américaine, crises, canicules, chance aux élections. Il fixe aussi l'effet d'une relance ou d'une baisse de cotisations, tiré dans la fourchette des études publiées. Les cinq candidats reçoivent le même tirage : dans un monde donné, un écart entre deux présidents vient de leurs programmes.</p>
@@ -442,6 +547,7 @@ details.dom > summary { font-size: 18px; }
       <p>Un critère de conviction n'est proposé que dans les sens qu'au moins un programme vise, ce qui donne 33 barèmes à un seul critère. Le partage entre les deux groupes suit la distinction de Stokes (1963) entre les buts que tous les partis affichent et ceux sur lesquels ils s'opposent.</p>
       <p>Le barème le plus favorable à un candidat est la solution exacte d'un calcul d'optimisation linéaire. Les valeurs sont ramenées en écarts-types autour de la moyenne des cinq (manuel OCDE et Centre commun de recherche, 2008). Une avance est dite établie quand elle dépasse trois erreurs types. En dessous, la page écrit « avance non établie ».</p>
       <p>La page ne publie pas de probabilité d'être premier tous barèmes confondus : ce chiffre supposerait une pondération cachée des critères.</p>
+      <p>Dans l'onglet Mes priorités, l'ordre suit la part des mondes où le candidat obtient la meilleure note, et l'écart entre les deux premiers est dit net au-delà de trois erreurs types. Les exemples « Vie quotidienne » et « Générations futures » ont été ajoutés après la lecture des résultats. Ils ne figurent dans aucun classement calculé par règle.</p>
     </details>
 
     <h2>Limites</h2>

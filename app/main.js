@@ -17,6 +17,7 @@ import { pixelLabel, iconCanvas, emblem, ramp, SEQ, DIV } from './pixel.js';
 import { createScene, sceneState, SCENE_LEGEND } from './scene.js';
 import { fanChart, rangeStrips, fmt, showTip, hideTip } from './charts.js';
 import { run as runAutotest } from './autotest.js';
+import { SECTIONS, place } from './resume.js';
 
 const $ = (id) => document.getElementById(id);
 function h(tag, attrs = {}, ...kids) {
@@ -34,7 +35,7 @@ function h(tag, attrs = {}, ...kids) {
 const signed = (x, d) => (Math.abs(x) < 0.5 * 10 ** -d ? '0' : (x > 0 ? '+' : '−') + fmt(Math.abs(x), d));
 const pct = (x, d = 0) => fmt(100 * x, d) + ' %';
 const range = (r) => `${fmt(r[0], Number.isInteger(r[0]) ? 0 : 1)} à ${fmt(r[1], Number.isInteger(r[1]) ? 0 : 1)} %`;
-const VIEWS = ['accueil', 'monde', 'eventail', 'bareme', 'programmes', 'methode'];
+const VIEWS = ['accueil', 'resume', 'bareme', 'monde', 'eventail', 'programmes', 'methode'];
 const HS = [5, 10]; // 2032 et 2037
 const MAJ = ['d\'opposition (cohabitation)', 'relative', 'absolue'];
 const US = { repli: 'ligne de repli', atlantiste: 'ligne atlantiste' };
@@ -54,7 +55,7 @@ const ENGAGEMENTS = [
 ];
 
 // état de la page, conservé d'une version à l'autre de l'artefact
-const S = { cand: '', world: null, t: 0, speed: 1, ind: 'debt', h: 10, mode: 'val', sorted: false, weights: {}, order: '' };
+const S = { cand: '', world: null, t: 0, speed: 1, ind: 'debt', h: 10, mode: 'val', sorted: false, weights: {}, order: '', reel: false };
 const PALETTE = ['#B7933F', '#2BA9C2', '#9085FB', '#953D7C', '#4460A2'];
 let D, F, AGG, CLS, CAND = {}, ORDER = [], ALLP = [], N = 0, cells = [], cellAt, LIVE = {}, MEAN = {}, CONJ, order, done = 0, SCALE = {};
 let W = null, RUNS = null, playing = false, timer = 0, scene = null, mosaicMap = null, lastYearShown = -1;
@@ -111,7 +112,7 @@ async function start(saved) {
   let a = 20270411; const rnd = () => { a = (a * 1664525 + 1013904223) >>> 0; return a / 4294967296; };
   for (let i = N - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [order[i], order[j]] = [order[j], order[i]]; }
   window.claude?.hot?.snapshot?.(() => ({ ...S }));
-  buildHome(); buildWorldView(); buildFanView(); buildScoreView(); buildProgView(); fillMethod();
+  buildHome(); buildResumeView(); buildWorldView(); buildFanView(); buildScoreView(); buildProgView(); fillMethod();
   document.querySelectorAll('.order-note').forEach((e) => { e.textContent = `Ordre des candidats tiré au sort à chaque visite : ${ORDER.map((c) => c.short).join(', ')}.`; });
   document.querySelectorAll('.tabs a, .brand, a[href^="#"]').forEach((el) => el.addEventListener('click', (ev) => {
     const v = el.getAttribute('href').slice(1);
@@ -157,6 +158,7 @@ function show(v) {
   if (v === 'monde') { renderWorld(); scene.start(); } else { scene?.stop(); pause(); }
   if (v === 'eventail') renderFan();
   if (v === 'bareme') renderScore();
+  if (v === 'resume') renderResume();
   if (v === 'programmes') renderProg();
   if (v === 'accueil') drawHomeMap();
   hideTip();
@@ -247,7 +249,7 @@ function chips(box, get, set) {
   box.sync = () => box.querySelectorAll('.chip').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.id === get())));
 }
 let autoTimer = 0;
-function setCand(id) { S.cand = id; setCandColor(id); $('chips-monde').sync?.(); $('chips-eventail').sync?.(); $('chips-prog').sync?.(); }
+function setCand(id) { S.cand = id; setCandColor(id); $('chips-monde').sync?.(); $('chips-eventail').sync?.(); $('chips-prog').sync?.(); $('chips-resume').sync?.(); }
 function openWorld(i, autoplay, t = 0) {
   pause();
   const prev = S.world;
@@ -373,6 +375,40 @@ function renderWorld() {
 
 // ---------------------------------------------------------------- l'éventail
 const scaleCache = new Map();
+// ---------------------------------------------------------------- l'essentiel : des phrases sur la moyenne de tous les mondes
+function buildResumeView() {
+  chips($('chips-resume'), () => S.cand, (id) => { setCand(id); renderResume(); });
+  bindToggles('v-resume', renderResume);
+  document.querySelectorAll('#v-resume [data-reel]').forEach((b) => b.addEventListener('click', () => { S.reel = b.dataset.reel === '1'; renderResume(); }));
+}
+function renderResume() {
+  syncToggles('v-resume');
+  const c = CAND[S.cand], A = AGG.progs[S.cand], hi = S.h === 5 ? 0 : 1, year = Y0 + S.h, box = $('resume'); box.innerHTML = '';
+  setCandColor(S.cand);
+  const li = (t) => h('li', {}, t);
+  const pond = hi === 1 && !!S.reel;
+  $('reel-row').hidden = hi !== 1;
+  document.querySelectorAll('#v-resume [data-reel]').forEach((b) => b.setAttribute('aria-pressed', String((b.dataset.reel === '1') === pond)));
+  box.append(h('div', { class: 'panel bref', style: 'border-top:4px solid var(--cand)' },
+    h('h3', {}, `${c.name}, ${year}`), h('span', { class: 'lab' }, hi ? 'Fin du second mandat' : 'Fin du premier mandat'),
+    h('ul', { class: 'faits' },
+      li(`Majorité absolue à l'Assemblée dans ${pct(A.maj.abs)} des mondes, majorité relative dans ${pct(A.maj.rel)}, cohabitation dans ${pct(A.maj.cohab)}.`),
+      li(`En ${year}, ${fmt(A.moy.impl[hi].m, 0)} % du programme est en vigueur, en moyenne.`),
+      li(`Une tension ou une crise sur la dette survient dans ${pct(A.crisis)} des mondes avant 2038.`),
+      li(`Réélection en 2032 : ${pct(A.reelect)} de chances selon le modèle.${hi ? ' Le second mandat est joué dans tous les mondes.' : ''}`))));
+  for (const sec of SECTIONS) {
+    const card = h('div', { class: 'panel bref' }, h('h3', {}, sec.titre));
+    for (const it of sec.items) {
+      const ind = IND[it.k], mo = A.moy[it.k][hi], q = A.q[it.k][S.h];
+      const m = pond ? mo.wm : mo.m, d = pond ? mo.wd : mo.d, dse = pond ? mo.wdse : mo.dse;
+      card.append(h('div', { class: 'fait', 'data-k': it.k },
+        h('p', { class: 'dire' }, it.dire(m, ind.v0)),
+        h('p', { class: 'sous' }, h('span', { class: 'tag' }, place(it, m, d, dse)),
+          `Moyenne des cinq : ${it.val(m - d)}.${pond ? '' : ` Neuf mondes sur dix : de ${it.val(q[0])} à ${it.val(q[4])}.`}`)));
+    }
+    box.append(card);
+  }
+}
 function buildFanView() {
   chips($('chips-eventail'), () => S.cand, (id) => { setCand(id); renderFan(); });
   const sel = $('sel-ind');
@@ -461,7 +497,7 @@ function renderFan() {
   $('strips-lab').textContent = `${ind.label} en ${year}, pour chaque candidat`;
   const rows = ORDER.map((x) => ({ id: x.id, name: x.short, short: x.short, color: x.color, q: AGG.progs[x.id].q[S.ind][S.h] }));
   rangeStrips($('strips'), { rows, v0: ind.v0, ind, year });
-  $('strips-cap').textContent = `Point : médiane. Barre : un monde sur deux. Trait : neuf mondes sur dix. Lignes dans l'ordre du tirage. ${ind.modele ? 'Cet indicateur est un indice construit par le modèle. ' : ''}${ind.desc}`;
+  $('strips-cap').textContent = `${ind.desc} ${ind.modele ? 'Cet indicateur est un indice construit par le modèle. ' : ''}Lignes dans l'ordre du tirage.`;
   // comparaison deux à deux dans le même monde
   const pr = AGG.pairs?.[S.ind]?.[hIdx], pt = $('pairs'); pt.innerHTML = '';
   $('pairs-lab').textContent = `${ind.label} en ${year} : part des mondes où la ligne dépasse la colonne`;
@@ -483,6 +519,24 @@ const weightsText = (w) => {
   if (e.length === 1) return `${dirShort(e[0][0], e[0][1])}, seul critère`;
   return e.map(([k, v]) => `${dirShort(k, v)} (${Number.isInteger(v) ? 'poids ' + Math.abs(v) : pct(Math.abs(v))})`).join(', ');
 };
+// Libellés des priorités : [sens « baisse », sens « hausse »]. Un sens absent n'est visé par aucun programme ou
+// contredit le sens que tous admettent ; il reste accessible par le réglage fin.
+const PRIO = {
+  gdpcap: [null, 'Plus de richesse par habitant'], u: ['Moins de chômage', null], pp: [null, 'Plus de pouvoir d\'achat'],
+  def: ['Moins de déficit', null], debt: ['Moins de dette', null],
+  spend: ['Moins de dépense publique', 'Plus de dépense publique'], tax: ['Moins d\'impôts et de cotisations', 'Plus d\'impôts et de cotisations'],
+  pov: ['Moins de pauvreté', null], gini: ['Moins d\'inégalités de revenus', null], retage: ['Retraite plus tôt', 'Retraite plus tard'],
+  health: [null, 'Meilleur accès aux soins'], edu: [null, 'Meilleur niveau scolaire'], housing: [null, 'Plus de logements construits'],
+  crime: ['Moins de violences', null], immig: ['Moins d\'immigration', 'Plus d\'immigration'],
+  ghg: ['Moins d\'émissions de CO2', null], elec: ['Électricité moins chère', null], lowc: [null, 'Plus d\'électricité bas-carbone'],
+  land: ['Sols préservés', 'Plus de terrains à bâtir'], ldi: ['Dernier mot au suffrage', 'Contre-pouvoirs renforcés'],
+  euRel: ['Rapport de force avec l\'Union européenne', 'Entente avec les partenaires européens'], defense: [null, 'Plus d\'effort de défense'],
+  oda: ['Moins d\'aide au développement', 'Plus d\'aide au développement'], ukr: ['Moins de soutien à l\'Ukraine', 'Plus de soutien à l\'Ukraine'],
+};
+const EXEMPLES = [
+  { label: 'Vie quotidienne', weights: { pp: 1, u: -1, health: 1, housing: 1, crime: -1, elec: -1 } },
+  { label: 'Générations futures', weights: { debt: -1, ghg: -1, edu: 1, lowc: 1 } },
+];
 function buildScoreView() {
   const box = $('weights');
   for (const k of CRITERIA) {
@@ -490,37 +544,59 @@ function buildScoreView() {
     for (const v of [-2, -1, 0, 1, 2]) seg.append(h('button', { 'data-k': k, 'data-v': v, title: ['Je veux une forte baisse', 'Je veux une baisse', 'Sans avis', 'Je veux une hausse', 'Je veux une forte hausse'][v + 2], onclick: () => { if (v) S.weights[k] = v; else delete S.weights[k]; renderScore(); } }, v > 0 ? '+' + v : v < 0 ? '−' + -v : '0'));
     box.append(h('div', { class: 'weight', title: ind.desc }, h('span', { style: 'font-size:13px' }, ind.label, h('span', { class: 'muted' }, ` · ${ind.unit}`)), seg));
   }
-  // barèmes construits par règle : dans chaque groupe, tous les critères dont le sens fait consensus, à poids égal
+  // priorités en langage courant : une pastille par sens admis ; un clic compte, deux clics comptent double
+  const pr = $('prios');
+  for (const grp of GROUPS) {
+    const ks = CRITERIA.filter((k) => IND[k].g === grp.id);
+    if (!ks.length) continue;
+    const line = h('div', { class: 'pchips' });
+    for (const k of ks) {
+      const mk = (sg) => h('button', { class: 'prio', 'data-k': k, 'data-s': sg, 'aria-pressed': 'false', title: IND[k].desc, onclick: () => {
+        const cur = S.weights[k] || 0;
+        if (Math.sign(cur) !== sg) S.weights[k] = sg; else if (Math.abs(cur) === 1) S.weights[k] = 2 * sg; else delete S.weights[k];
+        renderScore();
+      } }, PRIO[k][sg < 0 ? 0 : 1]);
+      const both = [-1, 1].filter((sg) => PRIO[k][sg < 0 ? 0 : 1]).map(mk);
+      line.append(both.length > 1 ? h('span', { class: 'pair' }, both) : both[0]);
+    }
+    pr.append(h('div', { class: 'pgroup' }, h('span', { class: 'lab' }, grp.label), line));
+  }
+  // exemples : les quatre thèmes fixés par règle, puis deux exemples transversaux ajoutés après coup
   const pre = $('presets');
   for (const th of themes()) pre.append(h('button', { class: 'btn', onclick: () => { S.weights = { ...th.weights }; renderScore(); } }, th.label));
+  for (const ex of EXEMPLES) pre.append(h('button', { class: 'btn', onclick: () => { S.weights = { ...ex.weights }; renderScore(); } }, ex.label));
   pre.append(h('button', { class: 'btn', onclick: () => { S.weights = {}; renderScore(); } }, 'Tout effacer'));
   // un classement calculé par la page ne s'affiche que si le lecteur l'ouvre ; la page retient qu'il l'a fait
   document.querySelectorAll('#v-bareme details.fold').forEach((d) => d.addEventListener('toggle', () => { if (d.open) S.foldsTouched = true; }));
   bindToggles('v-bareme', renderScore);
+  $('result-bar').addEventListener('click', () => $('result').scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'start' }));
 }
 function renderScore() {
   syncToggles('v-bareme');
   const hi = S.h === 5 ? 0 : 1, year = Y0 + S.h;
   document.querySelectorAll('#weights .seg button').forEach((b) => b.setAttribute('aria-pressed', String((S.weights[b.dataset.k] || 0) === +b.dataset.v)));
-  const ks = CRITERIA.filter((k) => S.weights[k]), pod = $('podium'); pod.innerHTML = '';
-  $('podium-lab').textContent = `Votre barème appliqué à ${year}`;
-  if (!ks.length) $('podium-cap').textContent = 'Aucun barème posé. Donnez un sens à un critère, ou chargez un barème thématique.';
-  else if (done < N) $('podium-cap').textContent = `Calcul des mondes en cours : ${fmt(done, 0)} sur ${fmt(N, 0)}.`;
+  document.querySelectorAll('#prios .prio').forEach((b) => { const w = S.weights[b.dataset.k] || 0, on = Math.sign(w) === +b.dataset.s; b.setAttribute('aria-pressed', String(on)); b.dataset.w = on ? Math.abs(w) : 0; });
+  const ks = CRITERIA.filter((k) => S.weights[k]), pod = $('podium'), head = $('podium-head'); pod.innerHTML = '';
+  $('podium-lab').textContent = ks.length ? `Vos priorités, appliquées à ${year}` : '';
+  if (!ks.length) { head.textContent = 'Choisissez au moins une priorité.'; $('podium-cap').textContent = 'Sans priorité, la page ne classe personne.'; }
+  else if (done < N) { head.textContent = ''; $('podium-cap').textContent = `Calcul des mondes en cours : ${fmt(done, 0)} sur ${fmt(N, 0)}.`; }
   else {
     const ids = ORDER.map((c) => c.id), X = {}, w = {};
     for (const id of ids) { X[id] = {}; for (const k of ks) X[id][k] = LIVE[id][k][hi]; }
     for (const k of ks) w[k] = S.weights[k];
     const res = firstShares(X, ids, w, scales(X, ids, ks)), ld = leader(res);
-    // le tri vient du barème du lecteur : note moyenne décroissante
-    const rows = ids.map((id) => ({ id, mean: res.means[id], share: res.shares[id] })).sort((a, b) => b.mean - a.mean);
-    for (const r of rows) pod.append(h('div', { class: 'line', 'data-id': r.id, style: `--c:${CAND[r.id].color}` }, h('span', {}, CAND[r.id].short), h('div', { class: 'barw' }, h('i', { style: `width:${100 * r.share}%` })), h('span', { class: 'num', style: 'text-align:right' }, `${signed(r.mean, 2)} · ${pct(r.share)}`)));
+    // le tri vient des priorités du lecteur : part des mondes où le candidat a la meilleure note, la grandeur que la barre montre
+    const rows = ids.map((id) => ({ id, mean: res.means[id], share: res.shares[id] })).sort((a, b) => b.share - a.share || b.mean - a.mean);
+    rows.forEach((r, i) => pod.append(h('div', { class: 'line', 'data-id': r.id, style: `--c:${CAND[r.id].color}`, title: `note moyenne : ${signed(r.mean, 2)}` }, h('div', { class: 'who' }, h('b', {}, `${i + 1}. ${CAND[r.id].name}`), h('span', {}, `en tête dans ${pct(r.share)} des mondes`)), h('div', { class: 'barw' }, h('i', { style: `width:${100 * r.share}%` })))));
     const f = res.first;
-    $('podium-cap').textContent = `Sur ${fmt(N, 0)} mondes, en ${year}. Premier chiffre : note moyenne sous votre barème. Second chiffre et barre : part des mondes où le candidat a la meilleure note. `
-      + (f.tie ? 'Égalité en tête à la note moyenne. ' : `${CAND[f.id].short} a la meilleure note moyenne${f.clear ? '' : `, mais son avance sur ${CAND[f.second].short} n'est pas établie avec ${fmt(N, 0)} mondes`}. `)
-      + (!f.tie && ld.id !== f.id ? `${CAND[ld.id].short} arrive le plus souvent en tête. ` : '')
+    head.textContent = ld.clear ? `${CAND[ld.id].name} obtient le plus souvent les meilleurs résultats avec vos priorités.` : `${CAND[ld.id].short} et ${CAND[ld.second].short} sont trop proches pour être départagés.`;
+    $('podium-cap').textContent = `Sur ${fmt(N, 0)} mondes, en ${year}. Barre : part des mondes où le candidat obtient la meilleure note avec vos priorités. `
+      + (!f.tie && f.id !== ld.id ? `À la note moyenne sur tous les mondes, ${CAND[f.id].short} passe devant. ` : '')
       + (res.ties > 0.005 ? `Égalité dans ${pct(res.ties)} des mondes. ` : '')
-      + 'Ce classement vaut pour ce barème et change avec lui.';
+      + 'Ce classement vaut pour ces priorités et change avec elles.';
   }
+  // sur téléphone, le résultat est sous la liste : un bandeau fixe le rappelle
+  const rb = $('result-bar'); rb.hidden = !ks.length || done < N; rb.textContent = `${head.textContent} Voir le détail.`;
   renderRankings();
 }
 // Classements calculés à part sur AGG.n mondes, par trois règles identiques pour les cinq candidats.

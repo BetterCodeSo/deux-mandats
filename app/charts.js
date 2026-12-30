@@ -37,7 +37,7 @@ export function showTip(html, x, y) {
 export function hideTip() { if (tip) tip.style.display = 'none'; }
 
 // largeur du dessin en pixels réels, bornée : le texte d'un graphique garde ainsi la même taille du téléphone à l'écran large
-function boxWidth(svg) { const w = svg.getBoundingClientRect().width || svg.parentNode?.clientWidth || 720; return Math.round(Math.max(300, Math.min(720, w))); }
+function boxWidth(svg) { const w = svg.getBoundingClientRect().width || svg.parentNode?.clientWidth || 720; return Math.round(Math.max(300, Math.min(900, w))); }
 
 // Éventail : médiane, bandes 25-75 et 5-95 d'un programme ; point de départ 2026.
 // q[t] = [p5, p25, p50, p75, p95] pour 2027 à 2037 ; path : trajectoire du monde en cours (facultatif).
@@ -81,7 +81,7 @@ export function fanChart(svg, { q, ref, refName = '', v0, color, ind, name, path
   }
   // étiquettes directes en bout de courbe, écartées si elles se touchent
   // sur un écran étroit, le chiffre seul : la légende sous le graphique dit quel trait est lequel
-  const ends = [{ v: q[q.length - 1][2], txt: (narrow ? '' : 'médiane ') + fmt(q[q.length - 1][2], ind.d), cls: 'endlabel' }];
+  const ends = [{ v: q[q.length - 1][2], txt: (narrow ? '' : 'milieu ') + fmt(q[q.length - 1][2], ind.d), cls: 'endlabel' }];
   if (ref) ends.push({ v: ref[ref.length - 1][2], txt: (narrow || !refName ? '' : refName + ' ') + fmt(ref[ref.length - 1][2], ind.d), cls: 'endlabel dim' });
   ends.sort((a, b) => Y(a.v) - Y(b.v));
   let prevY = -99;
@@ -95,7 +95,7 @@ export function fanChart(svg, { q, ref, refName = '', v0, color, ind, name, path
     const i = Math.max(1, Math.min(years.length - 1, Math.round(((ev.clientX - r.left) / r.width * W - m.l) / (W - m.l - m.r) * (years.length - 1))));
     cross.setAttribute('x1', X(i)); cross.setAttribute('x2', X(i)); cross.setAttribute('visibility', 'visible');
     const row = q[i - 1];
-    showTip(`<b>${years[i]}</b> · ${ind.label}<br>${name} : médiane <b>${fmt(row[2], ind.d)}</b><br>la moitié des mondes entre ${fmt(row[1], ind.d)} et ${fmt(row[3], ind.d)}<br>neuf sur dix entre ${fmt(row[0], ind.d)} et ${fmt(row[4], ind.d)}`
+    showTip(`<b>${years[i]}</b> · ${ind.label}<br>${name} : milieu <b>${fmt(row[2], ind.d)}</b><br>la moitié des mondes entre ${fmt(row[1], ind.d)} et ${fmt(row[3], ind.d)}<br>neuf sur dix entre ${fmt(row[0], ind.d)} et ${fmt(row[4], ind.d)}`
       + (ref ? `<br>${refName || 'repère'} : ${fmt(ref[i - 1][2], ind.d)}` : '') + (path && path[i - 1] !== undefined && (tNow === undefined || i - 1 <= tNow) ? `<br>ce monde : ${fmt(path[i - 1], ind.d)}` : ''), ev.clientX, ev.clientY);
   };
   hit.addEventListener('pointermove', move); hit.addEventListener('pointerdown', move);
@@ -133,7 +133,7 @@ export function rangeStrips(svg, { rows, v0, ind, year }) {
     el('circle', { cx: X(r.q[2]), cy: y, r: 5, fill: '#EDE6D6', class: 'ring' }, svg);
     el('text', { x: W - m.r + 10, y: y + 4, class: 'endlabel' }, svg).textContent = fmt(r.q[2], ind.d);
     const hit = el('rect', { x: 0, y: y - rowH / 2, width: W, height: rowH, fill: 'transparent' }, svg);
-    const move = (ev) => showTip(`<b>${r.name}</b> · ${ind.label}, ${year}<br>médiane <b>${fmt(r.q[2], ind.d)}</b> ${ind.unit}<br>la moitié des mondes entre ${fmt(r.q[1], ind.d)} et ${fmt(r.q[3], ind.d)}<br>neuf sur dix entre ${fmt(r.q[0], ind.d)} et ${fmt(r.q[4], ind.d)}`, ev.clientX, ev.clientY);
+    const move = (ev) => showTip(`<b>${r.name}</b> · ${ind.label}, ${year}<br>milieu <b>${fmt(r.q[2], ind.d)}</b> ${ind.unit}<br>la moitié des mondes entre ${fmt(r.q[1], ind.d)} et ${fmt(r.q[3], ind.d)}<br>neuf sur dix entre ${fmt(r.q[0], ind.d)} et ${fmt(r.q[4], ind.d)}`, ev.clientX, ev.clientY);
     hit.addEventListener('pointermove', move); hit.addEventListener('pointerdown', move); hit.addEventListener('pointerleave', hideTip);
   });
   svg.setAttribute('role', 'img');
