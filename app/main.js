@@ -540,18 +540,23 @@ function buildScoreView() {
     for (const v of [-2, -1, 0, 1, 2]) seg.append(h('button', { 'data-k': k, 'data-v': v, title: ['Je veux une forte baisse', 'Je veux une baisse', 'Sans avis', 'Je veux une hausse', 'Je veux une forte hausse'][v + 2], onclick: () => { if (v) S.weights[k] = v; else delete S.weights[k]; renderScore(); } }, v > 0 ? '+' + v : v < 0 ? '−' + -v : '0'));
     box.append(h('div', { class: 'weight', title: ind.desc }, h('span', { style: 'font-size:13px' }, ind.label, h('span', { class: 'muted' }, ` · ${ind.unit}`)), seg));
   }
-  // priorités en langage courant : une pastille par sens admis ; un clic compte, deux clics comptent double
+  // priorités en langage courant : une pastille par sens admis
   const pr = $('prios');
   for (const grp of GROUPS) {
     const ks = CRITERIA.filter((k) => IND[k].g === grp.id);
     if (!ks.length) continue;
     const line = h('div', { class: 'pchips' });
     for (const k of ks) {
-      const mk = (sg) => h('button', { class: 'prio', 'data-k': k, 'data-s': sg, 'aria-pressed': 'false', title: IND[k].desc, onclick: () => {
-        const cur = S.weights[k] || 0;
-        if (Math.sign(cur) !== sg) S.weights[k] = sg; else if (Math.abs(cur) === 1) S.weights[k] = 2 * sg; else delete S.weights[k];
-        renderScore();
-      } }, PRIO[k][sg < 0 ? 0 : 1]);
+      // une pastille par sens ; une fois choisie, elle montre ses deux niveaux d'importance
+      const mk = (sg) => {
+        const lab = PRIO[k][sg < 0 ? 0 : 1];
+        const set = (w) => { if (w) S.weights[k] = w * sg; else delete S.weights[k]; renderScore(); };
+        return h('span', { class: 'pwrap', 'data-k': k, 'data-s': sg },
+          h('button', { class: 'prio', 'aria-pressed': 'false', title: IND[k].desc, onclick: (e) => set(e.currentTarget.getAttribute('aria-pressed') === 'true' ? 0 : 1) }, lab),
+          h('span', { class: 'lvl', role: 'group', 'aria-label': `Importance : ${lab}`, hidden: '' },
+            h('button', { 'data-l': 1, 'aria-pressed': 'false', onclick: () => set(1) }, 'Important'),
+            h('button', { 'data-l': 2, 'aria-pressed': 'false', onclick: () => set(2) }, 'Essentiel')));
+      };
       const both = [-1, 1].filter((sg) => PRIO[k][sg < 0 ? 0 : 1]).map(mk);
       line.append(both.length > 1 ? h('span', { class: 'pair' }, both) : both[0]);
     }
@@ -571,7 +576,11 @@ function renderScore() {
   syncToggles('v-bareme');
   const hi = S.h === 5 ? 0 : 1, year = Y0 + S.h;
   document.querySelectorAll('#weights .seg button').forEach((b) => b.setAttribute('aria-pressed', String((S.weights[b.dataset.k] || 0) === +b.dataset.v)));
-  document.querySelectorAll('#prios .prio').forEach((b) => { const w = S.weights[b.dataset.k] || 0, on = Math.sign(w) === +b.dataset.s; b.setAttribute('aria-pressed', String(on)); b.dataset.w = on ? Math.abs(w) : 0; });
+  document.querySelectorAll('#prios .pwrap').forEach((b) => {
+    const w = S.weights[b.dataset.k] || 0, on = Math.sign(w) === +b.dataset.s, lv = Math.min(2, Math.abs(w));
+    b.classList.toggle('on', on); b.querySelector('.prio').setAttribute('aria-pressed', String(on)); b.querySelector('.lvl').hidden = !on;
+    b.querySelectorAll('.lvl button').forEach((x) => x.setAttribute('aria-pressed', String(on && +x.dataset.l === lv)));
+  });
   const ks = CRITERIA.filter((k) => S.weights[k]), pod = $('podium'), head = $('podium-head'); pod.innerHTML = '';
   $('podium-lab').textContent = ks.length ? `Vos priorités, appliquées à ${year}` : '';
   if (!ks.length) { head.textContent = 'Choisissez au moins une priorité.'; $('podium-cap').textContent = 'Sans priorité, la page ne classe personne.'; }
