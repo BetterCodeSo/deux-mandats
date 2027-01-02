@@ -48,7 +48,10 @@ export const P = {
   },
 
   // popG : croissance de la population, scénario central de l'Insee (projections de 2026), % par an
-  macro: { gSd: 0.38, uSd: 0.22, piSd: 0.3, ppSd: 0.45, popG: [0.17, 0.11, 0.10, 0.09, 0.08, 0.06, 0.05, 0.04, 0.02, 0.01, 0.0], lagImpulse: 0.45,
+  // uSd : aléa propre du chômage. 0,41 rend l'écart type résiduel de la loi d'Okun estimée sur la France (0,47 point par an,
+  // engine/calibration.json) compte tenu de la persistance de 0,5 ; l'ancienne valeur de 0,22 donnait à cinq ans une fourchette
+  // plus étroite que l'histoire des pays avancés (research/audit/couverture-panel.md).
+  macro: { gSd: 0.38, uSd: 0.41, piSd: 0.3, ppSd: 0.45, popG: [0.17, 0.11, 0.10, 0.09, 0.08, 0.06, 0.05, 0.04, 0.02, 0.01, 0.0], lagImpulse: 0.45,
     // point de population par an et par millier de premiers titres en plus ou en moins : solde migratoire de
     // 152 000 personnes pour 337 000 premiers titres en 2024 (Insee, ministère de l'Intérieur), population de 68,6 millions
     popImmig: 0.00066 },

@@ -95,13 +95,15 @@ Chaque chiffre doit pouvoir se vérifier. Une équation et sa source se lisent l
 
 L'estimation sur données sert là où les données suffisent : régressions pour la loi d'Okun, la courbe de Phillips et l'écart de taux, fréquences historiques pour les récessions et les crises, études de promesses tenues pour l'application des programmes (section Calage). Le tirage de Monte-Carlo propage ces incertitudes jusqu'aux résultats. Il mesure ce que l'on ignore et laisse intacte une erreur d'équation.
 
-Un modèle hybride se défend dans un seul ordre : la structure d'abord, l'apprentissage ensuite, sur ce que les données permettent d'identifier, c'est-à-dire la loi des chocs ou l'écart systématique entre le modèle et le passé (Kennedy et O'Hagan, 2001). Un réseau corrigé par Monte-Carlo ne tient pas, puisqu'un tirage aléatoire élargit une fourchette sans déplacer une prédiction fausse. Reste à faire : rejouer le modèle depuis 2007, 2012 et 2017 pour vérifier que neuf mondes sur dix contiennent ce qui s'est produit ensuite. Les références de cette section sont citées de mémoire bibliographique et n'ont pas été rouvertes le 2 janvier 2027.
+Un modèle hybride se défend dans un seul ordre : la structure d'abord, l'apprentissage ensuite, sur ce que les données permettent d'identifier, c'est-à-dire la loi des chocs ou l'écart systématique entre le modèle et le passé (Kennedy et O'Hagan, 2001). Un réseau corrigé par Monte-Carlo ne tient pas, puisqu'un tirage aléatoire élargit une fourchette sans déplacer une prédiction fausse. Le contrôle des fourchettes sur un panel de 21 économies avancées applique ce principe (section Calage). Les références de cette section sont citées de mémoire bibliographique et n'ont pas été rouvertes le 2 janvier 2027.
 
 ## Calage
 
 `calibration/calibrate.py` estime sur données publiques la loi d'Okun, la courbe de Phillips (R² de 0,84), l'équation d'écart de taux, la fréquence des années de recul du PIB (13,3 % dans les pays avancés depuis 1980) et celle des crises financières (1,96 % par an et par pays depuis 1950 dans la base Jordà, Schularick et Taylor). `scripts/calibrate_engine.mjs` vérifie ensuite que le tendanciel simulé reste proche des projections officielles et que les fréquences simulées restent proches des fréquences observées.
 
 Les taux d'application des programmes sont calés sur les études de promesses tenues : environ 65 % avec une majorité absolue, 50 % avec une majorité relative, 28 % en cohabitation (Thomson et al., 2017 ; `research/audit/politique.md`). Sur 20 000 mondes, la part des mesures en vigueur fin 2031, en entier ou en partie, vaut en moyenne des cinq candidats 64 %, 50 % et 27 % selon la première majorité (`node scripts/calibrate_politics.mjs`).
+
+Les fourchettes à cinq et dix ans sont confrontées à l'histoire de 21 économies avancées depuis 1980 (`calibration/backtest_panel.py`, 738 fenêtres de cinq ans pondérées par leur ressemblance avec la France de 2026). La dette et la croissance tiennent. L'aléa propre du chômage a été relevé de 0,22 à 0,41 point par an, valeur tirée du résidu de la loi d'Okun française, après que le contrôle a montré une fourchette trop étroite à cinq ans. Résultats et limites : `research/audit/couverture-panel.md`.
 
 ## Limites
 

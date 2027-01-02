@@ -2,6 +2,14 @@
 
 Une entrée par mise à jour, la plus récente en haut : faits retenus avec leur source, fichiers modifiés, effet sur les résultats, points en attente.
 
+## 2 janvier 2027, fourchettes contrôlées sur 21 pays, chômage recalé
+
+Changement de méthode. Les fourchettes du modèle à cinq et dix ans sont comparées aux variations réellement observées dans 21 économies avancées de 1980 à 2025 (FMI, 738 fenêtres de cinq ans), avec un recoupement sur la base Jordà-Schularick-Taylor depuis 1950. La dette et la croissance tiennent. Le chômage était trop étroit à cinq ans : son aléa propre passe de 0,22 à 0,41 point par an, valeur tirée du résidu de la loi d'Okun estimée sur la France. Fichiers : `calibration/backtest_panel.py`, `engine/params.js`, `research/audit/couverture-panel.md`, données recalculées sur 20 000 mondes.
+
+Effet sur les résultats : la fourchette du chômage passe de 3,7 à 4,0 points à cinq ans et de 5,6 à 5,8 à dix ans. Aucune médiane ne bouge de plus de 1 % de la largeur de sa fourchette, aucun classement ne change. L'onglet Méthode gagne une section sur le choix de la méthode (équations et Monte-Carlo plutôt qu'apprentissage profond).
+
+Points en attente : la fourchette du chômage reste sous la référence française à cinq ans (4,5), la persistance du chômage dans le moteur est à réexaminer ; le déficit est un peu étroit face au panel mais conforme aux erreurs de prévision du FMI ; l'estimation hiérarchique des effets des mesures n'est pas faite.
+
 ## 2 janvier 2027, nouveau dessin de la page
 
 La page passe d'un thème sombre à un thème clair : fond ivoire, encre bleu nuit, un seul accent abricot, formes arrondies, entrées de page et gestes animés (coupés quand le système demande moins d'animations). Les cinq couleurs de candidats sont reprises pour un fond clair et contrôlées avec le validateur de palette (contraste d'au moins 3 pour 1, écart suffisant en vision des couleurs altérée à condition de garder les noms affichés). Elles suivent toujours le rang du tirage, sans vert ni rouge. Aucun résultat ne change.

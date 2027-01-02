@@ -1,12 +1,12 @@
-20000 mondes, 7 programmes, 140000 trajectoires en 63.7 s
+20000 mondes, 7 programmes, 140000 trajectoires en 49.5 s
 
 Classements 2032 (premier à la note moyenne ; part des mondes en tête)
   + gdpcap      melenchon (avance non établie)  le-pen 1 melenchon 37 lisnard 34 glucksmann 25 philippe 4
-  − u           melenchon  le-pen 2 melenchon 54 lisnard 18 glucksmann 19 philippe 7
+  − u           melenchon  le-pen 2 melenchon 55 lisnard 18 glucksmann 19 philippe 7
   + pp          melenchon  le-pen 1 melenchon 67 lisnard 19 glucksmann 14 philippe 1
   − def         philippe  le-pen 24 melenchon 6 lisnard 17 glucksmann 14 philippe 38
   − debt        glucksmann  le-pen 6 melenchon 19 lisnard 21 glucksmann 35 philippe 19
-  + spend       melenchon  le-pen 1 melenchon 90 lisnard 0 glucksmann 8 philippe 0
+  + spend       melenchon  le-pen 2 melenchon 90 lisnard 0 glucksmann 8 philippe 0
   − spend       lisnard  le-pen 4 melenchon 0 lisnard 77 glucksmann 0 philippe 18
   + tax         melenchon  le-pen 1 melenchon 93 lisnard 0 glucksmann 7 philippe 0
   − tax         lisnard  le-pen 4 melenchon 0 lisnard 80 glucksmann 0 philippe 16
@@ -18,6 +18,7 @@ Classements 2032 (premier à la note moyenne ; part des mondes en tête)
   + edu         melenchon  le-pen 1 melenchon 29 lisnard 18 glucksmann 25 philippe 28
   + housing     melenchon  le-pen 9 melenchon 40 lisnard 11 glucksmann 24 philippe 16
   − crime       lisnard  le-pen 25 melenchon 9 lisnard 39 glucksmann 8 philippe 20
+  − polv        glucksmann  le-pen 1 melenchon 35 lisnard 2 glucksmann 50 philippe 3
   + immig       melenchon  le-pen 0 melenchon 71 lisnard 0 glucksmann 1 philippe 0
   − immig       philippe  le-pen 23 melenchon 0 lisnard 17 glucksmann 0 philippe 60
   − ghg         melenchon  le-pen 2 melenchon 54 lisnard 0 glucksmann 43 philippe 1
@@ -27,7 +28,7 @@ Classements 2032 (premier à la note moyenne ; part des mondes en tête)
   − land        égalité  le-pen 0 melenchon 0 lisnard 0 glucksmann 0 philippe 0
   + ldi         glucksmann  le-pen 14 melenchon 27 lisnard 6 glucksmann 48 philippe 2
   − ldi         le-pen  le-pen 28 melenchon 13 lisnard 21 glucksmann 1 philippe 31
-  + euRel       glucksmann  le-pen 0 melenchon 0 lisnard 0 glucksmann 97 philippe 3
+  + euRel       glucksmann  le-pen 0 melenchon 0 lisnard 0 glucksmann 97 philippe 4
   − euRel       le-pen  le-pen 95 melenchon 4 lisnard 1 glucksmann 0 philippe 0
   + defense     lisnard  le-pen 0 melenchon 0 lisnard 80 glucksmann 0 philippe 12
   + oda         melenchon  le-pen 0 melenchon 70 lisnard 0 glucksmann 4 philippe 0
@@ -36,18 +37,18 @@ Classements 2032 (premier à la note moyenne ; part des mondes en tête)
   − ukr         le-pen  le-pen 94 melenchon 4 lisnard 0 glucksmann 0 philippe 0
   Économie                        melenchon  le-pen 1 melenchon 55 lisnard 24 glucksmann 18 philippe 2
   Finances publiques              philippe  le-pen 15 melenchon 11 lisnard 19 glucksmann 24 philippe 32
-  Société                         melenchon  le-pen 1 melenchon 79 lisnard 3 glucksmann 14 philippe 3
+  Société                         melenchon  le-pen 1 melenchon 75 lisnard 2 glucksmann 21 philippe 2
   Climat et énergie               melenchon  le-pen 6 melenchon 54 lisnard 2 glucksmann 38 philippe 0
-  meilleur barème consensuels pour le-pen : {"def":-0.3762,"elec":-0.6238} marge 0.155 ; le-pen  le-pen 36 melenchon 24 lisnard 17 glucksmann 8 philippe 15 ; grille {"def":-1,"elec":-2} → le-pen
-  meilleur barème consensuels pour melenchon : {"pov":-1} marge 0.927 ; melenchon  le-pen 0 melenchon 89 lisnard 0 glucksmann 10 philippe 0 ; grille {"pov":-2} → melenchon
-  meilleur barème consensuels pour lisnard : {"gdpcap":0.0917,"pp":0.1317,"crime":-0.7766} marge 0.129 ; lisnard  le-pen 15 melenchon 21 lisnard 42 glucksmann 10 philippe 12 ; grille {"crime":-2} → lisnard
-  meilleur barème consensuels pour glucksmann : {"def":-0.4512,"lowc":0.5488} marge 0.248 ; glucksmann  le-pen 8 melenchon 18 lisnard 10 glucksmann 55 philippe 10 ; grille {"def":-2,"lowc":2} → glucksmann
-  meilleur barème consensuels pour philippe : {"def":-0.8795,"edu":0.1205} marge 0.126 ; philippe  le-pen 21 melenchon 7 lisnard 17 glucksmann 15 philippe 41 ; grille {"def":-2} → philippe
-  meilleur barème tous pour le-pen : {"euRel":-0.9608,"oda":-0.0392} marge 1.385 ; le-pen  le-pen 96 melenchon 3 lisnard 1 glucksmann 0 philippe 0 ; grille {"euRel":-2} → le-pen
+  meilleur barème consensuels pour le-pen : {"def":-0.3761,"elec":-0.6239} marge 0.155 ; le-pen  le-pen 36 melenchon 24 lisnard 17 glucksmann 8 philippe 15 ; grille {"def":-1,"elec":-2} → le-pen
+  meilleur barème consensuels pour melenchon : {"pov":-1} marge 0.926 ; melenchon  le-pen 0 melenchon 89 lisnard 0 glucksmann 10 philippe 0 ; grille {"pov":-2} → melenchon
+  meilleur barème consensuels pour lisnard : {"gdpcap":0.0916,"pp":0.1317,"crime":-0.7766} marge 0.129 ; lisnard  le-pen 15 melenchon 21 lisnard 42 glucksmann 10 philippe 12 ; grille {"crime":-2} → lisnard
+  meilleur barème consensuels pour glucksmann : {"def":-0.3283,"polv":-0.6717} marge 0.259 ; glucksmann  le-pen 7 melenchon 14 lisnard 5 glucksmann 60 philippe 15 ; grille {"def":-1,"polv":-2} → glucksmann
+  meilleur barème consensuels pour philippe : {"def":-0.8801,"edu":0.1199} marge 0.125 ; philippe  le-pen 21 melenchon 7 lisnard 17 glucksmann 15 philippe 41 ; grille {"def":-2} → philippe
+  meilleur barème tous pour le-pen : {"euRel":-0.9608,"oda":-0.0392} marge 1.384 ; le-pen  le-pen 96 melenchon 3 lisnard 1 glucksmann 0 philippe 0 ; grille {"euRel":-2} → le-pen
   meilleur barème tous pour melenchon : {"oda":0.9123,"ukr":-0.0877} marge 1.661 ; melenchon  le-pen 12 melenchon 77 lisnard 1 glucksmann 4 philippe 0 ; grille {"oda":2} → melenchon
   meilleur barème tous pour lisnard : {"defense":1} marge 1.495 ; lisnard  le-pen 0 melenchon 0 lisnard 80 glucksmann 0 philippe 12 ; grille {"defense":2} → lisnard
   meilleur barème tous pour glucksmann : {"ukr":1} marge 1.143 ; glucksmann  le-pen 0 melenchon 0 lisnard 0 glucksmann 96 philippe 4 ; grille {"ukr":2} → glucksmann
-  meilleur barème tous pour philippe : {"immig":-0.652,"land":-0.348} marge 0.646 ; philippe  le-pen 14 melenchon 0 lisnard 15 glucksmann 1 philippe 70 ; grille {"immig":-2,"land":-1} → philippe
+  meilleur barème tous pour philippe : {"immig":-0.6518,"land":-0.3482} marge 0.646 ; philippe  le-pen 14 melenchon 0 lisnard 15 glucksmann 1 philippe 70 ; grille {"immig":-2,"land":-1} → philippe
 
 Classements 2037 (premier à la note moyenne ; part des mondes en tête)
   + gdpcap      lisnard  le-pen 1 melenchon 15 lisnard 55 glucksmann 16 philippe 13
@@ -56,7 +57,7 @@ Classements 2037 (premier à la note moyenne ; part des mondes en tête)
   − def         philippe  le-pen 25 melenchon 3 lisnard 22 glucksmann 4 philippe 47
   − debt        philippe  le-pen 10 melenchon 8 lisnard 27 glucksmann 17 philippe 38
   + spend       melenchon  le-pen 2 melenchon 94 lisnard 0 glucksmann 4 philippe 0
-  − spend       lisnard  le-pen 2 melenchon 0 lisnard 79 glucksmann 0 philippe 18
+  − spend       lisnard  le-pen 2 melenchon 0 lisnard 79 glucksmann 0 philippe 19
   + tax         melenchon  le-pen 2 melenchon 95 lisnard 0 glucksmann 3 philippe 0
   − tax         lisnard  le-pen 1 melenchon 0 lisnard 87 glucksmann 0 philippe 12
   − pov         melenchon  le-pen 1 melenchon 87 lisnard 1 glucksmann 10 philippe 1
@@ -65,17 +66,18 @@ Classements 2037 (premier à la note moyenne ; part des mondes en tête)
   − retage      melenchon  le-pen 18 melenchon 66 lisnard 0 glucksmann 15 philippe 0
   + health      melenchon  le-pen 1 melenchon 63 lisnard 10 glucksmann 18 philippe 8
   + edu         philippe  le-pen 1 melenchon 16 lisnard 24 glucksmann 17 philippe 43
-  + housing     philippe  le-pen 9 melenchon 20 lisnard 15 glucksmann 19 philippe 37
+  + housing     philippe  le-pen 9 melenchon 20 lisnard 14 glucksmann 19 philippe 37
   − crime       lisnard  le-pen 23 melenchon 4 lisnard 49 glucksmann 3 philippe 21
+  − polv        glucksmann  le-pen 1 melenchon 42 lisnard 2 glucksmann 45 philippe 4
   + immig       melenchon  le-pen 0 melenchon 80 lisnard 0 glucksmann 1 philippe 0
   − immig       philippe  le-pen 22 melenchon 0 lisnard 17 glucksmann 0 philippe 61
   − ghg         melenchon  le-pen 1 melenchon 57 lisnard 0 glucksmann 42 philippe 0
-  − elec        melenchon  le-pen 27 melenchon 44 lisnard 13 glucksmann 12 philippe 1
+  − elec        melenchon  le-pen 27 melenchon 43 lisnard 13 glucksmann 12 philippe 1
   + lowc        glucksmann  le-pen 7 melenchon 30 lisnard 7 glucksmann 50 philippe 0
   + land        le-pen  le-pen 54 melenchon 0 lisnard 31 glucksmann 0 philippe 7
   − land        égalité  le-pen 0 melenchon 0 lisnard 0 glucksmann 0 philippe 0
   + ldi         glucksmann  le-pen 13 melenchon 23 lisnard 6 glucksmann 54 philippe 2
-  − ldi         le-pen  le-pen 30 melenchon 16 lisnard 19 glucksmann 0 philippe 34
+  − ldi         le-pen  le-pen 29 melenchon 16 lisnard 19 glucksmann 0 philippe 34
   + euRel       glucksmann  le-pen 0 melenchon 0 lisnard 0 glucksmann 99 philippe 2
   − euRel       le-pen  le-pen 95 melenchon 4 lisnard 1 glucksmann 0 philippe 0
   + defense     lisnard  le-pen 0 melenchon 0 lisnard 87 glucksmann 0 philippe 10
@@ -83,48 +85,48 @@ Classements 2037 (premier à la note moyenne ; part des mondes en tête)
   − oda         le-pen  le-pen 63 melenchon 1 lisnard 1 glucksmann 0 philippe 0
   + ukr         glucksmann  le-pen 0 melenchon 0 lisnard 0 glucksmann 98 philippe 2
   − ukr         le-pen  le-pen 95 melenchon 4 lisnard 0 glucksmann 0 philippe 0
-  Économie                        lisnard  le-pen 2 melenchon 23 lisnard 50 glucksmann 17 philippe 9
+  Économie                        lisnard  le-pen 2 melenchon 24 lisnard 50 glucksmann 17 philippe 9
   Finances publiques              philippe  le-pen 17 melenchon 4 lisnard 25 glucksmann 8 philippe 46
-  Société                         melenchon  le-pen 1 melenchon 55 lisnard 14 glucksmann 13 philippe 18
-  Climat et énergie               melenchon  le-pen 5 melenchon 55 lisnard 1 glucksmann 39 philippe 0
-  meilleur barème consensuels pour le-pen : {"def":-0.4018,"elec":-0.5982} marge 0.111 ; le-pen  le-pen 35 melenchon 27 lisnard 18 glucksmann 4 philippe 16 ; grille {"def":-1,"elec":-2} → le-pen
+  Société                         melenchon  le-pen 1 melenchon 54 lisnard 10 glucksmann 21 philippe 14
+  Climat et énergie               melenchon  le-pen 5 melenchon 56 lisnard 1 glucksmann 39 philippe 0
+  meilleur barème consensuels pour le-pen : {"def":-0.4015,"elec":-0.5985} marge 0.111 ; le-pen  le-pen 35 melenchon 27 lisnard 18 glucksmann 3 philippe 16 ; grille {"def":-1,"elec":-2} → le-pen
   meilleur barème consensuels pour melenchon : {"pov":-1} marge 0.531 ; melenchon  le-pen 1 melenchon 87 lisnard 1 glucksmann 10 philippe 1 ; grille {"pov":-2} → melenchon
-  meilleur barème consensuels pour lisnard : {"pp":0.7039,"crime":-0.2961} marge 0.211 ; lisnard  le-pen 4 melenchon 24 lisnard 59 glucksmann 8 philippe 6 ; grille {"pp":2,"crime":-1} → lisnard
-  meilleur barème consensuels pour glucksmann : {"debt":-0.551,"lowc":0.449} marge 0.312 ; glucksmann  le-pen 7 melenchon 17 lisnard 9 glucksmann 61 philippe 6 ; grille {"debt":-2,"lowc":2} → glucksmann
+  meilleur barème consensuels pour lisnard : {"pp":0.7035,"crime":-0.2965} marge 0.211 ; lisnard  le-pen 4 melenchon 24 lisnard 59 glucksmann 8 philippe 6 ; grille {"pp":2,"crime":-1} → lisnard
+  meilleur barème consensuels pour glucksmann : {"debt":-0.5508,"lowc":0.4492} marge 0.312 ; glucksmann  le-pen 7 melenchon 17 lisnard 9 glucksmann 61 philippe 6 ; grille {"debt":-2,"lowc":2} → glucksmann
   meilleur barème consensuels pour philippe : {"def":-0.8645,"lowc":0.1355} marge 0.176 ; philippe  le-pen 18 melenchon 5 lisnard 18 glucksmann 12 philippe 48 ; grille {"def":-2} → philippe
-  meilleur barème tous pour le-pen : {"euRel":-0.9496,"oda":-0.0504} marge 1.413 ; le-pen  le-pen 96 melenchon 3 lisnard 1 glucksmann 0 philippe 0 ; grille {"euRel":-2} → le-pen
-  meilleur barème tous pour melenchon : {"oda":0.8537,"ukr":-0.1463} marge 1.639 ; melenchon  le-pen 7 melenchon 82 lisnard 3 glucksmann 5 philippe 1 ; grille {"oda":2} → melenchon
+  meilleur barème tous pour le-pen : {"euRel":-0.9497,"oda":-0.0503} marge 1.413 ; le-pen  le-pen 96 melenchon 3 lisnard 1 glucksmann 0 philippe 0 ; grille {"euRel":-2} → le-pen
+  meilleur barème tous pour melenchon : {"oda":0.8538,"ukr":-0.1462} marge 1.639 ; melenchon  le-pen 7 melenchon 82 lisnard 3 glucksmann 5 philippe 1 ; grille {"oda":2} → melenchon
   meilleur barème tous pour lisnard : {"defense":1} marge 1.461 ; lisnard  le-pen 0 melenchon 0 lisnard 87 glucksmann 0 philippe 10 ; grille {"defense":2} → lisnard
-  meilleur barème tous pour glucksmann : {"immig":0.3277,"ukr":0.6723} marge 1.162 ; glucksmann  le-pen 0 melenchon 1 lisnard 0 glucksmann 99 philippe 1 ; grille {"immig":1,"ukr":2} → glucksmann
+  meilleur barème tous pour glucksmann : {"immig":0.3276,"ukr":0.6724} marge 1.162 ; glucksmann  le-pen 0 melenchon 1 lisnard 0 glucksmann 99 philippe 1 ; grille {"immig":1,"ukr":2} → glucksmann
   meilleur barème tous pour philippe : {"immig":-0.6587,"land":-0.3413} marge 0.787 ; philippe  le-pen 13 melenchon 0 lisnard 14 glucksmann 1 philippe 72 ; grille {"immig":-2,"land":-1} → philippe
 
 Médianes 2032 (5e à 95e centile)
                              ref                  vide                le-pen             melenchon               lisnard            glucksmann              philippe
 g                   1.6 (-2 à 3)          1.4 (-2 à 3)          1.1 (-2 à 3)          1.1 (-2 à 3)          1.4 (-2 à 3)          1.3 (-2 à 3)          1.3 (-2 à 3)
 gdpcap          106.6 (99 à 110)      105.3 (96 à 110)      104.5 (95 à 109)      106.0 (96 à 113)      106.2 (97 à 111)      106.2 (97 à 111)      105.4 (96 à 110)
-u                    7.4 (6 à 9)          7.8 (6 à 10)          7.9 (7 à 11)          7.3 (5 à 10)          7.7 (6 à 10)          7.6 (6 à 10)          7.8 (6 à 10)
+u                    7.4 (6 à 9)          7.8 (6 à 10)          8.0 (6 à 11)          7.3 (5 à 10)          7.8 (6 à 10)          7.6 (6 à 10)          7.8 (6 à 10)
 def                 6.0 (4 à 12)           4.7 (3 à 9)          5.0 (3 à 10)          6.3 (4 à 11)          5.3 (3 à 10)          5.1 (3 à 10)           4.8 (3 à 9)
-debt           132.7 (120 à 161)     130.5 (119 à 158)     133.6 (121 à 163)     134.6 (119 à 163)     131.9 (120 à 161)     130.8 (119 à 159)     131.7 (120 à 160)
+debt           132.7 (120 à 161)     130.5 (119 à 158)     133.6 (121 à 163)     134.6 (120 à 163)     131.9 (120 à 161)     130.8 (119 à 159)     131.7 (120 à 160)
 interest             3.9 (3 à 6)           3.8 (3 à 6)           4.0 (3 à 6)           4.1 (3 à 6)           3.9 (3 à 6)           3.8 (3 à 6)           3.8 (3 à 6)
-spread         161.3 (109 à 277)     150.3 (103 à 257)     176.4 (115 à 331)     185.4 (117 à 311)     154.4 (105 à 265)     153.5 (105 à 261)     151.2 (103 à 261)
+spread         161.3 (109 à 277)     150.3 (103 à 257)     176.4 (115 à 331)     185.4 (117 à 311)     154.4 (105 à 265)     153.5 (105 à 261)     151.1 (103 à 261)
 pp              104.6 (99 à 109)      101.9 (92 à 108)      101.3 (92 à 107)      105.3 (94 à 115)      103.2 (93 à 110)      103.1 (93 à 109)      101.2 (92 à 107)
 pov               15.4 (14 à 17)        15.7 (14 à 17)        15.7 (14 à 17)        14.3 (12 à 16)        15.8 (14 à 17)        15.3 (14 à 17)        15.7 (14 à 17)
 gini              30.2 (29 à 31)        30.2 (29 à 31)        30.3 (29 à 32)        29.1 (27 à 31)        30.6 (29 à 32)        29.9 (29 à 31)        30.3 (29 à 32)
 retbal            -0.3 (-0 à -0)        -0.3 (-1 à -0)        -0.6 (-1 à -0)        -1.2 (-3 à -0)        -0.5 (-1 à -0)        -0.5 (-1 à -0)         -0.2 (-0 à 0)
 retage            64.2 (64 à 64)        64.2 (64 à 64)        63.7 (63 à 64)        63.5 (63 à 64)        64.3 (64 à 65)        63.9 (63 à 64)        64.3 (64 à 65)
-ghg            306.7 (273 à 341)     303.8 (269 à 339)     305.2 (270 à 341)     291.7 (253 à 331)     307.0 (272 à 343)     293.6 (256 à 331)     304.2 (270 à 339)
+ghg            306.7 (273 à 341)     303.8 (269 à 339)     305.2 (270 à 341)     291.6 (253 à 331)     307.0 (272 à 343)     293.6 (256 à 331)     304.2 (270 à 339)
 land              10.5 (11 à 11)        10.5 (11 à 11)        12.9 (11 à 17)        10.5 (11 à 11)        10.5 (11 à 16)        10.5 (11 à 11)        10.5 (11 à 11)
 ldi               80.0 (79 à 81)        80.0 (79 à 81)        79.8 (74 à 82)        80.1 (77 à 82)        79.8 (78 à 81)        80.5 (79 à 82)        79.7 (78 à 81)
 influence         65.9 (63 à 68)        66.1 (63 à 68)        61.6 (54 à 65)        66.8 (63 à 70)        65.6 (62 à 68)        69.3 (66 à 72)        66.2 (63 à 69)
 euRel             59.5 (55 à 65)        61.2 (56 à 66)        43.3 (13 à 56)        57.3 (46 à 64)        57.6 (51 à 64)        70.2 (63 à 77)        64.2 (58 à 70)
-crime           103.0 (94 à 112)      103.3 (94 à 113)      101.9 (93 à 112)      103.0 (94 à 112)      101.5 (92 à 111)      103.0 (94 à 113)      102.0 (93 à 112)
+crime           103.0 (94 à 112)      103.3 (94 à 113)      101.9 (93 à 112)      103.0 (94 à 113)      101.5 (92 à 111)      103.0 (94 à 113)      102.0 (93 à 112)
 immig          380.4 (350 à 424)     380.4 (350 à 424)     365.2 (270 à 412)     397.5 (359 à 448)     367.0 (302 à 412)     380.2 (350 à 424)     347.4 (265 à 399)
 health          101.9 (99 à 104)      101.6 (99 à 104)      100.8 (98 à 103)      102.5 (99 à 106)      101.1 (98 à 104)      101.6 (99 à 104)      101.1 (98 à 104)
 edu            456.2 (451 à 461)     455.9 (451 à 461)     455.6 (451 à 460)     456.4 (451 à 461)     456.0 (451 à 461)     456.2 (451 à 461)     456.3 (451 à 461)
 housing        315.8 (271 à 349)     312.3 (263 à 347)     312.7 (260 à 351)     319.6 (265 à 364)     315.4 (265 à 352)     318.3 (268 à 355)     317.4 (266 à 354)
 attract          97.5 (84 à 104)       96.8 (81 à 104)        87.5 (57 à 99)        83.1 (57 à 99)      100.6 (84 à 111)       97.5 (82 à 106)      100.9 (84 à 111)
 adj                  0.0 (0 à 0)           1.8 (0 à 5)           2.3 (1 à 6)           2.8 (1 à 6)           2.4 (1 à 6)           2.1 (0 à 5)           2.3 (1 à 5)
-impl                 0.0 (0 à 0)           0.0 (0 à 0)        47.2 (12 à 61)        41.8 (10 à 65)        38.0 (10 à 61)        38.7 (18 à 57)        40.3 (13 à 66)
+impl                 0.0 (0 à 0)           0.0 (0 à 0)        47.2 (12 à 61)        41.8 (10 à 65)        38.0 (10 à 61)        38.7 (18 à 57)        40.4 (13 à 66)
 spend             57.5 (55 à 63)        57.3 (55 à 62)        57.5 (55 à 63)        61.0 (57 à 66)        56.1 (53 à 61)        58.1 (56 à 63)        56.7 (54 à 62)
 tax               44.2 (44 à 45)        45.3 (44 à 47)        45.0 (44 à 47)        47.1 (45 à 49)        43.6 (41 à 46)        45.6 (45 à 47)        44.6 (43 à 46)
 
@@ -132,14 +134,14 @@ Médianes 2037 (5e à 95e centile)
                              ref                  vide                le-pen             melenchon               lisnard            glucksmann              philippe
 g                   1.1 (-2 à 3)          1.1 (-2 à 3)          0.9 (-2 à 3)          0.5 (-3 à 2)          1.1 (-2 à 3)          0.9 (-2 à 3)          1.1 (-2 à 3)
 gdpcap         112.2 (103 à 118)      110.5 (97 à 118)      108.5 (96 à 117)      106.8 (96 à 118)      111.6 (98 à 120)      110.4 (98 à 118)      110.8 (97 à 118)
-u                    7.1 (6 à 9)          7.6 (6 à 11)          8.1 (6 à 12)          8.5 (5 à 12)          7.5 (6 à 11)          7.6 (6 à 11)          7.6 (6 à 11)
+u                    7.2 (6 à 9)          7.6 (6 à 11)          8.1 (6 à 12)          8.5 (5 à 12)          7.5 (5 à 11)          7.7 (5 à 11)          7.6 (6 à 11)
 def                 7.3 (3 à 15)           4.3 (2 à 9)          4.4 (2 à 10)          5.9 (3 à 11)          4.4 (2 à 10)          4.9 (3 à 10)           4.1 (2 à 9)
 debt           148.4 (121 à 203)     137.0 (117 à 187)     143.3 (119 à 195)     154.5 (123 à 203)     139.8 (117 à 192)     140.7 (119 à 190)     137.9 (116 à 189)
 interest             5.1 (3 à 9)           4.5 (3 à 8)           5.2 (3 à 9)           5.7 (3 à 9)           4.7 (3 à 8)           4.7 (3 à 8)           4.5 (3 à 8)
-spread         202.3 (115 à 332)     163.0 (100 à 297)     207.2 (114 à 415)     229.4 (129 à 365)     172.2 (102 à 306)     172.0 (105 à 305)      161.1 (96 à 297)
+spread         202.3 (115 à 332)     163.0 (100 à 297)     207.2 (114 à 414)     229.4 (129 à 364)     172.2 (102 à 306)     172.0 (105 à 305)      161.1 (96 à 297)
 pp             108.5 (101 à 115)      104.3 (90 à 114)      101.9 (88 à 112)      101.5 (90 à 117)      105.3 (90 à 116)      104.1 (90 à 114)      103.4 (89 à 113)
 pov               15.4 (14 à 17)        15.8 (14 à 18)        16.0 (14 à 18)        14.9 (12 à 17)        16.1 (14 à 18)        15.5 (14 à 18)        15.9 (14 à 18)
-gini              30.2 (29 à 32)        30.3 (29 à 32)        30.4 (29 à 32)        29.1 (27 à 31)        30.7 (29 à 32)        29.8 (28 à 32)        30.4 (29 à 32)
+gini              30.2 (29 à 32)        30.3 (29 à 32)        30.4 (29 à 32)        29.1 (27 à 31)        30.7 (29 à 32)        29.9 (28 à 32)        30.4 (29 à 32)
 retbal            -0.5 (-1 à -0)        -0.5 (-1 à -0)        -1.0 (-1 à -1)        -1.8 (-3 à -1)        -0.7 (-1 à -0)        -0.8 (-1 à -0)         -0.5 (-1 à 0)
 retage            64.4 (64 à 64)        64.4 (64 à 64)        63.6 (63 à 64)        63.3 (62 à 64)        64.7 (64 à 65)        63.8 (63 à 64)        64.6 (64 à 65)
 ghg            275.8 (232 à 326)     271.7 (227 à 324)     272.9 (227 à 325)     247.6 (201 à 302)     275.9 (230 à 329)     250.7 (203 à 304)     272.4 (227 à 324)
@@ -148,33 +150,33 @@ ldi               79.8 (78 à 82)        79.9 (78 à 82)        79.6 (73 à 82) 
 influence         65.7 (62 à 68)        66.0 (62 à 69)        58.6 (48 à 64)        66.4 (60 à 72)        65.2 (60 à 69)        70.5 (66 à 74)        66.2 (62 à 69)
 euRel             59.2 (54 à 64)        60.9 (56 à 66)         37.2 (5 à 52)        55.5 (41 à 64)        56.1 (48 à 63)        72.1 (65 à 79)        64.8 (58 à 71)
 crime           105.5 (93 à 119)      106.1 (94 à 119)      103.6 (91 à 117)      106.2 (94 à 120)      102.7 (90 à 116)      105.9 (94 à 119)      103.6 (91 à 117)
-immig          380.0 (350 à 422)     380.0 (350 à 422)     359.3 (249 à 407)     404.5 (362 à 455)     361.2 (261 à 406)     379.8 (350 à 422)     326.8 (225 à 391)
+immig          380.0 (350 à 422)     380.0 (350 à 422)     359.3 (249 à 407)     404.4 (362 à 455)     361.1 (261 à 406)     379.8 (350 à 422)     326.7 (225 à 391)
 health         110.4 (107 à 114)     110.1 (106 à 113)     108.5 (104 à 112)     110.9 (106 à 116)     109.5 (105 à 113)     110.1 (106 à 113)     109.3 (105 à 113)
 edu            454.7 (448 à 461)     454.2 (447 à 461)     453.7 (447 à 460)     454.9 (448 à 462)     454.8 (448 à 462)     454.8 (448 à 461)     455.4 (448 à 462)
-housing        312.3 (262 à 354)     310.6 (241 à 355)     306.7 (236 à 360)     303.9 (238 à 367)     313.2 (241 à 362)     316.6 (246 à 364)     320.3 (249 à 368)
-attract          93.1 (79 à 102)       94.0 (73 à 105)        75.8 (40 à 95)        66.6 (37 à 92)       98.0 (75 à 112)       93.8 (73 à 105)       99.7 (78 à 112)
+housing        312.3 (262 à 354)     310.6 (241 à 355)     306.6 (236 à 360)     303.9 (238 à 367)     313.1 (241 à 362)     316.6 (246 à 364)     320.3 (249 à 368)
+attract          93.1 (79 à 102)       94.1 (73 à 105)        75.8 (40 à 96)        66.7 (37 à 92)       98.0 (75 à 112)       93.8 (73 à 105)       99.7 (78 à 112)
 adj                  0.0 (0 à 0)         3.0 (-0 à 10)          4.8 (1 à 11)          7.1 (2 à 12)          4.5 (1 à 11)          4.1 (1 à 11)          3.9 (1 à 11)
-impl                 0.0 (0 à 0)           0.0 (0 à 0)        48.8 (25 à 62)        45.8 (22 à 64)        43.4 (23 à 63)        42.7 (28 à 59)        46.2 (27 à 68)
+impl                 0.0 (0 à 0)           0.0 (0 à 0)        48.8 (25 à 62)        45.8 (22 à 64)        43.4 (22 à 63)        42.7 (28 à 59)        46.2 (27 à 68)
 spend             58.1 (54 à 65)        57.1 (54 à 64)        57.7 (54 à 64)        62.6 (58 à 69)        55.4 (51 à 63)        58.5 (55 à 65)        56.2 (53 à 63)
 tax               44.2 (44 à 45)        46.0 (44 à 50)        46.5 (44 à 50)        49.7 (46 à 53)        44.3 (41 à 49)        46.8 (45 à 50)        45.4 (44 à 49)
 
                        ref        vide      le-pen   melenchon     lisnard  glucksmann    philippe
 crisis               0.416       0.236       0.493       0.626       0.291       0.277       0.243
-pivot                0.401       0.226        0.48       0.611        0.28       0.265       0.234
-reelect                  0        0.35       0.296       0.405       0.309       0.383       0.278
-censures                 0        0.74         0.9        0.99        1.08        1.06        1.14
-dissolutions             0        0.64        0.71        0.72        0.79        0.79        0.86
+pivot                0.401       0.227        0.48       0.611        0.28       0.264       0.234
+reelect                  0        0.35       0.297       0.405       0.309       0.383       0.278
+censures                 0        0.74        0.91        0.99        1.08        1.06        1.14
+dissolutions             0        0.64        0.71        0.72        0.79        0.78        0.86
 moves                    0        0.61        2.79        3.49        4.36        2.39        4.54
 movesRue                 0           0        0.63           0        2.68        0.32        2.77
-pms                      0        4.14        4.47        4.54        4.65        5.41        4.68
+pms                      0        4.14        4.47        4.54        4.65        5.41        4.67
 maj abs                  0        0.34       0.477       0.376       0.376       0.182       0.297
 maj rel                  1        0.45       0.313       0.404       0.466       0.562       0.504
 maj cohab                0        0.21        0.21        0.22       0.158       0.256       0.199
 impl abs                 0           0        53.3        58.5        53.3        52.6        58.9
 impl rel                 0           0        34.4        34.4        31.1        37.6        36.5
-impl cohab               0           0        23.1        21.5        19.5        22.3        22.9
+impl cohab               0           0          23        21.5        19.5        22.3          23
 tenues abs               0           0        62.9        69.9        60.3        60.1        68.6
-tenues rel               0           0        49.8        51.2        45.7        51.3        53.4
+tenues rel               0           0        49.9        51.2        45.7        51.3        53.5
 tenues cohab             0           0        28.1        27.4        24.3        27.7        28.8
 
 mesures tenues en entier ou en partie fin 2031, moyenne des candidats : 64.4 % (absolue), 50.3 % (relative), 27.3 % (cohabitation) ; cibles 65, 50, 28
