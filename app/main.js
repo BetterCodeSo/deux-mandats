@@ -17,6 +17,7 @@ import { pixelLabel, iconCanvas, emblem, ramp, SEQ, DIV } from './pixel.js';
 import { createScene, sceneState, SCENE_LEGEND } from './scene.js';
 import { fanChart, rangeStrips, fmt, showTip, hideTip } from './charts.js';
 import { run as runAutotest } from './autotest.js';
+import { SECTIONS, place } from './resume.js';
 
 const $ = (id) => document.getElementById(id);
 function h(tag, attrs = {}, ...kids) {
@@ -34,7 +35,7 @@ function h(tag, attrs = {}, ...kids) {
 const signed = (x, d) => (Math.abs(x) < 0.5 * 10 ** -d ? '0' : (x > 0 ? '+' : '−') + fmt(Math.abs(x), d));
 const pct = (x, d = 0) => fmt(100 * x, d) + ' %';
 const range = (r) => `${fmt(r[0], Number.isInteger(r[0]) ? 0 : 1)} à ${fmt(r[1], Number.isInteger(r[1]) ? 0 : 1)} %`;
-const VIEWS = ['accueil', 'monde', 'eventail', 'bareme', 'programmes', 'methode'];
+const VIEWS = ['accueil', 'resume', 'bareme', 'monde', 'eventail', 'programmes', 'methode'];
 const HS = [5, 10]; // 2032 et 2037
 const MAJ = ['d\'opposition (cohabitation)', 'relative', 'absolue'];
 const US = { repli: 'ligne de repli', atlantiste: 'ligne atlantiste' };
@@ -111,7 +112,7 @@ async function start(saved) {
   let a = 20270411; const rnd = () => { a = (a * 1664525 + 1013904223) >>> 0; return a / 4294967296; };
   for (let i = N - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [order[i], order[j]] = [order[j], order[i]]; }
   window.claude?.hot?.snapshot?.(() => ({ ...S }));
-  buildHome(); buildWorldView(); buildFanView(); buildScoreView(); buildProgView(); fillMethod();
+  buildHome(); buildResumeView(); buildWorldView(); buildFanView(); buildScoreView(); buildProgView(); fillMethod();
   document.querySelectorAll('.order-note').forEach((e) => { e.textContent = `Ordre des candidats tiré au sort à chaque visite : ${ORDER.map((c) => c.short).join(', ')}.`; });
   document.querySelectorAll('.tabs a, .brand, a[href^="#"]').forEach((el) => el.addEventListener('click', (ev) => {
     const v = el.getAttribute('href').slice(1);
@@ -157,6 +158,7 @@ function show(v) {
   if (v === 'monde') { renderWorld(); scene.start(); } else { scene?.stop(); pause(); }
   if (v === 'eventail') renderFan();
   if (v === 'bareme') renderScore();
+  if (v === 'resume') renderResume();
   if (v === 'programmes') renderProg();
   if (v === 'accueil') drawHomeMap();
   hideTip();
@@ -213,7 +215,7 @@ function buildHome() {
       h('button', { class: 'btn', onclick: () => { setCand(c.id); openWorld(S.world ?? Math.floor(Math.random() * N), !reduced); go('monde'); } }, 'Suivre ses deux mandats')));
   }
   box.after(h('p', { class: 'muted', style: 'font-size:13px;margin-top:10px' },
-    `Les cinq candidats retenus sont ceux que les instituts placent le plus haut au premier tour (${ELECTION.polls}) ; les intentions de vote ne servent qu'à cette sélection. Elles figurent, avec le résumé de chaque programme, dans l'onglet Programmes. `, h('span', { class: 'order-note' })));
+    `Les cinq candidats les plus hauts dans les sondages de premier tour (${ELECTION.polls}). Les intentions de vote ne figurent que dans l'onglet Programmes. `, h('span', { class: 'order-note' })));
 }
 const firstSentence = (s) => { const m = s.match(/^.*?[.!?](\s|$)/); return m ? m[0].trim() : s; };
 const conjLabel = (x) => (x > 0.35 ? 'porteuse' : x > -0.35 ? 'moyenne' : x > -1 ? 'difficile' : 'très difficile');
@@ -247,7 +249,7 @@ function chips(box, get, set) {
   box.sync = () => box.querySelectorAll('.chip').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.id === get())));
 }
 let autoTimer = 0;
-function setCand(id) { S.cand = id; setCandColor(id); $('chips-monde').sync?.(); $('chips-eventail').sync?.(); $('chips-prog').sync?.(); }
+function setCand(id) { S.cand = id; setCandColor(id); $('chips-monde').sync?.(); $('chips-eventail').sync?.(); $('chips-prog').sync?.(); $('chips-resume').sync?.(); }
 function openWorld(i, autoplay, t = 0) {
   pause();
   const prev = S.world;
@@ -373,6 +375,36 @@ function renderWorld() {
 
 // ---------------------------------------------------------------- l'éventail
 const scaleCache = new Map();
+// ---------------------------------------------------------------- l'essentiel : des phrases sur la moyenne de tous les mondes
+function buildResumeView() {
+  chips($('chips-resume'), () => S.cand, (id) => { setCand(id); renderResume(); });
+  bindToggles('v-resume', renderResume);
+}
+function renderResume() {
+  syncToggles('v-resume');
+  const c = CAND[S.cand], A = AGG.progs[S.cand], hi = S.h === 5 ? 0 : 1, year = Y0 + S.h, box = $('resume'); box.innerHTML = '';
+  setCandColor(S.cand);
+  const li = (t) => h('li', {}, t);
+  box.append(h('div', { class: 'panel bref', style: 'border-top:4px solid var(--cand)' },
+    h('h3', {}, `${c.name}, ${year}`), h('span', { class: 'lab' }, hi ? 'Fin du second mandat' : 'Fin du premier mandat'),
+    h('ul', { class: 'faits' },
+      li(`Majorité absolue à l'Assemblée dans ${pct(A.maj.abs)} des mondes, majorité relative dans ${pct(A.maj.rel)}, cohabitation dans ${pct(A.maj.cohab)}.`),
+      li(`En ${year}, ${fmt(A.moy.impl[hi].m, 0)} % du programme est en vigueur, en moyenne.`),
+      li(`Une tension ou une crise sur la dette survient dans ${pct(A.crisis)} des mondes avant 2038.`),
+      li(`Réélection en 2032 : ${pct(A.reelect)} de chances selon le modèle.${hi ? ' Le second mandat est joué dans tous les mondes.' : ''}`))));
+  for (const sec of SECTIONS) {
+    const card = h('div', { class: 'panel bref' }, h('h3', {}, sec.titre));
+    for (const it of sec.items) {
+      const ind = IND[it.k], mo = A.moy[it.k][hi], q = A.q[it.k][S.h];
+      const m = mo.m, d = mo.d, dse = mo.dse;
+      card.append(h('div', { class: 'fait', 'data-k': it.k },
+        h('p', { class: 'dire' }, it.dire(m, ind.v0)),
+        h('p', { class: 'sous' }, h('span', { class: 'tag' }, place(it, m, d, dse)),
+          `Moyenne des cinq : ${it.val(m - d)}. Neuf mondes sur dix : de ${it.val(q[0])} à ${it.val(q[4])}.`)));
+    }
+    box.append(card);
+  }
+}
 function buildFanView() {
   chips($('chips-eventail'), () => S.cand, (id) => { setCand(id); renderFan(); });
   const sel = $('sel-ind');
@@ -448,7 +480,7 @@ function renderFan() {
   const d = A?.dev?.[S.ind]?.[hIdx];
   $('mosaic-cap').textContent = (done < N ? `Calcul en cours : ${fmt(done, 0)} mondes sur ${fmt(N, 0)}. ` : `${fmt(N, 0)} mondes, un par pixel${S.world !== null ? ', le monde que vous avez ouvert en ivoire' : ''}. `)
     + (S.mode === 'diff' ? 'Bleu : moins que la moyenne des cinq candidats dans le même monde. Orange : plus. ' : 'Du plus sombre (valeur basse) au plus clair (valeur haute). ')
-    + (d ? `Sur ${fmt(AGG.n, 0)} mondes simulés à part, l'écart de ${c.short} à la moyenne des cinq dans le même monde est de ${signed(d[2], ind.d)} en médiane en ${year}, et va de ${signed(d[0], ind.d)} à ${signed(d[4], ind.d)} dans neuf mondes sur dix (${ind.unit}).` : '');
+    + (d ? `Sur ${fmt(AGG.n, 0)} mondes, écart de ${c.short} à la moyenne des cinq en ${year} : ${signed(d[2], ind.d)} en médiane, de ${signed(d[0], ind.d)} à ${signed(d[4], ind.d)} dans neuf mondes sur dix (${ind.unit}).` : '');
   $('fan-lab').textContent = `${ind.label} (${ind.unit}), ${c.name}, ${fmt(AGG.n, 0)} mondes`;
   if (A) {
     fanChart($('fan'), { q: A.q[S.ind], v0: ind.v0, color: c.color, ind, name: c.short, path: RUNS ? RUNS[S.cand].s[S.ind] : null });
@@ -461,10 +493,10 @@ function renderFan() {
   $('strips-lab').textContent = `${ind.label} en ${year}, pour chaque candidat`;
   const rows = ORDER.map((x) => ({ id: x.id, name: x.short, short: x.short, color: x.color, q: AGG.progs[x.id].q[S.ind][S.h] }));
   rangeStrips($('strips'), { rows, v0: ind.v0, ind, year });
-  $('strips-cap').textContent = `Point : médiane. Barre : un monde sur deux. Trait : neuf mondes sur dix. Les lignes suivent l'ordre du tirage, sans tri. ${ind.modele ? 'Cet indicateur est un indice construit par le modèle. ' : ''}${ind.desc}`;
+  $('strips-cap').textContent = `${ind.desc} ${ind.modele ? 'Cet indicateur est un indice construit par le modèle. ' : ''}Lignes dans l'ordre du tirage.`;
   // comparaison deux à deux dans le même monde
   const pr = AGG.pairs?.[S.ind]?.[hIdx], pt = $('pairs'); pt.innerHTML = '';
-  $('pairs-lab').textContent = `${ind.label} en ${year} : part des mondes où la valeur du programme de la ligne dépasse celle du programme de la colonne`;
+  $('pairs-lab').textContent = `${ind.label} en ${year} : part des mondes où la ligne dépasse la colonne`;
   if (pr) {
     const ix = (id) => AGG.ids.indexOf(id);
     pt.append(h('thead', {}, h('tr', {}, h('th', {}, ''), ORDER.map((x) => h('th', { title: x.name, 'data-id': x.id }, x.short)))));
@@ -483,6 +515,24 @@ const weightsText = (w) => {
   if (e.length === 1) return `${dirShort(e[0][0], e[0][1])}, seul critère`;
   return e.map(([k, v]) => `${dirShort(k, v)} (${Number.isInteger(v) ? 'poids ' + Math.abs(v) : pct(Math.abs(v))})`).join(', ');
 };
+// Libellés des priorités : [sens « baisse », sens « hausse »]. Un sens absent n'est visé par aucun programme ou
+// contredit le sens que tous admettent ; il reste accessible par le réglage fin.
+const PRIO = {
+  gdpcap: [null, 'Plus de richesse par habitant'], u: ['Moins de chômage', null], pp: [null, 'Plus de pouvoir d\'achat'],
+  def: ['Moins de déficit', null], debt: ['Moins de dette', null],
+  spend: ['Moins de dépense publique', 'Plus de dépense publique'], tax: ['Moins d\'impôts et de cotisations', 'Plus d\'impôts et de cotisations'],
+  pov: ['Moins de pauvreté', null], gini: ['Moins d\'inégalités de revenus', null], retage: ['Retraite plus tôt', 'Retraite plus tard'],
+  health: [null, 'Meilleur accès aux soins'], edu: [null, 'Meilleur niveau scolaire'], housing: [null, 'Plus de logements construits'],
+  crime: ['Moins de violences', null], immig: ['Moins d\'immigration', 'Plus d\'immigration'],
+  ghg: ['Moins d\'émissions de CO2', null], elec: ['Électricité moins chère', null], lowc: [null, 'Plus d\'électricité bas-carbone'],
+  land: ['Sols préservés', 'Plus de terrains à bâtir'], ldi: ['Dernier mot au suffrage', 'Contre-pouvoirs renforcés'],
+  euRel: ['Rapport de force avec l\'Union européenne', 'Entente avec les partenaires européens'], defense: [null, 'Plus d\'effort de défense'],
+  oda: ['Moins d\'aide au développement', 'Plus d\'aide au développement'], ukr: ['Moins de soutien à l\'Ukraine', 'Plus de soutien à l\'Ukraine'],
+};
+const EXEMPLES = [
+  { label: 'Vie quotidienne', weights: { pp: 1, u: -1, health: 1, housing: 1, crime: -1, elec: -1 } },
+  { label: 'Générations futures', weights: { debt: -1, ghg: -1, edu: 1, lowc: 1 } },
+];
 function buildScoreView() {
   const box = $('weights');
   for (const k of CRITERIA) {
@@ -490,37 +540,68 @@ function buildScoreView() {
     for (const v of [-2, -1, 0, 1, 2]) seg.append(h('button', { 'data-k': k, 'data-v': v, title: ['Je veux une forte baisse', 'Je veux une baisse', 'Sans avis', 'Je veux une hausse', 'Je veux une forte hausse'][v + 2], onclick: () => { if (v) S.weights[k] = v; else delete S.weights[k]; renderScore(); } }, v > 0 ? '+' + v : v < 0 ? '−' + -v : '0'));
     box.append(h('div', { class: 'weight', title: ind.desc }, h('span', { style: 'font-size:13px' }, ind.label, h('span', { class: 'muted' }, ` · ${ind.unit}`)), seg));
   }
-  // barèmes construits par règle : dans chaque groupe, tous les critères dont le sens fait consensus, à poids égal
+  // priorités en langage courant : une pastille par sens admis
+  const pr = $('prios');
+  for (const grp of GROUPS) {
+    const ks = CRITERIA.filter((k) => IND[k].g === grp.id);
+    if (!ks.length) continue;
+    const line = h('div', { class: 'pchips' });
+    for (const k of ks) {
+      // une pastille par sens ; une fois choisie, elle montre ses deux niveaux d'importance
+      const mk = (sg) => {
+        const lab = PRIO[k][sg < 0 ? 0 : 1];
+        const set = (w) => { if (w) S.weights[k] = w * sg; else delete S.weights[k]; renderScore(); };
+        return h('span', { class: 'pwrap', 'data-k': k, 'data-s': sg },
+          h('button', { class: 'prio', 'aria-pressed': 'false', title: IND[k].desc, onclick: (e) => set(e.currentTarget.getAttribute('aria-pressed') === 'true' ? 0 : 1) }, lab),
+          h('span', { class: 'lvl', role: 'group', 'aria-label': `Importance : ${lab}`, hidden: '' },
+            h('button', { 'data-l': 1, 'aria-pressed': 'false', onclick: () => set(1) }, 'Important'),
+            h('button', { 'data-l': 2, 'aria-pressed': 'false', onclick: () => set(2) }, 'Essentiel')));
+      };
+      const both = [-1, 1].filter((sg) => PRIO[k][sg < 0 ? 0 : 1]).map(mk);
+      line.append(both.length > 1 ? h('span', { class: 'pair' }, both) : both[0]);
+    }
+    pr.append(h('div', { class: 'pgroup' }, h('span', { class: 'lab' }, grp.label), line));
+  }
+  // exemples : les quatre thèmes fixés par règle, puis deux exemples transversaux ajoutés après coup
   const pre = $('presets');
   for (const th of themes()) pre.append(h('button', { class: 'btn', onclick: () => { S.weights = { ...th.weights }; renderScore(); } }, th.label));
+  for (const ex of EXEMPLES) pre.append(h('button', { class: 'btn', onclick: () => { S.weights = { ...ex.weights }; renderScore(); } }, ex.label));
   pre.append(h('button', { class: 'btn', onclick: () => { S.weights = {}; renderScore(); } }, 'Tout effacer'));
   // un classement calculé par la page ne s'affiche que si le lecteur l'ouvre ; la page retient qu'il l'a fait
   document.querySelectorAll('#v-bareme details.fold').forEach((d) => d.addEventListener('toggle', () => { if (d.open) S.foldsTouched = true; }));
   bindToggles('v-bareme', renderScore);
+  $('result-bar').addEventListener('click', () => $('result').scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'start' }));
 }
 function renderScore() {
   syncToggles('v-bareme');
   const hi = S.h === 5 ? 0 : 1, year = Y0 + S.h;
   document.querySelectorAll('#weights .seg button').forEach((b) => b.setAttribute('aria-pressed', String((S.weights[b.dataset.k] || 0) === +b.dataset.v)));
-  const ks = CRITERIA.filter((k) => S.weights[k]), pod = $('podium'); pod.innerHTML = '';
-  $('podium-lab').textContent = `Votre barème appliqué à ${year}`;
-  if (!ks.length) $('podium-cap').textContent = 'Aucun barème posé : la page ne classe personne. Donnez un sens à un critère au moins, ou chargez un barème construit par règle.';
-  else if (done < N) $('podium-cap').textContent = `Calcul des mondes en cours : ${fmt(done, 0)} sur ${fmt(N, 0)}.`;
+  document.querySelectorAll('#prios .pwrap').forEach((b) => {
+    const w = S.weights[b.dataset.k] || 0, on = Math.sign(w) === +b.dataset.s, lv = Math.min(2, Math.abs(w));
+    b.classList.toggle('on', on); b.querySelector('.prio').setAttribute('aria-pressed', String(on)); b.querySelector('.lvl').hidden = !on;
+    b.querySelectorAll('.lvl button').forEach((x) => x.setAttribute('aria-pressed', String(on && +x.dataset.l === lv)));
+  });
+  const ks = CRITERIA.filter((k) => S.weights[k]), pod = $('podium'), head = $('podium-head'); pod.innerHTML = '';
+  $('podium-lab').textContent = ks.length ? `Vos priorités, appliquées à ${year}` : '';
+  if (!ks.length) { head.textContent = 'Choisissez au moins une priorité.'; $('podium-cap').textContent = 'Sans priorité, la page ne classe personne.'; }
+  else if (done < N) { head.textContent = ''; $('podium-cap').textContent = `Calcul des mondes en cours : ${fmt(done, 0)} sur ${fmt(N, 0)}.`; }
   else {
     const ids = ORDER.map((c) => c.id), X = {}, w = {};
     for (const id of ids) { X[id] = {}; for (const k of ks) X[id][k] = LIVE[id][k][hi]; }
     for (const k of ks) w[k] = S.weights[k];
     const res = firstShares(X, ids, w, scales(X, ids, ks)), ld = leader(res);
-    // le tri vient du barème du lecteur : note moyenne décroissante
-    const rows = ids.map((id) => ({ id, mean: res.means[id], share: res.shares[id] })).sort((a, b) => b.mean - a.mean);
-    for (const r of rows) pod.append(h('div', { class: 'line', 'data-id': r.id, style: `--c:${CAND[r.id].color}` }, h('span', {}, CAND[r.id].short), h('div', { class: 'barw' }, h('i', { style: `width:${100 * r.share}%` })), h('span', { class: 'num', style: 'text-align:right' }, `${signed(r.mean, 2)} · ${pct(r.share)}`)));
+    // le tri vient des priorités du lecteur : part des mondes où le candidat a la meilleure note, la grandeur que la barre montre
+    const rows = ids.map((id) => ({ id, mean: res.means[id], share: res.shares[id] })).sort((a, b) => b.share - a.share || b.mean - a.mean);
+    rows.forEach((r, i) => pod.append(h('div', { class: 'line', 'data-id': r.id, style: `--c:${CAND[r.id].color}`, title: `note moyenne : ${signed(r.mean, 2)}` }, h('div', { class: 'who' }, h('b', {}, `${i + 1}. ${CAND[r.id].name}`), h('span', {}, `en tête dans ${pct(r.share)} des mondes`)), h('div', { class: 'barw' }, h('i', { style: `width:${100 * r.share}%` })))));
     const f = res.first;
-    $('podium-cap').textContent = `Sur ${fmt(N, 0)} mondes, en ${year}. Premier chiffre : note moyenne sous votre barème, en écarts-types autour de la moyenne des cinq. Second chiffre et barre : part des mondes où le candidat a la meilleure note. `
-      + (f.tie ? 'Égalité en tête à la note moyenne. ' : `${CAND[f.id].short} a la meilleure note moyenne${f.clear ? '' : `, mais son avance sur ${CAND[f.second].short} n'est pas établie avec ${fmt(N, 0)} mondes`}. `)
-      + (!f.tie && ld.id !== f.id ? `${CAND[ld.id].short} arrive le plus souvent en tête : un candidat peut gagner souvent de peu et perdre rarement de beaucoup. ` : '')
+    head.textContent = ld.clear ? `${CAND[ld.id].name} obtient le plus souvent les meilleurs résultats avec vos priorités.` : `${CAND[ld.id].short} et ${CAND[ld.second].short} sont trop proches pour être départagés.`;
+    $('podium-cap').textContent = `Sur ${fmt(N, 0)} mondes, en ${year}. Barre : part des mondes où le candidat obtient la meilleure note avec vos priorités. `
+      + (!f.tie && f.id !== ld.id ? `À la note moyenne sur tous les mondes, ${CAND[f.id].short} passe devant. ` : '')
       + (res.ties > 0.005 ? `Égalité dans ${pct(res.ties)} des mondes. ` : '')
-      + 'Ce classement vaut pour ce barème et change avec lui.';
+      + 'Ce classement vaut pour ces priorités et change avec elles.';
   }
+  // sur téléphone, le résultat est sous la liste : un bandeau fixe le rappelle
+  const rb = $('result-bar'); rb.hidden = !ks.length || done < N; rb.textContent = `${head.textContent} Voir le détail.`;
   renderRankings();
 }
 // Classements calculés à part sur AGG.n mondes, par trois règles identiques pour les cinq candidats.
@@ -564,7 +645,7 @@ function renderRankings() {
       fam(C.best.consensuels[c.id], c.id, 'Barème le plus favorable, critères consensuels'),
       fam(C.best.tous[c.id], c.id, 'Barème le plus favorable, tous critères')));
   }
-  $('rank-cap').textContent = `Calcul sur ${fmt(CLS.n, 0)} mondes. Une avance est dite établie quand elle dépasse trois erreurs types, mesurées sur les écarts monde par monde.`;
+  $('rank-cap').textContent = `Calcul sur ${fmt(CLS.n, 0)} mondes. Une avance est dite établie quand elle dépasse trois erreurs types.`;
 }
 
 // ---------------------------------------------------------------- programmes
@@ -577,44 +658,51 @@ function renderProg() {
   for (const m of p.measures) for (const [, bn, yld] of m.lines || []) { const v = bn[1] * (yld ? (yld[0] + yld[1]) / 2 : 1); if (v > 0) cost += v; else gain -= v; }
   const ann = p.fiscal.announced.map((v, i) => (v === null ? null : `${fmt(v, 1)} % en ${Y0 + i} ; simulé la même année : ${fmt(A.q.def[i][2], 1)} % en médiane, de ${fmt(A.q.def[i][0], 1)} à ${fmt(A.q.def[i][4], 1)} % dans neuf mondes sur dix`)).filter(Boolean);
   const fv = AGG.fiscal, lect = (k) => `${fmt(fv[k][c.id].def, 1)} % et ${fmt(fv[k][c.id].debt, 0)} %`;
+  const kv = (...rows) => h('dl', { class: 'kv', style: 'margin-top:10px;max-width:760px' }, rows.flatMap(([a, b]) => [h('dt', {}, a), h('dd', {}, b)]));
+  const fold = (label, ...kids) => h('details', { style: 'margin-top:10px' }, h('summary', {}, label), ...kids);
   box.append(h('div', { class: 'panel', style: 'border-top:4px solid var(--cand)' },
     h('h3', {}, c.name), h('span', { class: 'lab' }, c.party),
-    h('p', { style: 'margin-top:10px' }, p.summary), h('p', { class: 'muted', style: 'margin-top:8px' }, p.intl),
-    h('dl', { class: 'kv', style: 'margin-top:14px;max-width:860px' },
-      h('dt', {}, 'Mesures lues par le modèle'), h('dd', {}, p.measures.length),
-      h('dt', {}, 'Dépenses nouvelles et baisses de prélèvements, à plein régime'), h('dd', {}, `${fmt(cost, 0)} Md€ par an`),
-      h('dt', {}, 'Économies et recettes nouvelles, à plein régime'), h('dd', {}, `${fmt(gain, 0)} Md€ par an`),
-      h('dt', {}, 'Déficit annoncé dans le programme'), h('dd', {}, ann.length ? ann.join(' · ') : 'aucune trajectoire publiée'),
-      h('dt', {}, 'Déficit et dette en 2037, réaction budgétaire commune'), h('dd', {}, lect('commune')),
-      h('dt', {}, 'Les mêmes, programme chiffré seul, sans réaction'), h('dd', {}, lect('seul')),
-      h('dt', {}, 'Les mêmes, trajectoire annoncée tenue pour acquise'), h('dd', {}, lect('annonce')),
-      h('dt', {}, 'Hypothèse d\'entrée : majorité absolue, relative, cohabitation'), h('dd', {}, `${pct(c.politics.maj.abs)}, ${pct(c.politics.maj.rel)}, ${pct(c.politics.maj.cohab)}`),
-      h('dt', {}, 'Programme en vigueur fin 2031 selon la majorité'), h('dd', {}, `${fmt(A.impl.abs, 0)} %, ${fmt(A.impl.rel, 0)} %, ${fmt(A.impl.cohab, 0)} %`),
-      h('dt', {}, 'Contestations par monde sur dix ans, dont mouvements de rue'), h('dd', {}, `${fmt(A.moves, 1)}, dont ${fmt(A.movesRue ?? 0, 1)}`),
-      h('dt', {}, 'Réélection en 2032, probabilité estimée par le modèle'), h('dd', {}, pct(A.reelect)),
-      h('dt', {}, 'Mondes avec une crise ou une tension sur la dette avant 2038'), h('dd', {}, pct(A.crisis)),
-      h('dt', {}, 'Intentions de vote au premier tour'), h('dd', {}, range(c.poll1)),
-      h('dt', {}, `Second tour, ${c.poll2.vs}`), h('dd', {}, range(c.poll2.range))),
-    h('p', { class: 'muted', style: 'font-size:13px;margin-top:10px' }, `${p.fiscal.note} Les montants sont des valeurs centrales en euros de 2026, avec le rendement médian retenu pour les économies et recettes chiffrées par la seule équipe de campagne. Ils supposent que tout est voté, ce que la simulation ne suppose pas. Les trois lectures de 2037 portent sur ${fmt(fv.n, 0)} mondes.`)));
+    h('p', { style: 'margin-top:10px' }, p.summary),
+    kv(['Mesures lues par le modèle', p.measures.length],
+      ['Dépenses et baisses d\'impôts', `${fmt(cost, 0)} Md€ par an`],
+      ['Économies et recettes', `${fmt(gain, 0)} Md€ par an`],
+      ['Programme appliqué fin 2031 (majorité absolue, relative, cohabitation)', `${fmt(A.impl.abs, 0)} %, ${fmt(A.impl.rel, 0)} %, ${fmt(A.impl.cohab, 0)} %`]),
+    fold('Europe et international', h('p', { class: 'muted', style: 'margin-top:8px' }, p.intl)),
+    fold('Finances publiques',
+      kv(['Déficit annoncé', ann.length ? ann.join(' · ') : 'aucune trajectoire publiée'],
+        ['Déficit et dette en 2037, réaction budgétaire commune', lect('commune')],
+        ['Programme chiffré seul, sans réaction', lect('seul')],
+        ['Trajectoire annoncée tenue pour acquise', lect('annonce')],
+        ['Mondes avec une tension sur la dette avant 2038', pct(A.crisis)]),
+      h('p', { class: 'muted', style: 'font-size:13px;margin-top:10px' }, `${p.fiscal.note} Montants en euros de 2026, en supposant que tout est voté, ce que la simulation ne suppose pas. Les trois lectures de 2037 portent sur ${fmt(fv.n, 0)} mondes.`)),
+    fold('Majorité, contestation, réélection',
+      kv(['Hypothèse d\'entrée : majorité absolue, relative, cohabitation', `${pct(c.politics.maj.abs)}, ${pct(c.politics.maj.rel)}, ${pct(c.politics.maj.cohab)}`],
+        ['Contestations par monde sur dix ans, dont mouvements de rue', `${fmt(A.moves, 1)}, dont ${fmt(A.movesRue ?? 0, 1)}`],
+        ['Réélection en 2032, probabilité estimée', pct(A.reelect)])),
+    fold('Sondages',
+      kv(['Intentions de vote au premier tour', range(c.poll1)], [`Second tour, ${c.poll2.vs}`, range(c.poll2.range)]))));
+  box.append(h('p', { class: 'muted', style: 'margin:22px 0 0;font-size:14px' }, 'Les mesures, par domaine. Ouvrez un domaine, puis une mesure pour lire son détail.'));
   const byDom = {};
   for (const m of p.measures) (byDom[m.domain] ||= []).push(m);
   for (const [dom, list] of Object.entries(byDom)) {
-    box.append(h('h3', { style: 'margin:26px 0 4px' }, DOMAIN_LABEL[dom] || dom));
+    const d = h('details', { class: 'fold dom' }, h('summary', {}, `${DOMAIN_LABEL[dom] || dom} · ${list.length} mesure${list.length > 1 ? 's' : ''}`));
     for (const m of list) {
       const st = A?.measures[m.id], net = centralNet(m);
       const obst = st ? Object.keys(OBSTACLE).map((k) => [k, st[k]]).sort((x, y) => y[1] - x[1])[0] : null;
-      box.append(h('div', { class: 'mes' },
-        h('div', {}, h('h4', {}, m.title), h('p', { style: 'font-size:14px' }, m.desc),
-          h('p', { class: 'meta', style: 'margin-top:4px' }, [`voie : ${VEH_LABEL[m.veh] || m.veh}`, `à partir de ${m.start}`, `priorité ${m.prio}`, (m.cert ?? 1) < 1 ? 'engagement non confirmé' : null, m.est ? 'chiffrage estimé par le modèle' : null,
-            (m.lines || []).length ? (net >= 0 ? `coût net central ${fmt(net, 1)} Md€ par an` : `économie ou recette nette centrale ${fmt(-net, 1)} Md€ par an`) : null,
-            m.fam ? `défendue par ${m.fam} famille${m.fam > 1 ? 's' : ''} politique${m.fam > 1 ? 's' : ''} sur 5` : null, m.cline ? `contestation de type « ${CLINE_LABEL[m.cline]} »` : null,
-            (m.pLegal ?? 1) < 1 ? `risque juridique : ${pct(1 - m.pLegal)}` : null].filter(Boolean).join(' · '))),
-        st ? h('div', {}, h('span', { class: 'meta' }, `En vigueur en 2037 dans ${pct(st.a37)} des mondes`), h('div', { class: 'pbar' }, h('i', { style: `width:${100 * st.a37}%` })),
-          h('span', { class: 'meta' }, `fin 2031 : ${pct(st.a32)}${obst && obst[1] > 0.05 ? ` · premier obstacle : ${OBSTACLE[obst[0]]} (${pct(obst[1])})` : ''}`)) : h('div', {})));
+      d.append(h('details', { class: 'mes' },
+        h('summary', {}, h('span', { class: 'mt' }, m.title),
+          st ? h('span', { class: 'mv' }, h('span', { class: 'meta' }, `en vigueur en 2037 : ${pct(st.a37)}`), h('span', { class: 'pbar' }, h('i', { style: `width:${100 * st.a37}%` }))) : h('span', {})),
+        h('p', { style: 'font-size:14px;margin-top:6px' }, m.desc),
+        h('p', { class: 'meta', style: 'margin-top:4px' }, [`voie : ${VEH_LABEL[m.veh] || m.veh}`, `à partir de ${m.start}`, `priorité ${m.prio}`, (m.cert ?? 1) < 1 ? 'engagement non confirmé' : null, m.est ? 'chiffrage estimé par le modèle' : null,
+          (m.lines || []).length ? (net >= 0 ? `coût net ${fmt(net, 1)} Md€ par an` : `économie ou recette nette ${fmt(-net, 1)} Md€ par an`) : null,
+          m.fam ? `défendue par ${m.fam} famille${m.fam > 1 ? 's' : ''} politique${m.fam > 1 ? 's' : ''} sur 5` : null, m.cline ? `contestation de type « ${CLINE_LABEL[m.cline]} »` : null,
+          (m.pLegal ?? 1) < 1 ? `risque juridique : ${pct(1 - m.pLegal)}` : null,
+          st ? `en vigueur fin 2031 : ${pct(st.a32)}` : null, st && obst && obst[1] > 0.05 ? `premier obstacle : ${OBSTACLE[obst[0]]} (${pct(obst[1])})` : null].filter(Boolean).join(' · '))));
     }
+    box.append(d);
   }
-  box.append(h('h3', { style: 'margin:26px 0 8px' }, 'Sources'), h('ul', { style: 'margin:0;padding-left:20px;font-size:14px;display:grid;gap:4px' }, p.sources.map((s) => h('li', {}, s.url ? h('a', { href: s.url, target: '_blank', rel: 'noopener' }, s.label) : s.label))));
-  if (p.notes?.length) box.append(h('details', { style: 'margin-top:16px' }, h('summary', {}, 'Choix de modélisation pour ce programme'), h('ul', { style: 'font-size:14px;display:grid;gap:6px;max-width:80ch' }, p.notes.map((n) => h('li', {}, n)))));
+  box.append(h('details', { class: 'fold dom' }, h('summary', {}, `Sources · ${p.sources.length}`), h('ul', { style: 'margin:8px 0 0;padding-left:20px;font-size:14px;display:grid;gap:4px' }, p.sources.map((s) => h('li', {}, s.url ? h('a', { href: s.url, target: '_blank', rel: 'noopener noreferrer' }, s.label) : s.label)))));
+  if (p.notes?.length) box.append(h('details', { class: 'fold dom' }, h('summary', {}, 'Choix de modélisation pour ce programme'), h('ul', { style: 'font-size:14px;display:grid;gap:6px;max-width:80ch' }, p.notes.map((n) => h('li', {}, n)))));
 }
 
 // ---------------------------------------------------------------- méthode : chiffres insérés dans le texte de la page

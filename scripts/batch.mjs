@@ -97,6 +97,25 @@ if (isMain) {
         });
       }
     }
+    // Moyennes sur tous les mondes, pour la page « L'essentiel ». Chaque monde est tiré selon sa probabilité : la moyenne
+    // simple des tirages estime donc l'espérance (méthode de Monte-Carlo), avec une erreur type de s / racine de N.
+    // d : écart moyen à la moyenne des cinq dans le même monde, se et dse : erreurs types.
+    const moy = {};
+    if (!TECH.includes(p.id)) {
+      const stat = (x) => {
+        let a = 0; for (let i = 0; i < N; i++) a += x[i];
+        const m = a / N; let v = 0; for (let i = 0; i < N; i++) v += (x[i] - m) ** 2;
+        return [m, Math.sqrt(v) / N];
+      };
+      for (const k of keys) {
+        moy[k] = [5, 10].map((t) => {
+          const x = store[p.id][k][t], d = new Float32Array(N);
+          for (let i = 0; i < N; i++) { let m = 0; for (const c of cands) m += store[c][k][t][i]; d[i] = x[i] - m / cands.length; }
+          const [m, se] = stat(x), [dm, dse] = stat(d);
+          return { m: round(m, 3), se: round(se, 4), d: round(dm, 3), dse: round(dse, 4) };
+        });
+      }
+    }
     const measures = {};
     for (const [id, ms] of Object.entries(st.measures)) {
       measures[id] = { a32: round(ms.applied32 / N, 3), a37: round(ms.applied37 / N, 3), x: ms.applied37 ? round(ms.x / ms.applied37, 2) : 0,
@@ -104,7 +123,7 @@ if (isMain) {
     }
     const events = {}; for (const [k, v] of Object.entries(st.events)) events[k] = round(v / N, 3);
     out.progs[p.id] = {
-      q, dev, measures, events,
+      q, dev, moy, measures, events,
       maj: { abs: round(st.maj.abs / N, 3), rel: round(st.maj.rel / N, 3), cohab: round(st.maj.cohab / N, 3) },
       impl: { abs: round(st.impl.abs[0] / Math.max(1, st.impl.abs[1]), 1), rel: round(st.impl.rel[0] / Math.max(1, st.impl.rel[1]), 1), cohab: round(st.impl.cohab[0] / Math.max(1, st.impl.cohab[1]), 1) },
       kept: { abs: round(100 * st.kept.abs / Math.max(1, st.impl.abs[1]), 1), rel: round(100 * st.kept.rel / Math.max(1, st.impl.rel[1]), 1), cohab: round(100 * st.kept.cohab / Math.max(1, st.impl.cohab[1]), 1) },
