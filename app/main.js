@@ -18,6 +18,7 @@ import { createScene, sceneState, SCENE_LEGEND } from './scene.js';
 import { fanChart, rangeStrips, fmt, showTip, hideTip } from './charts.js';
 import { run as runAutotest } from './autotest.js';
 import { SECTIONS, place } from './resume.js';
+import { buildCoulisses, renderCoulisses, stopCoulisses } from './coulisses.js';
 
 const $ = (id) => document.getElementById(id);
 function h(tag, attrs = {}, ...kids) {
@@ -35,7 +36,7 @@ function h(tag, attrs = {}, ...kids) {
 const signed = (x, d) => (Math.abs(x) < 0.5 * 10 ** -d ? '0' : (x > 0 ? '+' : '−') + fmt(Math.abs(x), d));
 const pct = (x, d = 0) => fmt(100 * x, d) + ' %';
 const range = (r) => `${fmt(r[0], Number.isInteger(r[0]) ? 0 : 1)} à ${fmt(r[1], Number.isInteger(r[1]) ? 0 : 1)} %`;
-const VIEWS = ['accueil', 'resume', 'bareme', 'monde', 'eventail', 'programmes', 'methode'];
+const VIEWS = ['accueil', 'resume', 'bareme', 'monde', 'eventail', 'programmes', 'coulisses', 'methode'];
 const HS = [5, 10]; // 2032 et 2037
 const MAJ = ['d\'opposition (cohabitation)', 'relative', 'absolue'];
 const US = { repli: 'ligne de repli', atlantiste: 'ligne atlantiste' };
@@ -113,6 +114,10 @@ async function start(saved) {
   for (let i = N - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [order[i], order[j]] = [order[j], order[i]]; }
   window.claude?.hot?.snapshot?.(() => ({ ...S }));
   buildHome(); buildResumeView(); buildWorldView(); buildFanView(); buildScoreView(); buildProgView(); fillMethod();
+  const titlesOf = (id) => Object.fromEntries(CAND[id].prog.measures.map((m) => [m.id, m.title]));
+  buildCoulisses({ h, fmt, ORDER: () => ORDER, ALLP, LIVE, order, done: () => done, N: () => N, AGG, PROGS: D.programmes, reduced,
+    evText: (e, id) => eventText(e, id ? { name: CAND[id].name, titles: titlesOf(id) } : { name: '', titles: {} })?.t || '',
+    openWorld: (i) => { openWorld(i, false); go('monde'); } });
   document.querySelectorAll('.order-note').forEach((e) => { e.textContent = `Ordre des candidats tiré au sort à chaque visite : ${ORDER.map((c) => c.short).join(', ')}.`; });
   document.querySelectorAll('.tabs a, .brand, a[href^="#"]').forEach((el) => el.addEventListener('click', (ev) => {
     const v = el.getAttribute('href').slice(1);
@@ -159,6 +164,7 @@ function show(v) {
   if (v === 'eventail') renderFan();
   if (v === 'bareme') renderScore();
   if (v === 'resume') renderResume();
+  if (v === 'coulisses') renderCoulisses(); else stopCoulisses();
   if (v === 'programmes') renderProg();
   if (v === 'accueil') drawHomeMap();
   hideTip();

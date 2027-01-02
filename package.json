@@ -9,6 +9,7 @@
     "calibrate": "node scripts/calibrate_engine.mjs",
     "calibrate:politics": "node scripts/calibrate_politics.mjs",
     "batch": "node scripts/batch.mjs",
+    "sources": "node scripts/sources.mjs",
     "check": "for f in engine/programmes/*.json; do node scripts/check_programme.mjs $f | tail -1; done",
     "audit": "node scripts/audit.mjs",
     "audit:neutralite": "node scripts/audit.mjs neutralite",
