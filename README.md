@@ -46,7 +46,7 @@ Quarante élasticités ont été relues à la source ; les autres viennent de r�
 
 La page est en ligne sur https://bettercodeso.github.io/deux-mandats/. Elle est reconstruite à chaque fusion dans `main`, à partir de `index.html`, `app/` et `engine/`.
 
-La simulation est remise à jour chaque semaine jusqu'au second tour, selon `docs/mise-a-jour-hebdomadaire.md`. Le journal des changements est dans `docs/journal.md`.
+La simulation est remise à jour un jour sur deux jusqu'au second tour, selon `docs/mise-a-jour.md`. Le journal des changements est dans `docs/journal.md`.
 
 Le code est sous licence MIT, les textes et les données sous CC BY 4.0 (`LICENCE-CONTENU.md`). Pour proposer une correction ou une critique de méthode, voir `CONTRIBUTING.md`. Pour une faille, voir `SECURITY.md`.
 

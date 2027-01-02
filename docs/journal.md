@@ -1,6 +1,18 @@
 # Journal des mises à jour
 
-Une entrée par semaine, la plus récente en haut : faits retenus avec leur source, fichiers modifiés, effet sur les résultats, points en attente.
+Une entrée par mise à jour, la plus récente en haut : faits retenus avec leur source, fichiers modifiés, effet sur les résultats, points en attente.
+
+## 2 janvier 2027, violences scindées, critères ajoutés à L'essentiel, mise à jour un jour sur deux
+
+Changement de méthode, demandé par l'éditeur du site. L'indicateur « Violences » devient « Violences entre personnes » (même série, même calcul). Un indicateur nouveau, « Tués et blessés graves lors d'interventions de police », entre dans le moteur et dans la liste des critères, au sens « baisse souhaitée » (25 critères, dont 14 au sens admis par tous). Le recensement de l'IGPN y est recoupé avec la base de Basta!, le Défenseur des droits et le recensement de David Dufresne ; les sources divergent sur la tendance, que le modèle laisse donc incertaine. Sources et paramètres : `research/contexte/interventions-de-police.md`.
+
+Effet sur les résultats : les quantiles, les moyennes et les classements des autres indicateurs sont identiques à la version précédente, monde par monde (les paramètres nouveaux se tirent dans des suites aléatoires à part). Le barème Société compte un critère de plus ; son premier ne change pas, en 2032 comme en 2037.
+
+L'essentiel passe de seize à vingt-deux lignes : inégalités de revenus, espérance de vie, occupation des prisons, charge de la dette et électricité bas-carbone s'ajoutent, toutes déjà calculées par le moteur. Dans le tableau comparatif, l'âge de départ à la retraite colore désormais l'âge le plus bas, par choix de l'éditeur ; les autres lignes de position restent sans couleur.
+
+La mise à jour passe d'une fois par semaine à un jour sur deux, et couvre aussi les notes de recherche (`docs/mise-a-jour.md`).
+
+Points en attente : le recensement de l'IGPN pour 2025 n'a pas été lu (la page du rapport ne s'ouvrait pas le 2 janvier 2027) ; la base de Basta! et les rapports du Défenseur des droits sont cités d'après des reprises et restent à ouvrir ; le niveau de 2026 est un indice 100, sans valeur absolue.
 
 ## 2 janvier 2027, tableau comparatif dans L'essentiel
 

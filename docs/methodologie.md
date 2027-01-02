@@ -79,6 +79,10 @@ L'influence internationale est un indice construit par le modèle, calé en 2026
 
 Ces indices n'ont pas d'équivalent publié. Leur niveau a peu de sens, leurs écarts entre candidats en ont davantage.
 
+### Deux mesures des violences
+
+Depuis le 2 janvier 2027, le modèle suit à part les violences entre personnes (indice calé sur l'enquête de victimation et les homicides) et les tués et blessés graves lors d'interventions de police (recensement de l'IGPN recoupé avec des sources indépendantes, en indice). Le second dépend des mouvements de rue de l'année, de la doctrine de police et des effectifs, avec des fourchettes larges qui incluent l'absence d'effet. Ses paramètres se tirent dans des suites aléatoires à part, de sorte que les autres résultats de chaque monde sont restés identiques. Le détail et les sources sont dans `research/contexte/interventions-de-police.md`.
+
 ## Calage
 
 `calibration/calibrate.py` estime sur données publiques la loi d'Okun, la courbe de Phillips (R² de 0,84), l'équation d'écart de taux, la fréquence des années de recul du PIB (13,3 % dans les pays avancés depuis 1980) et celle des crises financières (1,96 % par an et par pays depuis 1950 dans la base Jordà, Schularick et Taylor). `scripts/calibrate_engine.mjs` vérifie ensuite que le tendanciel simulé reste proche des projections officielles et que les fréquences simulées restent proches des fréquences observées.

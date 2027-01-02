@@ -399,10 +399,10 @@ function renderResume() {
   for (const sec of SECTIONS) {
     body.append(h('tr', { class: 'grp' }, h('th', { colspan: ids.length + 1 }, sec.titre)));
     for (const it of sec.items) {
-      const ind = IND[it.k], ms = ids.map((id) => AGG.progs[id].moy[it.k][hi].m), sg = ind.sens === 'haut' ? 1 : ind.sens === 'bas' ? -1 : 0;
+      const ind = IND[it.k], ms = ids.map((id) => AGG.progs[id].moy[it.k][hi].m), dir = it.mieux || ind.sens, sg = dir === 'haut' ? 1 : dir === 'bas' ? -1 : 0;
       const top = sg ? it.val(sg > 0 ? Math.max(...ms) : Math.min(...ms)) : null;
       // sur téléphone, l'unité passe dans le libellé de la ligne pour que cinq chiffres tiennent côte à côte
-      const unit = (it.val(ms[0]).match(/ (% du PIB|points|ans|Mt)$/) || [])[1];
+      const unit = (it.val(ms[0]).match(/ (% du PIB|points|ans|Mt|TWh)$/) || [])[1];
       const cell = (t) => (unit ? [t.slice(0, -unit.length - 1), h('span', { class: 'u' }, ` ${unit}`)] : t);
       body.append(h('tr', { 'data-k': it.k }, h('th', {}, ind.label, unit ? h('span', { class: 'um' }, `, ${unit === 'ans' ? 'en années' : unit === 'Mt' ? 'en millions de tonnes' : unit === 'points' ? 'en points' : 'en ' + unit}`) : null, sg ? null : h('small', {}, 'selon vos convictions')),
         ids.map((id, i) => { const on = sg && it.val(ms[i]) === top; return h('td', on ? { class: 'best', style: `--c:${CAND[id].color}`, title: 'meilleur résultat de la ligne' } : {}, cell(it.val(ms[i]))); })));
@@ -540,7 +540,7 @@ const PRIO = {
   spend: ['Moins de dépense publique', 'Plus de dépense publique'], tax: ['Moins d\'impôts et de cotisations', 'Plus d\'impôts et de cotisations'],
   pov: ['Moins de pauvreté', null], gini: ['Moins d\'inégalités de revenus', null], retage: ['Retraite plus tôt', 'Retraite plus tard'],
   health: [null, 'Meilleur accès aux soins'], edu: [null, 'Meilleur niveau scolaire'], housing: [null, 'Plus de logements construits'],
-  crime: ['Moins de violences', null], immig: ['Moins d\'immigration', 'Plus d\'immigration'],
+  crime: ['Moins de violences entre personnes', null], polv: ['Moins de tués et de blessés lors d\'interventions de police', null], immig: ['Moins d\'immigration', 'Plus d\'immigration'],
   ghg: ['Moins d\'émissions de CO2', null], elec: ['Électricité moins chère', null], lowc: [null, 'Plus d\'électricité bas-carbone'],
   land: ['Sols préservés', 'Plus de terrains à bâtir'], ldi: ['Dernier mot au suffrage', 'Contre-pouvoirs renforcés'],
   euRel: ['Rapport de force avec l\'Union européenne', 'Entente avec les partenaires européens'], defense: [null, 'Plus d\'effort de défense'],

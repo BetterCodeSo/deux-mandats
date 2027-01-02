@@ -40,7 +40,8 @@ export const INDICATORS = [
   { k: 'health', g: 'soc', label: 'Accès aux soins', unit: 'indice', d: 0, sens: 'haut', v0: 100, modele: true, desc: 'Indice du modèle, 2026 = 100 : il suit la densité de médecins généralistes projetée par la DREES, que les moyens et l\'organisation déplacent.' },
   { k: 'edu', g: 'soc', label: 'Niveau scolaire', unit: 'points PISA', d: 0, sens: 'haut', v0: 458, desc: 'Score en mathématiques à l\'enquête PISA (équivalent).' },
   { k: 'housing', g: 'soc', label: 'Logements mis en chantier', unit: 'milliers par an', d: 0, sens: 'haut', v0: 320, desc: 'Mises en chantier de logements.' },
-  { k: 'crime', g: 'soc', label: 'Violences', unit: 'indice', d: 0, sens: 'bas', v0: 100, modele: true, desc: 'Indice du modèle, 2026 = 100 : violences subies, calé sur l\'enquête de victimation et les homicides, pas sur les faits enregistrés.' },
+  { k: 'crime', g: 'soc', label: 'Violences entre personnes', unit: 'indice', d: 0, sens: 'bas', v0: 100, modele: true, desc: 'Indice du modèle, 2026 = 100 : violences subies, calé sur l\'enquête de victimation et les homicides, pas sur les faits enregistrés.' },
+  { k: 'polv', g: 'soc', label: 'Tués et blessés graves lors d\'interventions de police', unit: 'indice', d: 0, sens: 'bas', v0: 100, modele: true, desc: 'Indice du modèle, 2026 = 100 : personnes décédées ou gravement blessées lors d\'interventions de police. Le recensement de l\'IGPN (111 en 2022, 140 en 2023, 115 en 2024) est croisé avec la base indépendante de Basta! et les saisines du Défenseur des droits, qui ne donnent pas la même tendance. Accidents et malaises compris.' },
   { k: 'prison', g: 'soc', label: 'Occupation des prisons', unit: '%', d: 0, sens: 'bas', v0: 144.3, desc: 'Détenus pour 100 places (144,3 au 1er novembre 2026).' },
   { k: 'life', g: 'soc', label: 'Espérance de vie', unit: 'ans', d: 1, sens: 'haut', v0: 83.1, desc: 'Espérance de vie à la naissance, femmes et hommes.' },
   { k: 'immig', g: 'soc', label: 'Premiers titres de séjour', unit: 'milliers par an', d: 0, sens: 'neutre', v0: 377, desc: 'Premiers titres de séjour délivrés.' },
@@ -76,7 +77,7 @@ export const IND = Object.fromEntries(INDICATORS.map((i) => [i.k, i]));
 // il est une partie du déficit public.
 // Deux indices composites du modèle, l'influence et l'attractivité, ne sont pas des critères : leurs composantes
 // relèvent de choix de position et les poids que le modèle leur donne seraient une pondération cachée dans le barème.
-export const CRITERIA = ['gdpcap', 'u', 'pp', 'def', 'debt', 'spend', 'tax', 'pov', 'gini', 'retage', 'health', 'edu', 'housing', 'crime', 'immig',
+export const CRITERIA = ['gdpcap', 'u', 'pp', 'def', 'debt', 'spend', 'tax', 'pov', 'gini', 'retage', 'health', 'edu', 'housing', 'crime', 'polv', 'immig',
   'ghg', 'elec', 'lowc', 'land', 'ldi', 'euRel', 'defense', 'oda', 'ukr'];
 // Sens admis d'un critère de position dans les classements que la page calcule elle-même : ceux qu'au moins un des
 // cinq programmes se donne pour objectif, mesure à l'appui (`admis` sur l'indicateur, les deux sens par défaut).
