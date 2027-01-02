@@ -1,5 +1,5 @@
 // Page « L'essentiel » : des phrases construites sur la moyenne de tous les mondes simulés. Le même gabarit sert aux
-// cinq candidats ; aucune phrase ne dit si un chiffre est bon ou mauvais.
+// cinq candidats. Seule la matrice signale un meilleur résultat, et seulement quand le sens souhaitable fait consensus.
 import { fmt } from './charts.js';
 
 const abs = (x, d) => fmt(Math.abs(x), d);

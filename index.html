@@ -240,6 +240,14 @@ h2.start { margin-top: 48px; padding-top: 28px; border-top: 1px solid var(--line
 .brefs .panel:first-child { grid-column: 1 / -1; }
 .bref h3 { margin-bottom: 10px; }
 .faits { margin: 10px 0 0; padding-left: 20px; display: grid; gap: 6px; max-width: 80ch; }
+.matrice { width: 100%; min-width: 640px; border-collapse: collapse; }
+.matrice th, .matrice td { padding: 10px 12px; border-bottom: 1px solid var(--line); text-align: right; white-space: nowrap; }
+.matrice th:first-child { text-align: left; white-space: normal; font: 15px/1.3 var(--body); text-transform: none; letter-spacing: 0; color: var(--paper); }
+.matrice thead th i { display: inline-block; width: 10px; height: 10px; margin-right: 6px; background: var(--c); }
+.matrice tr.grp th { padding-top: 20px; font: 12px var(--mono); text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
+.matrice td { font-family: var(--mono); font-size: 14px; color: var(--muted); }
+.matrice td.best { color: var(--paper); font-weight: 600; background: color-mix(in srgb, var(--c) 38%, transparent); box-shadow: inset 0 -3px 0 var(--c); }
+.matrice small { display: block; font: 12px var(--body); color: var(--muted); }
 .fait { padding: 12px 0; border-top: 1px solid var(--line); }
 .fait .dire { font-size: 17px; line-height: 1.45; max-width: none; }
 .fait .sous { font-size: 13px; color: var(--muted); margin-top: 6px; max-width: none; }
@@ -324,15 +332,23 @@ h2.start { margin-top: 48px; padding-top: 28px; border-top: 1px solid var(--line
 
 <section class="view" id="v-resume">
   <h2>L'essentiel : la France avec chaque président</h2>
-  <p class="muted intro">Ce qui change en moyenne, sur tous les mondes simulés. Les mêmes phrases servent aux cinq candidats, et aucune ne dit si un chiffre est bon ou mauvais.</p>
+  <p class="muted intro">Ce qui change en moyenne, sur tous les mondes simulés.</p>
   <div class="controls">
-    <div class="ctl" role="group" aria-label="Président"><span class="lab">Président</span><div class="chips" id="chips-resume"></div></div>
     <div class="ctl" role="group" aria-label="Horizon"><span class="lab">Quand</span><div class="row"><button class="btn" data-h="5">2032, après un mandat</button><button class="btn" data-h="10">2037, après deux mandats</button></div></div>
+  </div>
+  <div class="panel">
+    <h3>Les cinq candidats côte à côte</h3>
+    <p class="muted how">Une case colorée signale le meilleur résultat de la ligne, quand tout le monde s'accorde sur le sens souhaitable. Les lignes qui dépendent de vos convictions ne sont pas colorées.</p>
+    <div class="scroll-x" style="margin-top:12px"><table class="matrice" id="matrice"></table></div>
+  </div>
+  <h3 style="margin-top:36px">Le détail, candidat par candidat</h3>
+  <div class="controls">
+    <div class="ctl" role="group" aria-label="Président"><div class="chips" id="chips-resume"></div></div>
   </div>
   <div class="brefs" id="resume"></div>
   <details style="margin-top:18px"><summary>Comment ces moyennes sont calculées</summary>
     <p class="muted" style="margin-top:8px">Chaque monde est tiré au sort selon sa probabilité : les crises rares y sont rares, les situations courantes fréquentes. La moyenne des mondes est donc déjà pondérée par leur probabilité, selon la méthode de Monte-Carlo. Avec 20 000 tirages, l'incertitude de calcul est faible. L'incertitude sur l'avenir se lit dans la fourchette « neuf mondes sur dix ».</p>
-    <p class="muted" style="margin-top:8px">Un candidat est dit au-dessus ou en dessous de la moyenne des cinq quand l'écart, mesuré monde par monde, dépasse trois erreurs types et se voit à la précision affichée.</p>
+    <p class="muted" style="margin-top:8px">Dans le tableau, le meilleur résultat d'une ligne est la meilleure moyenne ; deux candidats qui affichent le même chiffre sont colorés tous les deux. Un candidat est dit au-dessus ou en dessous de la moyenne des cinq quand l'écart, mesuré monde par monde, dépasse trois erreurs types et se voit à la précision affichée.</p>
   </details>
   <p class="muted order-note" style="font-size:13px;margin-top:14px"></p>
 </section>
@@ -549,6 +565,7 @@ h2.start { margin-top: 48px; padding-top: 28px; border-top: 1px solid var(--line
       <p>Un critère de conviction n'est proposé que dans les sens qu'au moins un programme vise, ce qui donne 33 barèmes à un seul critère. Le partage entre les deux groupes suit la distinction de Stokes (1963) entre les buts que tous les partis affichent et ceux sur lesquels ils s'opposent.</p>
       <p>Le barème le plus favorable à un candidat est la solution exacte d'un calcul d'optimisation linéaire. Les valeurs sont ramenées en écarts-types autour de la moyenne des cinq (manuel OCDE et Centre commun de recherche, 2008). Une avance est dite établie quand elle dépasse trois erreurs types. En dessous, la page écrit « avance non établie ».</p>
       <p>La page ne publie pas de probabilité d'être premier tous barèmes confondus : ce chiffre supposerait une pondération cachée des critères.</p>
+      <p>Le tableau de L'essentiel colore le meilleur résultat de chaque ligne pour les seuls indicateurs dont le sens souhaitable fait consensus (le chômage à la baisse, le pouvoir d'achat à la hausse). Il ne fait aucun total : additionner les lignes reviendrait à choisir une pondération.</p>
       <p>Dans l'onglet Mes priorités, l'ordre suit la part des mondes où le candidat obtient la meilleure note, et l'écart entre les deux premiers est dit net au-delà de trois erreurs types. Les exemples « Vie quotidienne » et « Générations futures » ont été ajoutés après la lecture des résultats. Ils ne figurent dans aucun classement calculé par règle.</p>
     </details>
 
