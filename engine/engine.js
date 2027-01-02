@@ -19,7 +19,7 @@ export const YEARS = Array.from({ length: T }, (_, i) => Y0 + i);
 export const FISC = ['g_cons', 'g_inv', 'tr_low', 'tr_mid', 'tax_hh', 'cot_sal', 'tax_top', 'tax_biz', 'cot', 'vat', 'sub_biz', 'eu', 'eco'];
 const SHIFT = ['sup', 'nairu', 'price', 'unc', 'hh', 'pov', 'gini', 'health', 'edu', 'housing', 'crime', 'immig', 'ghg',
   'elec', 'lowc', 'ldi', 'euRel', 'mil', 'ukr', 'nato', 'relUS', 'relCN', 'relRU', 'relAF', 'relDE', 'soft', 'attract', 'jobs',
-  'land', 'retage'];
+  'land', 'retage', 'polv'];
 
 // ------------------------------------------------------------------ hasard reproductible
 export function hash(...parts) {
@@ -185,6 +185,16 @@ export function genWorld(P, seed, brut = false) {
   for (const [lev, def] of Object.entries(P.levers)) {
     W.FX[lev] = (def.fx || []).map((f) => ({ on: f.on, v: drawTagged(rE, f, W), lag: f.lag || 0, fade: f.fade || 0 }));
   }
+  // paramètres ajoutés après la première publication : ils se tirent dans des suites à part, pour que les tirages
+  // déjà publiés de chaque monde ne bougent pas
+  const rE2 = new Rng(hash(seed, 'lois2'));
+  W.E2 = {};
+  for (const [k, v] of Object.entries(P.elast2 || {})) W.E2[k] = drawTagged(rE2, v, W);
+  for (const [lev, def] of Object.entries(P.levers)) {
+    for (const f of def.fx2 || []) W.FX[lev].push({ on: f.on, v: drawTagged(rE2, f, W), lag: f.lag || 0, fade: f.fade || 0 });
+  }
+  const rP = new Rng(hash(seed, 'police'));
+  W.Zp = Array.from({ length: T }, () => rP.n());
   W.school = W.zK > 0.5 ? 'demande' : W.zK < -0.5 ? 'offre' : 'mixte';
   // aléas communs à tous les candidats : bruits annuels et chance politique
   const rn = new Rng(hash(seed, 'bruit'));
@@ -678,6 +688,8 @@ export function simulate(P, prog, seed, world) {
     housingDev += 0.4 * (sh.housing - 14 * (y10 - (ref.y10 ? ref.y10[t] : y10)) + 6 * gapDev - housingDev) + P.soc.housingSd * Z[11];
     housing = clamp(ref.housing[t] + housingDev, 120, 560);
     crime = clamp(crime * (1 + (P.soc.crimeTrend + E.crime_u * (du - duRef) + P.soc.crimeSd * Z[12]) / 100) * (1 + (sh.crime - prevShift.crime) / 100), 50, 180);
+    // tués et blessés graves lors de missions de police : niveau de 2026, pente incertaine, doctrine et effectifs, mouvements de rue de l'année
+    const polv = clamp(100 * (1 + W.E2.polv_trend / 100) ** (t + 1) * (1 + sh.polv / 100) * (1 + W.E2.polv_rue * moveSev) * Math.exp(P.soc.polvSd * W.Zp[t] - P.soc.polvSd ** 2 / 2), 30, 300);
     const immTarget = S0.immig * (1 + sh.immig / 100) * (1 + W.migr[t]) + P.soc.immTrend * t;
     immig = clamp(immig + 0.55 * (immTarget - immig) + S0.immig * 0.04 * Z[13], 60, 700);
     lifeExp += P.soc.lifeTrend + 0.012 * (health - (sm.healthPrev ?? 100) - at(P.soc.healthTrend, t)) + W.lifeHit[t] + (t && W.lifeHit[t - 1] < -0.3 ? 0.4 : 0) + 0.06 * Z[14];
@@ -745,7 +757,7 @@ export function simulate(P, prog, seed, world) {
     const s = out.s;
     s.g[t] = g; s.gdp[t] = gdp; s.gdpcap[t] = gdp / popIdx * 100; s.u[t] = u; s.infl[t] = infl; s.pp[t] = pp; s.def[t] = def; s.debt[t] = debt;
     s.spread[t] = spread; s.y10[t] = y10; s.interest[t] = interest; s.spend[t] = spendR; s.tax[t] = taxR; s.notch[t] = notch;
-    s.pov[t] = pov; s.gini[t] = gini; s.health[t] = health; s.edu[t] = edu; s.housing[t] = housing; s.crime[t] = crime;
+    s.pov[t] = pov; s.gini[t] = gini; s.health[t] = health; s.edu[t] = edu; s.housing[t] = housing; s.crime[t] = crime; s.polv[t] = polv;
     s.immig[t] = immig; s.life[t] = lifeExp; s.prison[t] = prison; s.ghg[t] = ghg; s.elec[t] = elec; s.lowc[t] = lowc;
     s.retbal[t] = retbal; s.retage[t] = retage; s.land[t] = land;
     s.ldi[t] = ldi; s.appr[t] = appr; s.euRel[t] = euRel; s.defense[t] = defense; s.mil[t] = milCap; s.oda[t] = oda;
@@ -809,5 +821,7 @@ export function deterministicReference(P) {
   W.tariff = zeros().map(() => P.world.tariff0); W.euMood = zeros(); W.ukr = zeros().map(() => 'guerre'); W.us = zeros().map(() => 'repli');
   W.Z = W.Z.map((z) => z.map(() => 0)); W.U = W.U.map((u) => u.map(() => 0.45)); W.ecbStrict = true;
   for (const [k, v] of Object.entries(P.elast)) W.E[k] = v.r[1];
+  for (const [k, v] of Object.entries(P.elast2 || {})) W.E2[k] = v.r[1];
+  W.Zp = zeros();
   return simulate(P, referenceProgramme(P), 'déterministe', W);
 }

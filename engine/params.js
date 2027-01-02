@@ -119,7 +119,7 @@ export const P = {
 
   // ---------------------------------------------------------------- société, environnement
   soc: {
-    povSd: 0.3, giniSd: 0.3, crimeTrend: 0.5, crimeSd: 2.2, immTrend: 0, eduTrend: -0.3, eduSd: 1.2,
+    povSd: 0.3, giniSd: 0.3, crimeTrend: 0.5, crimeSd: 2.2, polvSd: 0.1, immTrend: 0, eduTrend: -0.3, eduSd: 1.2,
     // densité standardisée de médecins généralistes (DREES, projections d'octobre 2026) : stable jusqu'en 2030,
     // puis 111 en 2037 pour 100 en 2026 ; série lissée, la source publie des valeurs arrondies
     healthTrend: [-0.4, -0.2, 0.3, 0.3, 1.0, 1.1, 1.4, 1.5, 1.6, 2.2, 2.4],
@@ -170,6 +170,12 @@ export const P = {
   },
 
   // ---------------------------------------------------------------- élasticités (research/contexte/elasticites.md)
+  // paramètres ajoutés le 2 janvier 2027, tirés dans une suite à part (voir genWorld)
+  // polv_rue : hausse des tués et blessés graves par unité de sévérité d'un mouvement de rue. En 2023 (retraites, émeutes de
+  // l'été), 43 déclarations de l'IGPN relèvent du maintien de l'ordre ou des violences urbaines, contre 10 en 2024.
+  // polv_trend : pente annuelle en %, commune aux cinq. Les sources ne s'accordent pas : stable selon l'IGPN de 2021 à 2023,
+  // en hausse selon la base indépendante de Basta! (39 morts en 2022, plus de 65 en 2024, police et gendarmerie).
+  elast2: { polv_rue: R(0.1, 0.3, 0.6), polv_trend: R(-1, 1, 4) },
   elast: {
     // multiplicateurs de première année, par point de PIB de mesure (FIPECO, Mésange, OFCE)
     mult_g_cons: R(0.4, 0.78, 1.5, { k: 1 }), mult_g_inv: R(0.7, 1.1, 1.8, { k: 1 }), mult_tr_low: R(0.5, 0.8, 1.1, { k: 1 }),
@@ -250,12 +256,15 @@ export const P = {
     expel: { label: 'Exécution des éloignements', unit: 'indice 0 à 1 (1 = taux d\'exécution triplé)', fx: [fx('relAF', -10, -5, -1, 2), fx('crime', -1.5, -0.5, 0.3, 3), fx('immig', -4, -2, 0, 2)] },
     asylum_restrict: { label: 'Restriction de l\'asile', unit: 'indice 0 à 1', fx: [fx('immig', -14, -8, -3, 2), fx('euRel', -6, -3, 0, 2), fx('ldi', -1.2, -0.5, 0, 2)] },
     integration: { label: 'Politique d\'intégration', unit: 'indice 0 à 1', fx: [fx('sup', 0, 0.1, 0.25, 8), fx('crime', -1, -0.3, 0.2, 5)] },
-    police: { label: 'Effectifs de police et de gendarmerie', unit: 'milliers d\'agents en plus', fx: [fx('crime', -0.45, -0.12, -0.03, 2)] },
+    police: { label: 'Effectifs de police et de gendarmerie', unit: 'milliers d\'agents en plus', fx: [fx('crime', -0.45, -0.12, -0.03, 2)],
+      fx2: [fx('polv', 0, 0.3, 0.7, 2)] }, // plus d'agents, plus d'interventions : au plus proportionnel aux effectifs (150 000 policiers)
     justice: { label: 'Moyens de la justice', unit: 'Md€ par an en plus', fx: [fx('crime', -1.0, -0.4, 0, 3)] },
     prison: { label: 'Places de prison', unit: 'milliers de places nettes livrées', fx: [fx('crime', -0.3, -0.12, 0, 2)] },
     penal_severity: { label: 'Sévérité pénale', unit: 'indice 0 à 1', fx: [fx('crime', -3, -1, 0.5, 3), fx('ldi', -1, -0.3, 0, 2)] },
     cannabis: { label: 'Légalisation du cannabis', unit: '0 ou 1', fx: [fx('crime', -5, -1.5, 1.5, 3)] },
-    proximity: { label: 'Police de proximité et refonte des doctrines', unit: 'indice 0 à 1', fx: [fx('crime', -3, -0.5, 2, 4)] },
+    // à 1 : fin des unités d'intervention en manifestation, interdiction du LBD, désescalade. Le maintien de l'ordre pèse
+    // de 9 à 31 % des déclarations de l'IGPN (2024, 2023) et le LBD de 5 à 9 % des blessures (2022, 2021)
+    proximity: { label: 'Police de proximité et refonte des doctrines', unit: 'indice 0 à 1', fx: [fx('crime', -3, -0.5, 2, 4)], fx2: [fx('polv', -35, -15, 0, 3)] },
     health_invest: { label: 'Moyens de la santé', unit: 'Md€ par an au-delà de la tendance', fx: [fx('health', 0.1, 0.35, 0.6, 4)] },
     health_org: { label: 'Organisation des soins', unit: 'indice 0 à 1', fx: [fx('health', 0, 3, 6, 5)] },
     ame_cut: { label: 'Aide médicale d\'État réduite à l\'urgence', unit: '0 ou 1', fx: [fx('health', -1, -0.3, 0, 2)] },
@@ -306,7 +315,7 @@ export const P = {
 
   // ---------------------------------------------------------------- séries enregistrées
   outputs: ['retbal', 'retage', 'land', 'g', 'gdp', 'gdpcap', 'u', 'infl', 'pp', 'def', 'debt', 'spread', 'y10', 'interest', 'spend', 'tax', 'notch', 'pov', 'gini',
-    'health', 'edu', 'housing', 'crime', 'immig', 'life', 'prison', 'ghg', 'elec', 'lowc', 'ldi', 'appr', 'euRel', 'defense', 'mil',
+    'health', 'edu', 'housing', 'crime', 'polv', 'immig', 'life', 'prison', 'ghg', 'elec', 'lowc', 'ldi', 'appr', 'euRel', 'defense', 'mil',
     'oda', 'influence', 'attract', 'relUS', 'relCN', 'relRU', 'relAF', 'relDE', 'ukr', 'adj', 'unrest', 'maj', 'gap', 'unc', 'impl', 'fin'],
 };
 

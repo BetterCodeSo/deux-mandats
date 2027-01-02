@@ -374,7 +374,7 @@ h2.start { margin-top: 48px; padding-top: 28px; border-top: 1px solid var(--line
   </div>
   <div class="panel">
     <h3>Les cinq candidats côte à côte</h3>
-    <p class="muted how">Une case colorée signale le meilleur résultat de la ligne, quand tout le monde s'accorde sur le sens souhaitable. Les lignes qui dépendent de vos convictions ne sont pas colorées.</p>
+    <p class="muted how">Une case colorée signale le meilleur résultat de la ligne, quand tout le monde s'accorde sur le sens souhaitable. Les lignes qui dépendent de vos convictions ne sont pas colorées, sauf l'âge de départ à la retraite, où le plus bas est coloré.</p>
     <div class="scroll-x matrice-wrap" style="margin-top:12px"><table class="matrice" id="matrice"></table></div>
   </div>
   <h3 style="margin-top:36px">Le détail, candidat par candidat</h3>
@@ -595,13 +595,14 @@ h2.start { margin-top: 48px; padding-top: 28px; border-top: 1px solid var(--line
     <div id="autotest-out" class="muted" style="font-size:14px"></div>
 
     <h2>Comment les classements sont établis</h2>
-    <p>Un classement n'existe que sous un barème : des critères, chacun avec un sens et un poids. Sur 24 critères, 13 ont un sens admis par tous (moins de chômage, moins de pauvreté, une dette plus basse) et 11 dépendent des convictions (dépense publique, immigration, âge de départ, inégalités). Ce partage est un choix du projet. Qui en juge autrement pose son propre barème.</p>
+    <p>Un classement n'existe que sous un barème : des critères, chacun avec un sens et un poids. Sur 25 critères, 14 ont un sens admis par tous (moins de chômage, moins de pauvreté, une dette plus basse) et 11 dépendent des convictions (dépense publique, immigration, âge de départ, inégalités). Ce partage est un choix du projet. Qui en juge autrement pose son propre barème.</p>
     <p>La page calcule trois familles de classements, par des règles écrites avant de lire les résultats : chaque critère seul, un barème par thème, puis, pour chaque candidat, le barème qui lui donne la plus grande avance. Quand aucun barème ne place un candidat en tête, la fiche l'écrit.</p>
     <details><summary>Le détail du calcul</summary>
       <p>Un critère de conviction n'est proposé que dans les sens qu'au moins un programme vise, ce qui donne 33 barèmes à un seul critère. Le partage entre les deux groupes suit la distinction de Stokes (1963) entre les buts que tous les partis affichent et ceux sur lesquels ils s'opposent.</p>
       <p>Le barème le plus favorable à un candidat est la solution exacte d'un calcul d'optimisation linéaire. Les valeurs sont ramenées en écarts-types autour de la moyenne des cinq (manuel OCDE et Centre commun de recherche, 2008). Une avance est dite établie quand elle dépasse trois erreurs types. En dessous, la page écrit « avance non établie ».</p>
       <p>La page ne publie pas de probabilité d'être premier tous barèmes confondus : ce chiffre supposerait une pondération cachée des critères.</p>
-      <p>Le tableau de L'essentiel colore le meilleur résultat de chaque ligne pour les seuls indicateurs dont le sens souhaitable fait consensus (le chômage à la baisse, le pouvoir d'achat à la hausse). Il ne fait aucun total : additionner les lignes reviendrait à choisir une pondération.</p>
+      <p>Le tableau de L'essentiel colore le meilleur résultat de chaque ligne pour les seuls indicateurs dont le sens souhaitable fait consensus (le chômage à la baisse, le pouvoir d'achat à la hausse). Pour l'âge de départ à la retraite, la case colorée est l'âge le plus bas. Le tableau ne fait aucun total : additionner les lignes reviendrait à choisir une pondération.</p>
+      <p>Le 2 janvier 2027, l'indicateur des violences a été scindé en deux : les violences entre personnes, et les tués et blessés graves lors d'interventions de police (recensement de l'IGPN, croisé avec la base indépendante de Basta! et les saisines du Défenseur des droits, qui ne donnent pas la même tendance). Ce second critère a été ajouté après la lecture des premiers résultats. Il rejoint le barème Société, dont le premier ne change pas, et les autres classements sont identiques.</p>
       <p>Dans l'onglet Mes priorités, l'ordre suit la part des mondes où le candidat obtient la meilleure note, et l'écart entre les deux premiers est dit net au-delà de trois erreurs types. Les exemples « Vie quotidienne » et « Générations futures » ont été ajoutés après la lecture des résultats. Ils ne figurent dans aucun classement calculé par règle.</p>
     </details>
 
