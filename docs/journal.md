@@ -2,6 +2,10 @@
 
 Une entrée par mise à jour, la plus récente en haut : faits retenus avec leur source, fichiers modifiés, effet sur les résultats, points en attente.
 
+## 2 janvier 2027, page « Les coulisses »
+
+Une page nouvelle montre le trajet d'un chiffre en six étapes : les sources, un monde tiré au sort, les cinq programmes appliqués dans ce monde, l'empilement de milliers de mondes, les trois lectures des résultats, le circuit de mise à jour. Tout ce qu'elle anime sort du moteur, dans le navigateur. La liste des sources vient de `app/data/sources.json`, que `scripts/sources.mjs` tire des notes de `research/contexte/` : 1 160 valeurs, 187 publications, et à part les valeurs que le projet a calculées ou estimées. Aucun résultat ne change.
+
 ## 2 janvier 2027, violences scindées, critères ajoutés à L'essentiel, mise à jour un jour sur deux
 
 Changement de méthode. L'indicateur « Violences » devient « Violences entre personnes » (même série, même calcul). Un indicateur nouveau, « Tués et blessés graves lors d'interventions de police », entre dans le moteur et dans la liste des critères, au sens « baisse souhaitée » (25 critères, dont 14 au sens admis par tous). Le recensement de l'IGPN y est recoupé avec la base de Basta!, le Défenseur des droits et le recensement de David Dufresne ; les sources divergent sur la tendance, que le modèle laisse donc incertaine. Sources et paramètres : `research/contexte/interventions-de-police.md`.

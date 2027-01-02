@@ -314,6 +314,64 @@ h2.start { margin-top: 48px; padding-top: 28px; border-top: 1px solid var(--line
   .matrice .u { display: none; } .matrice .um { display: inline; }
   .matrice small { display: inline; margin-left: 6px; }
 }
+/* coulisses : le trajet d'un chiffre */
+.pipe { list-style: none; display: grid; grid-template-columns: repeat(6, 1fr); gap: 0; margin: 22px 0 0; padding: 0; position: relative; }
+.pipe::before { content: ''; position: absolute; left: 8%; right: 8%; top: 19px; height: 2px; background: repeating-linear-gradient(90deg, var(--dim) 0 8px, transparent 8px 16px); background-size: 16px 2px; animation: flow 1.2s linear infinite; }
+@keyframes flow { to { background-position: 16px 0; } }
+.pipe button { position: relative; width: 100%; background: none; border: 0; color: var(--muted); cursor: pointer; display: grid; justify-items: center; gap: 8px; padding: 0 4px; font: 13px/1.25 var(--body); text-align: center; }
+.pipe button b { display: grid; place-items: center; width: 40px; height: 40px; background: var(--ink); border: 2px solid var(--dim); color: var(--paper); font: 600 15px var(--mono); }
+.pipe button:hover b, .pipe button[aria-current="true"] b { background: var(--paper); color: var(--ink); border-color: var(--paper); }
+.pipe button[aria-current="true"] { color: var(--paper); }
+.btn.primary { background: var(--paper); color: var(--ink); border-color: var(--paper); font-weight: 600; }
+.stage { margin-top: 16px; scroll-margin-top: 70px; transition: border-color .3s; }
+.stage.live { border-color: var(--paper); }
+.srcgrid { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); gap: 24px; margin-top: 14px; align-items: start; }
+.srow { display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; width: 100%; background: none; border: 0; border-top: 1px solid var(--line); color: var(--paper); padding: 12px 0; cursor: pointer; text-align: left; font: 15px var(--body); }
+.srow .num { color: var(--muted); font-size: 13px; }
+.srow[aria-expanded="true"] .sname { font-weight: 600; } .srow[aria-expanded="true"] .sname::before { content: '▸ '; }
+.sbar { grid-column: 1 / -1; display: flex; height: 18px; gap: 1px; }
+.sbar.grow { animation: grow 1.4s ease-out; transform-origin: left; }
+@keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+.sbar i { min-width: 1px; } .sbar i.a { background: #5B6A86; } .sbar i.b { background: #8592AB; }
+.sbar i.own { background: repeating-linear-gradient(135deg, #5B6A86 0 3px, transparent 3px 6px); border: 1px solid #5B6A86; }
+#src-detail h4 { font: 600 20px var(--display); margin-bottom: 4px; }
+.srclist { list-style: none; padding: 0; margin: 10px 0; display: grid; gap: 6px; font-size: 14px; }
+.srclist li { display: grid; grid-template-columns: 38px 1fr; gap: 8px; } .srclist .num { color: var(--muted); text-align: right; }
+#src-detail details .srclist li { grid-template-columns: 1fr; }
+.wstrips { display: grid; gap: 4px; margin-top: 14px; max-width: 760px; }
+.wrow { display: grid; grid-template-columns: 170px 1fr; gap: 10px; align-items: center; }
+.wcells { display: grid; grid-template-columns: repeat(11, 1fr); gap: 2px; }
+.wcells i { height: 30px; display: grid; place-items: center; font: normal 12px var(--mono); background: var(--raise); color: var(--paper); opacity: .12; transition: opacity .25s; }
+.wcells i.on { opacity: 1; } .wcells i.yr { background: none; color: var(--muted); height: 18px; }
+.lois { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 16px; margin-top: 16px; }
+.loi p { font-size: 15px; max-width: none; } .loi span { font-size: 13px; }
+.ltrack { position: relative; height: 8px; background: var(--raise); margin: 10px 0 6px; }
+.ltrack i { position: absolute; top: -4px; width: 4px; height: 16px; margin-left: -2px; background: var(--paper); transition: left .5s; }
+.lanes, .dots { display: grid; gap: 6px; }
+.lane { display: grid; grid-template-columns: 120px minmax(0, 1fr) 70px; gap: 2px 12px; align-items: center; border-top: 1px solid var(--line); padding-top: 6px; }
+.lane svg { width: 100%; height: 64px; display: block; }
+.lname { font: 14px var(--body); display: flex; align-items: center; gap: 8px; } .lname i { width: 10px; height: 10px; flex: none; }
+.lval { text-align: right; font-size: 15px; }
+.levt { grid-column: 2 / -1; font-size: 13px; min-height: 1.5em; max-width: none; }
+.drow { display: grid; grid-template-columns: 120px minmax(0, 1fr) 110px; gap: 12px; align-items: end; }
+.drow canvas { width: 100%; height: 84px; display: block; image-rendering: pixelated; }
+.dval { font-size: 13px; color: var(--muted); padding-bottom: 6px; text-align: right; }
+input[type="range"] { width: 100%; accent-color: var(--paper); min-height: 40px; }
+.loop { list-style: none; counter-reset: lp; display: grid; grid-template-columns: repeat(6, 1fr); gap: 10px; padding: 0; margin: 16px 0 0; }
+.loop li { counter-increment: lp; position: relative; border-top: 2px solid var(--dim); padding-top: 10px; display: grid; gap: 4px; align-content: start; }
+.loop li::after { content: '→'; position: absolute; right: -9px; top: -13px; color: var(--muted); background: var(--panel); }
+.loop li:last-child::after { content: '↺'; }
+.loop b { font: 600 18px var(--display); } .loop span { font-size: 13px; color: var(--muted); line-height: 1.4; }
+@media (max-width: 900px) { .srcgrid { grid-template-columns: 1fr; } .loop { grid-template-columns: repeat(2, 1fr); gap: 16px 12px; } }
+@media (max-width: 760px) {
+  .pipe { grid-template-columns: repeat(3, 1fr); gap: 14px 0; } .pipe::before { display: none; } .pipe button { font-size: 12px; }
+  .wrow { grid-template-columns: 1fr; gap: 2px; } .wcells i { font-size: 10.5px; height: 28px; }
+  .lane { grid-template-columns: 1fr 64px; } .lane svg { grid-column: 1 / -1; grid-row: 2; } .levt { grid-column: 1 / -1; }
+  .drow { grid-template-columns: 1fr auto; gap: 2px 8px; } .drow canvas { grid-column: 1 / -1; grid-row: 2; }
+  .tabs a[href="#coulisses"] { position: fixed; top: 0; right: 84px; z-index: 26; min-height: 48px; padding: 0 8px; border-top: 0; font-size: 14px; }
+  .tabs a[href="#coulisses"][aria-current="page"] { text-decoration: underline; text-underline-offset: 6px; }
+}
+@media (prefers-reduced-motion: reduce) { .pipe::before, .sbar.grow { animation: none; } }
 @media (prefers-reduced-motion: reduce) { .journal li.new { animation: none; } }
 </style>
 </head>
@@ -328,6 +386,7 @@ h2.start { margin-top: 48px; padding-top: 28px; border-top: 1px solid var(--line
       <a href="#monde">Un monde</a>
       <a href="#eventail"><span class="long">Tous les mondes</span><span class="short">Mondes</span></a>
       <a href="#programmes">Programmes</a>
+      <a href="#coulisses">Coulisses</a>
       <a href="#methode">Méthode</a>
     </nav>
   </div>
@@ -360,6 +419,7 @@ h2.start { margin-top: 48px; padding-top: 28px; border-top: 1px solid var(--line
     <a class="entry" href="#bareme"><b>Mes priorités</b><span>Dites ce qui compte pour vous et voyez qui obtient les meilleurs résultats.</span></a>
     <a class="entry" href="#monde"><b>Un monde</b><span>Suivez un président année par année, dans un avenir tiré au sort.</span></a>
     <a class="entry" href="#eventail"><b>Tous les mondes</b><span>L'étendue des résultats possibles, indicateur par indicateur.</span></a>
+    <a class="entry" href="#coulisses"><b>Les coulisses</b><span>D'où viennent les chiffres et comment le calcul se déroule, étape par étape.</span></a>
   </div>
   <h2 class="start">Les cinq candidats</h2>
   <div class="cands" id="cands"></div>
@@ -529,6 +589,72 @@ h2.start { margin-top: 48px; padding-top: 28px; border-top: 1px solid var(--line
   <h2>Les programmes, tels que le modèle les lit</h2>
   <div class="controls"><div class="ctl" role="group" aria-label="Candidat"><span class="lab">Candidat</span><div class="chips" id="chips-prog"></div></div></div>
   <div id="prog"></div>
+</section>
+
+<section class="view" id="v-coulisses">
+  <h2>Les coulisses : comment un résultat se fabrique</h2>
+  <p class="muted intro">Suivez un chiffre, de sa source jusqu'à la page. Tout ce qui bouge ici est calculé par le modèle, dans votre navigateur.</p>
+  <ol class="pipe" id="pipe"></ol>
+  <div class="row" style="margin:14px 0 26px"><button class="btn primary" id="pipe-run">Lancer la démonstration</button></div>
+
+  <div class="panel stage" id="st-1">
+    <h3><span class="step">1</span>Les sources</h3>
+    <p class="muted how" id="src-cap"></p>
+    <div class="srcgrid"><div id="src-bars"></div><div id="src-detail"></div></div>
+  </div>
+
+  <div class="panel stage" id="st-2">
+    <h3><span class="step">2</span>Un monde tiré au sort</h3>
+    <p class="muted how">Un monde fixe ce qu'aucun président ne décide : la conjoncture, les taux, la guerre, les crises. Il fixe aussi l'effet des mesures, tiré dans la fourchette des études.</p>
+    <div class="wstrips" id="w-strips"></div>
+    <p class="muted" id="w-cap" style="font-size:13px;margin-top:10px;max-width:none"></p>
+    <div class="lois" id="w-lois"></div>
+    <div class="row" style="margin-top:14px"><button class="btn" id="w-draw">Tirer un autre monde</button><button class="btn" id="w-open">Ouvrir ce monde en détail</button></div>
+  </div>
+
+  <div class="panel stage" id="st-3">
+    <h3><span class="step">3</span>Cinq présidents, le même monde</h3>
+    <p class="muted how">Chaque candidat applique son programme dans ce monde, année après année. Les écarts viennent des programmes, puisque le reste est identique.</p>
+    <div class="controls" style="margin:12px 0">
+      <label class="ctl"><span class="lab">Indicateur</span><select id="c-ind"></select></label>
+      <label class="ctl" style="flex:1 1 220px"><span class="lab">Année : <b id="c-year-lab"></b></span><input type="range" id="c-year" min="0" step="1"></label>
+      <div class="ctl"><span class="lab">&nbsp;</span><button class="btn" id="c-play">Rejouer les onze années</button></div>
+    </div>
+    <div class="lanes" id="lanes"></div>
+    <p class="muted" id="lane-cap" style="font-size:13px;margin-top:10px;max-width:none"></p>
+  </div>
+
+  <div class="panel stage" id="st-4">
+    <h3><span class="step">4</span>Des milliers de mondes</h3>
+    <p class="muted how">Un monde seul peut être chanceux ou malchanceux. Le modèle en tire des milliers et regarde où les résultats s'entassent.</p>
+    <div class="row" style="margin:12px 0"><button class="btn" id="d-1">Ajouter 1 monde</button><button class="btn" id="d-100">Ajouter 100</button><button class="btn" id="d-all">Tous</button><button class="btn" id="d-reset">Vider</button></div>
+    <div class="dots" id="dots"></div>
+    <p class="muted" id="dots-cap" style="font-size:14px;margin-top:10px;max-width:none"></p>
+  </div>
+
+  <div class="panel stage" id="st-5">
+    <h3><span class="step">5</span>Les résultats</h3>
+    <p class="muted how">Le calcul complet porte sur 20 000 mondes. La page en tire trois lectures.</p>
+    <div class="entries">
+      <a class="entry" href="#resume"><b>La moyenne</b><span>L'essentiel : ce qui arrive en moyenne sur tous les mondes.</span></a>
+      <a class="entry" href="#eventail"><b>La fourchette</b><span>Tous les mondes : où finissent neuf mondes sur dix.</span></a>
+      <a class="entry" href="#bareme"><b>Un classement</b><span>Mes priorités : seulement une fois que vous avez dit ce qui compte.</span></a>
+    </div>
+  </div>
+
+  <div class="panel stage" id="st-6">
+    <h3><span class="step">6</span>La mise à jour, un jour sur deux</h3>
+    <p class="muted how">Dernier calcul : <span id="loop-date"></span>. Chaque passage suit le même circuit, et rien n'est publié sans relecture.</p>
+    <ol class="loop">
+      <li><b>Lecture</b><span>Sondages, programmes, statistiques, actualité du monde.</span></li>
+      <li><b>Sources</b><span>Chaque fait retenu porte son adresse et sa date. Un chiffre officiel contesté se recoupe.</span></li>
+      <li><b>Calcul</b><span>Les 20 000 mondes sont rejoués pour les cinq candidats.</span></li>
+      <li><b>Contrôles</b><span>11 tests de neutralité du moteur, 29 contrôles de la page.</span></li>
+      <li><b>Relecture</b><span>Une personne relit la proposition avant toute publication.</span></li>
+      <li><b>Publication</b><span>Le site change, le journal public garde la trace.</span></li>
+    </ol>
+  </div>
+  <p class="muted order-note" style="font-size:13px;margin-top:14px"></p>
 </section>
 
 <section class="view" id="v-methode">
