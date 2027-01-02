@@ -401,8 +401,11 @@ function renderResume() {
     for (const it of sec.items) {
       const ind = IND[it.k], ms = ids.map((id) => AGG.progs[id].moy[it.k][hi].m), sg = ind.sens === 'haut' ? 1 : ind.sens === 'bas' ? -1 : 0;
       const top = sg ? it.val(sg > 0 ? Math.max(...ms) : Math.min(...ms)) : null;
-      body.append(h('tr', { 'data-k': it.k }, h('th', {}, ind.label, sg ? null : h('small', {}, 'selon vos convictions')),
-        ids.map((id, i) => { const on = sg && it.val(ms[i]) === top; return h('td', on ? { class: 'best', style: `--c:${CAND[id].color}`, title: 'meilleur résultat de la ligne' } : {}, it.val(ms[i])); })));
+      // sur téléphone, l'unité passe dans le libellé de la ligne pour que cinq chiffres tiennent côte à côte
+      const unit = (it.val(ms[0]).match(/ (% du PIB|points|ans|Mt)$/) || [])[1];
+      const cell = (t) => (unit ? [t.slice(0, -unit.length - 1), h('span', { class: 'u' }, ` ${unit}`)] : t);
+      body.append(h('tr', { 'data-k': it.k }, h('th', {}, ind.label, unit ? h('span', { class: 'um' }, `, ${unit === 'ans' ? 'en années' : unit === 'Mt' ? 'en millions de tonnes' : unit === 'points' ? 'en points' : 'en ' + unit}`) : null, sg ? null : h('small', {}, 'selon vos convictions')),
+        ids.map((id, i) => { const on = sg && it.val(ms[i]) === top; return h('td', on ? { class: 'best', style: `--c:${CAND[id].color}`, title: 'meilleur résultat de la ligne' } : {}, cell(it.val(ms[i]))); })));
     }
   }
   tb.append(body);
