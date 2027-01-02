@@ -130,7 +130,7 @@ export function rangeStrips(svg, { rows, v0, ind, year }) {
     el('text', { x: 20, y: y + 4, class: 'rowlabel', 'data-id': r.id || null }, svg).textContent = narrow ? r.short || r.name : r.name;
     el('line', { x1: X(r.q[0]), x2: X(r.q[4]), y1: y, y2: y, stroke: r.color, 'stroke-width': 2, opacity: 0.55 }, svg);
     el('rect', { x: X(r.q[1]), y: y - 5, width: Math.max(2, X(r.q[3]) - X(r.q[1])), height: 10, fill: r.color, opacity: 0.85, rx: 2 }, svg);
-    el('circle', { cx: X(r.q[2]), cy: y, r: 5, fill: '#EDE6D6', class: 'ring' }, svg);
+    el('circle', { cx: X(r.q[2]), cy: y, r: 5, fill: '#16233A', class: 'ring' }, svg);
     el('text', { x: W - m.r + 10, y: y + 4, class: 'endlabel' }, svg).textContent = fmt(r.q[2], ind.d);
     const hit = el('rect', { x: 0, y: y - rowH / 2, width: W, height: rowH, fill: 'transparent' }, svg);
     const move = (ev) => showTip(`<b>${r.name}</b> · ${ind.label}, ${year}<br>milieu <b>${fmt(r.q[2], ind.d)}</b> ${ind.unit}<br>la moitié des mondes entre ${fmt(r.q[1], ind.d)} et ${fmt(r.q[3], ind.d)}<br>neuf sur dix entre ${fmt(r.q[0], ind.d)} et ${fmt(r.q[4], ind.d)}`, ev.clientX, ev.clientY);

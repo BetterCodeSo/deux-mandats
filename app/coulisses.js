@@ -106,12 +106,12 @@ function drawWorld(i, upto = T) {
   const box = $('w-strips'); box.innerHTML = '';
   box.append(
     row('', (t) => h('i', { class: 'yr on' }, String(Y0 + t).slice(2))),
-    row('Conjoncture mondiale', (t) => cell(t, '', `${conj[t] >= 0 ? '+' : '−'}${fmt(Math.abs(conj[t]), 1)} point de croissance`, `rgba(237,230,214,${(0.08 + 0.8 * (conj[t] + mx) / (2 * mx)).toFixed(2)})`)),
+    row('Conjoncture mondiale', (t) => cell(t, '', `${conj[t] >= 0 ? '+' : '−'}${fmt(Math.abs(conj[t]), 1)} point de croissance`, `rgba(31,90,168,${(0.08 + 0.8 * (conj[t] + mx) / (2 * mx)).toFixed(2)})`)),
     row('Taux allemand à dix ans', (t) => cell(t, fmt(W.bund[t], 1), `${fmt(W.bund[t], 2)} %`)),
     row('Guerre en Ukraine', (t) => cell(t, UKR[W.ukr[t]][0], UKR[W.ukr[t]][1])),
     row('États-Unis', (t) => cell(t, US[W.us[t]][0], US[W.us[t]][1])));
   const evs = W.events.slice(0, 4).map((e) => `${e.y} : ${C.evText(e)}`);
-  $('w-cap').textContent = `Monde n° ${fmt(i + 1, 0)} sur ${fmt(C.N(), 0)}. Conjoncture : plus la case est claire, plus l'année est porteuse. G guerre, C cessez-le-feu, P paix, E escalade ; R repli américain, A ligne atlantiste.${evs.length ? ' ' + evs.join(' ') : ''}`;
+  $('w-cap').textContent = `Monde n° ${fmt(i + 1, 0)} sur ${fmt(C.N(), 0)}. Conjoncture : plus la case est foncée, plus l'année est porteuse. G guerre, C cessez-le-feu, P paix, E escalade ; R repli américain, A ligne atlantiste.${evs.length ? ' ' + evs.join(' ') : ''}`;
   const lois = $('w-lois'); lois.innerHTML = '';
   for (const [k, say] of LOIS) {
     const [lo, , hi] = P.elast[k].r, v = W.E[k], x = Math.max(0, Math.min(1, (v - lo) / (hi - lo)));
@@ -132,7 +132,7 @@ function drawLanes() {
   const NS = 'http://www.w3.org/2000/svg', el = (tag, a) => { const e = document.createElementNS(NS, tag); for (const [k, v] of Object.entries(a)) e.setAttribute(k, v); return e; };
   for (const c of C.ORDER()) {
     const s = RUNS[c.id].s[ind], svg = el('svg', { viewBox: `0 0 ${Wd} ${H}`, preserveAspectRatio: 'none', role: 'img', 'aria-label': `${I.label}, ${c.name}` });
-    if (I.v0 !== null && I.v0 !== undefined) svg.append(el('line', { x1: 0, x2: Wd, y1: y(I.v0), y2: y(I.v0), stroke: '#66718A', 'stroke-dasharray': '3 4', 'stroke-width': 1, 'vector-effect': 'non-scaling-stroke' }));
+    if (I.v0 !== null && I.v0 !== undefined) svg.append(el('line', { x1: 0, x2: Wd, y1: y(I.v0), y2: y(I.v0), stroke: '#9AA5B8', 'stroke-dasharray': '3 4', 'stroke-width': 1, 'vector-effect': 'non-scaling-stroke' }));
     const pts = [[6, y(I.v0 ?? s[0])]].concat(s.slice(0, year + 1).map((v, t) => [x(t), y(v)]));
     svg.append(el('polyline', { points: pts.map((p) => p.map((n) => n.toFixed(1)).join(',')).join(' '), fill: 'none', stroke: c.color, 'stroke-width': 2.5, 'stroke-linejoin': 'round', 'vector-effect': 'non-scaling-stroke' }));
     const ev = RUNS[c.id].events.filter((e) => e.y === Y0 + year && e.key !== 'election').slice(-1)[0];
@@ -168,22 +168,22 @@ function drawDots() {
       const i = j === 0 ? wi : C.order[j - 1 < pos ? j - 1 : j]; // le monde de l'étape 2 tombe en premier, les autres suivent l'ordre du calcul
       const v = a[i]; vals.push(v);
       const b = Math.max(0, Math.min(BINS - 1, Math.floor((v - lo) / (hi - lo) * BINS)));
-      if (j === 0) { g.fillStyle = '#EDE6D6'; g.fillRect(b * bw, ch - 16 - unit * (cnt[b] + 1) - 1, Math.max(2, bw - 1), Math.max(2, unit) + 1); g.fillStyle = c.color; } else g.fillRect(b * bw, ch - 16 - unit * (cnt[b] + 1), Math.max(1, bw - 1), Math.max(1, unit - (unit > 2 ? 1 : 0)));
+      if (j === 0) { g.fillStyle = '#16233A'; g.fillRect(b * bw, ch - 16 - unit * (cnt[b] + 1) - 1, Math.max(2, bw - 1), Math.max(2, unit) + 1); g.fillStyle = c.color; } else g.fillRect(b * bw, ch - 16 - unit * (cnt[b] + 1), Math.max(1, bw - 1), Math.max(1, unit - (unit > 2 ? 1 : 0)));
       cnt[b]++;
     }
-    g.fillStyle = '#27334B'; g.fillRect(0, ch - 15, cw, 1);
+    g.fillStyle = '#E3DED3'; g.fillRect(0, ch - 15, cw, 1);
     let txt = n ? fmt(a[wi], I.d) : '';
     if (n >= 20) {
       vals.sort((p, q) => p - q);
       const qv = (p) => vals[Math.min(vals.length - 1, Math.floor(p * vals.length))], px = (v) => Math.max(0, Math.min(cw, (v - lo) / (hi - lo) * cw));
-      g.fillStyle = 'rgba(237,230,214,.45)'; g.fillRect(px(qv(0.05)), ch - 10, px(qv(0.95)) - px(qv(0.05)), 3);
-      g.fillStyle = '#EDE6D6'; g.fillRect(px(qv(0.5)) - 1.5, ch - 14, 3, 11);
+      g.fillStyle = 'rgba(22,35,58,.28)'; g.fillRect(px(qv(0.05)), ch - 10, px(qv(0.95)) - px(qv(0.05)), 3);
+      g.fillStyle = '#16233A'; g.fillRect(px(qv(0.5)) - 1.5, ch - 14, 3, 11);
       txt = `milieu ${fmt(qv(0.5), I.d)}`;
     }
     row.parentNode.querySelector('.dval').textContent = txt;
   }
   $('dots-cap').textContent = !n ? `Chaque monde simulé donne une valeur en 2037 pour chaque président. Ajoutez des mondes pour voir où ils tombent.`
-    : n < 20 ? `${fmt(n, 0)} monde${n > 1 ? 's' : ''}. Le bloc clair est le monde de l'étape 2. Un seul monde ne dit presque rien.`
+    : n < 20 ? `${fmt(n, 0)} monde${n > 1 ? 's' : ''}. Le bloc foncé est le monde de l'étape 2. Un seul monde ne dit presque rien.`
       : `${fmt(n, 0)} mondes sur les ${fmt(C.done(), 0)} que votre navigateur a simulés. ${I.label} en 2037 (${I.unit}). Sous chaque tas, le trait marque le résultat du milieu et la barre neuf mondes sur dix : ce sont les graphiques de l'onglet Tous les mondes. ${n < 400 ? 'Le trait bouge encore quand on ajoute des mondes.' : 'Le trait ne bouge presque plus : c\'est pour cela qu\'il en faut des milliers.'}`;
 }
 function growDots(target) {
