@@ -7,7 +7,7 @@ const nul = (x, d) => Math.abs(x) < 0.5 * 10 ** -d;
 const pct100 = (d = 1) => (v) => (nul(v - 100, d) ? '0 %' : `${v > 100 ? '+' : '−'}${abs(v - 100, d)} %`);
 const plain = (d, u) => (v) => `${fmt(v, d)}${u}`;
 
-// mieux : sens coloré dans la matrice quand il ne vient pas de l'indicateur (âge de départ : le plus bas, choix de l'éditeur).
+// mieux : sens coloré dans la matrice quand il ne vient pas de l'indicateur (âge de départ : le plus bas).
 // k : indicateur ; dire(v, v0) : la phrase ; val(v) : la même grandeur, en court, pour la moyenne des cinq et la fourchette
 export const SECTIONS = [
   { titre: 'Votre argent', items: [
