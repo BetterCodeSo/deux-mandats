@@ -83,6 +83,20 @@ Ces indices n'ont pas d'équivalent publié. Leur niveau a peu de sens, leurs é
 
 Depuis le 2 janvier 2027, le modèle suit à part les violences entre personnes (indice calé sur l'enquête de victimation et les homicides) et les tués et blessés graves lors d'interventions de police (recensement de l'IGPN recoupé avec des sources indépendantes, en indice). Le second dépend des mouvements de rue de l'année, de la doctrine de police et des effectifs, avec des fourchettes larges qui incluent l'absence d'effet. Ses paramètres se tirent dans des suites aléatoires à part, de sorte que les autres résultats de chaque monde sont restés identiques. Le détail et les sources sont dans `research/contexte/interventions-de-police.md`.
 
+## Le choix de la méthode
+
+Le modèle combine des équations écrites à la main, qui décrivent les mécanismes, et un tirage de Monte-Carlo, qui les rejoue dans des milliers de mondes pour mesurer l'incertitude. Aucun réseau de neurones ne produit de prédiction.
+
+Les données manquent pour un apprentissage profond. Un réseau apprend sur des milliers d'exemples, et la France offre moins de quatre-vingts années de comptes nationaux et onze présidentielles au suffrage direct. Dans la compétition de prévision M4 (100 000 séries, 2018), les méthodes d'apprentissage pur ont été moins précises que les méthodes statistiques de référence, et la méthode gagnante mêlait un lissage exponentiel et un réseau récurrent entraîné sur l'ensemble des séries (Makridakis, Spiliotis et Assimakopoulos, International Journal of Forecasting, 2020).
+
+Les programmes sortent de l'historique. Un réseau reproduit les régularités du passé, alors que plusieurs mesures n'ont jamais été appliquées en France et qu'une politique nouvelle modifie les comportements que le passé a enregistrés (Lucas, 1976). Une équation dit par quel mécanisme une mesure agit, ce qui permet de la simuler sans l'avoir observée.
+
+Chaque chiffre doit pouvoir se vérifier. Une équation et sa source se lisent ligne à ligne, ce que les poids d'un réseau ne permettent pas, et un biais en faveur d'un candidat y passerait inaperçu.
+
+L'estimation sur données sert là où les données suffisent : régressions pour la loi d'Okun, la courbe de Phillips et l'écart de taux, fréquences historiques pour les récessions et les crises, études de promesses tenues pour l'application des programmes (section Calage). Le tirage de Monte-Carlo propage ces incertitudes jusqu'aux résultats. Il mesure ce que l'on ignore et laisse intacte une erreur d'équation.
+
+Un modèle hybride se défend dans un seul ordre : la structure d'abord, l'apprentissage ensuite, sur ce que les données permettent d'identifier, c'est-à-dire la loi des chocs ou l'écart systématique entre le modèle et le passé (Kennedy et O'Hagan, 2001). Un réseau corrigé par Monte-Carlo ne tient pas, puisqu'un tirage aléatoire élargit une fourchette sans déplacer une prédiction fausse. Reste à faire : rejouer le modèle depuis 2007, 2012 et 2017 pour vérifier que neuf mondes sur dix contiennent ce qui s'est produit ensuite. Les références de cette section sont citées de mémoire bibliographique et n'ont pas été rouvertes le 2 janvier 2027.
+
 ## Calage
 
 `calibration/calibrate.py` estime sur données publiques la loi d'Okun, la courbe de Phillips (R² de 0,84), l'équation d'écart de taux, la fréquence des années de recul du PIB (13,3 % dans les pays avancés depuis 1980) et celle des crises financières (1,96 % par an et par pays depuis 1950 dans la base Jordà, Schularick et Taylor). `scripts/calibrate_engine.mjs` vérifie ensuite que le tendanciel simulé reste proche des projections officielles et que les fréquences simulées restent proches des fréquences observées.

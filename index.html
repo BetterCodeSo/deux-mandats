@@ -842,6 +842,18 @@ td.first { border-radius: 6px; }
       <p>Dans l'onglet Mes priorités, l'ordre suit la part des mondes où le candidat obtient la meilleure note, et l'écart entre les deux premiers est dit net au-delà de trois erreurs types. Les exemples « Vie quotidienne » et « Générations futures » ont été ajoutés après la lecture des résultats. Ils ne figurent dans aucun classement calculé par règle.</p>
     </details>
 
+    <h2>Des équations plutôt qu'un réseau de neurones</h2>
+    <p>Le modèle combine deux méthodes. Des équations écrites à la main décrivent les mécanismes : un point de croissance perdu ajoute du chômage, une dette plus chère creuse le déficit. Un tirage de Monte-Carlo rejoue ces équations dans des milliers de mondes pour mesurer l'incertitude. Aucun réseau de neurones ne produit de prédiction.</p>
+    <ul>
+      <li>Les données manquent. Un réseau apprend sur des milliers d'exemples, et la France offre moins de quatre-vingts années de comptes nationaux et onze présidentielles au suffrage direct. Dans la compétition de prévision M4 (100 000 séries, 2018), les méthodes d'apprentissage pur ont été moins précises que les méthodes statistiques de référence.</li>
+      <li>Les programmes sortent de l'historique. Un réseau reproduit les régularités du passé. Plusieurs mesures n'ont jamais été appliquées en France, et une politique nouvelle modifie les comportements que le passé a enregistrés (critique de Lucas, 1976). Une équation dit par quel mécanisme une mesure agit, ce qui permet de la simuler sans l'avoir observée.</li>
+      <li>Chaque chiffre doit pouvoir se vérifier. Une équation et sa source se lisent ligne à ligne, ce que les poids d'un réseau ne permettent pas. Un biais en faveur d'un candidat y passerait inaperçu.</li>
+    </ul>
+    <p>L'estimation sur données sert là où les données suffisent. Des régressions sur séries publiques fixent la loi d'Okun, la courbe de Phillips et l'écart de taux avec l'Allemagne. Les fréquences des récessions et des crises financières viennent de bases historiques, et les taux d'application des programmes des études de promesses tenues. Le tirage de Monte-Carlo propage ensuite ces incertitudes jusqu'aux résultats. Il mesure ce que l'on ignore et laisse intacte une erreur d'équation.</p>
+    <details><summary>Ce qu'un modèle hybride pourrait ajouter</summary>
+      <p>L'ordre qui se défend place la structure d'abord, l'apprentissage ensuite, sur ce que les données permettent d'identifier : la loi des chocs, ou l'écart systématique entre le modèle et le passé. L'ordre inverse, un réseau corrigé par Monte-Carlo, ne tient pas : un tirage aléatoire élargit une fourchette sans déplacer une prédiction fausse.</p>
+      <p>La largeur des fourchettes a été comparée aux erreurs de prévision passées du FMI et de la Commission européenne. Le modèle n'a pas encore été rejoué depuis 2007, 2012 ou 2017 pour vérifier que neuf mondes sur dix contiennent bien ce qui s'est produit ensuite.</p>
+    </details>
     <h2>Limites</h2>
     <ul>
       <li>Les programmes sont incomplets fin décembre 2026 : plusieurs candidats n'ont publié ni chiffrage ni trajectoire.</li>
