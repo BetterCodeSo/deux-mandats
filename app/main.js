@@ -392,6 +392,20 @@ function renderResume() {
       li(`En ${year}, ${fmt(A.moy.impl[hi].m, 0)} % du programme est en vigueur, en moyenne.`),
       li(`Une tension ou une crise sur la dette survient dans ${pct(A.crisis)} des mondes avant 2038.`),
       li(`Réélection en 2032 : ${pct(A.reelect)} de chances selon le modèle.${hi ? ' Le second mandat est joué dans tous les mondes.' : ''}`))));
+  // matrice : les cinq côte à côte ; la case colorée est le meilleur résultat, pour les seuls indicateurs au sens consensuel
+  const ids = S.order.split(',').filter((id) => CAND[id]), tb = $('matrice'); tb.innerHTML = '';
+  tb.append(h('thead', {}, h('tr', {}, h('th', {}, `En ${year}`), ids.map((id) => h('th', { 'data-id': id, style: `--c:${CAND[id].color}` }, h('i', {}), CAND[id].short)))));
+  const body = h('tbody', {});
+  for (const sec of SECTIONS) {
+    body.append(h('tr', { class: 'grp' }, h('th', { colspan: ids.length + 1 }, sec.titre)));
+    for (const it of sec.items) {
+      const ind = IND[it.k], ms = ids.map((id) => AGG.progs[id].moy[it.k][hi].m), sg = ind.sens === 'haut' ? 1 : ind.sens === 'bas' ? -1 : 0;
+      const top = sg ? it.val(sg > 0 ? Math.max(...ms) : Math.min(...ms)) : null;
+      body.append(h('tr', { 'data-k': it.k }, h('th', {}, ind.label, sg ? null : h('small', {}, 'selon vos convictions')),
+        ids.map((id, i) => { const on = sg && it.val(ms[i]) === top; return h('td', on ? { class: 'best', style: `--c:${CAND[id].color}`, title: 'meilleur résultat de la ligne' } : {}, it.val(ms[i])); })));
+    }
+  }
+  tb.append(body);
   for (const sec of SECTIONS) {
     const card = h('div', { class: 'panel bref' }, h('h3', {}, sec.titre));
     for (const it of sec.items) {
