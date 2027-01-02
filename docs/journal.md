@@ -2,6 +2,10 @@
 
 Une entrée par mise à jour, la plus récente en haut : faits retenus avec leur source, fichiers modifiés, effet sur les résultats, points en attente.
 
+## 2 janvier 2027, nouveau dessin de la page
+
+La page passe d'un thème sombre à un thème clair : fond ivoire, encre bleu nuit, un seul accent abricot, formes arrondies, entrées de page et gestes animés (coupés quand le système demande moins d'animations). Les cinq couleurs de candidats sont reprises pour un fond clair et contrôlées avec le validateur de palette (contraste d'au moins 3 pour 1, écart suffisant en vision des couleurs altérée à condition de garder les noms affichés). Elles suivent toujours le rang du tirage, sans vert ni rouge. Aucun résultat ne change.
+
 ## 2 janvier 2027, page « Les coulisses »
 
 Une page nouvelle montre le trajet d'un chiffre en six étapes : les sources, un monde tiré au sort, les cinq programmes appliqués dans ce monde, l'empilement de milliers de mondes, les trois lectures des résultats, le circuit de mise à jour. Tout ce qu'elle anime sort du moteur, dans le navigateur. La liste des sources vient de `app/data/sources.json`, que `scripts/sources.mjs` tire des notes de `research/contexte/` : 1 160 valeurs, 187 publications, et à part les valeurs que le projet a calculées ou estimées. Aucun résultat ne change.

@@ -57,7 +57,8 @@ const ENGAGEMENTS = [
 
 // état de la page, conservé d'une version à l'autre de l'artefact
 const S = { cand: '', world: null, t: 0, speed: 1, ind: 'debt', h: 10, mode: 'val', sorted: false, weights: {}, order: '' };
-const PALETTE = ['#B7933F', '#2BA9C2', '#9085FB', '#953D7C', '#4460A2'];
+const PALETTE = ['#B07A14', '#0F93B0', '#7A68F0', '#B53D8E', '#1F4FB0'];
+const INK = '#16233A', SOFT = '#6B778C', EMPTY = '#E9E4DA'; // encre, encre atténuée, pixel pas encore calculé
 let D, F, AGG, CLS, CAND = {}, ORDER = [], ALLP = [], N = 0, cells = [], cellAt, LIVE = {}, MEAN = {}, CONJ, order, done = 0, SCALE = {};
 let W = null, RUNS = null, playing = false, timer = 0, scene = null, mosaicMap = null, lastYearShown = -1;
 const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -229,7 +230,7 @@ const conjColor = (x) => ramp(SEQ.slice(1), (x + 1.6) / 2.6);
 function drawHomeMap() { const ctx = $('map').getContext('2d'); ctx.clearRect(0, 0, F.cols, F.rows); drawHomeCells(cells.map((_, i) => i)); }
 function drawHomeCells(list) {
   const ctx = $('map').getContext('2d');
-  for (const i of list) { const [c, r] = cells[i]; ctx.fillStyle = i === S.world ? '#EDE6D6' : Number.isNaN(CONJ[i]) ? '#1A2438' : conjColor(CONJ[i]); ctx.fillRect(c, r, 1, 1); }
+  for (const i of list) { const [c, r] = cells[i]; ctx.fillStyle = i === S.world ? INK : Number.isNaN(CONJ[i]) ? EMPTY : conjColor(CONJ[i]); ctx.fillRect(c, r, 1, 1); }
 }
 
 // ---------------------------------------------------------------- un monde
@@ -295,7 +296,7 @@ const worldMean = (k, t) => ORDER.reduce((a, c) => a + RUNS[c.id].s[k][t], 0) / 
 function renderWorld() {
   if (!RUNS) return;
   const c = CAND[S.cand], prog = c.prog, run = RUNS[S.cand], t = S.t, y = Y0 + t, s = run.s;
-  pixelLabel($('year'), String(y), '#EDE6D6');
+  pixelLabel($('year'), String(y), INK);
   [...$('timeline').children].forEach((b, i) => { b.classList.toggle('past', i < t); b.classList.toggle('now', i === t); });
   // fiche du tirage
   const fiche = $('fiche'); fiche.innerHTML = '';
@@ -329,7 +330,7 @@ function renderWorld() {
   const f = $('focus'); f.innerHTML = '';
   for (const k of FOCUS) {
     const ind = IND[k], cv = h('canvas', { class: 'px' });
-    pixelLabel(cv, fmt(s[k][t], k === 'debt' ? 0 : ind.d) + (ind.unit === '%' ? ' %' : ''), '#EDE6D6');
+    pixelLabel(cv, fmt(s[k][t], k === 'debt' ? 0 : ind.d) + (ind.unit === '%' ? ' %' : ''), INK);
     f.append(h('div', { class: 'cell' }, h('span', { class: 'lab' }, ind.label), cv, h('small', {}, ind.unit === '%' ? (ind.v0 === null ? '' : `2026 : ${fmt(ind.v0, ind.d)} %`) : `${ind.unit} · 2026 : ${fmt(ind.v0, ind.d)}`)));
   }
   // programme, une case par mesure
@@ -359,7 +360,7 @@ function renderWorld() {
     if (!evs.length) jr.append(h('li', {}, h('span', {}), h('span', { class: 'muted' }, 'Année sans fait marquant dans la simulation.')));
     for (const e of evs) {
       const tx = eventText(e, { name: c.name, titles });
-      jr.append(h('li', { class: yy === y && lastYearShown !== -1 && lastYearShown < t ? 'new' : '' }, iconCanvas(tx.cat, tx.cat === 'monde' || tx.cat === 'climat' ? '#98A2B6' : '#EDE6D6'), h('span', {}, tx.t)));
+      jr.append(h('li', { class: yy === y && lastYearShown !== -1 && lastYearShown < t ? 'new' : '' }, iconCanvas(tx.cat, tx.cat === 'monde' || tx.cat === 'climat' ? SOFT : INK), h('span', {}, tx.t)));
     }
   }
   if (lastYearShown !== t) jr.scrollTop = 0;
@@ -486,10 +487,10 @@ function drawMosaic() {
   const stops = S.mode === 'diff' ? DIV : SEQ.slice(1);
   cells.forEach(([c, row], cell) => {
     const i = idx[cell];
-    ctx.fillStyle = Number.isNaN(CONJ[i]) ? '#1A2438' : ramp(stops, (val(i) - lo) / (top - lo));
+    ctx.fillStyle = Number.isNaN(CONJ[i]) ? EMPTY : ramp(stops, (val(i) - lo) / (top - lo));
     ctx.fillRect(c, row, 1, 1);
   });
-  if (S.world !== null && !Number.isNaN(CONJ[S.world])) { const cell = idx.indexOf(S.world); ctx.fillStyle = '#EDE6D6'; ctx.fillRect(cells[cell][0], cells[cell][1], 1, 1); }
+  if (S.world !== null && !Number.isNaN(CONJ[S.world])) { const cell = idx.indexOf(S.world); ctx.fillStyle = INK; ctx.fillRect(cells[cell][0], cells[cell][1], 1, 1); }
   const sc = $('scale').getContext('2d');
   for (let x = 0; x < 64; x++) { sc.fillStyle = ramp(stops, x / 63); sc.fillRect(x, 0, 1, 1); }
   $('scale-lo').textContent = S.mode === 'diff' ? signed(lo, ind.d) : fmt(lo, ind.d);

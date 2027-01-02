@@ -39,7 +39,7 @@ export function drawText(ctx, s, x, y, color) {
 }
 
 // crée ou met à jour un canvas qui affiche un texte en pixels ; la taille à l'écran se règle en CSS (hauteur)
-export function pixelLabel(canvas, s, color = '#EDE6D6') {
+export function pixelLabel(canvas, s, color = '#16233A') {
   const w = Math.max(1, textWidth(s));
   if (canvas.width !== w) canvas.width = w;
   if (canvas.height !== 7) canvas.height = 7;
@@ -63,7 +63,7 @@ const ICONS = {
   monde: '0011100' + '0101010' + '1001001' + '1111111' + '1001001' + '0101010' + '0011100', // globe
   climat: '0001000' + '0100010' + '0011100' + '1011101' + '0011100' + '0100010' + '0001000', // soleil
 };
-export function iconCanvas(cat, color = '#EDE6D6') {
+export function iconCanvas(cat, color = '#16233A') {
   const c = document.createElement('canvas');
   c.width = 7; c.height = 7; c.className = 'px ico';
   const ctx = c.getContext('2d');
@@ -80,12 +80,12 @@ export function emblem(canvas, initials, color) {
   canvas.width = W; canvas.height = H;
   const ctx = canvas.getContext('2d');
   ctx.clearRect(0, 0, W, H);
-  ctx.fillStyle = '#EDE6D6'; ctx.fillRect(2, 1, W - 4, H - 2);
-  ctx.fillStyle = '#0B101B'; ctx.fillRect(W - 6, 1, 4, 1); ctx.fillRect(W - 4, 2, 2, 1); ctx.fillRect(W - 3, 3, 1, 1); // coin plié
+  ctx.fillStyle = '#F1ECE2'; ctx.fillRect(2, 1, W - 4, H - 2);
+  ctx.fillStyle = '#FFFFFF'; ctx.fillRect(W - 6, 1, 4, 1); ctx.fillRect(W - 4, 2, 2, 1); ctx.fillRect(W - 3, 3, 1, 1); // coin plié
   ctx.fillStyle = color; ctx.fillRect(2, H - 8, W - 4, 7);
-  ctx.fillStyle = '#C9C0AC'; for (let y = 16; y < H - 10; y += 3) ctx.fillRect(6, y, W - 12, 1);
+  ctx.fillStyle = '#D3CCBD'; for (let y = 16; y < H - 10; y += 3) ctx.fillRect(6, y, W - 12, 1);
   const tw = textWidth(initials);
-  drawText(ctx, initials, Math.round((W - tw) / 2), 5, '#0B101B');
+  drawText(ctx, initials, Math.round((W - tw) / 2), 5, '#16233A');
   canvas.setAttribute('role', 'img');
   canvas.setAttribute('aria-label', `Bulletin ${initials}`);
   return canvas;
@@ -99,5 +99,5 @@ export function ramp(stops, t) {
   const x = t * (stops.length - 1), i = Math.min(stops.length - 2, Math.floor(x));
   return mix(stops[i], stops[i + 1], x - i);
 }
-export const SEQ = ['#101B30', '#16305A', '#1F4C8C', '#2C6FBD', '#5C9BE6', '#A5C9F4', '#EAF2FC']; // une teinte, sombre à clair
-export const DIV = ['#8CC0F7', '#4B8FE0', '#2A5694', '#39404F', '#8C5320', '#D97A25', '#F7B36B']; // bleu, gris neutre, orange
+export const SEQ = ['#F1F5FB', '#DCE8F7', '#B4D0F2', '#7FB0EA', '#3F82D3', '#1F5AA8', '#143A73']; // une teinte, clair à foncé sur fond clair
+export const DIV = ['#1F5AA8', '#4B8FE0', '#A9CBF2', '#E6E2DA', '#F2C594', '#D97A25', '#9A4E12']; // bleu, gris neutre, orange
